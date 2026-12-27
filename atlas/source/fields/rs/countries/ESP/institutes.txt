@@ -1,5 +1,8 @@
 @city bellaterra | Bellaterra (Cerdanyola del Vallès) | 2.1, 41.5
 @city valencia | València | -0.38, 39.47
+@city alcala | Alcalá de Henares | -3.36, 40.48
+@city barcelona | Barcelona | 2.17, 41.39
+@city caceres | Cáceres | -6.37, 39.47
 
 @inst CREAF — GRUMETS (Methods and Applications in Remote Sensing and GIS)
 city: bellaterra
@@ -9,7 +12,7 @@ research: Nhóm nghiên cứu hợp nhất của CREAF và Khoa Địa lý UAB (
 coverage: partial
 structure: 
 structureUrl: https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-scope: Theo trang nhóm GRUMETS và bản giới thiệu nhóm (2019).
+scope: Theo trang nhóm GRUMETS hiện tại (12/2026); đã bỏ những người chỉ có trong bản giới thiệu 2019 mà không còn trên trang nhóm.
 
 #unit Thành viên
 kind: Nhóm nghiên cứu
@@ -18,16 +21,9 @@ topics: Viễn thám, GIS, chuẩn dữ liệu và siêu dữ liệu, phát tri�
 url: https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
 src: https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
 p: Xavier Pons | Giáo sư Địa lý (UAB); trưởng nhóm GRUMETS; tác giả phần mềm MiraMon | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Pere Serra | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Alaitz Zabala | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Joan Cristian Padró | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Cristina Cea | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Oscar González | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Guillem Closa | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Mario Padial | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Miquel Ninyerola | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Joan Masó | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
-p: Lluís Pesquer | Thành viên nhóm GRUMETS (bản giới thiệu 2019) | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
+p: Mario Padial | Chưa rõ chức vụ — thành viên (Participant) trên trang nhóm GRUMETS hiện tại | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
+p: Joan Masó | Chưa rõ chức vụ — thành viên (Participant) trên trang nhóm GRUMETS hiện tại | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
+p: Lluís Pesquer | Chưa rõ chức vụ — thành viên (Participant) trên trang nhóm GRUMETS hiện tại | https://creaf.cat/en/research/research-directory/methods-and-applications-remote-sensing-and-geographic-information-systems
 
 @inst Universitat de València — Image Processing Laboratory (IPL), Image and Signal Processing Group (ISP)
 city: valencia
@@ -78,3 +74,182 @@ p: Ghaleb Fansa Saleh | Giảng viên trợ lý tiến sĩ (ajudant doctor) | ht
 p: Sergio Sanchez Ruiz | Giảng viên trợ lý tiến sĩ (ajudant doctor) | https://www.uv.es/uvweb/master-remote-sensing/en/teaching-staff/uv-teaching-staff-1285883190180.html
 p: Lluis Perez Planells | Giảng viên trợ lý tiến sĩ (ajudant doctor) | https://www.uv.es/uvweb/master-remote-sensing/en/teaching-staff/uv-teaching-staff-1285883190180.html
 p: Alvaro Moreno Martinez | Nhà nghiên cứu hợp đồng Ramón y Cajal | https://www.uv.es/uvweb/master-remote-sensing/en/teaching-staff/uv-teaching-staff-1285883190180.html
+
+@inst Universidad de Alcalá — Grupo de Investigación en Teledetección Ambiental (Environmental Remote Sensing)
+city: alcala
+type: university
+url: https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+research: Nhóm nghiên cứu hiệu suất cao về viễn thám môi trường: cháy rừng (sản phẩm vùng cháy toàn cầu ESA CCI, Copernicus C3S), độ ẩm nhiên liệu, thực vật và biến đổi khí hậu, LiDAR cho quản lý cháy.
+coverage: full
+structure: 
+structureUrl: https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+scope: Theo danh sách thành viên trên trang nhóm của Đại học Alcalá (12/2026); hai thành viên ngoài trường không ghi chức danh nên chưa đưa vào.
+
+#unit Thành viên nhóm Teledetección Ambiental
+kind: Nhóm nghiên cứu
+parent: Universidad de Alcalá
+topics: Viễn thám cháy rừng, thực vật, khí hậu; LiDAR.
+url: https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+src: https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Emilio Chuvieco Salinero | Giáo sư chính thức (Catedrático de Universidad); điều phối nhóm (Coordinador) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: María Inmaculada Aguado Suárez | Giáo sư chính thức (Catedrática de Universidad) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Francisco Javier Salas Rey | Giáo sư chính thức (Catedrático de Universidad) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Mariano García Alonso | Phó giáo sư biên chế (Profesor Titular de Universidad) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Paloma Ruiz Benito | Phó giáo sư biên chế (Profesora Titular de Universidad), khoa Ciencias de la Vida — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Patricia Oliva Pavón | Giảng viên biên chế hợp đồng lao động (Profesora Permanente Laboral) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Mario Burgui Burgui | Giảng viên trợ lý có tiến sĩ (Profesor Ayudante Doctor) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Miguel Ángel Torres Vázquez | Nghiên cứu sau tiến sĩ (Juan de la Cierva) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Roozbeh Gholami | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Mireia Gòdia Martí | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: María Lucrecia Pettinari | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Saeedeh Shahbazi | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Erika Cristina Solano Romero | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Andrea Viñuales Navarro | Nghiên cứu viên hợp đồng dự án (Contrato Proyecto P.I) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Adrián Enrico Baissero García | Nghiên cứu sinh học bổng (FPU-UAH) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+p: Sofía Miguel Romero | Nghiên cứu sinh học bổng (FPI-CAM) — trang nhóm UAH | https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Teledeteccion-Ambiental-Environmental-Remote-Sensing/
+
+@inst Universitat Politècnica de València — Grupo de Cartografía GeoAmbiental y Teledetección (CGAT)
+city: valencia
+type: university
+url: https://cgat.webs.upv.es/
+research: Nhóm Bản đồ địa môi trường và Viễn thám (UPV): viễn thám đa phổ vùng ven biển, LiDAR cho lâm nghiệp và nông nghiệp, mô hình 3D bằng đo ảnh SfM.
+coverage: full
+structure: 
+structureUrl: https://cgat.webs.upv.es/people/
+scope: Theo trang thành viên CGAT (12/2026).
+
+#unit Thành viên CGAT
+kind: Nhóm nghiên cứu
+parent: UPV
+topics: Viễn thám ven biển, LiDAR, đo ảnh.
+url: https://cgat.webs.upv.es/
+src: https://cgat.webs.upv.es/people/
+p: Josep E. Pardo Pascual | Giáo sư (Professor); giám đốc CGAT — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Luis A. Ruiz | Giáo sư (Professor); đồng giám đốc CGAT — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Javier Estornell Cremades | Giáo sư (Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Ángel Balaguer Besser | Phó giáo sư (Assoc. Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Alfonso Fernández Sarría | Phó giáo sư (Assoc. Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Jesús Manuel Palomar Vázquez | Phó giáo sư (Assoc. Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Jorge Recio Recio | Phó giáo sư (Assoc. Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Pablo Crespo Peremarch | Giáo sư trợ lý (Assistant Professor) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Denys Gorkovchuk | Nghiên cứu sinh (PhD Researcher) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Iuliia Horkovchuk | Nghiên cứu sau tiến sĩ (MSCA4Ukraine Postdoctoral Fellow) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Silvia Aparisi Navarro | Nghiên cứu sinh (PhD Researcher) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Jesús Torralba Pérez | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Javier Álvaro Quille Mamani | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Marina Simó Martí | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Ausiàs Roch Talens | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Alejandro Diéguez López | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Víctor González Romero | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+p: Juan Jose Valero Fernández | Nhà nghiên cứu (Researcher) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+
+@inst Universitat Politècnica de Catalunya (UPC) — Remote Sensing Lab (RSLab), CommSensLab, Khoa Lý thuyết Tín hiệu và Truyền thông
+city: barcelona
+type: university
+url: https://tsc.upc.edu/es/investigacion/grupos-de-investigacion/rslab
+research: Viễn thám vi sóng chủ động (SAR, giao thoa SAR, phân cực) và thụ động (bức xạ kế tổng hợp khẩu độ cho SMOS, GNSS-R), vệ tinh nano.
+coverage: partial
+structure: 
+structureUrl: https://tsc.upc.edu/es/investigacion/grupos-de-investigacion/rslab
+scope: Giảng viên nhóm viễn thám thụ động (PRS) và chủ động (ARS); danh sách nghiên cứu sinh trên trang PRS đã cũ nên không lấy.
+
+#unit Nhóm Viễn thám thụ động (PRS)
+kind: Nhóm nghiên cứu
+topics: Bức xạ kế vi sóng tổng hợp khẩu độ (SMOS/MIRAS), GNSS-R, nhiễu RFI, vệ tinh nano
+url: https://prs.upc.edu/350-2/faculty/
+src: https://prs.upc.edu/350-2/faculty/
+p: Ignasi Corbella | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
+p: Francesc Torres | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
+p: Adriano Camps | Giáo sư (Full Professor); đồng trưởng nhóm | https://prs.upc.edu/?p=448
+p: Nuria Duffo | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
+p: Mercedes Vall-Llossera | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
+p: Hyuk Park | Trợ lý giáo sư (Assistant Professor) | https://prs.upc.edu/350-2/faculty/
+
+#unit Nhóm Viễn thám chủ động (ARS)
+kind: Nhóm nghiên cứu
+topics: Xử lý SAR, giao thoa SAR tán xạ bền vững, SAR phân cực, radar mây và mưa, SAR trên drone
+url: https://ars.upc.edu/people
+src: https://ars.upc.edu/people
+p: Albert Aguasca | Phó giáo sư (Assoc. Prof.) | https://ars.upc.edu/people
+p: Antoni Broquetas | Giáo sư (Full Prof.) | https://ars.upc.edu/people
+p: Xavier Fabregas | Phó giáo sư (Assoc. Prof.) | https://ars.upc.edu/people
+p: Jordi J. Mallorqui | Giáo sư (Full Prof.) | https://ars.upc.edu/people
+p: Xavier Carreño | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Jinglong Liu | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Mireia Mas | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Jorge Nicolás | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Ruochen Wu | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+
+@inst Universitat de València — các nhóm nghiên cứu viễn thám (Khoa Vật lý Trái Đất và Nhiệt động lực học; Sổ đăng ký nhóm nghiên cứu GIUV)
+city: valencia
+type: university
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html
+research: Các nhóm viễn thám nhiệt, viễn thám môi trường, quan trắc thảm thực vật và học máy cho dữ liệu vệ tinh tại Valencia.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Danh sách thành viên chính thức trong sổ đăng ký nhóm nghiên cứu (REIUV) của Universitat de València; chỉ giữ thành viên thuộc UV, bỏ cộng tác viên ngoài trường.
+
+#unit Grupo de Teledetección Ambiental (UV-ERS)
+kind: Nhóm nghiên cứu
+topics: Biến khí hậu thiết yếu từ ảnh vệ tinh, dòng carbon, động thái thảm thực vật, phổ học thực địa
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+p: Ernesto Lopez Baeza | Giáo sư danh dự (profesor honorario); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+p: Adrian Jimenez Guisado | Nhà nghiên cứu (personal investigador); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+
+#unit Grupo de Teledetección Térmica
+kind: Nhóm nghiên cứu
+topics: Nhiệt độ bề mặt đất và biển, độ phát xạ, hiệu chỉnh và kiểm định cảm biến hồng ngoại nhiệt (Sentinel-3)
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+p: Enric Valor i Mico | Giáo sư (catedràtic d'universitat); trưởng nhóm; theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+p: Vicente Garcia Santos | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+
+#unit Unidad de Cambio Global (UCG)
+kind: Nhóm nghiên cứu
+topics: Thuật toán vận hành ước tính nhiệt độ bề mặt đất và biển, độ phát xạ, albedo từ vệ tinh
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+p: Jose Antonio Sobrino Rodriguez | Giáo sư (catedràtic d'universitat); trưởng nhóm; theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+
+#unit Grupo de Procesado de Señales e Imágenes (ISP)
+kind: Nhóm nghiên cứu
+topics: Học máy cho khoa học Trái Đất, viễn thám quang học và vi sóng
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Javier Calpe Maravilla | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Jesus Malo Lopez | Giáo sư (catedràtic d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Valero Laparra Perez-Muelas | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Ana Belen Ruescas Orient | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Adrian Perez Suay | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Maria Piles Guillem | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+
+#unit Laboratorio de Observación de la Tierra (LOT)
+kind: Nhóm nghiên cứu
+topics: Quan trắc thảm thực vật bằng viễn thám quang học và huỳnh quang diệp lục (FLEX)
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Jesus Valeriano Delegido Gomez | Giáo sư (catedràtic d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Shari Romina Jooselijne van Wittenberghe | Nhà nghiên cứu (personal investigador); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Miguel Morata Dolz | Cán bộ kỹ thuật hỗ trợ nghiên cứu (personal de suport a la investigació); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Barbara Alvado Arranz | Nghiên cứu sinh (estudiante de doctorado); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+
+@inst Universidad de Extremadura — Hyperspectral Computing Laboratory (HyperComp), Khoa Công nghệ Máy tính và Truyền thông
+city: caceres
+type: university
+url: https://www2.umbc.edu/rssipl/people/aplaza/Main.htm
+research: Phân tích ảnh siêu phổ viễn thám, học sâu và tính toán hiệu năng cao cho quan sát Trái Đất.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Theo trang hồ sơ và CV cá nhân của từng người; nhóm không có trang danh sách thành viên công khai.
+
+#unit HyperComp
+kind: Nhóm nghiên cứu
+topics: Siêu phổ, học sâu, tính toán song song
+url: 
+src: 
+p: Antonio Plaza | Giáo sư (Full Professor / Catedrático de Universidad); trưởng phòng thí nghiệm HyperComp | https://www2.umbc.edu/rssipl/people/aplaza/Main.htm
+p: Javier Plaza Miguel | Giáo sư (Full Professor / Catedrático de Universidad) | https://www2.umbc.edu/rssipl/people/jplaza
+p: Juan Mario Haut | Phó giáo sư (Associate Professor / Profesor Contratado Doctor) | https://mhaut.github.io/cv

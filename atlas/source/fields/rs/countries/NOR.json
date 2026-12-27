@@ -38,22 +38,22 @@
          },
          {
           "name": "Sebastian Westermann",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Giáo sư (Professor), Section of Physical geography and Hydrology",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/sebaswe/index.html"
          },
          {
           "name": "Trond Eiken",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Kỹ sư cao cấp (Senior Engineer)",
           "url": "https://www.mn.uio.no/geo/english/people/adm/treiken/index.html"
          },
          {
           "name": "Luc Girod",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Kỹ sư cao cấp (Senior Engineer)",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/lucg/index.html"
          },
          {
           "name": "Désirée Treichler",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Nhà nghiên cứu (Researcher), Section of Physical geography and Hydrology",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/desireet/index.html"
          },
          {
@@ -63,12 +63,12 @@
          },
          {
           "name": "Norbert Pirk",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Phó giáo sư (Associate Professor), Section of Physical geography and Hydrology",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/norberp/index.html"
          },
          {
           "name": "Yeliz Yilmaz",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Nhà nghiên cứu (Researcher), Section of Physical geography and Hydrology",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/yeliz/index.html"
          },
          {
@@ -78,7 +78,7 @@
          },
          {
           "name": "Clarissa Willmes",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/clarissw/index.html"
          },
          {
@@ -88,7 +88,7 @@
          },
          {
           "name": "Julie Røste",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/julirost/index.html"
          },
          {
@@ -98,13 +98,55 @@
          },
          {
           "name": "Marco Mazzolini",
-          "role": "Thành viên nhóm (trang không ghi chức vụ)",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
           "url": "https://www.mn.uio.no/geo/english/people/aca/geohyd/marcomaz/index.html"
          }
         ],
         "external": [],
         "sources": [
          "https://www.mn.uio.no/geo/english/research/groups/remotesensing/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Section for Physical Geography and Hydrology (GeoHyd) — người có chủ đề viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universitetet i Oslo",
+       "topics": "Băng hà, quyển băng, viễn thám, đồng hóa dữ liệu",
+       "url": "https://mn.uio.no/geo/english/people/aca/geohyd",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Barnes",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow); chủ đề: băng hà, viễn thám, GIS",
+          "url": "https://mn.uio.no/geo/english/people/aca/geohyd"
+         },
+         {
+          "name": "Wenxue Cao",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow); chủ đề: băng hà, viễn thám, đồng hóa dữ liệu",
+          "url": "https://mn.uio.no/geo/english/people/aca/geohyd"
+         },
+         {
+          "name": "Dylan Kreynen",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow); chủ đề: quyển băng, băng hà, viễn thám",
+          "url": "https://mn.uio.no/geo/english/people/aca/geohyd"
+         },
+         {
+          "name": "Emiliano Gelati",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow); chủ đề: thủy văn, viễn thám",
+          "url": "https://mn.uio.no/geo/english/people/aca/geohyd"
+         },
+         {
+          "name": "Erik Martin Lund",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow); chủ đề: địa mạo, địa chất hành tinh, viễn thám",
+          "url": "https://mn.uio.no/geo/english/people/aca/geohyd"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mn.uio.no/geo/english/people/aca/geohyd"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -194,17 +236,17 @@
          {
           "name": "Anthony Doulgeris",
           "role": "Giáo sư; trưởng nhóm Quan sát Trái Đất của UiT; đồng trưởng gói công việc 2 CIRFA",
-          "url": "https://en.uit.no/go/target/824632"
+          "url": "https://uit.no/go/target/43717"
          },
          {
           "name": "Torbjørn Eltoft",
           "role": "Giáo sư danh dự",
-          "url": "https://en.uit.no/go/target/824632"
+          "url": "https://uit.no/go/target/41059"
          },
          {
           "name": "Malin Johansson",
           "role": "Phó giáo sư (từ 2022); trưởng gói công việc 3 CIRFA",
-          "url": "https://en.uit.no/go/target/824632"
+          "url": "https://uit.no/go/target/390530"
          },
          {
           "name": "Andrea Marinoni",
@@ -225,6 +267,103 @@
         "external": [],
         "sources": [
          "https://en.uit.no/go/target/824632"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Thành viên nhóm Quan sát Trái Đất (trang nhóm, 12/2026)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UiT",
+       "topics": "SAR, đo cao bằng radar và laser, băng biển, dầu tràn ở Bắc Cực.",
+       "url": "https://uit.no/research/earthobservation",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jack Christopher Landy",
+          "role": "Phó giáo sư",
+          "url": "https://uit.no/go/target/706351"
+         },
+         {
+          "name": "Vishnu Nandan",
+          "role": "Phó giáo sư",
+          "url": "https://uit.no/go/target/935490"
+         },
+         {
+          "name": "Cathleen Jones",
+          "role": "Thành viên liên kết (affiliate)",
+          "url": "https://uit.no/research/earthobservation"
+         },
+         {
+          "name": "Wolfgang Fritz Otto Dierking",
+          "role": "Giáo sư (thành viên liên kết)",
+          "url": "https://uit.no/go/target/459781"
+         },
+         {
+          "name": "Johannes Lohse",
+          "role": "Nghiên cứu viên (thành viên liên kết)",
+          "url": "https://uit.no/go/target/443175"
+         },
+         {
+          "name": "Morven Korneel Muilwijk",
+          "role": "Phó giáo sư (thành viên liên kết)",
+          "url": "https://uit.no/go/target/763850"
+         },
+         {
+          "name": "Anne Braakmann-Folgmann",
+          "role": "Nghiên cứu sinh hoặc nghiên cứu viên sau tiến sĩ (mục Doctoral and Postdoctoral Fellows)",
+          "url": "https://uit.no/go/target/817887"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uit.no/research/earthobservation"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "trondheim",
+   "city": "Trondheim",
+   "coordinates": [
+    10.4,
+    63.43
+   ],
+   "institutions": [
+    {
+     "name": "NTNU — SmallSat Lab và nhóm ảnh siêu phổ (HYPSO), Khoa Hệ thống Điện tử",
+     "type": "university",
+     "research": "Ảnh siêu phổ từ vệ tinh nhỏ HYPSO cho khoa học đại dương, xử lý dữ liệu trên vệ tinh, phát hiện tảo nở hoa.",
+     "url": "https://www.ntnu.edu/smallsat/hypsci",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ntnu.edu/smallsat/hypsci",
+     "scopeNote": "Theo trang hồ sơ nhân viên NTNU; chỉ ghi người có chức danh rõ.",
+     "units": [
+      {
+       "name": "Hyperspectral / SmallSat",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Siêu phổ, vệ tinh nhỏ, màu đại dương",
+       "url": "https://www.ntnu.edu/smallsat/hypsci",
+       "researchers": {
+        "people": [
+         {
+          "name": "Milica Orlandić",
+          "role": "Phó giáo sư (Associate professor), Department of Electronic Systems; nghiên cứu ảnh siêu phổ viễn thám",
+          "url": "https://www.ntnu.edu/employees/milica.orlandic"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntnu.edu/smallsat/hypsci"
         ],
         "note": "",
         "checked": "2026-12-06"

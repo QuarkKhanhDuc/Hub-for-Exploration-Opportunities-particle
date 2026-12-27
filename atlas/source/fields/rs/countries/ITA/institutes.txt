@@ -1,6 +1,40 @@
 @city milano | Milano | 9.19, 45.46
+@city perugia | Perugia | 12.39, 43.11
+@city tito | Tito Scalo (Potenza) | 15.73, 40.60
 @city trento | Trento | 11.12, 46.07
 @city napoli | Napoli | 14.27, 40.85
+@city torino | Torino | 7.66, 45.06
+@city bergamo | Bergamo (Dalmine) | 9.67, 45.70
+@city lecce | Lecce | 18.17, 40.35
+@city laquila | L'Aquila | 13.40, 42.35
+@city messina | Messina | 15.55, 38.19
+@city roma | Roma | 12.50, 41.90
+@city reggiocalabria | Reggio Calabria | 15.65, 38.11
+@city udine | Udine | 13.24, 46.07
+@city bologna | Bologna | 11.34, 44.49
+@city firenze | Firenze | 11.25, 43.77
+@city parma | Parma | 10.33, 44.80
+@city bari | Bari | 16.87, 41.12
+@city modena | Modena | 10.93, 44.65
+@city pisa | Pisa | 10.40, 43.72
+@city pavia | Pavia | 9.16, 45.19
+@city trieste | Trieste | 13.77, 45.65
+@city palermo | Palermo | 13.36, 38.12
+@city salerno | Salerno (Fisciano) | 14.79, 40.77
+@city padova | Padova | 11.88, 45.41
+@city genova | Genova | 8.93, 44.41
+@city ferrara | Ferrara | 11.62, 44.84
+@city ancona | Ancona | 13.52, 43.62
+@city catania | Catania | 15.09, 37.50
+@city cagliari | Cagliari | 9.11, 39.22
+@city pesche | Pesche (Isernia) | 14.28, 41.62
+@city pescara | Pescara | 14.21, 42.46
+@city brescia | Brescia | 10.23, 45.54
+@city bolzano | Bolzano | 11.35, 46.50
+@city venezia | Venezia | 12.33, 45.44
+@city benevento | Benevento | 14.78, 41.13
+@city sassari | Sassari | 8.56, 40.73
+@city novedrate | Novedrate | 9.12, 45.70
 
 @inst Politecnico di Milano — Remote Sensing (DEIB) and GEOlab (Geomatics and Earth Observation)
 city: milano
@@ -38,12 +72,12 @@ parent: Politecnico di Milano
 topics: GIS, quan sát Trái Đất, Copernicus, GeoAI.
 url: https://www.gisgeolab.polimi.it/pages/team.html
 src: https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Maria Antonia Brovelli | Giáo sư; trưởng GEOlab; điều phối mạng Copernicus Academy của PoliMi | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Ludovico Giorgio Aldo Biagi | Phó giáo sư | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Giovanna Venuti | Phó giáo sư | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Alberta Albertella | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Daniele Oxoli | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Vasil Yordanov | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+p: Maria Antonia Brovelli | Giáo sư; trưởng GEOlab; điều phối mạng Copernicus Academy của PoliMi | https://cercauniversita.mur.gov.it/
+p: Ludovico Giorgio Aldo Biagi | Phó giáo sư | https://cercauniversita.mur.gov.it/
+p: Giovanna Venuti | Phó giáo sư | https://cercauniversita.mur.gov.it/
+p: Alberta Albertella | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
+p: Daniele Oxoli | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
+p: Vasil Yordanov | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
 p: Qiongjie Xu | Nghiên cứu viên | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Quang Huy Nguyen | Nghiên cứu viên | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Xiangyang Song | Nghiên cứu viên; nghiên cứu sinh quốc gia | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
@@ -53,9 +87,36 @@ p: Nikolina Zallemi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/
 p: Merceline Ojwala | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Julia Leonardi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Erfan Eshghollahi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Alberto Vavassori | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+p: Alberto Vavassori | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E AMBIENTALE | https://cercauniversita.mur.gov.it/
 p: Afshin Moazzam | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Mohanad Diab | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+parent: Politecnico di Milano
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Cristiana Achille | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Andrea Adami | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Luigi Barazzetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Riccardo Barzaghi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Raffaella Brumana | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Daniela Carrion | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Branka Cuca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Carlo Iapige De Gaetani | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Francesco Fassi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Luigi Fregonese | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Marzia Gabriele | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), ARCHITETTURA, INGEGNERIA DELLE COSTRUZIONI E AMBIENTE COSTRUITO | https://cercauniversita.mur.gov.it/
+p: Marco Gianinetto | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Franco Guzzetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Federica Migliaccio | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Livio Pinto | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Mattia Previtali | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Mirko Reguzzoni | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Lorenzo Rossi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Marco Scaioni | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Daniele Treccani | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), ARCHITETTURA, INGEGNERIA DELLE COSTRUZIONI E AMBIENTE COSTRUITO | https://cercauniversita.mur.gov.it/
 
 @inst Università di Trento — Remote Sensing Laboratory (RSLab), DISI
 city: trento
@@ -74,8 +135,6 @@ topics: Viễn thám Trái Đất và hành tinh; thiết bị radar RIME (JUICE
 url: https://rslab.disi.unitn.it/web/people/
 src: https://rslab.disi.unitn.it/web/category/news/page/9/
 p: Lorenzo Bruzzone | Giáo sư viễn thông; người sáng lập và giám đốc RSLab; trưởng nhóm khoa học (PI) thiết bị RIME | https://rslab.disi.unitn.it/web/category/news/page/9/
-p: Daniele Marinelli | Chưa rõ — đồng tác giả bài báo giải thưởng 2022; nhận giải luận án tiến sĩ viễn thám xuất sắc | https://rslab.disi.unitn.it/web/category/news/page/9/
-p: Claudia Paris | Chưa rõ — đồng tác giả bài báo giải thưởng 2022 | https://rslab.disi.unitn.it/web/category/news/page/9/
 x: Francesca Bovolo | Trưởng đơn vị Viễn thám cho Trái Đất số, Fondazione Bruno Kessler (từ 07/2013); quản lý thiết bị RIME | https://rslab.disi.unitn.it/web/category/news/page/9/
 
 #unit Thành viên RSLab
@@ -139,6 +198,1269 @@ parent: CNR
 topics: Giám đốc viện; khoảng 46 người có tên trên trang khám phá của CNR.
 url: https://www.cnr.it/en/istituto/072
 src: https://explore.cnr.it/resource/orgunit/350131
-p: Francesco Soldovieri | Giám đốc viện (bổ nhiệm 07/2021, nhiệm kỳ 4 năm) | https://explore.cnr.it/resource/orgunit/350131
-p: Paolo Berardino | Nghiên cứu viên chính (Primo ricercatore) | https://explore.cnr.it/resource/orgunit/350131
-p: Mariateresa Allocca | Nghiên cứu viên | https://explore.cnr.it/resource/orgunit/350131
+p: Francesco Soldovieri | Giám đốc viện (bổ nhiệm 07/2021, nhiệm kỳ 4 năm) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=166&Itemid=100
+p: Paolo Berardino | Nghiên cứu viên chính (Primo ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=104&Itemid=100
+p: Mariateresa Allocca | Nghiên cứu viên | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9088&Itemid=100
+
+#unit Danh bạ nhân sự IREA (Napoli và Milano, 12/2026)
+kind: Danh bạ nhân sự
+parent: CNR
+topics: Viễn thám vi sóng (SAR, InSAR) và quang học, chẩn đoán điện từ, thông tin địa lý.
+url: https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userslist&Itemid=171
+src: https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userslist&Itemid=171
+p: Anna Balenzano | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6094&Itemid=100
+p: Andrea Barone | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9065&Itemid=100
+p: Antonella Belmonte | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6097&Itemid=100
+p: Romeo Bernini | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=149&Itemid=100
+p: Manuela Bonano | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=170&Itemid=100
+p: Mirco Boschetti | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=148&Itemid=100
+p: Fabio Bovenga | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6086&Itemid=100
+p: Mariano Bresciani | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=117&Itemid=100
+p: Sabatino Buonanno | Chuyên viên công nghệ (Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=4448&Itemid=100
+p: Fabiana Calò | Chuyên viên công nghệ chính (Primo Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=163&Itemid=100
+p: Giuseppe Camporeale | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9091&Itemid=100
+p: Gabriele Candiani | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1783&Itemid=100
+p: Raffaele Castaldo | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=133&Itemid=100
+p: Francesco Casu | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=115&Itemid=100
+p: Ilaria Catapano | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=99&Itemid=100
+p: Vito Coviello | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9098&Itemid=100
+p: Alberto Crema | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=589&Itemid=100
+p: Lorenzo Crocco | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=120&Itemid=100
+p: Annarita D'Addabbo | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6087&Itemid=100
+p: Giacomo De Carolis | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=131&Itemid=100
+p: Claudio De Luca | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1805&Itemid=100
+p: Lia De Luca | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9103&Itemid=100
+p: Vincenzo De Novellis | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1877&Itemid=100
+p: Francesca De Santi | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=4473&Itemid=100
+p: Francesca Di Matteo | Chuyên viên công nghệ chính (Primo Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=124&Itemid=100
+p: Carmen Esposito | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1205&Itemid=100
+p: Giuseppe Esposito | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9070&Itemid=100
+p: Jorge Alejandro Euillades | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9099&Itemid=100
+p: Erika Fabrizi | Nhân viên hành chính | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9107&Itemid=100
+p: Gianfranco Fornaro | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=165&Itemid=100
+p: Cristiano Fugazza | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1809&Itemid=100
+p: Adele Fusco | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1846&Itemid=100
+p: Gianluca Gennarelli | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=476&Itemid=100
+p: Claudia Giardino | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=100&Itemid=100
+p: Simone Guarino | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=167&Itemid=100
+p: Muhammad Habib Ullah | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9097&Itemid=100
+p: Pasquale Imperatore | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=240&Itemid=100
+p: Alba L'Astorina | Chuyên viên công nghệ cấp trưởng (Dirigente Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=107&Itemid=100
+p: Riccardo Lanari | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=121&Itemid=100
+p: Lucia Maria Laurenza | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1864&Itemid=100
+p: Simone Lella | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=122&Itemid=100
+p: Cinzia Loporchio | Nhân viên hành chính | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6093&Itemid=100
+p: Francesco Lovergine | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6088&Itemid=100
+p: Giovanni Ludeno | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=294&Itemid=100
+p: Salvatore Mangano | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9089&Itemid=100
+p: Michele Manunta | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=168&Itemid=100
+p: Sergio Mari | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9092&Itemid=100
+p: Pietro Mastro | Nghiên cứu viên sau tiến sĩ | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9105&Itemid=100
+p: Francesco Mastromauro | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6096&Itemid=100
+p: Francesco Mattia | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6084&Itemid=100
+p: Maria Mottola | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6091&Itemid=100
+p: Antonio Natale | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=592&Itemid=100
+p: Mehwish Nisar | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9096&Itemid=100
+p: Pasquale Noli | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9094&Itemid=100
+p: Carlo Noviello | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=470&Itemid=100
+p: Francesco Nutini | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=144&Itemid=100
+p: Alessandro Oggioni | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=289&Itemid=100
+p: Giovanni Onorato | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1860&Itemid=100
+p: Luciana Onorato | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=4409&Itemid=100
+p: Elena Palma | Nhân viên hành chính | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=125&Itemid=100
+p: Davide Palmisano | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6099&Itemid=100
+p: Ferdinando Parisi | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=162&Itemid=100
+p: Antonio Pauciullo | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=137&Itemid=100
+p: Valentina Peluso | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9100&Itemid=100
+p: Monica Pepe | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=118&Itemid=100
+p: Antonio Pepe | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=141&Itemid=100
+p: Susi Pepe | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=147&Itemid=100
+p: Gianluca Persichetti | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=142&Itemid=100
+p: Monica Pinardi | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1862&Itemid=100
+p: Roberta Pozzi | Nhân viên kỹ thuật | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9090&Itemid=100
+p: Diego Reale | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=159&Itemid=100
+p: Alberto Refice | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6089&Itemid=100
+p: Stefania Romeo | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=136&Itemid=100
+p: Nadia Russo | Nhân viên hành chính | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=1834&Itemid=100
+p: Anna Sannino | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=129&Itemid=100
+p: Eugenio Sansosti | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=119&Itemid=100
+p: Giuseppe Satalino | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6090&Itemid=100
+p: Rosa Scapaticci | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=138&Itemid=100
+p: Giuseppe Solaro | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=127&Itemid=100
+p: Generoso Sole | Nhân viên hành chính | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=106&Itemid=100
+p: Emanuele Spirito | Học bổng nghiên cứu | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9104&Itemid=100
+p: Pasquale Striano | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9082&Itemid=100
+p: Daniela Stroppiana | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=143&Itemid=100
+p: Paolo Tagliolato | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=6095&Itemid=100
+p: Genni Testa | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=145&Itemid=100
+p: Pietro Tizzani | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=134&Itemid=100
+p: Angelo Urciuoli | Nghiên cứu viên (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9101&Itemid=100
+p: Simona Verde | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=299&Itemid=100
+p: Paolo Villa | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=155&Itemid=100
+p: Muhammad Yasir | Chuyên viên công nghệ (hợp đồng có thời hạn) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=9095&Itemid=100
+p: Virginia Zamparelli | Nghiên cứu viên biên chế (Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=161&Itemid=100
+p: Olga Zeni | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=105&Itemid=100
+p: Giovanni Zeni | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=140&Itemid=100
+p: Martina Zilioli | Chuyên viên công nghệ (Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=4391&Itemid=100
+p: Ivana Zinno | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=366&Itemid=100
+
+@inst Politecnico di Torino — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Andrea Ajmar | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Elena Belcore | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Piero Boccardo | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Paolo Dabove | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Vincenzo Di Pietra | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Martina Di Rita | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Candan Eylul Kilsedar | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Andrea Maria Lingua | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Francesca Matrone | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Marco Piras | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Bergamo — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bergamo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Joel Aldrighettoni | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA E SCIENZE APPLICATE | https://cercauniversita.mur.gov.it/
+p: Maria Grazia D'Urso | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria e Scienze Applicate | https://cercauniversita.mur.gov.it/
+p: Barbara Marana | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), Ingegneria e Scienze Applicate | https://cercauniversita.mur.gov.it/
+
+@inst Università del Salento — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: lecce
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vincenzo Saverio Alfio | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'INNOVAZIONE | https://cercauniversita.mur.gov.it/
+
+@inst Università dell'Aquila — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: laquila
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Maria Alicandro | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile - architettura, ambientale | https://cercauniversita.mur.gov.it/
+p: Donatella Dominici | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile - architettura, ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università di Messina — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: messina
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Antonio Angrisano | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Giuseppe Mussumeci | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Sapienza Università di Roma — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: roma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Valerio Baiocchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Valeria Belloni | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE | https://cercauniversita.mur.gov.it/
+p: Mattia Giovanni Crespi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Maria Antonietta Marsella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Augusto Mazzoni | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Carla Nardinocchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università Mediterranea di Reggio Calabria — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: reggiocalabria
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vincenzo Barrile | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, dell'Energia, dell'Ambiente e dei Materiali | https://cercauniversita.mur.gov.it/
+
+@inst Università di Udine — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: udine
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alberto Beinat | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Politecnico di Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+p: Eleonora Maset | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), POLITECNICO DI INGEGNERIA E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Domenico Visintini | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Politecnico di Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università di Bologna — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bologna
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gabriele Bitelli | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Stefano Gandolfi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Valentina Alena Girelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Alessandro Lambertini | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Emanuele Mandanici | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Maria Alessandra Tini | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, CHIMICA, AMBIENTALE E DEI MATERIALI | https://cercauniversita.mur.gov.it/
+p: Luca Vittuari | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Antonio Zanutta | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+
+@inst Università di Firenze — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: firenze
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Valentina Bonora | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+p: Fabiana Di Ciaccio | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E AMBIENTALE (DICEA) | https://cercauniversita.mur.gov.it/
+p: Francesco Mugnai | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+p: Grazia Tucci | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Torino — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Enrico Corrado Borgogno Mondino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Scienze agrarie, forestali e alimentari | https://cercauniversita.mur.gov.it/
+p: Gabriele Garnero | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Interateneo di scienze, progetto e politiche del territorio | https://cercauniversita.mur.gov.it/
+p: Luigi Perotti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze agrarie, forestali e alimentari | https://cercauniversita.mur.gov.it/
+
+@inst Università di Parma — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: parma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Nazarena Bruno | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Riccardo Roncella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+p: Paolo Rossi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Politecnico di Bari — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandra Capolupo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+p: Domenica Costantino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+p: Alberico Sonnessa | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), DIPARTIMENTO DI INGEGNERIA CIVILE, AMBIENTALE, DEL TERRITORIO, EDILE E DI CHIMICA | https://cercauniversita.mur.gov.it/
+p: Eufemia Tarantino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+
+@inst Università di Modena e Reggio Emilia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: modena
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandro Capra | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+p: Cristina Castagnetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+p: Francesco Mancini | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+
+@inst Università di Pisa — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pisa
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gabriella Caroti | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E INDUSTRIALE | https://cercauniversita.mur.gov.it/
+p: Andrea Piemonte | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E INDUSTRIALE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Pavia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pavia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vittorio Casella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Marica Franzini | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Trieste — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: trieste
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Raffaela Cefalo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università degli Studi di Milano — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: milano
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Bruno Crippa | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze della Terra 'Ardito Desio' | https://cercauniversita.mur.gov.it/
+p: Davide Fugazza | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), SCIENZE E POLITICHE AMBIENTALI | https://cercauniversita.mur.gov.it/
+p: Giovanna Sona | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze agrarie e ambientali - Produzione, Territorio, Agroenergia | https://cercauniversita.mur.gov.it/
+
+@inst Università di Palermo — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: palermo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gino Dardanelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Mauro Lo Brutto | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Antonino Maltese | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), INGEGNERIA | https://cercauniversita.mur.gov.it/
+p: Pietro Orlando | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Università di Napoli "Parthenope" — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: napoli
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Silvio Del Pizzo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Ugo Falchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Salvatore Gaglione | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Claudio Parente | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Giuseppina Prezioso | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Umberto Robustelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA | https://cercauniversita.mur.gov.it/
+p: Salvatore Troisi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Andrea Vallario | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Salerno — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: salerno
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandro Di Benedetto | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE | https://cercauniversita.mur.gov.it/
+p: Margherita Fiani | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile | https://cercauniversita.mur.gov.it/
+
+@inst Università di Padova — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: padova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Massimo Fabris | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE - ICEA | https://cercauniversita.mur.gov.it/
+p: Alberto Guarnieri | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+p: Andrea Masiero | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+p: Andrea Menin | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE - ICEA | https://cercauniversita.mur.gov.it/
+p: Francesco Pirotti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Genova — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: genova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Bianca Federici | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile,chimica e ambientale (DICCA) | https://cercauniversita.mur.gov.it/
+p: Ilaria Ferrando | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE,CHIMICA E AMBIENTALE (DICCA) | https://cercauniversita.mur.gov.it/
+p: Paola Salmona | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE,CHIMICA E AMBIENTALE (DICCA) | https://cercauniversita.mur.gov.it/
+p: Domenico Sguerso | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile,chimica e ambientale (DICCA) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Ferrara — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: ferrara
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Marco Gatti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Alberto Pellegrinelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Università Politecnica delle Marche — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: ancona
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Eva Savina Malinverni | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Roberto Pierdicca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Catania — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: catania
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Michele Mangiameli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile - Industriale e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università di Cagliari — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: cagliari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Maria Teresa Melis | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze Chimiche e Geologiche | https://cercauniversita.mur.gov.it/
+p: Giuseppina Vacca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Architettura | https://cercauniversita.mur.gov.it/
+p: Enrica Vecchi | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, AMBIENTALE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università del Molise — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pesche
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Rossella Nocera | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Bioscienze e Territorio | https://cercauniversita.mur.gov.it/
+
+@inst Università "G. d'Annunzio" Chieti-Pescara — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pescara
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Massimiliano Pepe | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e geologia | https://cercauniversita.mur.gov.it/
+
+@inst Università di Napoli Federico II — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: napoli
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Giovanni Pugliano | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Edile e Ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università di Brescia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: brescia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Giorgio Paolo Vassena | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, ARCHITETTURA, TERRITORIO, AMBIENTE E DI MATEMATICA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Trento — DICAM — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: trento
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alfonso Vitti | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Meccanica | https://cercauniversita.mur.gov.it/
+p: Paolo Zatelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Meccanica | https://cercauniversita.mur.gov.it/
+
+@inst Eurac Research — Institute for Earth Observation (Institut für Erdbeobachtung)
+city: bolzano
+type: institute
+url: https://www.eurac.edu/de/institutes-centers/institut-fuer-erdbeobachtung
+research: Viện Quan sát Trái Đất của trung tâm nghiên cứu tư nhân Eurac Research (Bolzano): viễn thám tuyết, băng và núi cao, thực vật và đất, khô hạn, xử lý dữ liệu vệ tinh lớn (openEO).
+coverage: full
+structure: 
+structureUrl: https://www.eurac.edu/de/people?d=institut-fuer-erdbeobachtung
+scope: Theo danh sách nhân sự viện trên eurac.edu (12/2026); không đưa trợ lý hành chính.
+
+#unit Nhân sự Viện Quan sát Trái Đất
+kind: Nhóm nghiên cứu
+parent: Eurac Research
+topics: Viễn thám núi cao, tuyết và băng, thực vật, đất; khô hạn; dữ liệu lớn quan sát Trái Đất.
+url: https://www.eurac.edu/de/institutes-centers/institut-fuer-erdbeobachtung
+src: https://www.eurac.edu/de/people?d=institut-fuer-erdbeobachtung
+p: Claudia Notarnicola | Viện trưởng (Head of Institute) — trang nhân sự Eurac | https://www.eurac.edu/de/people/claudia-notarnicola
+p: Alexander Jacob | Phó viện trưởng (Vice Head of Institute) — trang nhân sự Eurac | https://www.eurac.edu/de/people/alexander-jacob
+p: Mariapina Castelli | Trưởng nhóm nghiên cứu (Research Group Leader) — trang nhân sự Eurac | https://www.eurac.edu/de/people/mariapina-castelli
+p: Carlo Marin | Trưởng nhóm nghiên cứu (Research Group Leader) — trang nhân sự Eurac | https://www.eurac.edu/de/people/carlo-marin
+p: Yuvraj Adagale | Nhà nghiên cứu (Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/yuvraj-bhagwan-adagale
+p: Paulina Bartkowiak | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/paulina-bartkowiak
+p: Stefano Brazzoli | Nghiên cứu sinh (PhD Student) — trang nhân sự Eurac | https://www.eurac.edu/de/people/stefano-brazzoli
+p: Mattia Callegari | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/mattia-callegari
+p: Michele Claus | Nhà nghiên cứu (Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/michele-claus
+p: Chiara Crippa | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/chiara-crippa
+p: Giovanni Cuozzo | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/giovanni-cuozzo
+p: Henrike Dierkes | Nghiên cứu viên trẻ (Junior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/henrike-dierkes
+p: Sahba El-Shawa | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/sahba-el-shawa
+p: Iacopo Ferrario | Nhà nghiên cứu (Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/iacopo-federico-ferrario
+p: Bhumi Gagnani | Nghiên cứu viên trẻ (Junior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/bhumi-ashkaran-gagnani
+p: Giulia Graldi | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/giulia-graldi
+p: Miguel Martinez Guerrero | Nghiên cứu viên trẻ (Junior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/miguel-angel-martinez-guerrero
+p: Nicolò Mazzullo | Thực tập sinh nghiên cứu (Trainee Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/nicolo-mazzullo
+p: Jephter Ondieki | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/jephter-ongige-ondieki
+p: Emanuela Patriarca | Nghiên cứu sinh (PhD Student) — trang nhân sự Eurac | https://www.eurac.edu/de/people/emanuela-patriarca
+p: Valentina Premier | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/valentina-premier
+p: Heike Quosdorf | Nghiên cứu viên trẻ (Junior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/heike-quosdorf
+p: Melanie Schadt | Nhà nghiên cứu (Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/melanie-schadt
+p: Katharina Scheidt | Nghiên cứu sinh (PhD Student) — trang nhân sự Eurac | https://www.eurac.edu/de/people/katharina-theresa-scheidt
+p: Badr-eddine Sebbar | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/badr-eddine-sebbar
+p: Abhishek Singh | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/abhishek-singh
+p: Ruth Sonnenschein | Nhà nghiên cứu cấp cao (Senior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/ruth-sonnenschein
+p: Laura Sourp | Nghiên cứu sau tiến sĩ (Post-Doc-Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/laura-millie-sourp
+p: Gaia Vallarino | Nghiên cứu sinh (PhD Student) — trang nhân sự Eurac | https://www.eurac.edu/de/people/gaia-vallarino
+p: Bartolomeo Ventura | Kỹ thuật viên cấp cao (Senior Technician) — trang nhân sự Eurac | https://www.eurac.edu/de/people/bartolomeo-ventura
+p: Lena Zelger | Nhà khoa học khách (Visiting Scientist) — trang nhân sự Eurac | https://www.eurac.edu/de/people/lena-zelger
+p: Juraj Zvolenský | Nghiên cứu viên trẻ (Junior Researcher) — trang nhân sự Eurac | https://www.eurac.edu/de/people/juraj-zvolensky
+
+@inst CNR — Istituto di Metodologie per l'Analisi Ambientale (IMAA, nay là IMIOT)
+city: tito
+type: institute
+url: https://www.cnr.it/en/institute/055/institute-of-methodologies-for-environmental-analysis-imiot
+research: Viện Phương pháp phân tích môi trường của CNR tại Potenza (nay đổi tên thành Viện Phương pháp tích hợp quan sát Trái Đất, IMIOT): phương pháp quan sát Trái Đất cho khí quyển (lidar, vệ tinh), rủi ro thiên nhiên, cháy rừng, địa vật lý.
+coverage: full
+structure: 
+structureUrl: https://explore.cnr.it/resource/orgunit/350093
+scope: Theo danh sách nhân sự biên chế của viện trên danh bạ CNR UNIFIND (12/2026), gồm cả kỹ thuật viên; không có nghiên cứu sinh và hợp đồng ngắn hạn.
+
+#unit Nhân sự biên chế IMAA
+kind: Nhóm nghiên cứu
+parent: CNR
+topics: Quan sát Trái Đất, lidar khí quyển, viễn thám cháy rừng và rủi ro.
+url: https://www.cnr.it/en/institute/055/institute-of-methodologies-for-environmental-analysis-imiot
+src: https://explore.cnr.it/resource/orgunit/350093
+p: Nicola Afflitto | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4143
+p: Francesco Amato | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F182586
+p: Lorenzo Amato | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F108070
+p: Aldo Amodeo | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3623
+p: Angelo Aromando | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F591
+p: Marianna Balasco | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F9087
+p: Jessica Bellanova | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F73849
+p: Claudia Belviso | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F54020
+p: Giovanna Bochicchio | Primo tecnologo (kỹ sư nghiên cứu chính CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F79096
+p: Antonella Boselli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4170
+p: Rosa Caggiano | Primo tecnologo (kỹ sư nghiên cứu chính CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3855
+p: Giuseppe Calamita | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F104635
+p: Mariarosaria Calvello | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F83765
+p: Oronzo Candela | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4271
+p: Luigi Capozzoli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F151934
+p: Francesco Cavalcante | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3469
+p: Emanuele Ciancia | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F243472
+p: Nunzia Cicco | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3036
+p: Domenico Cimini | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F82619
+p: Rosa Coluzzi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F226255
+p: Carmelina Cosmi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2525
+p: Giuseppe D'Amico | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F99565
+p: Mariagrazia D'Emilio | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F13864
+p: Canio De Bonis | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F86169
+p: Marcella De Martino | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F13927
+p: Maria Pia De Natale | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F184072
+p: Fortunato De Santis | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2183
+p: Dimitri Dello Buono | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158216
+p: Claudio Dema | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F219387
+p: Paola Di Leo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F501
+p: Senatro Di Leo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F62455
+p: Francesco Di Paola | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158220
+p: Mariapia Faruolo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F107898
+p: Carolina Filizzola | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F14987
+p: Saverio Fiore | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2987
+p: Maria Rosaria Gallipoli | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F16118
+p: Donatello Gallucci | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F211113
+p: Sabrina Gentile | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F207266
+p: Edoardo Geraldi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4464
+p: Valeria Giampaolo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F146379
+p: Aldo Giunta | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F98798
+p: Antonella Gorga | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F165196
+p: Erwan Gueguen | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4178
+p: Pilar Gumà Claramunt | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F171286
+p: Vito Imbrenda | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F128568
+p: Francesco Izzi | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F115476
+p: Giuseppe La Scaleia | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F115477
+p: Teodosio Lacava | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F55177
+p: Maria Lanfredi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2466
+p: Antonio Lanorte | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158231
+p: Vincenzo Lapenna | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F5060
+p: Salvatore Larosa | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F204784
+p: Rosa Lasaponara | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4497
+p: Antonio Lettino | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F18520
+p: Simone Lolli | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F206285
+p: Antonio Loperte | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F18246
+p: Simona Loperte | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F73226
+p: Donato Maio | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F121911
+p: Francesco Marchese | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F19832
+p: Alessandro Mauceri | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F162721
+p: Giuseppe Mazzeo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F104064
+p: Luca Medici | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3634
+p: Lucia Mona | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F19573
+p: Saverio Teodosio Nilo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F176814
+p: Gabriele Nolè | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F149667
+p: Angelo Palombo | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F22088
+p: Nikolaos Papagiannopoulos | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F165921
+p: Simone Pascucci | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F22958
+p: Giulia Pavese | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F444
+p: Nicola Pergola | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2633
+p: Angela Perrone | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F22755
+p: Carla Pietrapertosa | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F517
+p: Filomena Pietrapertosa | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F23143
+p: Stefano Pignatti Morano di Custoza | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F551
+p: Sabatino Piscitelli | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3142
+p: Monica Proto | Primo tecnologo (kỹ sư nghiên cứu chính CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F22859
+p: Pietro Pasquale Ragone | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F156812
+p: Elisabetta Ricciardelli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F23563
+p: Ermann Ripepi | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F106106
+p: Filomena Romano | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2514
+p: Marco Rosoldi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F161833
+p: Serena Sabia | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F24745
+p: Monica Salvia | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3857
+p: Vito Salvia | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F94366
+p: Caterina Samela | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F236453
+p: Federico Santini | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F65409
+p: Antonio Satriani | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F809
+p: Tiziana Simoniello | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F25538
+p: Antonio Speranza | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4249
+p: Tony Alfredo Stabile | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F156280
+p: Donato Summa | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F233890
+p: Vito Summa | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F275
+p: Lucia Telesca | Primo tecnologo (kỹ sư nghiên cứu chính CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4153
+p: Luciano Telesca | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4196
+p: Emanuele Tramutola | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F201191
+p: Serena Trippetta | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F85253
+p: Antonietta Varasano | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F232297
+p: Mariassunta Viggiano | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4183
+p: Gemine Vivone | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F233891
+
+
+@inst CNR — Istituto di Fisica Applicata "Nello Carrara" (IFAC), các nhóm viễn thám
+city: firenze
+type: institute
+url: https://www.ifac.cnr.it/
+research: Viện Vật lý ứng dụng của CNR (Sesto Fiorentino): các nhóm viễn thám vi sóng (METEMW), viễn thám quang học và công nghệ hàng không vũ trụ (TATTO), viễn thám khí quyển.
+coverage: partial
+structure: 
+structureUrl: https://explore.cnr.it/resource/orgunit/350046
+scope: Chỉ những người thuộc đơn vị nghiên cứu IFAC về cảm biến chủ động, thụ động và xử lý ảnh viễn thám (danh sách của CNIT); chức danh lấy từ danh bạ CNR UNIFIND (12/2026). Các nhóm laser, quang tử, sinh học của IFAC không đưa vào.
+
+#unit Các nhóm viễn thám IFAC
+kind: Nhóm nghiên cứu
+parent: CNR
+topics: Viễn thám vi sóng, quang học, khí quyển; xử lý ảnh.
+url: https://www.ifac.cnr.it/
+src: https://explore.cnr.it/resource/orgunit/350046
+p: Flavio Barbara | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F153262
+p: Marco Brogioni | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F70701
+p: Simone Ceccherini | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4804
+p: Ugo Cortesi | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F873
+p: Samuele Del Bianco | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F84274
+p: Marco Gai | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F206050
+p: Donatella Guzzi | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158193
+p: Cinzia Lastri | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F53094
+p: Giovanni Macelloni | Viện trưởng (Direttore d'istituto) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2348
+p: Filippo Micheletti | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F160998
+p: Francesco Montomoli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F139201
+p: Vanni Nardino | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F82689
+p: Gualtiero Nunzi Conti | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F21341
+p: Lorenzo Palombi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F67755
+p: Simone Pettinato | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F49883
+p: Valentina Raimondi | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4236
+p: Piera Raspollini | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F2399
+p: Emanuele Santi | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F25735
+p: Leonardo Santurri | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F25718
+p: Massimo Selva | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F25439
+p: Nicola Zoppetti | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F49973
+
+@inst CNR — Istituto di Ricerca per la Protezione Idrogeologica (IRPI), các nhóm viễn thám
+city: perugia
+type: institute
+url: https://www.irpi.cnr.it/
+research: Viện Nghiên cứu Bảo vệ Địa chất - Thủy văn của CNR: nhóm Viễn thám liên ngành (GIT), nhóm Giám sát địa tai biến (Torino) và nhóm thủy văn vệ tinh (Perugia; độ ẩm đất và mưa từ vệ tinh, SM2RAIN).
+coverage: partial
+structure: 
+structureUrl: https://www.irpi.cnr.it/en/gruppo-di-ricerca/
+scope: Thành viên các trang nhóm GIT và Geo-monitoring, cộng ba người làm thủy văn vệ tinh có trang cá nhân nói rõ về viễn thám; chức danh lấy từ trang cá nhân IRPI (12/2026).
+
+#unit Nhóm Viễn thám liên ngành (GIT)
+kind: Nhóm nghiên cứu
+parent: IRPI
+topics: Viễn thám sạt lở, lũ, thủy văn; ảnh vệ tinh độ phân giải rất cao.
+url: https://www.irpi.cnr.it/en/gruppo-di-ricerca/interdisciplinary-remote-sensing-group-git/
+src: https://www.irpi.cnr.it/en/gruppo-di-ricerca/interdisciplinary-remote-sensing-group-git/
+p: Rosa Maria Cavalli | Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/cavalli-rosa-maria/
+p: Francesca Ardizzone | Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/ardizzone-francesca/
+p: Maria Teresa Brunetti | Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/brunetti-maria-teresa/
+p: Giuseppe Esposito | Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/esposito-giuseppe/
+p: Federica Fiorucci | Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/fiorucci-federica/
+p: Massimo Melillo | Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/melillo-massimo/
+p: Angelica Tarpanelli | Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/tarpanelli-angelica/
+p: Luca Pisano | Nghiên cứu viên biên chế (Researcher); văn phòng Cosenza — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/pisano-luca/
+
+#unit Nhóm Giám sát địa tai biến (Geo-monitoring, Torino)
+kind: Nhóm nghiên cứu
+parent: IRPI
+topics: Giám sát sạt lở bằng radar mặt đất, đo ảnh, UAV, InSAR.
+url: https://www.irpi.cnr.it/en/gruppo-di-ricerca/geo-monitoring/
+src: https://www.irpi.cnr.it/en/gruppo-di-ricerca/geo-monitoring/
+p: Daniele Giordan | Giám đốc nghiên cứu (Research Director); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/giordan-daniele/
+p: Davide Notti | Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/notti-davide/
+p: Paolo Allasia | Senior Technologist (kỹ sư nghiên cứu chính CNR); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/allasia-paolo/
+p: Marco Baldo | Kỹ thuật viên (Technical Collaborator); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/baldo-marco/
+p: Danilo Francesco Stefano Godone | Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/godone-danilo-francesco-stefano/
+p: Martina Cignetti | Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/cignetti-martina-carolina-agnese/
+p: Diego Guenzi | Technologist (kỹ sư nghiên cứu CNR); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/guenzi-diego/
+p: Niccolò Dematteis | Technologist (kỹ sư nghiên cứu CNR); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/dematteis-niccolo/
+p: Davide Cardone | Nghiên cứu viên hợp đồng (Assegnista di Ricerca); văn phòng Torino — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/davidecardonecnr-it-2/
+
+#unit Thủy văn vệ tinh (Perugia)
+kind: Nhóm nghiên cứu
+parent: IRPI
+topics: Độ ẩm đất, mưa và lưu lượng sông từ vệ tinh.
+url: https://www.irpi.cnr.it/
+src: https://www.irpi.cnr.it/en/persona/
+p: Luca Brocca | Giám đốc nghiên cứu (Research Director); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/brocca-luca/
+p: Christian Massari | Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/massari-christian/
+p: Sara Modanesi | Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI | https://www.irpi.cnr.it/en/persona/modanesi-sara/
+
+@inst CNR — Istituto di Scienze dell'Atmosfera e del Clima (ISAC), viễn thám khí quyển
+city: roma
+type: institute
+url: https://www.isac.cnr.it/
+research: Viện Khoa học Khí quyển và Khí hậu của CNR: nhóm Kỹ thuật viễn thám cho khoa học quan sát Trái Đất (RESTEOS), khí tượng vệ tinh (mây, mưa, vi sóng thụ động).
+coverage: limited
+structure: 
+structureUrl: https://www.isac.cnr.it/en/group/resteos/
+scope: Danh bạ ISAC không ghi người thuộc nhóm nào, nên chỉ đưa người phụ trách nhóm RESTEOS và những người có CV trên trang ISAC nói rõ đang làm khí tượng vệ tinh.
+
+#unit Viễn thám khí quyển và khí tượng vệ tinh
+kind: Nhóm nghiên cứu
+parent: ISAC
+topics: Viễn thám mây và mưa, radar thời tiết, vi sóng thụ động.
+url: https://www.isac.cnr.it/en/group/resteos/
+src: https://www.isac.cnr.it/en/group/resteos/
+p: Luca Baldini | Nghiên cứu viên chính (Primo ricercatore), Roma; người phụ trách nhóm RESTEOS — trang nhân sự ISAC | https://www.isac.cnr.it/en/staff/?userid=a4d7c467-017f-4737-bda2-f61ce722d727
+p: Sante Laviola | Nhà khoa học cấp cao (Senior Scientist), khí tượng vệ tinh — CV trên trang ISAC (11/2025) | https://www.isac.cnr.it/wp-content/uploads/2025/11/Sante-Laviola-CV.pdf
+p: Elsa Cattani | Nghiên cứu viên biên chế (full-time researcher), viễn thám mây và mưa — CV trên trang ISAC (2025) | https://webtest.isac.cnr.it/wp-content/uploads/2025/09/Cattani_CV.pdf
+
+@inst CNR — Istituto di Scienze Marine (ISMAR), cơ sở Roma (hải dương học vệ tinh)
+city: roma
+type: institute
+url: https://www.ismar.cnr.it/
+research: Cơ sở Roma của Viện Khoa học Biển CNR, nơi đặt nhóm hải dương học vệ tinh (trước đây là GOS của ISAC): nhiệt độ mặt biển và màu nước biển từ vệ tinh, sản phẩm Copernicus Marine, lidar vệ tinh.
+coverage: full
+structure: 
+structureUrl: https://explore.cnr.it/resource/orgunit/350156
+scope: Toàn bộ nhân sự biên chế cơ sở Roma theo danh bạ CNR UNIFIND (12/2026); một số người làm mô hình hải dương chứ không thuần viễn thám. Không đưa nhân viên vận hành.
+
+#unit Nhân sự ISMAR Roma
+kind: Nhóm nghiên cứu
+parent: ISMAR
+topics: Nhiệt độ mặt biển, màu nước biển, quang học biển từ vệ tinh.
+url: https://www.ismar.cnr.it/
+src: https://explore.cnr.it/resource/orgunit/350156
+p: Marco Bellacicco | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F180886
+p: Francesco Bignami | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3414
+p: Vittorio Ernesto Brando | Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F9935
+p: Daniele Ciani | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F209106
+p: Simone Colella | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F11191
+p: Emma Giovanna D'Acunzo | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F13233
+p: Annalisa Di Cicco | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F184371
+p: Davide Dionisi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F102649
+p: Federico Falcini | Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F71294
+p: Vega Forneris | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158218
+p: Flavio La Padula | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F194388
+p: Guglielmo Lacorata | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4645
+p: Angela Landolfi | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F231412
+p: Gian Luigi Liberti | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3044
+p: Emanuele Organelli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F234345
+p: Andrea Pisano | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F104281
+p: Roberto Scaccia | Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F151270
+p: Andrea Storto | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F236442
+p: Cristina Tronconi | Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F81285
+p: Gianluca Volpe | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F50538
+p: Chunxue Yang | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F203495
+p: Maria Laura Zoffoli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F243832
+p: Rosalia Santoleri | Chưa rõ chức danh hiện tại (danh bạ CNR ghi "Altro"); từng trưởng nhóm vệ tinh hải dương GOS | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F6410
+
+@inst Università IUAV di VENEZIA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: venezia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Caterina Balletti | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Culture del progetto | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Francesco Guerra | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: Culture del progetto | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Politecnico di TORINO — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Filiberto Chiabrando | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Elisabetta Colucci | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Fabio Giulio Tonolo | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Fulvio Rinaudo | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Marco Roggero | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giulia Sammartano | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Antonia Teresa Spano' | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Lorenzo Teppati Lose' | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Univ. Telematica "GIUSTINO FORTUNATO" — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: benevento
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Matteo Cutugno | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: UNIVERSITA' TELEMATICA GIUSTINO FORTUNATO | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst BOLOGNA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: bologna
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Marco Dubbini | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Storia Culture Civiltà | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst UNICUSANO - Telematica Roma — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: roma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Francesca Giannone | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: INGEGNERIA | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst PALERMO — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: palermo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Patrizia Midulla | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Architettura (DARCH) | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst SASSARI — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: sassari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Erica Nocerino | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Scienze Umanistiche e Sociali | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Univ. Telematica "E-CAMPUS" — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: novedrate
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giacomo Patrucco | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: DIPARTIMENTO E-CAMPUS | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst PADOVA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: padova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giuseppe Salemi | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: BENI CULTURALI: ARCHEOLOGIA, STORIA DELL'ARTE, DEL CINEMA E DELLA MUSICA (DBC) | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Università di Napoli Federico II — nhóm viễn thám vi sóng và SAR, DIETI
+city: napoli
+type: university
+url: https://www.cnit.it/en/about-cnit/research-units/university-of-napoli-federico-ii/
+research: Mô hình tán xạ điện từ, mô phỏng tín hiệu SAR thô, lập bản đồ lũ bằng Sentinel-1, mô hình fractal bề mặt; xử lý ảnh viễn thám bằng học sâu.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Theo CV, trang hồ sơ trường và danh sách đơn vị CNIT; chỉ ghi chức danh khi nguồn nêu rõ.
+
+#unit Nhóm viễn thám vi sóng (trường điện từ) và nhóm GRIP
+kind: Nhóm nghiên cứu
+topics: SAR, tán xạ điện từ, lũ lụt, khu đô thị, hợp nhất ảnh
+url: 
+src: 
+p: Daniele Riccio | Giáo sư (Professore Ordinario, trường điện từ); điều phối chương trình tiến sĩ ITEE | https://www.cnit.it/wp-content/uploads/2018/04/CV-europeo-Daniele-Riccio.pdf
+p: Giuseppe Ruello | Giáo sư (Prof.); trưởng đơn vị nghiên cứu CNIT tại Napoli Federico II | https://www.cnit.it/?p=2829
+p: Alessio Di Simone | Trợ lý giáo sư (Assistant Professor, trường điện từ) | https://icth.dieti.unina.it/images/Ad-hoc-modules/RemoteSensingForEcosystemAndPublicHealth.pdf
+p: Giuseppe Scarpa | Phó giáo sư (Associate Professor, viễn thông) | https://www.grip.unina.it/members/scarpa
+p: Antonio Iodice | Chưa rõ — trang hồ sơ trường chỉ liệt kê công bố về SAR | https://iris.unina.it/cris/rp/rp01316
+p: Gerardo Di Martino | Chưa rõ — có tên trong đơn vị CNIT Napoli, nguồn không nêu chức danh | https://www.cnit.it/en/about-cnit/research-units/university-of-napoli-federico-ii/
+
+@inst Università di Pavia — Telecommunications and Remote Sensing Laboratory (Remote Sensing Group), DIII
+city: pavia
+type: university
+url: https://tlcrs.unipv.it
+research: Phân tích ảnh siêu phổ, viễn thám đô thị, hợp nhất dữ liệu radar và quang học, đánh giá rủi ro thiên tai.
+coverage: partial
+structure: 
+structureUrl: https://tlcrs.unipv.it/index.php/people/the-team
+scope: Theo trang The Team của phòng thí nghiệm; chỉ lấy người làm viễn thám (bỏ nhóm viễn thông và giáo sư đã nghỉ hưu).
+
+#unit Remote Sensing Group
+kind: Nhóm nghiên cứu
+topics: Siêu phổ, viễn thám đô thị, hợp nhất dữ liệu
+url: https://tlcrs.unipv.it/index.php/people/the-team
+src: https://tlcrs.unipv.it/index.php/people/the-team
+p: Paolo Gamba | Giáo sư (Full Professor); điều phối nhóm viễn thám | https://tlcrs.unipv.it/index.php/people/the-team?view=article&id=71:paolo-gamba&catid=23
+p: Fabio Dell'Acqua | Giáo sư (Full Professor) | https://tlcrs.unipv.it/index.php/people/the-team?view=article&id=75:fabio-dell-acqua&catid=23
+p: Antonietta Sorriso | Nghiên cứu sau tiến sĩ (Post Doc) | https://tlcrs.unipv.it/index.php/people/the-team
+
+@inst Sapienza Università di Roma — Laboratory of Earth Observation (LabEarthObs), DIET & CETEMPS
+city: roma
+type: university
+url: https://frankmarzano.site.uniroma1.it/research/labearthobs
+research: Viễn thám khí quyển mặt đất kết hợp khí tượng vệ tinh và truyền sóng vô tuyến; khai thác chòm vệ tinh Sentinel.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Danh sách thành viên trên trang LabEarthObs không ghi chức danh; chỉ ghi chức danh cho người có trang hồ sơ trường.
+
+#unit LabEarthObs
+kind: Nhóm nghiên cứu
+topics: Radar thời tiết, vi sóng, tro núi lửa, khí tượng vệ tinh
+url: https://frankmarzano.site.uniroma1.it/research/labearthobs
+src: 
+p: Frank Silvio Marzano | Giáo sư (Professore Ordinario); điều phối LabEarthObs | https://research.uniroma1.it/researcher/033e1c0f7a53dcaa902cc35465db33f3406137c3e28c7fe9ef69eafa
+
+@inst Università di Roma Tor Vergata — Earth Observation Laboratory (EO Lab), DICII
+city: roma
+type: university
+url: https://eolab.uniroma2.it/?p=293
+research: Học máy và mạng nơ-ron cho dữ liệu quan sát Trái Đất, ảnh siêu phổ PRISMA, chất lượng không khí, UAV.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Trang EO Lab không có danh sách thành viên; lấy theo trang giảng viên chương trình tiến sĩ.
+
+#unit EO Lab
+kind: Nhóm nghiên cứu
+topics: AI cho quan sát Trái Đất, siêu phổ, khí quyển
+url: https://eolab.uniroma2.it/?p=293
+src: 
+p: Fabio Del Frate | Giáo sư (Full professor) | https://phd.uniroma2.it/web/FABIO-DEL-FRATE_nC4182_EN.aspx

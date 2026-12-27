@@ -1,4 +1,9 @@
 @city zuerich | Zürich | 8.54, 47.37
+@city birmensdorf | Birmensdorf | 8.44, 47.36
+@city geneve | Genève | 6.14, 46.20
+@city yverdon | Yverdon-les-Bains | 6.64, 46.78
+@city dubendorf | Dübendorf | 8.62, 47.40
+@city biel | Biel/Bienne | 7.25, 47.14
 
 @inst Universität Zürich — Remote Sensing Laboratories (RSL)
 city: zuerich
@@ -22,13 +27,13 @@ p: Sonia Dupuis | Nghiên cứu sau tiến sĩ | https://www.geo.uzh.ch/en/units
 p: Dessislava Ganeva | Nghiên cứu sau tiến sĩ | https://www.geo.uzh.ch/en/units/rss/staff/dessislavaganeva
 p: Simon Trim | Nghiên cứu sau tiến sĩ | https://www.geo.uzh.ch/en/units/rss/staff/simontrim
 p: Shuo Zong | Nghiên cứu sau tiến sĩ | https://www.geo.uzh.ch/en/units/rss/staff/shuozong
-p: Jochem Braakhekke | Cộng sự học thuật | https://www.geo.uzh.ch/en/units/rss/staff/jbraakhekke
-p: Chengxiu Li | Cộng sự học thuật | https://www.geo.uzh.ch/en/units/rss/staff/chengxiuli
-p: Marius Vögtli | Cộng sự học thuật | https://www.geo.uzh.ch/en/units/rss/staff/vogtlimarius
-p: Gabriele Bramati | Nghiên cứu sinh | https://www.geo.uzh.ch/en/units/rsws/staff/gabrielebramati
-p: Carmen Meiller | Nghiên cứu sinh | https://www.geo.uzh.ch/en/units/rss/staff/meillercarmen
-p: Nargiz Safaraliyeva | Nghiên cứu sinh | https://www.geo.uzh.ch/en/units/rss/staff/nargizsafaraliyeva
-p: Luc Jérôme Sierro | Nghiên cứu sinh | https://www.geo.uzh.ch/en/units/rsws/staff/sierroluc
+p: Jochem Braakhekke | Trợ lý học thuật (Academic associate) | https://www.geo.uzh.ch/en/units/rss/staff/jbraakhekke
+p: Chengxiu Li | Nghiên cứu sau tiến sĩ (Postdoctoral researcher) | https://www.geo.uzh.ch/en/units/rss/staff/chengxiuli
+p: Marius Vögtli | Nghiên cứu sau tiến sĩ (Postdoctoral researcher) | https://www.geo.uzh.ch/en/units/rss/staff/vogtlimarius
+p: Gabriele Bramati | Nghiên cứu sinh (PhD candidate) | https://www.geo.uzh.ch/en/units/rsws/staff/gabrielebramati
+p: Carmen Meiller | Trợ lý học thuật (Academic associate) | https://www.geo.uzh.ch/en/units/rss/staff/meillercarmen
+p: Nargiz Safaraliyeva | Nghiên cứu sinh (PhD candidate) | https://www.geo.uzh.ch/en/units/rss/staff/nargizsafaraliyeva
+p: Luc Jérôme Sierro | Nghiên cứu sinh (PhD candidate) | https://www.geo.uzh.ch/en/units/rsws/staff/sierroluc
 p: Beatriz de Pinho Tavares | Trợ lý sinh viên | https://www.geo.uzh.ch/en/units/rss/staff/depinhotavaresbeatriz
 p: Janine Brigitte Roos | Trợ lý sinh viên | https://www.geo.uzh.ch/en/units/rss/staff/roosjaninebrigitte
 p: Leandro Andrin Schweiss | Trợ lý sinh viên | https://www.geo.uzh.ch/en/units/rss/staff/schweissleandroandrin
@@ -40,18 +45,187 @@ p: Dev Shree Saini | Chưa rõ — có tên trong danh sách nhân sự, không 
 p: Valerie Schneider | Chưa rõ — có tên trong danh sách nhân sự, không ghi chức vụ | https://www.geo.uzh.ch/en/units/rss/staff/valerieschneider
 p: Ella Schubiger | Chưa rõ — có tên trong danh sách nhân sự, không ghi chức vụ | https://www.geo.uzh.ch/en/units/rss/staff/schubigerella
 p: Naroa Olivia Schweizer | Chưa rõ — có tên trong danh sách nhân sự, không ghi chức vụ | https://www.geo.uzh.ch/en/units/rss/staff/naroaschweizer
-p: Giulia Ghielmetti | Kỹ sư | https://www.geo.uzh.ch/en/units/rss/staff/giuliaghielmetti
-p: Andreas Hüni | Nhà khoa học cao cấp | https://www.geo.uzh.ch/en/units/rss/staff/andreashueni
-p: Mathias Kneubühler | Trưởng mảng khoa học (Scientific Section Head) | https://www.geo.uzh.ch/en/units/rss/staff/mathiaskneubuehler
+p: Giulia Ghielmetti | Kỹ sư (Engineer) | https://www.geo.uzh.ch/en/units/rss/staff/giuliaghielmetti
+p: Andreas Hüni | Nhà khoa học cao cấp (Senior scientist) | https://www.geo.uzh.ch/en/units/rss/staff/andreashueni
+p: Mathias Kneubühler | Trưởng bộ phận khoa học (Scientific Section Head) | https://www.geo.uzh.ch/en/units/rss/staff/mathiaskneubuehler
 p: Adrian Meyer | Nghiên cứu sinh bên ngoài (FHNW) | https://www.geo.uzh.ch/en/units/rsws/staff/adrianmeyer
-p: Kathrin Naegeli | Trưởng nhóm | https://www.geo.uzh.ch/en/units/rss/staff/kathrinnaegeli
-p: Claudia Röösli | Trưởng nhóm | https://www.geo.uzh.ch/en/units/rss/staff/claudiaroeoesli
+p: Kathrin Naegeli | Trưởng nhóm (Group Leader) | https://www.geo.uzh.ch/en/units/rss/staff/kathrinnaegeli
+p: Claudia Röösli | Trưởng nhóm (Group Leader) | https://www.geo.uzh.ch/en/units/rss/staff/claudiaroeoesli
 p: Fadri Curdin Rischatsch | Trợ lý sinh viên (đã có bằng cử nhân) | https://www.geo.uzh.ch/en/units/rss/staff/frischatsch
 p: Devin Routh | Kỹ sư phần mềm | https://www.geo.uzh.ch/en/units/rss/staff/routhdevin
-p: Diego Villamaina | Kỹ sư phần mềm | https://www.geo.uzh.ch/en/units/rss/staff/villamainadiego
-p: Michael Schaepman | Giáo sư viễn thám (từ 2009); hiệu trưởng Đại học Zürich (từ 08/2020) | https://www.geo.uzh.ch/en/units/rss/staff/michaelschaepman
-p: Bernhard Schmid | Giáo sư viễn thám (từ 2009); hiệu trưởng Đại học Zürich (từ 08/2020) | https://www.geo.uzh.ch/en/units/rss/staff/bernhardschmid
-p: Jan Schweizer | Nghiên cứu sinh bên ngoài (Vườn quốc gia Thụy Sĩ) | https://www.geo.uzh.ch/en/units/rsws/staff/schweizerjan
-p: Mike Werfeli | Kỹ thuật viên RSL; trợ lý giảng dạy và nghiên cứu | https://www.geo.uzh.ch/en/units/rss/staff/werfelimike
-p: Veronika Oehl | Chưa rõ — đồng tác giả bài WAFER (nhóm RSWS) | https://geo.uzh.ch/de/units/rsws.html
-p: Alexander Damm | Chưa rõ — đồng tác giả bài WAFER (nhóm RSWS) | https://www.geo.uzh.ch/en/units/rsws/staff/alexanderdamm
+p: Diego Villamaina | Kỹ sư phần mềm (Software engineer) | https://www.geo.uzh.ch/en/units/rss/staff/villamainadiego
+p: Michael Schaepman | Giáo sư (Professor) | https://www.geo.uzh.ch/en/units/rss/staff/michaelschaepman
+p: Bernhard Schmid | Giáo sư (Professor) | https://www.geo.uzh.ch/en/units/rss/staff/bernhardschmid
+p: Jan Schweizer | Nghiên cứu sinh bên ngoài (External PhD candidate) | https://www.geo.uzh.ch/en/units/rsws/staff/schweizerjan
+p: Mike Werfeli | Kỹ thuật viên (Technician RSL) | https://www.geo.uzh.ch/en/units/rss/staff/werfelimike
+p: Alexander Damm | Giáo sư (Professor), nhóm Remote Sensing of Water Systems | https://www.geo.uzh.ch/en/units/rsws/staff/alexanderdamm
+
+@inst WSL — Swiss Federal Institute for Forest, Snow and Landscape Research, Remote Sensing group (Land Change Science)
+city: birmensdorf
+type: institute
+url: https://www.wsl.ch/en/about-wsl/organisation/research-units/land-change-science/remote-sensing/
+research: Nhóm Viễn thám thuộc đơn vị Land Change Science của Viện nghiên cứu Rừng, Tuyết và Cảnh quan liên bang Thụy Sĩ (WSL, thuộc khối ETH): trích xuất thông tin 3D từ ảnh hàng không và LiDAR, kiểm kê rừng quốc gia, biến động cảnh quan.
+coverage: full
+structure: 
+structureUrl: https://www.wsl.ch/en/about-wsl/organisation/research-units/land-change-science/remote-sensing/
+scope: Theo danh sách nhân sự trên trang nhóm và chức danh trên trang cá nhân WSL (12/2026); không đưa sinh viên cử nhân, thực tập sinh và nhân viên CNTT.
+
+#unit Nhóm Remote Sensing (WSL)
+kind: Nhóm nghiên cứu
+parent: WSL
+topics: Viễn thám rừng và cảnh quan, LiDAR, ảnh hàng không, kiểm kê rừng.
+url: https://www.wsl.ch/en/about-wsl/organisation/research-units/land-change-science/remote-sensing/
+src: https://www.wsl.ch/en/about-wsl/organisation/research-units/land-change-science/remote-sensing/
+p: Christian Ginzler | Trưởng nhóm (Group leader) — trang nhân sự WSL | https://www.wsl.ch/en/staff/ginzler/
+p: Ramona Allemann | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/allemann/
+p: Petra DOdorico | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/dodorico/
+p: Ruedi Bösch | Chuyên viên hợp đồng ngắn hạn (Temporary specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/boesch/
+p: Francesca-Antonia Dragut | Nghiên cứu sinh (PhD student) — trang nhân sự WSL | https://www.wsl.ch/en/staff/dragutfr/
+p: Birgit Eben | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/eben/
+p: Claudio Bozzini | Chuyên viên hợp đồng ngắn hạn (Temporary specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/bozzini/
+p: Ginevra Fabiani | Nghiên cứu sau tiến sĩ (Postdoc) — trang nhân sự WSL | https://www.wsl.ch/en/staff/fabianig/
+p: Charis Moana Gretler | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/gretler/
+p: Dominic Fawcett | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/fawcett/
+p: Liv Fritsche | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/fritsche/
+p: Matthias Pierre Hägeli | Chuyên viên hợp đồng ngắn hạn (Temporary specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/haegelim/
+p: Serhii Havryliuk | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/havryliu/
+p: Nica Huber | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/hubern/
+p: Jeremiah Huggel | Chuyên viên kỹ thuật (Technical specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/huggelje/
+p: Isabelle Salomé Helfenstein | Nghiên cứu sau tiến sĩ (Postdoc) — trang nhân sự WSL | https://www.wsl.ch/en/staff/helfenst/
+p: Markus Immitzer | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/immitzer/
+p: Yuchang Jiang | Nghiên cứu sau tiến sĩ (Postdoc) — trang nhân sự WSL | https://www.wsl.ch/en/staff/jiangyu/
+p: Tiziana Li Koch | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/kochtizi/
+p: Dan Kong | Nghiên cứu sinh khách (PhD student guest) — trang nhân sự WSL | https://www.wsl.ch/en/staff/kongdan/
+p: Jens Leipziger | Chuyên viên hợp đồng ngắn hạn (Temporary specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/leipzige/
+p: Natalia Kolecka | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/kolecka/
+p: Daniel Stefan Kükenbrink | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/kueken/
+p: Anita Nussbaumer | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/nussbaua/
+p: Mauro Marty | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/martym/
+p: Normand Overney | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/overneyn/
+p: Manuel Luck | Chuyên viên kỹ thuật (Technical specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/luckmanu/
+p: Cécile Nyffeler | Chuyên viên kỹ thuật (Technical specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/nyffeler/
+p: Lauri Otso Johannes Liikonen | Nghiên cứu sinh khách (PhD student guest) — trang nhân sự WSL | https://www.wsl.ch/en/staff/liikonen/
+p: Livia Piermattei | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/piermatt/
+p: Bronwyn Price | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/price/
+p: Marius Rüetschi | Chuyên viên kỹ thuật (Technical specialist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/rueetsch/
+p: Achilleas Psomas | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/psomas/
+p: Daniel Uebersax | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/uebersax/
+p: Jan Schweizer | Nhà khoa học khách (Visiting scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/schweize/
+p: Florian Lukas Vetsch | Nghiên cứu sinh (PhD student); có tên trên trang nhóm Remote Sensing, trang cá nhân ghi nhóm khác — trang nhân sự WSL | https://www.wsl.ch/en/staff/vetschfl/
+p: Zuyuan Wang | Nhân sự khoa học (Scientific staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/wangz/
+p: Lars Waser | Nhà khoa học nghiên cứu cấp cao (Senior Research Scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/waser/
+p: Dominique Weber | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/weberdom/
+p: Clare Webster | Nhân sự khoa học (Scientific staff member); có tên trên trang nhóm Remote Sensing, trang cá nhân ghi nhóm khác — trang nhân sự WSL | https://www.wsl.ch/en/staff/webster/
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+parent: WSL
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Patrick Fonti | Nhà khoa học cấp cao WSL; chủ nhiệm dự án SNSF đang chạy: Calibrating Earth Observation-based impacts of drought on mountain forests | https://data.snf.ch/grants/person/136890
+p: Petra D'Odorico | Nhà nghiên cứu WSL; chủ nhiệm dự án SNSF đang chạy: Phenotyping for adaptation — drone-based high-throughput screening of tree phenology | https://data.snf.ch/grants/person/633852
+
+@inst ETH Zürich — chủ nhiệm dự án SNSF về viễn thám (Forest Resources Management; Chair of Earth Observation and Remote Sensing)
+city: zuerich
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Verena Griess | Giáo sư (Forest Resources Management, ETH); chủ nhiệm dự án SNSF đang chạy: Identifying tree species in RGB aerial images and terrestrial LiDAR using Deep Learning; Sinergia forest vitality monitoring | https://data.snf.ch/grants/person/789376
+p: Othmar Frey | Nhà khoa học (ETH Zürich / Gamma Remote Sensing); chủ nhiệm dự án SNSF SPIRIT đang chạy: landslide hazard assessment from SAR time series | https://data.snf.ch/grants/person/595549
+p: Yuxing Chen | Nghiên cứu viên sau tiến sĩ (SNSF Swiss Postdoctoral Fellowship): In-context learning with remote sensing foundation models | https://data.snf.ch/grants/person/894614
+
+@inst Université de Genève — Institute for Environmental Sciences, EnviroSPACE / GRID-Geneva
+city: geneve
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Grégory Giuliani | Nhà nghiên cứu, chủ nhiệm dự án SNSF đang chạy: DT4LC — Digital Twin Models for Land Cover Change Detection (Ukrainian-Swiss JRP) | https://data.snf.ch/grants/person/655173
+
+@inst HES-SO (HEIG-VD) — chủ nhiệm dự án SNSF về viễn thám
+city: yverdon
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Andres Perez-Uribe | Giáo sư (HES-SO); chủ nhiệm dự án SNSF CHIST-ERA đang chạy: MultiGIS4Rivers — multidimensional data analysis for river ecosystems | https://data.snf.ch/grants/person/112519
+
+@inst Agroscope — viễn thám nông nghiệp
+city: zuerich
+type: institute
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Helge Aasen | Nhà nghiên cứu (Agroscope); chủ nhiệm dự án SNSF đang chạy: WHEAT.AI — Agronomic Intelligence at Landscape Scale with Earth Observation | https://data.snf.ch/grants/person/730825
+
+@inst Empa — Laboratory for Air Pollution / Environmental Technology (viễn thám vệ tinh khí thải)
+city: dubendorf
+type: institute
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Gerrit Kuhlmann | Nhà khoa học (Empa); chủ nhiệm dự án SNSF đang chạy: STEPS — Satellite-based Tracking of global CO2 and NOx Emissions of Point Sources | https://data.snf.ch/grants/person/682884
+
+@inst Berner Fachhochschule (BFH) — viễn thám và dữ liệu gỗ
+city: biel
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Estelle Noyer | Nhà nghiên cứu (BFH); chủ nhiệm dự án SNSF Bridge đang chạy: Single Tree Data Fusion — integrating remote sensing and non-destructive testing data | https://data.snf.ch/grants/person/870110

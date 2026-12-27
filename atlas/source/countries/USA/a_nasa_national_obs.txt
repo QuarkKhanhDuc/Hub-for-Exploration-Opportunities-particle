@@ -1,0 +1,955 @@
+// Hoa Kỳ — Trung tâm NASA, Đài quan sát quốc gia & Viện nghiên cứu độc lập (Vật lý thiên văn & Vũ trụ học)
+
+@inst NASA Goddard Space Flight Center (GSFC) – Astrophysics Science Division
+city: greenbelt
+type: institute
+url: https://science.gsfc.nasa.gov/
+research: Vật lý thiên văn năng lượng cao, sóng hấp dẫn, vũ trụ học quan sát, ngoại hành tinh, vật lý sao và phát triển các sứ mệnh không gian chủ lực của NASA (JWST, Fermi, Swift, NICER, XRISM, LISA).
+coverage: partial
+structure: Khối Code 660 gồm văn phòng lãnh đạo, HEASARC (Code 660.1), tính toán khoa học (Code 660.2), nhóm phát triển thiết bị (Code 660.3) và 5 phòng thí nghiệm chuyên môn (Code 661, 662, 663, 665, 667).
+structureUrl: https://science.gsfc.nasa.gov/
+scope: Chỉ thu thập nhân sự nghiên cứu nòng cốt đã xác minh trong Ban Khoa học Vật lý thiên văn (Code 660); chưa bao phủ toàn bộ nhà thầu, nghiên cứu sinh và nhân sự kỹ thuật.
+
+#unit Division Leadership & Senior Scientists (Code 660)
+kind: Ban lãnh đạo khối
+parent: Astrophysics Science Division (Code 660)
+topics: quản trị khoa học, JWST, vật lý thiên văn đa thông tin, tia X, vũ trụ học
+url: https://science.gsfc.nasa.gov/
+src: https://science.gsfc.nasa.gov/
+p: Robert Petre | GD | https://science.gsfc.nasa.gov/
+p: Rita M. Sambruna | GD | https://science.gsfc.nasa.gov/
+p: Ryan Joseph Smallcomb | TN | https://science.gsfc.nasa.gov/
+pp: NCV | John Mather; Jane R. Rigby; Aki Roberge; Francesca Civano; Regina M. Caputo; Amber Straughn; Tess Jaffe
+
+#unit Astroparticle / Multi-Messenger Astrophysics Laboratory (Code 661)
+kind: Phòng thí nghiệm
+parent: Astrophysics Science Division (Code 660)
+topics: vật lý hạt thiên văn, tia gamma, tia vũ trụ, thiên văn học đa thông tin, sứ mệnh Fermi, Swift
+url: https://science.gsfc.nasa.gov/astrophysics
+src: https://science.gsfc.nasa.gov/astrophysics
+p: Elizabeth Anne Hays | TN | https://science.gsfc.nasa.gov/astrophysics
+pp: NCV | Julie McEnery; S. Bradley Cenko; Judith Racusin; Tonia Venters; Floyd William Stecker; Milena Crnogorcevic; Abhishek Desai; Jordan Forman; Michela Negro; Rahul Gupta; Zorawar Wadiasingh
+pp: EM | Alice Harding; David J. Thompson
+
+#unit X-ray Astrophysics Laboratory (Code 662)
+kind: Phòng thí nghiệm
+parent: Astrophysics Science Division (Code 660)
+topics: thiên văn tia X, hố đen, sao neutron, tàn dư siêu tân tinh, quang học tia X, NICER, XRISM
+url: https://science.gsfc.nasa.gov/astrophysics
+src: https://science.gsfc.nasa.gov/astrophysics
+p: Frederick S. Porter | TN | https://science.gsfc.nasa.gov/astrophysics
+pp: NCV | Zaven Arzoumanian; Takashi Okajima; Yang Soong; Keith Gendreau; Craig B. Markwardt; Kimberly A. Weaver; Joanna Berteaud; Isiah Holt
+p: Peter J. Serlemitsos | EM | https://science.gsfc.nasa.gov/
+xx: LK | Michael F. Corcoran; Renata S. Cumbee; Koji Mukai
+
+#unit Gravitational Astrophysics Laboratory (Code 663)
+kind: Phòng thí nghiệm
+parent: Astrophysics Science Division (Code 660)
+topics: sóng hấp dẫn, hố đen, thuyết tương đối rộng, sứ mệnh LISA
+url: https://science.gsfc.nasa.gov/
+src: https://science.gsfc.nasa.gov/
+pp: NCV | James Ira Thorpe; Jacob P. Slutsky; Jeremy Schnittman; Emily Madison Broadbent; Eleonora Castelli; Casey Daniel McGrath; Corey Austin; Vera Delfavero; Stephen M. Merkowitz; Zachary Nasipak
+x: Bernard Joseph Kelly | LK | https://science.gsfc.nasa.gov/
+
+#unit Observational Cosmology Laboratory (Code 665)
+kind: Phòng thí nghiệm
+parent: Astrophysics Science Division (Code 660)
+topics: vũ trụ học quan sát, thiên hà sơ khai, nền vi sóng vũ trụ, năng lượng tối
+url: https://science.gsfc.nasa.gov/
+src: https://science.gsfc.nasa.gov/
+pp: TN | Erin C. Smith; Sangeeta Malhotra
+pp: NCV | James E. Rhoads; Giuseppe Cataldo; William J. Fischer; Matthew A. Greenhouse; Edward J. Wollack; Maryam Rahmani; Matias Santiago Calderon
+p: Avrajit Bandyopadhyay | PD | https://science.gsfc.nasa.gov/
+x: Stephan R. McCandliss | LK | https://science.gsfc.nasa.gov/
+
+#unit Exoplanets and Stellar Astrophysics Laboratory (Code 667)
+kind: Phòng thí nghiệm
+parent: Astrophysics Science Division (Code 660)
+topics: ngoại hành tinh, khí quyển hành tinh, vật lý sao, khả năng sinh sống
+url: https://science.gsfc.nasa.gov/
+src: https://science.gsfc.nasa.gov/
+pp: TN | Michael W. McElwain; David T. Leisawitz
+pp: NCV | Avi M. Mandell; Joshua E. Schlieder; Christopher Stark; Kenneth G. Carpenter; Knicole Colón; Richard Keith Barry; Eleonora Alei; Lauren Nicole Aldoroty
+
+@inst NASA Jet Propulsion Laboratory (JPL) – Astronomy and Physics Directorate
+city: pasadena
+type: institute
+url: https://science.jpl.nasa.gov/
+research: Vũ trụ học, ngoại hành tinh, hình thành sao và hành tinh, tiến hóa thiên hà, môi trường liên sao và công nghệ kính thiên văn không gian (SPHEREx, NuSTAR, Spitzer, Roman Coronagraph, Euclid).
+coverage: partial
+structure: Ban Giám đốc Thiên văn và Vật lý (APD) cùng Khối Khoa học Vật lý thiên văn & Không gian (Section 32) gồm các nhóm vũ trụ học, ngoại hành tinh, hình thành sao/hành tinh và tiến hóa thiên hà.
+structureUrl: https://science.jpl.nasa.gov/
+scope: Thu thập ban lãnh đạo APD và các nhà khoa học nòng cốt công khai trong 4 nhóm nghiên cứu chính; chưa bao phủ hết postdoc và kỹ sư thiết bị.
+
+#unit Directorate Leadership & Senior Scientists
+kind: Ban lãnh đạo khối
+parent: Astronomy and Physics Directorate
+topics: thiên văn học không gian, vật lý cơ bản, vũ trụ học, hồng ngoại, thiết bị siêu dẫn
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: Keyur Patel | GD | https://science.jpl.nasa.gov/
+p: Margaret Meixner | TN | https://science.jpl.nasa.gov/
+pp: NCV | Charles Lawrence; Jason Rhodes; Leonidas Moustakas; Michael Werner; Charles Beichman; Jamie Bock; Ranga-Ram Chary
+x: Jonas Zmuidzinas | LK | https://science.jpl.nasa.gov/
+
+#unit Cosmology Group
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: vũ trụ học, năng lượng tối, vật chất tối, nền vi sóng vũ trụ, thấu kính hấp dẫn yếu
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: Alina Kiessling | TN | https://science.jpl.nasa.gov/
+pp: NCV | Olivier Doré; Eric Huff; Brendan Crill
+
+#unit Exoplanet Systems and Atmospheres Groups
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: ngoại hành tinh, khí quyển ngoại hành tinh, vành nhật hoa, giao thoa kế, quang phổ chuẩn xác, Roman Coronagraph
+url: https://science.jpl.nasa.gov/astrophysics/groups/exoplanet-systems/
+src: https://science.jpl.nasa.gov/astrophysics/groups/exoplanet-systems/ ; https://science.jpl.nasa.gov/astrophysics/groups/exoplanet-atmospheres/
+pp: TN | Mark Swain; Bertrand Mennesson
+pp: NCV | Michael Shao; John Trauger; Eugene Serabyn; Samuel Halverson; Vanessa Bailey; Jennifer Burt; Eric Mamajek; Marie Ygouf
+
+#unit Star and Planet Formation Group
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: hình thành sao và hành tinh, đĩa tiền hành tinh, đĩa mảnh vỡ
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: Paul Goldsmith | TN | https://science.jpl.nasa.gov/
+pp: NCV | Geoffrey Bryden; Yasuhiro Hasegawa; Karl Stapelfeldt
+
+#unit Galaxy Evolution and Interstellar Medium Group
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: tiến hóa thiên hà, môi trường liên sao, nhân thiên hà hoạt động, sứ mệnh NuSTAR
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: Daniel Stern | TN | https://science.jpl.nasa.gov/
+p: Darren Dowell | NCV | https://science.jpl.nasa.gov/
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: thiên văn học, tiến hóa thiên hà, khí quyển hành tinh, vũ trụ học, NPP, JPL Postdoctoral Program
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+pp: PD | Maria Vincent; Javier Acevedo Barroso; Ashwin Braude; Giulia Cerini; Matthew Craigie; Diogo Henrique Francis De Souza; Kevin Pardede; Pranjal Rajendra Singh; Aditya Arabhavi; Mayank Narang
+
+@inst NASA Ames Research Center – Astrophysics Division
+city: mountain_view
+type: institute
+url: https://www.nasa.gov/general/astrophysics-division-at-ames/
+research: Vật lý thiên văn phòng thí nghiệm, hóa học thiên văn, hóa lượng tử, quang phổ băng và phân tử vũ trụ (PAH, COSmIC), cùng công nghệ chụp ảnh ngoại hành tinh và kính thiên văn không gian.
+coverage: partial
+structure: Trước đây là Astrophysics Branch thuộc Space Science and Astrobiology Division (Code SSA/STA), nay mở rộng thành Astrophysics Division tại NASA Ames.
+structureUrl: https://www.nasa.gov/ames/space-science-and-astrobiology/
+scope: Bao gồm ban lãnh đạo và các nhà nghiên cứu chính thức công khai trong danh mục Astrophysics Division / Code SSA.
+
+#unit Astrophysics Division / Branch
+kind: Phòng / Ban nghiên cứu
+parent: Space Science and Astrobiology
+topics: hóa học thiên văn, vật lý thiên văn phòng thí nghiệm, PAH, chụp ảnh ngoại hành tinh, SOFIA
+url: https://www.nasa.gov/general/astrophysics-division-at-ames/
+src: https://www.nasa.gov/general/astrophysics-division-at-ames/ ; https://www.nasa.gov/ames/space-science-and-astrobiology/
+p: Naseem Rangwala | GD | https://www.nasa.gov/general/astrophysics-division-at-ames/
+pp: TN | Christine Martinez; Thomas Roellig; Jessie Dotson
+pp: NCV | Rus Belikov; Eduardo Bendek; Partha P. Bera; Christiaan Boersma; Alejandro S. Borlaff; Sean Colgan; Amanda Cook; David Dubois; Kimberly Ennico-Smith; Kevin Fogarty; Thomas Greene; Douglas Hoffman; Steve B. Howell; Xinchuan Huang; Lora Jovanovich; Alexandros Maragkoudakis; Pamela Marcum; Maggie McAdam; Scott Sandford; Dan Sirbu; Taylor James Bell; Ann Marie Cody; Christina Hedges; Sarah Nickerson
+pp: PD | Salma Bejaoui; Nushkia Chamba
+
+@inst NASA Marshall Space Flight Center (MSFC) – Astrophysics Branch
+city: huntsville
+type: institute
+url: https://www.nasa.gov
+research: Thiên văn tia X (Chandra, IXPE), tia gamma (Fermi GBM), sóng hấp dẫn (LISA), hố đen, sao neutron và vật lý thiên văn tương đối tính đa thông tin.
+coverage: full
+structure: Thuộc Science Research and Projects Division (ST10/ST12), gồm nhóm thiên văn tia X, nhóm vật lý thiên văn tương đối tính và đa thông tin, cùng nhóm tia gamma.
+structureUrl: https://www.nasa.gov
+scope: Đầy đủ lãnh đạo và các nhà khoa học biên chế chính thức thuộc Astrophysics Branch (ST12) gồm hai nhóm Relativistic Astrophysics và X-Ray Astronomy cùng cộng tác viên chủ chốt USRA/STI (Fermi GBM/StarBurst).
+
+#unit Astrophysics Branch (ST12) – Leadership & Relativistic Astrophysics
+kind: Nhóm nghiên cứu
+parent: Science Research and Projects Division (ST12)
+topics: sóng hấp dẫn, LISA, chớp tia gamma, vật lý thiên văn tương đối tính, đa thông tin
+url: https://www.nasa.gov
+src: https://www.nasa.gov ; https://sti.usra.edu/
+pp: TN | Tyson Littenberg; Peter Maksym
+pp: NCV | Michelle Hui; Daniel Kocevski; Colleen Wilson-Hodge; Joshua Wood; Oliver Roberts
+x: Adam Goldstein | LK | https://sti.usra.edu/
+
+#unit X-Ray Astronomy Group
+kind: Nhóm nghiên cứu
+parent: Astrophysics Branch (ST12)
+topics: thiên văn tia X, phân cực tia X, Chandra, IXPE, hố đen, sao neutron
+url: https://www.nasa.gov
+src: https://www.nasa.gov
+pp: NCV | Steven Ehlert; Phil Kaaret; Douglas Swartz; Chien-Ting Chen; Steve Bongiorno; Jessica Gaskin; Stephen O'Dell; David Smith; Allyn Tennant; Nicholas Thomas
+p: Martin C. Weisskopf | EM | https://www.nasa.gov
+
+@inst Space Telescope Science Institute (STScI)
+city: baltimore
+type: institute
+url: https://www.stsci.edu/stsci-research/research-directory
+research: Trung tâm vận hành khoa học cho Hubble (HST), James Webb (JWST) và Nancy Grace Roman Space Telescope; nghiên cứu vũ trụ học, ngoại hành tinh, tiến hóa thiên hà, vật lý sao và lưu trữ dữ liệu thiên văn MAST.
+coverage: partial
+structure: Gồm Ban Giám đốc, các phòng ban sứ mệnh/công cụ/chính sách khoa học và đội ngũ nhà thiên văn học biên chế (Distinguished, Full, Associate, Assistant Astronomers).
+structureUrl: https://www.stsci.edu/who-we-are/leadership
+scope: Tập trung vào ban lãnh đạo khoa học, các nhà thiên văn học tiêu biểu trong STScI Research Directory và các Giacconi/Lasker/Exoplanet Science/NHFP/Postdoctoral Fellows đã xác minh; chưa bao phủ toàn bộ hàng trăm nhân viên nghiên cứu và postdoc.
+note: Chương trình thực tập hè Space Astronomy Summer Program (SASP) tại STScI (khoảng 9 tuần, thường mở đơn vào tháng 1) mở cửa cho sinh viên quốc tế, có hỗ trợ xin visa lao động, trợ cấp hằng tuần, nhà ở và vé máy bay khứ hồi: https://www.stsci.edu/opportunities/space-astronomy-summer-program
+
+#unit Leadership & Divisions
+kind: Ban lãnh đạo
+parent: Space Telescope Science Institute
+topics: vận hành sứ mệnh không gian, chính sách khoa học, thiết bị, quản lý dữ liệu
+url: https://www.stsci.edu/who-we-are/leadership
+src: https://www.stsci.edu/who-we-are/leadership
+p: Jennifer M. Lotz | GD | https://www.stsci.edu/who-we-are/leadership
+p: Rachel Osten | GD | https://www.stsci.edu/who-we-are/leadership
+pp: TN | Francesca Boffi; Laura Watkins; Govind Pande; Dave Brennan; Jeffrey Stys; Tom Brown; Massimo Stiavelli; Alessandra Aloisi; Karoline Gilbert
+
+#unit Research Astronomers
+kind: Viện / Đội ngũ nghiên cứu
+parent: Space Telescope Science Institute
+topics: vũ trụ học, hằng số Hubble, ngoại hành tinh, khí quyển hành tinh, thiên hà, cụm sao, trắc lượng học, thấu kính vi mô, đĩa mảnh vỡ
+url: https://www.stsci.edu/stsci-research/research-directory
+src: https://www.stsci.edu/stsci-research/research-directory
+pp: NCV | Adam Riess; Marc Postman; John Debes; Julia Roman-Duval; Laurent Pueyo; Armin Rest; David Soderblom; Munazza Alam; Stacey Alberts; Leonardo dos Santos; John F. Wu; Joshua Peek; Molly Peeples; Marshall D. Perrin; Jeff Valenti; Claus Leitherer; Harry Ferguson; Roeland van der Marel; Jay Anderson; Andrea Bellini; Susan Mullally; Nestor Espinoza; Christine Chen; Dan Coe; Kailash Sahu; John MacKenty; Travis Fischer; Hannah Diamond-Lowe; Joshua Lothringer; Jonathan Aguilar; Tracy Beck; Taylor Bell; Rachael Beaton; Daniel D'Orazio; Suvi Gezari; David Law; Peter McCullough; Edward Schlafly; Christopher Clark; Janice C. Lee; Nancy A. Levenson; Jason Tumlinson
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Space Telescope Science Institute
+topics: ngoại hành tinh, thiên hà xa, khoa học dữ liệu thiên văn, Giacconi Fellow, Lasker Fellow, Exoplanet Science Fellow, NHFP Hubble Fellow
+url: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows
+src: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows ; https://www.stsci.edu/stsci-research/research-directory
+pp: PD | Aishwarya Iyer; Rebecca Larson; L. Y. Aaron Yung; Kielan Hoch; Alex Malz; John Soltis; Galen Bergsten; Jayashree Behera; Adam Smercina
+
+@inst Center for Astrophysics | Harvard & Smithsonian (CfA)
+city: cambridge_ma
+type: institute
+url: https://www.cfa.harvard.edu
+research: Liên hợp giữa Harvard College Observatory (HCO) và Smithsonian Astrophysical Observatory (SAO) với hơn 850 nhân sự, nghiên cứu từ năng lượng cao (Chandra), quang-hồng ngoại, vô tuyến/milimet (SMA, EHT), lý thuyết & tính toán (ITC) đến vật lý sao, hành tinh và nguyên tử-phân tử.
+coverage: partial
+structure: Tổ chức thành các ban khoa học chính: High Energy Astrophysics (HEA), Optical & Infrared Astronomy (OIR), Radio & Geoastronomy (RG), Theoretical Astrophysics (TA / ITC), Solar, Stellar & Planetary Sciences (SSP), Atomic & Molecular Physics (AMP).
+structureUrl: https://www.cfa.harvard.edu
+scope: Tuyển chọn lãnh đạo CfA, trưởng các ban khoa học, các giáo sư Harvard và nhà vật lý thiên văn cao cấp SAO công khai; chưa bao phủ toàn bộ 850+ nhân sự.
+
+#unit Leadership & Senior Faculty
+kind: Ban lãnh đạo & Giáo sư
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: tiến hóa thiên hà, ngoại hành tinh, vũ trụ học, hóa học thiên văn, dữ liệu thiên văn
+url: https://astronomy.fas.harvard.edu/people-directory
+src: https://www.cfa.harvard.edu ; https://astronomy.fas.harvard.edu/people-directory
+p: Lisa J. Kewley | GD | https://www.cfa.harvard.edu
+pp: GS | David Charbonneau; Edo Berger; Karin Öberg; Alyssa Goodman; Charlie Conroy; Douglas Finkbeiner; John Johnson; Charles Alcock; Daniel Eisenstein
+
+#unit High Energy Astrophysics Division (HEA) & Chandra X-ray Center
+kind: Ban nghiên cứu
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: thiên văn tia X, Chandra, hố đen, cụm thiên hà, chuẩn tinh, nhân thiên hà hoạt động
+url: https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu
+pp: TN | Laura Brenneman; Daniel Castro
+pp: NCV | Jonathan McDowell; Giuseppina Fabbiano; Belinda Wilkes; Martin Elvis; Christine Jones; William Forman; Alexey Vikhlinin; Paul Plucinsky; Bradford Wargelin; Jeremy Drake; Thomas Connor; Ian Evans
+
+#unit Optical & Infrared, Radio & Geoastronomy, AMP Divisions
+kind: Ban nghiên cứu
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: quang học-hồng ngoại, vô tuyến/sub-mm, Event Horizon Telescope, hình thành sao, vật lý nguyên tử-phân tử
+url: https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu
+pp: TN | Daniel Fabricant; Qizhou Zhang; Iouli E. Gordon
+p: Shep Doeleman | NCV | https://www.cfa.harvard.edu
+pp: NCV | Raymond Blundell; Mark Gurwell; Andrew Burkhardt; Yue Cao; Robert Christensen; Warren Brown; Brian McLeod; Michael Stevens; Jun-Hui Zhao; Philip Myers
+
+#unit Institute for Theory and Computation (ITC) / Theoretical Astrophysics
+kind: Trung tâm lý thuyết
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: vật lý thiên văn lý thuyết, mô phỏng vũ trụ học, hố đen, cấu trúc quy mô lớn, sao đầu tiên
+url: https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu
+pp: GS | Avi Loeb; Lars Hernquist; Ramesh Narayan
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: vật lý thiên văn năng lượng cao, vũ trụ học, NHFP Einstein Fellow (SAO)
+url: https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu ; https://www.stsci.edu/stsci-research/fellowships
+p: Martijn Oei | PD | https://www.cfa.harvard.edu
+
+@inst NSF NOIRLab
+city: tucson
+type: institute
+url: https://noirlab.edu
+research: Trung tâm nghiên cứu thiên văn quang học – hồng ngoại quốc gia của NSF (AURA vận hành), quản lý Kitt Peak, CTIO, Gemini, SOAR, CSDC và vận hành dữ liệu cho Vera C. Rubin Observatory cùng các khảo sát DESI.
+coverage: partial
+structure: Trụ sở chính đặt tại Tucson (AZ), điều phối các đài quan sát tại Mỹ và Chile cùng Community Science and Data Center (CSDC).
+structureUrl: https://noirlab.edu/science
+scope: Tập trung vào ban lãnh đạo và các nhà thiên văn học đang công tác tại trụ sở Tucson; chưa gồm nhân sự tại La Serena (Chile) và Hilo (Hawaii).
+
+#unit Leadership & Tucson Scientific Staff
+kind: Trụ sở & Đội ngũ nghiên cứu
+parent: NSF NOIRLab
+topics: vũ trụ học quan sát, khảo sát bầu trời, DESI, Rubin, thiên hà hoạt động, quần thể sao, CSDC
+url: https://noirlab.edu/science/staff
+src: https://noirlab.edu/science/staff ; https://noirlab.edu/science
+pp: GD | Beth Willman; Stuartt Corder
+pp: TN | Dara Norman; Vinicius Placco; John Blakeslee
+pp: NCV | Lori Allen; Jennifer E. Andrews; Mark Everett; Joan Najita; Arjun Dey; Knut Olsen; Stephanie Juneau; Adam Bolton; Aaron Meisner
+p: Gloria Fonseca Alvarez | PD | https://noirlab.edu/science/staff
+
+@inst NSF NOIRLab – International Gemini Observatory (Gemini North)
+city: hilo
+type: institute
+url: https://noirlab.edu/science/staff/gemini
+research: Vận hành kính thiên văn quang học – hồng ngoại Gemini North (8,1 m) trên đỉnh Maunakea từ trung tâm điều hành quốc tế tại Hilo, Hawaiʻi; nghiên cứu sao lùn trắng, đĩa mảnh vỡ, sao lùn nâu, chuẩn tinh, chớp tia gamma và khảo sát thiên hà xa.
+coverage: partial
+structure: Cơ sở vận hành phía Bắc (Northern Operations Center) của International Gemini Observatory thuộc NSF NOIRLab đặt tại University Park (Hilo, Hawaiʻi).
+structureUrl: https://noirlab.edu/science/staff/gemini
+scope: Bao gồm Giám đốc Gemini đương nhiệm (từ 07/2025) và các nhà thiên văn học/khoa học nghiên cứu công khai gắn bó với cơ sở Hilo/Gemini North.
+
+#unit Leadership & Gemini North Scientific Staff (Hilo)
+kind: Đài quan sát & Đội ngũ nghiên cứu
+parent: International Gemini Observatory (NSF NOIRLab)
+topics: Gemini North, quang học – hồng ngoại, sao lùn trắng, sao lùn nâu, đĩa mảnh vỡ, chuẩn tinh, chớp tia gamma
+url: https://noirlab.edu/science/staff/gemini
+src: https://noirlab.edu/science/staff/gemini ; https://noirlab.edu/science/staff
+p: Scott Dahm | GD | https://noirlab.edu/science/staff/gemini
+p: Andrew Adamson | TN | https://noirlab.edu/science/staff/gemini
+pp: NCV | Emanuele Farina; André-Nicolas Chené; Siyi Xu; Kathy Roth; Tom Geballe; Sandy Leggett; Monika Soraisam; Daniel Berke; Julia Scharwächter; Andrew Stephens
+p: Anniek Gloudemans | PD | https://noirlab.edu/science/staff/gemini
+
+@inst National Radio Astronomy Observatory (NRAO) – Headquarters
+city: charlottesville
+type: institute
+url: https://science.nrao.edu
+research: Trụ sở điều hành đài quan sát thiên văn vô tuyến quốc gia của NSF; đặt North American ALMA Science Center (NAASC), Central Development Laboratory (CDL) và văn phòng khoa học dự án ngVLA.
+coverage: partial
+structure: Đặt trong khuôn viên University of Virginia tại Charlottesville, gồm văn phòng Giám đốc NRAO, NAASC, CDL và nhóm khoa học ngVLA.
+structureUrl: https://science.nrao.edu/science/staff
+scope: Thu thập Giám đốc NRAO và các nhà thiên văn học chính thức tại cơ sở Charlottesville (NAASC/ngVLA/pulsar).
+
+#unit Headquarters, NAASC & ngVLA Science Staff
+kind: Trụ sở & Trung tâm khoa học
+parent: National Radio Astronomy Observatory
+topics: thiên văn vô tuyến, ALMA, ngVLA, pulsar, hình thành sao, vũ trụ học, hóa học thiên văn
+url: https://science.nrao.edu/science/staff
+src: https://science.nrao.edu/science/staff ; https://science.nrao.edu/facilities/alma/ALMApeople/naascstaff ; https://science.nrao.edu/facilities/cdl/cdl-people
+p: Anthony J. Beasley | GD | https://science.nrao.edu/science/staff
+pp: TN | Carol J. Lonsdale; Bert Hawkins
+pp: NCV | Crystal Brogan; Todd Hunter; Brian Mason; Eric Murphy; Mark Lacy; Arielle Moullet; Scott Ransom; John Hibbard; James Braatz; Amy Kimball; Tristan Ashton; Loreto Barcos-Muñoz; Natalie Butterfield; Kimberly Emig; Aaron Evans
+p: Alwyn Wootten | EM | https://science.nrao.edu/science/staff
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: National Radio Astronomy Observatory
+topics: thiên văn vô tuyến, ALMA, ngVLA, Jansky Fellow, CosmicAI Fellow, NANOGrav
+url: https://science.nrao.edu/science/postdocs/past-and-present
+src: https://science.nrao.edu/science/postdocs/past-and-present ; https://science.nrao.edu/science/postdocs
+pp: PD | Ryan Boyden; Zhe-Yu Daniel Lin; Michael P. Busch; Cosima Eibensteiner; Priyanka Mondal; David Monasterio; Omkar Bait; Alex Saffer
+
+@inst National Radio Astronomy Observatory (NRAO) – Socorro / VLA
+city: socorro
+type: institute
+url: https://science.nrao.edu/about/socorro/people
+research: Vận hành Very Large Array (VLA), Very Long Baseline Array (VLBA) và Pete V. Domenici Science Operations Center (DSOC); nghiên cứu giao thoa kế vô tuyến, VLBI, xử lý ảnh CASA và thiên văn ngoài thiên hà.
+coverage: partial
+structure: Cơ sở New Mexico Operations tại Socorro gồm đội ngũ hỗ trợ khoa học VLA/VLBA, nhóm phát triển phần mềm CASA và nghiên cứu viên cao cấp.
+structureUrl: https://science.nrao.edu/facilities/vla/getting-started/key-personnel
+scope: Tập trung vào các nhà khoa học thiên văn vô tuyến đã xác minh đang/gắn bó lâu dài tại Socorro (DSOC/VLA/VLBA).
+
+#unit Socorro / DSOC, VLA & VLBA Scientific Staff
+kind: Đài quan sát & Trung tâm vận hành
+parent: NRAO New Mexico Operations
+topics: VLA, VLBA, giao thoa kế vô tuyến, VLBI, tổng hợp ảnh, CASA, đĩa tiền hành tinh
+url: https://science.nrao.edu/science/scientific-staff
+src: https://science.nrao.edu/science/scientific-staff ; https://science.nrao.edu/about/socorro/people ; https://science.nrao.edu/facilities/vla/getting-started/key-personnel
+pp: NCV | Claire Chandler; Chris Carilli; Amy Mioduszewski; Gustaaf van Moorsel; Emmanuel Momjian; Lorant Sjouwerman; Walter Brisken; Urvashi Rau; Juergen Ott; Preshanth Jagannathan; Drew Medlin; Anna Kapinska; Hendrik Müller; Sanjay Bhatnagar; Julia Blue Bird; Tao-Chung Ching; Barry Clark; Paul Demorest; Vivek Dhawan; Dillon Dong; Dale Frail; Arpan Pal; Frank Schinzel; Brian Svoboda
+pp: EM | Rick Perley; Miller Goss
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: NRAO New Mexico Operations
+topics: VLA, VLBA, giao thoa kế vô tuyến, Jansky Fellow
+url: https://science.nrao.edu/science/postdocs/past-and-present
+src: https://science.nrao.edu/science/postdocs/past-and-present ; https://science.nrao.edu/science/postdocs
+pp: PD | Alexandr Plavin; Kathryn Plant; Kyle Massingill
+
+@inst Green Bank Observatory (GBO)
+city: green_bank
+type: institute
+url: https://greenbankobservatory.org/science/
+research: Vận hành kính thiên văn vô tuyến điều khiển hoàn toàn lớn nhất thế giới (Green Bank Telescope 100 m); nghiên cứu pulsar, khí hydro trung tính, hóa học liên sao, hình thành sao, thiên hà độ sáng bề mặt thấp và SETI (Breakthrough Listen).
+coverage: partial
+structure: Gồm Giám đốc đài, các nhà thiên văn thường trú hỗ trợ GBT, chuyên viên phân tích dữ liệu và cộng tác viên dự án Breakthrough Listen.
+structureUrl: https://greenbankobservatory.org/science/green-bank-scientific-staff/
+scope: Tập trung vào lãnh đạo và các nhà khoa học/nhà phân tích dữ liệu công khai tại Green Bank.
+
+#unit Scientific Staff & GBT Support
+kind: Đội ngũ nghiên cứu đài quan sát
+parent: Green Bank Observatory
+topics: GBT, pulsar, môi trường liên sao, hóa học thiên văn, Ngân Hà, tiến hóa thiên hà
+url: https://greenbankobservatory.org/science/green-bank-scientific-staff/
+src: https://greenbankobservatory.org/science/green-bank-scientific-staff/ ; https://science.nrao.edu/facilities/gbt/people/Science_Staff
+p: Anthony Remijan | GD | https://greenbankobservatory.org/science/green-bank-scientific-staff/
+pp: NCV | Felix J. Lockman; Karen O'Neil; Toney Minter; David Frayer; Ryan Lynch; Will Armentrout; Larry Morgan; Pedro Salas; Andrew Seymour; Amber Bonsall; Frank Ghigo; Ron Maddalena; Richard Prestage
+pp: PD | Nichol Cunningham; Adam Dong
+xx: LK | Steve Croft; Vishal Gajjar; Hanna Sizemore
+
+@inst National Solar Observatory (NSO) – Boulder HQ
+city: boulder
+type: institute
+url: https://nso.edu/
+research: Trụ sở chính của đài quan sát Mặt Trời quốc gia Hoa Kỳ (NSF/AURA), điều phối chương trình NSO Integrated Synoptic Program (NISP / GONG), vật lý khí quyển Mặt Trời, từ trường nhật hoa và nhật chấn học.
+coverage: partial
+structure: Đặt tại khuôn viên phía Đông University of Colorado Boulder (Space Sciences Building), quản lý chương trình NISP/GONG và văn phòng điều hành NSO.
+structureUrl: https://nso.edu/
+scope: Bao gồm Giám đốc NSO và các nhà khoa học công khai đặt tại cơ sở Boulder.
+
+#unit Boulder Headquarters & NISP Scientific Staff
+kind: Trụ sở & Nhóm nghiên cứu
+parent: National Solar Observatory
+topics: vật lý Mặt Trời, nhật chấn học, từ trường Mặt Trời, NISP, GONG, khí quyển Mặt Trời
+url: https://nso.edu/
+src: https://nso.edu/
+p: Christoph Keller | GD | https://nso.edu/
+p: Alexei Pevtsov | TN | https://nso.edu/
+pp: NCV | Sanjay Gosain; Kiran Jain; David Kuridze; Luca Bertello; Kevin Reardon; Gordon Petrie; Alexandra Tritschler; Han Uitenbroek; Matt Penn; Maria Kazachenko
+p: Joao da Silva Santos | PD | https://nso.edu/
+pp: EM | John Harvey; Frank Hill; John Leibacher; Mark Giampapa
+
+@inst National Solar Observatory (NSO) – Maui / DKIST
+city: maui
+type: institute
+url: https://nso.edu/
+research: Vận hành Daniel K. Inouye Solar Telescope (DKIST) đường kính 4 m trên đỉnh Haleakalā, quan sát cấu trúc và từ trường khí quyển Mặt Trời ở độ phân giải cao nhất thế giới.
+coverage: partial
+structure: Trung tâm hỗ trợ khoa học DKIST (Science Support Center) đặt tại Pukalani (Makawao, Maui) và đài quan sát trên đỉnh Haleakalā.
+structureUrl: https://nso.edu/
+scope: Tổng hợp các nhà khoa học thiết bị, lãnh đạo DKIST và nhân sự hỗ trợ đặt tại Maui đã xác minh.
+
+#unit DKIST Science Support Center (Maui)
+kind: Đài quan sát & Nhóm thiết bị
+parent: National Solar Observatory
+topics: DKIST, quang học thích nghi, phổ phân cực Mặt Trời, khí quyển Mặt Trời độ phân giải cao
+url: https://nso.edu/
+src: https://nso.edu/
+pp: NCV | Thomas Rimmele; Sarah Jaeggli; Thomas Schad; Tetsu Anan; Christian Beck; Friedrich Wöger; David Harrington
+
+@inst Flatiron Institute – Center for Computational Astrophysics (CCA)
+city: new_york
+type: institute
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+research: Phát triển công cụ tính toán, mô phỏng lý thuyết và phương pháp khoa học dữ liệu/học máy cho vũ trụ học, tiến hóa thiên hà, vật thể đặc, sóng hấp dẫn, động lực học thiên hà và hình thành hành tinh.
+coverage: partial
+structure: Một viện trực thuộc Flatiron Institute (Simons Foundation), tổ chức theo các nhóm nghiên cứu: Cosmology X Data Science, Galaxy Formation, Dynamics, Compact Objects, Planet Formation, Gravitational Wave Astronomy và Astronomical Data.
+structureUrl: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+scope: Tập trung vào Giám đốc, trưởng các nhóm nghiên cứu, Research Scientists/Associate Research Scientists, Flatiron Research Fellows và nhóm Pre-Doctoral Program/Research Analysts đã xác minh (2025–2026); chưa bao phủ toàn bộ kỹ sư phần mềm và cộng tác viên.
+
+#unit Leadership, Group Leaders & Senior Research Scientists
+kind: Trung tâm nghiên cứu tính toán
+parent: Flatiron Institute (Simons Foundation)
+topics: vũ trụ học tính toán, học máy thiên văn, tiến hóa thiên hà, sóng hấp dẫn, vật thể đặc, động lực học thiên hà, hình thành hành tinh
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+p: Julianne Dalcanton | GD | https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+pp: TN | Shirley Ho; Phil Armitage; Kathryn Johnston; Yuri Levin; Rachel Somerville
+pp: NCV | Will Farr; Matteo Cantiello; Jo Dunkley; Simone Aiola; David Spergel; David Hogg; Greg Bryan; Yan-Fei Jiang; Adrian Price-Whelan; Andrew Casey; Megan Bedell; Daniel Lecoanet; Lorenzo Sironi; Carolina Cuesta-Lazaro; Ana Maria Delgado; Shy Genel; Mike Grudić; Maximiliano Isi; Robyn Sanderson; Blakesley Burkhart
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Flatiron Institute (Simons Foundation)
+topics: vũ trụ học tính toán, tiến hóa thiên hà, ngoại hành tinh, sóng hấp dẫn, vật thể đặc, sao, Flatiron Research Fellow
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/ ; https://www.simonsfoundation.org/people/
+pp: PD | Kunyang (Lily) Li; Shivan Khullar; Asad Hussain; Lachlan Lancaster; Tiger C. Lu; Helen Qu; Carrie Filion; Aida Behmard; Shyam H. Menon; Kaze Wong; Yilun Guan; Alexandre Adam; Tom Wagg; Andrea Antoni; Jared Goldberg; Thomas Pfeil; Anna Wright
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Flatiron Institute (Simons Foundation)
+topics: chương trình Pre-Doctoral CCA (2025–2026), Research Analysts, vật lý thiên văn tính toán
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/ ; https://www.simonsfoundation.org/people/
+pp: NCS | Andrea Sante; Kate Hobbs; Sophie Newman; Ho Sang Chan; Eric Ludwig; Oge Okoronkwo; Ludvig Doeser; Kai Lehman; Zoe Hackshaw; Niamh O'Sullivan; Minyong Jung; Ish Kaul; Santhiya P S; Leah Bigwood; Thibault Lechien; Zuzanna Kocjan
+
+@inst Carnegie Science – Carnegie Observatories
+city: pasadena
+type: institute
+url: https://carnegiescience.edu/observatories
+research: Thiên văn học quan sát, lý thuyết và phát triển thiết bị quang học; vận hành Las Campanas Observatory (Magellan 6,5 m, du Pont, Swope) tại Chile và tham gia Giant Magellan Telescope.
+coverage: partial
+structure: Trụ sở tại Santa Barbara Street (Pasadena, CA) với các Staff Scientists độc lập, phòng chế tạo thiết bị và trung tâm vật lý thiên văn lý thuyết.
+structureUrl: https://carnegiescience.edu/our-people
+scope: Bao gồm Giám đốc đương nhiệm (từ 01/2026) và các Staff Scientists/Emeritus đã xác minh tại Pasadena.
+
+#unit Pasadena Scientific Staff
+kind: Đội ngũ nghiên cứu
+parent: Carnegie Science Observatories
+topics: vật chất tối, thiên hà xa, môi trường quanh thiên hà, ngoại hành tinh, sao khối lượng lớn, siêu tân tinh, thiết bị quang học
+url: https://carnegiescience.edu/our-people
+src: https://carnegiescience.edu/observatories ; https://carnegiescience.edu/our-people
+p: Michael R. Blanton | GD | https://carnegiescience.edu/observatories
+pp: NCV | John Mulchaey; Josh Simon; Gwen Rudie; Andrew Benson; Drew Newman; Juna Kollmeier; Peter Senchyna; Jessica Spake; Nick Konidaris; Tony Piro; Rebecca Bernstein; Ana Bonaca; Daniel Kelson; Andrew McWilliam; Stephen Shectman
+p: Johanna Teske | LK | https://carnegiescience.edu/our-people
+pp: EM | Alan Dressler; Mark Phillips
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Carnegie Science Observatories
+topics: hố đen, thiên hà, tiến hóa sao, CTAC Fellow, NHFP Einstein/Hubble Fellow
+url: https://carnegiescience.edu/observatories
+src: https://carnegiescience.edu/observatories ; https://carnegiescience.edu/our-people
+pp: PD | Casey Lam; Aliza Beverage; Brenna Mockler; Michael Delos; Newlin Weatherford; Sunny Wong; Samantha C. Wu
+
+@inst Carnegie Science – Earth and Planets Laboratory (EPL)
+city: washington_dc
+type: institute
+url: https://carnegiescience.edu/
+research: Nghiên cứu liên ngành từ Hệ Mặt Trời ngoài, phát hiện và khí quyển ngoại hành tinh, đĩa tiền hành tinh đến địa hóa học và cấu trúc bên trong hành tinh (hợp nhất DTM và Geophysical Laboratory năm 2020).
+coverage: partial
+structure: Khuôn viên Broad Branch Road tại Washington, D.C., gồm các nhóm thiên văn – hành tinh, địa vật lý, địa hóa học và vật liệu ở điều kiện cực hạn.
+structureUrl: https://carnegiescience.edu/our-people
+scope: Chỉ trích lọc ban lãnh đạo và các Staff Scientists thuộc mảng thiên văn học, vật lý thiên văn và ngoại hành tinh.
+
+#unit Astronomy, Astrophysics & Exoplanets Group
+kind: Nhóm nghiên cứu
+parent: Earth and Planets Laboratory
+topics: ngoại hành tinh, khí quyển hành tinh, đĩa tiền hành tinh, vật thể ngoài sao Hải Vương, hình thành hệ hành tinh
+url: https://carnegiescience.edu/our-people
+src: https://carnegiescience.edu/our-people ; https://carnegiescience.edu/
+p: Michael Walter | GD | https://carnegiescience.edu/our-people
+p: Alycia Weinberger | TN | https://carnegiescience.edu/our-people
+pp: NCV | Scott Sheppard; Paul Butler; John Chambers; Peter Gao; Johanna Teske
+p: Alan Boss | EM | https://carnegiescience.edu/our-people
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Earth and Planets Laboratory
+topics: ngoại hành tinh, khí quyển hành tinh, đĩa tiền hành tinh, 51 Pegasi b Fellow, NHFP Sagan Fellow, Carnegie Postdoctoral Fellow
+url: https://carnegiescience.edu/our-people
+src: https://carnegiescience.edu/our-people ; https://carnegiescience.edu/
+pp: PD | Marbely Micolta; Kiersten Boley; Shubham Kanodia; Nicole Wallack; Cijin Zhou
+
+@inst Institute for Advanced Study (IAS) – School of Natural Sciences
+city: princeton
+type: institute
+url: https://www.ias.edu/sns/astrophysics
+research: Vật lý thiên văn lý thuyết và tính toán đỉnh cao: động lực học khí, từ thủy động lực học (MHD), hình thành sao/hành tinh, đĩa bồi tụ và vũ trụ học sơ khai (CMB, năng lượng tối, vật chất tối).
+coverage: partial
+structure: Chương trình Vật lý thiên văn thuộc School of Natural Sciences tại IAS gồm các giáo sư thường trực, giáo sư danh dự và các thành viên nghiên cứu (Members) luân phiên.
+structureUrl: https://www.ias.edu/sns/astrophysics/people
+scope: Đầy đủ giáo sư thường trực và giáo sư danh dự của mảng Astrophysics cùng các Members/Postdoc/NHFP Fellows giai đoạn 2024–2030 đã xác minh; chưa liệt kê đầy đủ toàn bộ danh sách Members ngắn hạn.
+
+#unit Astrophysics Faculty
+kind: Khoa / Nhóm giáo sư
+parent: School of Natural Sciences
+topics: động lực học khí thiên văn, MHD, hình thành sao và hành tinh, vũ trụ học sơ khai, CMB, vật chất tối, năng lượng tối
+url: https://www.ias.edu/sns/astrophysics/people
+src: https://www.ias.edu/sns/astrophysics/people ; https://www.ias.edu/sns/astrophysics
+pp: GS | James Stone; Matias Zaldarriaga
+pp: EM | Peter Goldreich; Scott Tremaine
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: School of Natural Sciences
+topics: vật lý thiên văn lý thuyết, vũ trụ học, hố đen, sóng hấp dẫn, plasma, NHFP Hubble/Einstein/Sagan Fellows, IAS Members
+url: https://www.ias.edu/sns/astrophysics/people
+src: https://www.ias.edu/sns/astrophysics/people ; https://www.ias.edu/sns/astrophysics
+pp: PD | James Beattie; Andrea Caputo; Nianyi Chen; Mark Ho-Yeuk Cheung; Biwei Dai; Alexander J. Dittmann; Job Feldbrugge; Jacob Fields; Muryel Guolo; Matthew Ho; Ygal Klein; Min-Kai Lin; Keming Zhang; Itai Linial; Nadine Soliman; Giovanni Maria Tomaselli; Andrew Mummery; Sihao Cheng; Yue Hu
+
+@inst SETI Institute
+city: mountain_view
+type: institute
+url: https://www.seti.org/
+research: Tìm kiếm trí tuệ ngoài Trái Đất (SETI), sinh học vũ trụ, ngoại hành tinh, thiên văn hành tinh, sao băng và khoa học dữ liệu vũ trụ; quy tụ hơn 100 nhà khoa học tại Carl Sagan Center for Research.
+coverage: partial
+structure: Gồm ban lãnh đạo viện và Carl Sagan Center for Research với các nhóm nghiên cứu đa ngành sử dụng đài vô tuyến (ATA, VLA) và kính thiên văn không gian.
+structureUrl: https://www.seti.org/our-people/leadership
+scope: Tập trung vào ban lãnh đạo, lãnh đạo SETI Research và các nhà khoa học cao cấp tiêu biểu; chưa bao phủ toàn bộ 100+ nhà nghiên cứu của Carl Sagan Center.
+
+#unit Leadership & Carl Sagan Center for Research
+kind: Trung tâm nghiên cứu
+parent: SETI Institute
+topics: SETI, dấu hiệu công nghệ, sinh học vũ trụ, ngoại hành tinh, hành tinh học, vành đai hành tinh, thiên thạch
+url: https://www.seti.org/our-experts
+src: https://www.seti.org/ ; https://www.seti.org/our-people/leadership ; https://www.seti.org/our-experts
+pp: GD | Bill Diamond; Nathalie Cabrol; Simon Steel
+p: Andrew Siemion | TN | https://www.seti.org/our-people/leadership
+pp: NCV | Seth Shostak; Franck Marchis; Mark Showalter; Matthew Tiscareno; Peter Jenniskens; Laurance Doyle; Janice Bishop; Douglas Caldwell; Virginia Claire Gulick; Victoria Meadows; Pablo Sobron; Sofia Sheikh; Veselin B. Kostov; Andrew Lincowski; Chenoa Tremblay; Paul Dalba; Jeffrey Smith
+p: Jill Tarter | EM | https://www.seti.org/our-experts
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: SETI Institute
+topics: SETI, sinh học vũ trụ, ngoại hành tinh, đĩa tiền hành tinh, Frank Drake Fellow, Mino Fellow, Davie Fellow
+url: https://www.seti.org/our-experts
+src: https://www.seti.org/ ; https://www.seti.org/our-experts
+pp: PD | L. Felipe Benites; Genesis Berlanga; Dshang Deng; Isabel Angelo; Anastasia Yanchilina; Wael Farah
+
+@inst American Museum of Natural History (AMNH) – Dept. of Astrophysics
+city: new_york
+type: institute
+url: https://www.amnh.org/research/physical-sciences/astrophysics
+research: Ngoại hành tinh, sao lùn nâu, hình thành sao, động lực học môi trường liên sao, quang học thích nghi và sao biến quang/tân tinh; đào tạo tiến sĩ qua Richard Gilder Graduate School.
+coverage: full
+structure: Thuộc Division of Physical Sciences tại AMNH, gồm Curator-in-Charge, các Curators/Professors, Research Scientists, Postdoctoral Fellows và Resident Research Associates (chủ yếu từ CUNY/Columbia/Stony Brook).
+structureUrl: https://www.amnh.org/research/physical-sciences/astrophysics
+scope: Đầy đủ ban quản trị chuyên môn, Curators, Research Scientists, Postdocs và Resident Research Associates được công bố trên trang khoa.
+
+#unit Curators, Research Scientists & Postdocs
+kind: Khoa / Ban nghiên cứu
+parent: Division of Physical Sciences
+topics: sao lùn nâu, ngoại hành tinh, hình thành sao, thiên văn quang học thích nghi, vật lý sao
+url: https://www.amnh.org/research/physical-sciences/astrophysics
+src: https://www.amnh.org/research/physical-sciences/astrophysics
+p: Jackie Faherty | GD | https://www.amnh.org/research/physical-sciences/astrophysics
+pp: PGS | Ruth Angus
+pp: GS | Mordecai-Mark Mac Low; Rebecca Oppenheimer; Michael Shara
+pp: NCV | Eric Andersson; Linn Eriksson; David Zurek
+pp: PD | Sabrina Appel; Francisco Ardevol Martinez; Marina Gemma; Melanie Rowland; Genaro Suárez; Niall Whiteford; Brooke Polak
+xx: LK | Jillian Bellovary; Statia Luszcz Cook; Kelle Cruz; Charles Liu; Barry McKernan; Quinn Eliot Minor; Matthew O'Dowd; Timothy A. Paglione; Emily L. Rice; K.E. Saavik Ford; Michal Simon; Steven Soter; Joshua Tan; Jayashree Toraskar
+
+@inst Planetary Science Institute (PSI)
+city: tucson
+type: institute
+url: https://www.psi.edu/
+research: Viện nghiên cứu độc lập phi lợi nhuận hàng đầu về khoa học hành tinh, tiểu hành tinh, sao chổi, bề mặt Mặt Trăng/Sao Hỏa, ngoại hành tinh và thăm dò Hệ Mặt Trời.
+coverage: partial
+structure: Trụ sở đặt tại Tucson (AZ) với đội ngũ hơn 100 nhà khoa học phân tán khắp Hoa Kỳ và quốc tế, tham gia trực tiếp nhiều sứ mệnh NASA/ESA.
+structureUrl: https://www.psi.edu/staff
+scope: Bao gồm CEO và các Senior Scientists/Research Scientists đã xác minh trên danh mục chính thức của PSI (chủ yếu trụ sở Tucson và nhóm lãnh đạo); chưa bao phủ hết 100+ nhà khoa học.
+
+#unit Leadership & Senior / Research Scientists
+kind: Viện nghiên cứu độc lập
+parent: Planetary Science Institute
+topics: khoa học hành tinh, tiểu hành tinh, sao chổi, bề mặt Mặt Trăng, Sao Hỏa, quang phổ hành tinh, hình thành Hệ Mặt Trời
+url: https://www.psi.edu/staff
+src: https://www.psi.edu/ ; https://www.psi.edu/staff
+p: Amanda Hendrix | GD | https://www.psi.edu/staff
+pp: NCV | Mark Sykes; Thomas Prettyman; David O'Brien; Darby Dyar; Jamie Molaro; James Richardson; Bob Gaskell; Kirby Runyon; Peter Buhler; Erica Jawin; Ben Boatwright; Dan Berman; David Crown; Lucille Le Corre; Nalin Samarasinha; Natasha Artemieva; Roger Clark; R. Aileen Yingst; Michael Bramble; Alexander Morgan; Tom McCord; Carly Howett; Oleg Abramov; Grace Wolf-Chase; Rachel Sheppard; David Horvath; Sarah Black
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Planetary Science Institute
+topics: khoa học hành tinh, địa chất Sao Hỏa, Mặt Trăng, khoáng vật học
+url: https://www.psi.edu/staff
+src: https://www.psi.edu/staff
+pp: PD | Ashley Murphy; Matthew Richardson; Patricia Craig; Aster Cowart
+
+@inst Southwest Research Institute (SwRI) – Solar System Science & Exploration Division
+city: boulder
+type: institute
+url: https://www2.boulder.swri.edu/about/
+research: Khoa học hành tinh, nguồn gốc Hệ Mặt Trời, vành đai Kuiper (New Horizons), tiểu hành tinh (Lucy), vật lý Mặt Trời (PUNCH), động lực học thiên thể và thiết bị không gian.
+coverage: partial
+structure: Phân ban Khoa học & Thám hiểm Hệ Mặt Trời của SwRI đặt tại Boulder (CO), gồm Ban lãnh đạo, Institute Scientists, Principal Scientists và các nhóm nghiên cứu hành tinh – nhật quyển.
+structureUrl: https://www2.boulder.swri.edu/about/
+scope: Tập trung vào ban lãnh đạo phân ban và các Institute/Principal/Lead/Senior Research Scientists công khai tại văn phòng Boulder.
+
+#unit Division Leadership & Senior Scientific Staff (Boulder)
+kind: Phân ban nghiên cứu
+parent: Southwest Research Institute
+topics: Hệ Mặt Trời ngoài, vành đai Kuiper, New Horizons, Lucy, tiểu hành tinh, vật lý Mặt Trời, PUNCH, động lực học hành tinh
+url: https://www2.boulder.swri.edu/about/
+src: https://www2.boulder.swri.edu/about/ ; https://www.swri.org/
+pp: GD | Robin Canup; Joel Parker; Scot Rafkin; Craig DeForest; Bill Bottke; John Andrews
+p: Hal Levison | TN | https://www2.boulder.swri.edu/about/
+pp: NCV | Marc Buie; John Spencer; Scott Anderson; Vicky Hamilton; Erika Barth; Amir Caspi; Luke Dones; Dan Durda; Kandi Jessup; Michelle Kirchoff; Rogerio Deienno; Maryame ElMoutamid; Nicholas Featherstone; Jason Hofgartner; Victoria Hartwick; Kyle Augustson; Subhamoy Chatterjee; Sierra Ferguson; Rachael Hoover; Bibhuti Jha
+
+@inst Southwest Research Institute (SwRI) – Space Science & Engineering Division
+city: san_antonio
+type: institute
+url: https://www.swri.org/
+research: Vật lý không gian, nhật quyển, từ quyển, khí quyển hành tinh và phát triển sứ mệnh NASA chủ lực (Juno, MMS, IBEX, IMAP, Europa Clipper UVS).
+coverage: partial
+structure: Trụ sở chính của SwRI đặt tại San Antonio (TX), điều hành Space Sector và các phòng nghiên cứu khoa học hành tinh, vật lý nhật quyển và thiết bị hàng không vũ trụ.
+structureUrl: https://www.swri.org/
+scope: Bao gồm lãnh đạo Space Sector/Division và các nhà khoa học trụ cột của sứ mệnh Juno/MMS/Europa Clipper tại San Antonio.
+
+#unit Division Leadership & Space Scientists (San Antonio)
+kind: Phân ban nghiên cứu
+parent: Southwest Research Institute
+topics: vật lý không gian, nhật quyển, Juno, MMS, IBEX, IMAP, Europa Clipper, quang phổ tử ngoại hành tinh
+url: https://www.swri.org/
+src: https://www.swri.org/
+pp: GD | Jim Burch; Stephen Fuselier; Scott Bolton; Susan Pope
+p: Mihir Desai | TN | https://www.swri.org/
+pp: NCV | Kurt Retherford; Randy Gladstone; Heather Elliott; Tracy Becker; Danna Qasim
+
+@inst Johns Hopkins Applied Physics Laboratory (JHU APL) – Space Exploration Sector
+city: laurel_md
+type: institute
+url: https://www.jhuapl.edu/work/sec/civil-space-flight/people
+research: Thiết kế, vận hành sứ mệnh và nghiên cứu khoa học hành tinh, vật lý Mặt Trời, ngoại hành tinh và phòng thủ hành tinh (Parker Solar Probe, Dragonfly, DART, New Horizons, Europa Clipper EIS).
+coverage: partial
+structure: Khối Thám hiểm Không gian (Space Exploration Sector) tại Laurel (MD), gồm các mảng Civil Space Flight, Space Formulation và National Security Space.
+structureUrl: https://www.jhuapl.edu/work/sec/civil-space-flight/people
+scope: Tập trung vào ban lãnh đạo Sector và các nhà khoa học nòng cốt công khai trong mảng khoa học hành tinh, vật lý Mặt Trời và ngoại hành tinh.
+
+#unit Leadership, Planetary Science & Astrophysics Staff
+kind: Khối nghiên cứu & vận hành sứ mệnh
+parent: Johns Hopkins University Applied Physics Laboratory
+topics: Parker Solar Probe, Dragonfly, DART, New Horizons, Europa Clipper, ngoại hành tinh, khí quyển hành tinh, tiểu hành tinh
+url: https://www.jhuapl.edu/work/sec/civil-space-flight/people
+src: https://www.jhuapl.edu/work/sec/civil-space-flight/people ; https://www.jhuapl.edu/
+pp: GD | Robert Braun; Jason Kalirai; Ed Reynolds
+pp: TN | Nancy Chabot; Slava Merkin
+pp: NCV | Nour Raouafi; Ralph McNutt; Andy Cheng; Elizabeth Turtle; Olivier Barnouin; Brett Denevi; Kathleen Craft; Terik Daly; Neil Dello Russo; Kevin Stevenson; Erin May; Andy Rivkin; Carolyn Ernst; Karl Hibbitts; Noam Izenberg; Carey Lisse; Reza Ashtari; Dana Hurley; Harry Arnold
+p: Connor O'Brien | PD | https://www.jhuapl.edu/
+x: Charles L. Bennett | LK | https://www.jhuapl.edu/
+
+@inst LIGO Hanford Observatory
+city: richland_wa
+type: institute
+url: https://www.ligo.caltech.edu/page/contact
+research: Một trong hai đài giao thoa kế laser 4 km của LIGO Laboratory (Caltech/MIT) phát hiện trực tiếp sóng hấp dẫn từ hố đen và sao neutron hợp nhất; nghiên cứu giảm nhiễu lượng tử (squeezing) và vận hành giao thoa kế.
+coverage: partial
+structure: Đặt tại Hanford Site phía Bắc Richland (WA), gồm Ban lãnh đạo đài, nhóm vận hành/điều chỉnh máy dò (commissioning) và các nhà vật lý quang học – sóng hấp dẫn thường trú.
+structureUrl: https://www.ligo.caltech.edu/page/contact
+scope: Tập trung vào trưởng đài và các nhà khoa học/vận hành máy dò công khai trong danh bạ LIGO Scientific Collaboration.
+
+#unit Observatory Leadership & Scientific Staff
+kind: Đài quan sát sóng hấp dẫn
+parent: LIGO Laboratory (Caltech / MIT)
+topics: sóng hấp dẫn, giao thoa kế laser, nhiễu lượng tử, hố đen, sao neutron, vận hành máy dò
+url: https://www.ligo.caltech.edu/page/contact
+src: https://www.ligo.caltech.edu/page/contact
+p: Michael Landry | GD | https://www.ligo.caltech.edu/page/contact
+pp: NCV | Sheila Dwyer; Jenne Driggers; Daniel Sigg; Ibrahim Abouelfettouh; David Barker; Corey Gray; Jeff Kissel; Keita Kawabe; Richard Savage; Robert Schofield
+
+@inst LIGO Livingston Observatory
+city: livingston_la
+type: institute
+url: https://www.ligo.caltech.edu/page/contact
+research: Đài giao thoa kế laser 4 km song sinh của LIGO Laboratory tại Livingston (LA), phối hợp với LIGO Hanford, Virgo và KAGRA để phát hiện và định vị nguồn sóng hấp dẫn.
+coverage: partial
+structure: Đặt tại Livingston (LA), gồm trưởng đài và đội ngũ các nhà vật lý, kỹ sư máy dò và chuyên viên vận hành thường trú.
+structureUrl: https://www.ligo.caltech.edu/page/contact
+scope: Bao gồm trưởng đài và các nhân sự nghiên cứu/kỹ thuật công khai thuộc nhóm LIGO Lab – Livingston trong danh bạ LSC (đã loại trừ nhân sự giáo dục/truyền thông).
+
+#unit Observatory Leadership & Scientific Staff
+kind: Đài quan sát sóng hấp dẫn
+parent: LIGO Laboratory (Caltech / MIT)
+topics: sóng hấp dẫn, giao thoa kế laser, vận hành máy dò, điều chỉnh quang học, hố đen, sao neutron
+url: https://www.ligo.caltech.edu/page/contact
+src: https://www.ligo.caltech.edu/page/contact
+p: Joseph Giaime | GD | https://www.ligo.caltech.edu/page/contact
+pp: NCV | Stuart Aston; James D. Barker; Joseph Betzwieser; Dripta Bhattacharjee; Vladimir Bossilkov; Josh Collins; Robert Cottingham; Anamaria Effler; Danielle Ellsworth; William Frischhertz; Valery Frolov; Michael Fyffe; Dwayne Giardina; Pricilla Godbey; Kenzel Greeves; Joe Hanson; Karla Elizabeth Ramirez; Sophia Crook; Willie Hawkins; Matthew Carl Heintze; Brent Hymel
+
+@inst U.S. Naval Observatory (USNO)
+city: washington_dc
+type: institute
+url: https://www.cnmoc.usff.navy.mil/usno/
+research: Đài thiên văn quốc gia của Hải quân Hoa Kỳ chịu trách nhiệm về thiên trắc học (astrometry), hệ quy chiếu thiên văn quốc tế (ICRF), định hướng Trái Đất, thời gian chuẩn xác và duy trì danh mục sao đôi Washington Double Star Catalog (WDS).
+coverage: partial
+structure: Gồm Giám đốc Khoa học (Scientific Director) và các ban chuyên môn: Astrometry, Celestial Reference Frames, Earth Orientation, Precise Time và Astronomical Applications.
+structureUrl: https://www.cnmoc.usff.navy.mil/usno/
+scope: Tập trung vào Giám đốc Khoa học đương nhiệm và các nhà thiên văn học tiêu biểu đã xác minh trong mảng thiên trắc học/sao đôi (WDS) và hệ quy chiếu thiên văn; chưa bao phủ toàn bộ nhân sự Hải quân và các trạm ngoài D.C.
+
+#unit Scientific Leadership & Astrometry / Reference Frames
+kind: Đài thiên văn quốc gia
+parent: Naval Meteorology and Oceanography Command
+topics: thiên trắc học, ICRF, VLBI, Washington Double Star Catalog, sao đôi, Gaia, định hướng Trái Đất, thời gian chuẩn xác
+url: https://www.cnmoc.usff.navy.mil/usno/
+src: https://www.cnmoc.usff.navy.mil/usno/ ; https://aa.usno.navy.mil/
+p: Rachel Dudik | GD | https://www.cnmoc.usff.navy.mil/usno/
+pp: NCV | Brian D. Mason; Rachel Matson; Alan L. Fey; David A. Boboltz; Nathan J. Secrest; David Gordon; Valeri V. Makarov; Norbert Zacharias; Christopher Dieck; Phil Cigan; Remington Sexton; Andrew Sargent; Christopher DiLullo
+pp: EM | William I. Hartkopf; P. Kenneth Seidelmann
+
+@inst U.S. Naval Research Laboratory (NRL) – Space Science Division
+city: washington_dc
+type: institute
+url: https://www.nrl.navy.mil/
+research: Nghiên cứu vật lý Mặt Trời (nhật hoa, CME, gió Mặt Trời), vật lý thiên văn năng lượng cao (pulsar, tia gamma, Fermi, NICER), thiên văn vô tuyến tần số thấp (LOFAR, LWA) và môi trường không gian trên cao.
+coverage: partial
+structure: Khối Code 7600 thuộc Ocean and Atmospheric Science and Technology Directorate tại Washington, D.C., gồm các nhánh Geospace Science & Technology, High-Energy Space Environment và Solar Physics.
+structureUrl: https://www.nrl.navy.mil/
+scope: Bao gồm Giám đốc khối (Superintendent) và các nhà vật lý thiên văn, vật lý Mặt Trời và thiên văn vô tuyến công khai của Code 7600.
+
+#unit Space Science Division (Code 7600) – Astrophysics & Solar Physics
+kind: Phân viện nghiên cứu
+parent: U.S. Naval Research Laboratory
+topics: vật lý Mặt Trời, vành nhật hoa, CME, pulsar, tia gamma, NICER, Fermi, thiên văn vô tuyến tần số thấp
+url: https://www.nrl.navy.mil/
+src: https://www.nrl.navy.mil/
+p: Chris Englert | GD | https://www.nrl.navy.mil/
+pp: TN | Harry Warren; Ignacio Ugarte-Urra
+pp: NCV | Mark Linton; Paul S. Ray; C. C. Cheung; Matthew T. Kerr; J. Martin Laming; Russell Howard; Namir Kassim; Eric Grove; Tracy Clarke; Yi-Ming Wang; George Doschek; Robin Colaninno
+
+@inst Eureka Scientific
+city: oakland_ca
+type: institute
+url: https://www.eurekasci.com/
+research: Tổ chức nghiên cứu khoa học độc lập phi lợi nhuận tại Oakland (CA) hỗ trợ các nhà thiên văn học và chủ nhiệm đề tài (PI) thực hiện dự án tài trợ từ NASA/NSF về thiên văn tia X, AGN, sao biến quang, tiểu hành tinh và ngoại hành tinh.
+coverage: partial
+structure: Gồm Hội đồng Quản trị (Board of Directors) và mạng lưới các nhà nghiên cứu chính (PI) độc lập hợp tác qua các hợp đồng nghiên cứu công khai.
+structureUrl: https://www.eurekasci.com/
+scope: Bao gồm lãnh đạo khoa học trong Hội đồng Quản trị và một phần các nhà khoa học/PI công khai trên danh mục hợp đồng hiện hành của Eureka Scientific.
+
+#unit Board & Affiliated Research Scientists (PIs)
+kind: Viện nghiên cứu độc lập
+parent: Eureka Scientific
+topics: thiên văn tia X, nhân thiên hà hoạt động, BASS, sao chổi, tiểu hành tinh, ngoại hành tinh, vật lý sao
+url: https://www.eurekasci.com/
+src: https://www.eurekasci.com/
+p: David Pooley | GD | https://www.eurekasci.com/
+pp: NCV | Nahide Craig; Patrick Jelinsky; David Finley; Isabel Hawkins; Barry Welsh; Bryce T. Bolin; Iurii Babyk; Randall Rojas Bolivar; Howard Bond; Eugenio Bottacini; Rachel Bowens-Rubin; Damian Christian; Laurie Chu; Roger Cohen; Mike Koss; Deborah Orel-Bixler
+
+@inst Space Science Institute (SSI)
+city: boulder
+type: institute
+url: https://www.spacescience.org/
+research: Khoa học hành tinh, vật lý không gian, vật lý thiên văn, khí quyển hành tinh và giáo dục khoa học vũ trụ; trụ sở điều hành độc lập phi lợi nhuận tại Boulder (CO) với mạng lưới nhà khoa học tham gia các sứ mệnh NASA (Cassini, Mars Rovers, Hubble, Kepler, Spitzer).
+coverage: partial
+structure: Tổ chức theo mô hình viện nghiên cứu độc lập với Ban Lãnh đạo điều hành, Research Branch và mạng lưới Senior/Research Scientists phân tán khắp Hoa Kỳ.
+structureUrl: https://www.spacescience.org/about_ssi/leadership.php
+scope: Bao gồm ban lãnh đạo điều hành và một số Senior/Research Scientists tiêu biểu đã xác minh trong mảng khoa học hành tinh và vật lý thiên văn; chưa bao phủ toàn bộ 40–60 nhà nghiên cứu của viện.
+
+#unit Leadership & Planetary / Astrophysics Research Scientists
+kind: Viện nghiên cứu độc lập
+parent: Space Science Institute
+topics: khoa học hành tinh, khí quyển hành tinh, bụi liên sao, địa vật lý hành tinh, truyền bức xạ, sứ mệnh NASA
+url: https://www.spacescience.org/about_ssi/leadership.php
+src: https://www.spacescience.org/ ; https://www.spacescience.org/about_ssi/leadership.php ; https://www.spacescience.org/about_ssi/board.php
+p: Mike Wolff | GD | https://www.spacescience.org/about_ssi/leadership.php
+p: Ralph Shuping | TN | https://www.spacescience.org/about_ssi/leadership.php
+pp: NCV | Karly Pitman; James Harold; Babar Ali; Julianne Moses; Ben Clark; Susan Sakimoto
+
+@inst Apache Point Observatory (APO)
+city: sunspot_nm
+type: institute
+url: https://www.apo.nmsu.edu/
+research: Vận hành kính thiên văn ARC 3,5 m và kính khảo sát SDSS 2,5 m tại Sunspot (NM) do NMSU quản lý cho liên minh Astrophysical Research Consortium (ARC) và khảo sát Sloan Digital Sky Survey (SDSS).
+coverage: full
+structure: Gồm Ban Giám đốc điều hành tại hiện trường, nhóm vận hành kính ARC 3,5 m, nhóm vận hành kính SDSS 2,5 m và các nhà thiên văn hỗ trợ thường trú.
+structureUrl: https://www.apo.nmsu.edu/staff/
+scope: Đầy đủ lãnh đạo điều hành, quản lý vận hành đêm và các nhà thiên văn hỗ trợ/chuyên viên thiết bị công khai trên danh bạ chính thức của APO; giảng viên NMSU được ghi theo vai trò liên kết.
+
+#unit Observatory Leadership & Support Astronomers
+kind: Đài quan sát
+parent: Astrophysical Research Consortium / New Mexico State University
+topics: ARC 3.5m, SDSS 2.5m, quang phổ bầu trời, thiên hà, vật lý sao, vận hành kính thiên văn
+url: https://www.apo.nmsu.edu/staff/
+src: https://www.apo.nmsu.edu/staff/ ; https://www.apo.nmsu.edu/
+p: Bill Ketzeback | GD | https://www.apo.nmsu.edu/staff/
+pp: TN | Russet McMillan; Kaike Pan
+pp: NCV | Harrison Abbot; Jack Dembicky; Timothy McQuaid; Amanda Townsend; Dmitry Bizyaev; Katie Grabowski; Audrey Oravetz; Daniel Oravetz; Cary Smith
+xx: LK | Nancy Chanover; Jason Jackiewicz
+
+@inst MMT Observatory (MMTO)
+city: tucson
+type: institute
+url: https://www.mmto.org/
+research: Vận hành kính thiên văn quang học – hồng ngoại 6,5 m MMT trên đỉnh Mount Hopkins (AZ) do University of Arizona và Smithsonian Institution đồng quản lý; phục vụ quan sát ngoại hành tinh, thiên hà xa, chuẩn tinh và khảo sát phổ rộng.
+coverage: full
+structure: Trụ sở hành chính và khoa học đặt tại Tucson (AZ), điều phối đội ngũ nhà khoa học thường trú cùng các bộ phận kỹ thuật thiết bị, phần mềm và vận hành trên núi.
+structureUrl: https://www.mmto.org/
+scope: Đầy đủ Giám đốc và các nhà khoa học nghiên cứu chính thức (Staff Scientists) của MMT Observatory; chưa liệt kê nhân sự kỹ thuật, điện tử và vận hành bảo trì trên núi.
+
+#unit Observatory Leadership & Scientific Staff
+kind: Đài quan sát
+parent: University of Arizona / Smithsonian Institution
+topics: MMT 6.5m, quang học – hồng ngoại, quang phổ, thiết bị thiên văn, thiên văn học quan sát
+url: https://www.mmto.org/
+src: https://www.mmto.org/
+p: Grant Williams | GD | https://www.mmto.org/
+pp: NCV | Tim Pickering; Ben Weiner
+
+@inst Large Binocular Telescope Observatory (LBTO)
+city: tucson
+type: institute
+url: https://www.lbto.org/
+research: Vận hành kính thiên văn gương đôi 2×8,4 m Large Binocular Telescope trên đỉnh Mount Graham (AZ); tiên phong về quang học thích nghi, giao thoa kế hồng ngoại (LBTI), quang phổ phân giải cao (PEPSI) và chụp ảnh trực tiếp ngoại hành tinh.
+coverage: full
+structure: Trụ sở đặt tại Tucson (AZ) thuộc liên minh Hoa Kỳ – Đức – Ý, gồm Ban Giám đốc, nhóm quang học thích nghi (AO), các nhà khoa học thiết bị/kính thiên văn và nhà thiên văn hỗ trợ.
+structureUrl: https://www.lbto.org/
+scope: Đầy đủ ban lãnh đạo khoa học, trưởng nhóm quang học thích nghi và các nhà khoa học/nhà thiên văn hỗ trợ công khai trên danh bạ LBTO; chưa bao gồm kỹ sư phần mềm và vận hành bảo trì.
+
+#unit Leadership, AO & Support Astronomers
+kind: Đài quan sát
+parent: LBT Corporation
+topics: LBT 2×8.4m, quang học thích nghi, LBTI, MODS, LUCI, PEPSI, ngoại hành tinh, thiên văn quang học – hồng ngoại
+url: https://www.lbto.org/
+src: https://www.lbto.org/
+pp: GD | Joseph Shields; Joannah Hinz
+p: Sam Ragland | TN | https://www.lbto.org/
+pp: NCV | Steve Ertel; Juan Carlos Guerra; Al Conrad; Murdock Hart; Jason Chu; Olga Kuhn
+
+@inst Adler Planetarium – Astronomy Research
+city: chicago
+type: institute
+url: https://www.adlerplanetarium.org/
+research: Nghiên cứu thiên văn học quan sát và sóng hấp dẫn gắn liền với nền tảng khoa học công dân Zooniverse (đồng sáng lập cùng University of Oxford và University of Minnesota): tiến hóa thiên hà, cụm sao, lỗ đen và phân loại tín hiệu LIGO (Gravity Spy).
+coverage: full
+structure: Nhóm nghiên cứu thiên văn và lãnh đạo khoa học Zooniverse tại Adler Planetarium (Chicago, IL), phối hợp chặt chẽ với CIERA (Northwestern University).
+structureUrl: https://www.zooniverse.org/
+scope: Đầy đủ các nhà thiên văn học và lãnh đạo khoa học thiên văn cốt lõi của Adler Planetarium / Zooniverse (không gồm nhân sự truyền thông và khoa học nhân văn).
+
+#unit Astronomy Research & Zooniverse Science Team
+kind: Viện / Nhóm nghiên cứu thiên văn
+parent: Adler Planetarium
+topics: Zooniverse, khoa học công dân, tiến hóa thiên hà, cụm sao, sóng hấp dẫn, Gravity Spy, vật chất tối
+url: https://www.adlerplanetarium.org/
+src: https://www.adlerplanetarium.org/ ; https://www.zooniverse.org/
+p: Laura Trouille | GD | https://www.adlerplanetarium.org/
+p: Geza Gyuk | TN | https://www.adlerplanetarium.org/
+pp: NCV | L. Clifton Johnson; Michael Zevin
+
+@inst Maria Mitchell Observatory (MMO)
+city: nantucket_ma
+type: institute
+url: https://www.mariamitchell.org/
+research: Đài thiên văn lịch sử thành lập năm 1908 thuộc Maria Mitchell Association tại Nantucket (MA); nghiên cứu sao biến quang, cụm sao, bụi liên sao, thiên hà, lưu trữ số hóa hơn 8.000 kính ảnh thiên văn và đào tạo sinh viên qua chương trình NSF-REU.
+coverage: full
+structure: Gồm Giám đốc Thiên văn học (Director of Astronomy), nghiên cứu viên cao cấp và các học giả thực tập/nghiên cứu sinh mùa hè (NSF-REU).
+structureUrl: https://www.mariamitchell.org/
+scope: Đầy đủ nhân sự nghiên cứu thiên văn thường trú công khai tại Maria Mitchell Observatory (không gồm sinh viên thực tập REU ngắn hạn).
+
+#unit Observatory Leadership & Research Staff
+kind: Đài quan sát
+parent: Maria Mitchell Association
+topics: sao biến quang, bụi liên sao, thiên hà, lưu trữ kính ảnh thiên văn, đào tạo NSF-REU
+url: https://www.mariamitchell.org/
+src: https://www.mariamitchell.org/
+p: Jackie Milingo | GD | https://www.mariamitchell.org/
+p: Geoff Clayton | NCV | https://www.mariamitchell.org/
+
+@inst Mount Wilson Observatory – CHARA Array
+city: pasadena
+type: institute
+url: https://www.chara.gsu.edu/
+research: Vận hành mảng giao thoa kế quang học – hồng ngoại CHARA Array (do Georgia State University sở hữu và điều hành trên khuôn viên Mount Wilson Observatory, CA) nhằm đo trực tiếp đường kính sao, ảnh bề mặt sao, hệ sao đôi và đĩa quanh sao ở độ phân giải góc cao nhất thế giới.
+coverage: full
+structure: Cơ sở vận hành trên núi Mount Wilson đặt gần Pasadena (CA), gồm Giám đốc trung tâm (GSU), Giám đốc đài CHARA và đội ngũ nhà khoa học vận hành/thiết bị quang học.
+structureUrl: https://www.chara.gsu.edu/content/staff
+scope: Đầy đủ ban lãnh đạo khoa học và các nhà khoa học thiết bị/vận hành chính của CHARA Array công khai tại Mount Wilson; không bao gồm nhân sự bảo tồn lịch sử Mount Wilson Institute.
+
+#unit CHARA Array Scientific Leadership & Staff
+kind: Đài quan sát giao thoa kế
+parent: Georgia State University (CHARA) / Mount Wilson Observatory
+topics: giao thoa kế quang học – hồng ngoại, đường kính sao, ảnh bề mặt sao, sao đôi, đĩa quanh sao, quang học thích nghi
+url: https://www.chara.gsu.edu/content/staff
+src: https://www.chara.gsu.edu/content/staff ; https://www.mtwilson.edu/
+p: Gail Schaefer | GD | https://www.chara.gsu.edu/content/staff
+pp: NCV | Chris Farrington; Narsireddy Anugu; Robert Ligon
+p: Theo ten Brummelaar | EM | https://www.chara.gsu.edu/content/staff
+x: Douglas Gies | LK | https://www.chara.gsu.edu/content/staff
+
+@inst Palomar Observatory
+city: palomar_mountain
+type: institute
+url: https://www.astro.caltech.edu/palomar/contact.html
+research: Đài quan sát thiên văn quang học nổi tiếng của Caltech với kính Hale 200 inch (5,1 m) và kính khảo sát Samuel Oschin 48 inch (ZTF); phục vụ thiên văn vùng thời gian, ngoại hành tinh, vũ trụ học và quang phổ.
+coverage: partial
+structure: Đặt tại Palomar Mountain (CA), do Caltech Optical Observatories vận hành với Giám đốc đài (GS Mansi Kasliwal, xem mục Caltech), Site Superintendent và các nhà thiên văn thường trú/đài quan sát.
+structureUrl: https://www.astro.caltech.edu/palomar/contact.html
+scope: Chỉ liệt kê các nhân sự vận hành và nhà thiên văn đài quan sát riêng biệt chưa có trong mục Caltech (`g_west_coast_hawaii.txt`); các giáo sư Caltech kiêm nhiệm (Mansi Kasliwal, Dimitri Mawet, v.v.) không lặp lại tại đây.
+
+#unit Observatory Operations & Resident Astronomers
+kind: Đài quan sát
+parent: Caltech Optical Observatories
+topics: Hale 200-inch, ZTF, thiên văn vùng thời gian, siêu tân tinh, quang học thích nghi, vận hành đài quan sát
+url: https://www.astro.caltech.edu/palomar/contact.html
+src: https://www.astro.caltech.edu/palomar/contact.html
+p: Rick Burruss | TN | https://www.astro.caltech.edu/palomar/contact.html
+pp: NCV | Christoffer Fremling; Lin Yan

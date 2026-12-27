@@ -131,6 +131,832 @@
    ]
   },
   {
+   "id": "berlin",
+   "city": "Berlin",
+   "coordinates": [
+    13.4,
+    52.52
+   ],
+   "institutions": [
+    {
+     "name": "Humboldt-Universität zu Berlin — Earth Observation Lab (Geographisches Institut)",
+     "type": "university",
+     "research": "Viễn thám vệ tinh cho hệ thống đất đai: chuỗi thời gian Landsat và Sentinel, ảnh siêu phổ (EnMAP), bản đồ rừng, nông nghiệp và đô thị trên diện rộng.",
+     "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+     "scopeNote": "Trang thành viên của phòng thí nghiệm không mở được bằng trình duyệt tự động; hiện ghi trưởng lab và nhà khoa học được nhắc trong tin của trường (01/2026).",
+     "units": [
+      {
+       "name": "Earth Observation Lab",
+       "kind": "Phòng thí nghiệm",
+       "parent": "Humboldt-Universität",
+       "topics": "Landsat, Sentinel-2, EnMAP, hệ thống đất đai.",
+       "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Hostert",
+          "role": "Giáo sư Quan sát Trái Đất; trưởng Earth Observation Lab",
+          "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert"
+         },
+         {
+          "name": "Dirk Pflugmacher",
+          "role": "Nhà khoa học cấp cao (Senior Scientist); thành viên nhóm hỗ trợ Landsat Science Team",
+          "url": "https://eolab.geographie.hu-berlin.de/author/dirk-pflugmacher/"
+         },
+         {
+          "name": "Katarzyna Ewa Lewińska",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/katarzyna-ewa-lewinska/"
+         },
+         {
+          "name": "Jonas Alsleben",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/jonas-alsleben/"
+         },
+         {
+          "name": "Lasse Harkort",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/lasse-harkort/"
+         },
+         {
+          "name": "Leon Nill",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/leon-nill/"
+         },
+         {
+          "name": "Lukas Blickensdörfer",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/lukas-blickensdorfer/"
+         },
+         {
+          "name": "Shawn Schneidereit",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/shawn-schneidereit/"
+         },
+         {
+          "name": "Heather Cox",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/heather-cox/"
+         },
+         {
+          "name": "Florian Pötzschner",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/florian-potzschner/"
+         },
+         {
+          "name": "Neija Elvekjaer",
+          "role": "Nghiên cứu sinh (Doctoral Student) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/neija-elvekjaer/"
+         },
+         {
+          "name": "Daniel Müller",
+          "role": "Nhà nghiên cứu khách (Guest Researcher; giáo sư tại IAMO) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/daniel-muller/"
+         },
+         {
+          "name": "Akpona Okujeni",
+          "role": "Nhà nghiên cứu khách (Guest Researcher) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/akpona-okujeni/"
+         },
+         {
+          "name": "Marcel Schwieder",
+          "role": "Nhà nghiên cứu khách (Guest Researcher; Thünen-Institut) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/marcel-schwieder/"
+         },
+         {
+          "name": "Gohar Ghazaryan",
+          "role": "Nhà nghiên cứu khách (Guest Researcher) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/gohar-ghazaryan/"
+         },
+         {
+          "name": "Clemens Jänicke",
+          "role": "Nhà nghiên cứu khách (Guest Researcher) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/clemens-janicke/"
+         },
+         {
+          "name": "Shaojuan Xu",
+          "role": "Nhà nghiên cứu khách (Guest Researcher) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/shaojuan-xu/"
+         },
+         {
+          "name": "Andreas Janz",
+          "role": "Kỹ sư phần mềm khoa học (Scientific Software Engineer) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/andreas-janz/"
+         },
+         {
+          "name": "Benjamin Jakimow",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/benjamin-jakimow/"
+         },
+         {
+          "name": "Katja Janson",
+          "role": "Kỹ thuật viên xử lý dữ liệu địa lý và bản đồ (Geoinformation Processing & Cartography) — trang nhóm EOLab",
+          "url": "https://eolab.geographie.hu-berlin.de/author/katja-janson/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+         "https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität Berlin — Remote Sensing Image Analysis (RSiM)",
+     "type": "university",
+     "research": "Phân tích ảnh viễn thám bằng học máy, dữ liệu lớn quan sát Trái Đất (BigEarthNet, HySpecNet); gắn với BIFOLD.",
+     "url": "https://www.rsim.tu-berlin.de",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://rsim.berlin/team",
+     "scopeNote": "Thành viên hiện tại theo trang Team (rsim.berlin); bỏ hành chính và nghiên cứu sinh bên ngoài.",
+     "units": [
+      {
+       "name": "Nhóm RSiM / BigEarth",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Berlin",
+       "topics": "Học máy cho ảnh viễn thám, truy hồi ảnh, dữ liệu đa phương thức.",
+       "url": "https://www.rsim.tu-berlin.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Begüm Demir",
+          "role": "Giáo sư (Full Professor); người sáng lập và trưởng nhóm RSiM, trưởng nhóm BigEarth (BIFOLD)",
+          "url": "https://www.rsim.tu-berlin.de/menue/team/prof_dr_beguem_demir/"
+         },
+         {
+          "name": "Lars Möllenbrok",
+          "role": "Nghiên cứu sinh (Doctoral Researcher, BIFOLD)",
+          "url": "https://bifold.berlin/research/workgroups/view/workgroups-detail/big-data-analytics-for-earth-observation"
+         },
+         {
+          "name": "Rick Bryant-Wilming",
+          "role": "Nghiên cứu viên sau tiến sĩ (Research Associate, Dr.)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Tom Burgert",
+          "role": "Nghiên cứu viên sau tiến sĩ (Research Associate, Dr.)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Barış Büyüktaş",
+          "role": "Nghiên cứu viên sau tiến sĩ (Research Associate, Dr.)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Ali Caglayan",
+          "role": "Nghiên cứu viên sau tiến sĩ (Research Associate, Dr.)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Zhenshi Li",
+          "role": "Nghiên cứu viên sau tiến sĩ (Research Associate, Dr.)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Mathis Jürgen Adler",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Marvin Beese",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Martin Hermann Paul Fuchs",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Leonard Hackel",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Johann-Ludwig Herzog",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Jonas Klotz",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Johannes Lehmann",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Ana Lomashvili",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Simon Lösche",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Josephina Thiele",
+          "role": "Research Associate (chưa ghi học vị tiến sĩ; thường là nghiên cứu sinh)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Dikshyant Acharya",
+          "role": "Kỹ sư / trợ lý nghiên cứu (Research Engineer & Research Assistant)",
+          "url": "https://rsim.berlin/team"
+         },
+         {
+          "name": "Oliver Woischnik",
+          "role": "Kỹ sư / trợ lý nghiên cứu (Research Engineer & Research Assistant)",
+          "url": "https://rsim.berlin/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bifold.berlin/people/prof-dr-beguem-demir.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Freie Universität Berlin — Institute of Geographical Sciences, Remote Sensing and Geoinformatics",
+     "type": "university",
+     "research": "Nhóm Viễn thám và Địa tin học (FU Berlin), trọng tâm viễn thám thực vật; vị trí giáo sư hiện đang trống (NN).",
+     "url": "https://geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/index.html",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html",
+     "scopeNote": "Theo trang nhân sự nhóm (12/2026); không đưa thư ký và cộng tác viên sinh viên.",
+     "units": [
+      {
+       "name": "Nhân sự nhóm Viễn thám và Địa tin học",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FU Berlin",
+       "topics": "Viễn thám thực vật, địa tin học.",
+       "url": "https://geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Ruhtz",
+          "role": "Nhà nghiên cứu (Researcher), tiến sĩ — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Anika Sieber",
+          "role": "Nhà nghiên cứu và giảng viên (Researcher and lecturer), tiến sĩ — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Marion Stellmes",
+          "role": "Nhà nghiên cứu và giảng viên (Researcher and lecturer), tiến sĩ — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Marius Derenthal",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Miriam Herrmann",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Hua Jiang",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Jonathan Költzow",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Christopher Schiller",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         },
+         {
+          "name": "Benjamin Stöckigt",
+          "role": "Nhà nghiên cứu (Researcher) — trang nhân sự nhóm",
+          "url": "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität Berlin — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dieter Scherer",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2013, theo Thư viện Quốc gia Đức (DNB); vẫn có 40 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Climate variability of Svalbard in the first decade of the 21st century and its impact on Vestfonna ”",
+          "url": "https://orcid.org/0000-0002-3670-0864"
+         },
+         {
+          "name": "Olaf Hellwich",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2011, theo Thư viện Quốc gia Đức (DNB); vẫn có 76 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Segmentation-Based Building Analysis from Polarimetric Synthetic Aperture Radar Images”",
+          "url": "https://orcid.org/0000-0002-2871-9266"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "heidelberg",
+   "city": "Heidelberg",
+   "coordinates": [
+    8.67,
+    49.4
+   ],
+   "institutions": [
+    {
+     "name": "Universität Heidelberg — 3DGeo Research Group (Geographisches Institut)",
+     "type": "university",
+     "research": "Xử lý dữ liệu không gian 3D: quét laser (LiDAR) từ mặt đất, drone và máy bay; mô phỏng LiDAR ảo (HELIOS++), theo dõi biến động bề mặt 4D.",
+     "url": "https://www.geog.uni-heidelberg.de/en/3dgeo",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group",
+     "scopeNote": "Theo danh sách thành viên nhóm 3DGeo trên trang nhân sự Viện Địa lý (12/2026).",
+     "units": [
+      {
+       "name": "Nhóm 3DGeo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Heidelberg",
+       "topics": "LiDAR, đám mây điểm 3D, mô phỏng HELIOS++, biến động bề mặt.",
+       "url": "https://www.geog.uni-heidelberg.de/en/3dgeo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bernhard Höfle",
+          "role": "Giáo sư Xử lý dữ liệu không gian 3D; trưởng nhóm 3DGeo",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/prof-dr-bernhard-hofle"
+         },
+         {
+          "name": "William Albert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/william-albert"
+         },
+         {
+          "name": "Vanessa Guthier",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/vanessa-guthier"
+         },
+         {
+          "name": "Naomi Held",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/naomi-held"
+         },
+         {
+          "name": "Jannik Meyer",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/jannik-meyer"
+         },
+         {
+          "name": "Ronald Tabernig",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/ronald-tabernig"
+         },
+         {
+          "name": "Hannah Weiser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hannah-weiser"
+         },
+         {
+          "name": "Hanna Wörne",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hanna-worne"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hannover",
+   "city": "Hannover",
+   "coordinates": [
+    9.73,
+    52.38
+   ],
+   "institutions": [
+    {
+     "name": "Leibniz Universität Hannover — Institut für Photogrammetrie und GeoInformation (IPI)",
+     "type": "university",
+     "research": "Trắc địa ảnh, phân tích ảnh viễn thám bằng học máy, radar giao thoa (InSAR) theo dõi biến dạng mặt đất, bản đồ từ ảnh vệ tinh.",
+     "url": "https://www.ipi.uni-hannover.de/en/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ipi.uni-hannover.de/en/institute/team",
+     "scopeNote": "Theo trang đội ngũ của IPI (12/2026): giáo sư, thư ký, nhân viên khoa học, kỹ thuật, khách mời; không tính cựu nhân viên.",
+     "units": [
+      {
+       "name": "Đội ngũ IPI",
+       "kind": "Viện thuộc trường",
+       "parent": "Leibniz Universität Hannover",
+       "topics": "Trắc địa ảnh, học máy cho ảnh viễn thám, InSAR.",
+       "url": "https://www.ipi.uni-hannover.de/en/institute/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Heipke",
+          "role": "Giáo sư; giám đốc điều hành viện",
+          "url": "https://www.ipi.uni-hannover.de/en/heipke"
+         },
+         {
+          "name": "Franz Rottensteiner",
+          "role": "Giáo sư (apl.); phó giám đốc viện",
+          "url": "https://www.ipi.uni-hannover.de/en/rottensteiner"
+         },
+         {
+          "name": "Mahdi Motagh",
+          "role": "Giáo sư",
+          "url": "https://www.ipi.uni-hannover.de/en/motagh"
+         },
+         {
+          "name": "Claudia Sander",
+          "role": "Thư ký viện",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team"
+         },
+         {
+          "name": "Samer Abualhanud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/samer-abualhanud"
+         },
+         {
+          "name": "Rasho Ali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/ali"
+         },
+         {
+          "name": "Mareike Dorozynski",
+          "role": "Trưởng nhóm (Group leader)",
+          "url": "https://www.ipi.uni-hannover.de/en/dorozynski"
+         },
+         {
+          "name": "Christian Grannemann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/christian-grannemann"
+         },
+         {
+          "name": "Mohammadreza Heidarianbaei",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/mohammadreza-heidarianbaei"
+         },
+         {
+          "name": "Sulaiman Fayez Hotaki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/sulaiman-hotaki"
+         },
+         {
+          "name": "Karsten Jacobsen",
+          "role": "Tiến sĩ (nhà khoa học của viện)",
+          "url": "https://www.ipi.uni-hannover.de/en/jacobsen"
+         },
+         {
+          "name": "Hubert Kanyamahanga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/hubert-kanyamahanga"
+         },
+         {
+          "name": "Paula Lippmann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/paula-lippmann"
+         },
+         {
+          "name": "Mingyue Ma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/mingyue-ma"
+         },
+         {
+          "name": "Ruslan Magarshak",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/ruslan-magarshak"
+         },
+         {
+          "name": "Max Mehltretter",
+          "role": "Trưởng nhóm (Group leader)",
+          "url": "https://www.ipi.uni-hannover.de/en/mehltretter"
+         },
+         {
+          "name": "Maximilian Meyer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/maximilian-meyer"
+         },
+         {
+          "name": "Dinh Tuan Nguyen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/dinh-tuan-nguyen"
+         },
+         {
+          "name": "Andreas Piter",
+          "role": "Trưởng nhóm (Group leader)",
+          "url": "https://www.ipi.uni-hannover.de/en/piter"
+         },
+         {
+          "name": "Erik Rivas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/erik-rivas"
+         },
+         {
+          "name": "Imeime Uyo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/imeime-uyo"
+         },
+         {
+          "name": "Nathanael Hehs",
+          "role": "Nhân viên kỹ thuật",
+          "url": "https://www.ipi.uni-hannover.de/en/institute/team/nathanael-hehs"
+         },
+         {
+          "name": "Amadeus Langer",
+          "role": "Nhân viên kỹ thuật",
+          "url": "https://www.ipi.uni-hannover.de/en/langer"
+         },
+         {
+          "name": "Viktoriia Hnatushenko",
+          "role": "Giáo sư khách mời",
+          "url": "https://www.ipi.uni-hannover.de/en/hnat"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipi.uni-hannover.de/en/institute/team"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Leibniz Universität Hannover — Institut für Meteorologie und Klimatologie",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gael Kermarrec",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Statistical tests for deformation from terrestrial laser scanning (STUBA_TLS) [436402386] — GEPRIS, đơn vị: Gottfried Wilhelm Leibniz Universität Hannover / Institut für Meteorologie und Klimatologie",
+          "url": "https://gepris.dfg.de/person/414010019"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "freiburg",
+   "city": "Freiburg im Breisgau",
+   "coordinates": [
+    7.85,
+    47.99
+   ],
+   "institutions": [
+    {
+     "name": "Albert-Ludwigs-Universität Freiburg — Chair of Sensor-based Geoinformatics (geosense)",
+     "type": "university",
+     "research": "Viễn thám bằng drone, LiDAR và vệ tinh kết hợp học sâu để theo dõi thảm thực vật, loài cây và hệ sinh thái rừng.",
+     "url": "https://uni-freiburg.de/enr-geosense/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://uni-freiburg.de/enr-geosense/team/",
+     "scopeNote": "Theo trang đội ngũ geosense (12/2026); không tính thành viên đã rời nhóm.",
+     "units": [
+      {
+       "name": "Bộ môn Địa tin học dựa trên cảm biến",
+       "kind": "Bộ môn",
+       "parent": "Freiburg",
+       "topics": "Drone, LiDAR, học sâu, sinh thái thực vật.",
+       "url": "https://uni-freiburg.de/enr-geosense/team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Teja Kattenborn",
+          "role": "Giáo sư; trưởng bộ môn Địa tin học dựa trên cảm biến",
+          "url": "https://uni-freiburg.de/enr-geosense/team/kattenborn/"
+         },
+         {
+          "name": "Daniel Lusk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/daniel_lusk/"
+         },
+         {
+          "name": "Tom Jaksztat",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://uni-freiburg.de/enr-geosense/team/tom_jaksztat"
+         },
+         {
+          "name": "Salim Soltani",
+          "role": "Kỹ sư/nhà phân tích dữ liệu",
+          "url": "https://uni-freiburg.de/enr-geosense/team/salim_soltani/"
+         },
+         {
+          "name": "Matthias Gassilloud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/matthias_gassilloud/"
+         },
+         {
+          "name": "Janusch Vajna-Jehle",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://uni-freiburg.de/enr-geosense/team/janusch_vajna_jehle"
+         },
+         {
+          "name": "Luis Kremer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/luis_kremer/"
+         },
+         {
+          "name": "Anna Göritz",
+          "role": "Nghiên cứu viên sau tiến sĩ; đồng chủ nhiệm CRC 1537 (Ecosense)",
+          "url": "https://uni-freiburg.de/enr-geosense/team/anna_goeritz/"
+         },
+         {
+          "name": "Ayushi Sharma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/ayushi_sharma"
+         },
+         {
+          "name": "Selina Ganz",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://uni-freiburg.de/enr-geosense/team/selina_ganz"
+         },
+         {
+          "name": "Kilian Gerberding",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://uni-freiburg.de/enr-geosense/team/kilian_gerberding"
+         },
+         {
+          "name": "Sinikka Paulus",
+          "role": "Nghiên cứu viên sau tiến sĩ (chương trình Walter Benjamin)",
+          "url": "https://uni-freiburg.de/enr-geosense/team/sinikka-j-paulus/"
+         },
+         {
+          "name": "Mattis Pfenning",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://uni-freiburg.de/enr-geosense/team/mattis_pfenning"
+         },
+         {
+          "name": "Yongkai Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/yongkai_wang/"
+         },
+         {
+          "name": "Negin Katal",
+          "role": "Nghiên cứu viên sau tiến sĩ",
+          "url": "https://uni-freiburg.de/enr-geosense/team/negin_katal"
+         },
+         {
+          "name": "Joachim Maack",
+          "role": "Giảng viên",
+          "url": "https://uni-freiburg.de/enr-geosense/team/dr-joachim-maack"
+         },
+         {
+          "name": "Claudia Verónica Leal Medina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uni-freiburg.de/enr-geosense/team/claudia-veronica-leal-medina"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-freiburg.de/enr-geosense/team/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Albert-Ludwigs-Universität Freiburg — chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Barbara Koch",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote assessment of chlorophyll fluorescence as indicator for canopy vitality using UAVs [505875844] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Institut für Forstwissenschaften / Professur für Fernerkundung und Landschaftsinformationssysteme",
+          "url": "https://gepris.dfg.de/person/1395272"
+         },
+         {
+          "name": "Alexander Reiterer",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote assessment of chlorophyll fluorescence as indicator for canopy vitality using UAVs [505875844] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Technische Fakultät / Institut für Nachhaltige Technische Systeme (INATECH)",
+          "url": "https://gepris.dfg.de/person/71063133"
+         },
+         {
+          "name": "Ronny Rotbarth",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: From Satellites to Tree Rings: multi-source early warning [580813903] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Institut für Forstwissenschaften / Professur für Waldbau",
+          "url": "https://gepris.dfg.de/person/580711010"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "muenster",
    "city": "Münster",
    "coordinates": [
@@ -522,6 +1348,81 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Technische Universität Dresden — Institut für Photogrammetrie und Fernerkundung",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hans-Gerd Maas",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung",
+          "url": "https://gepris.dfg.de/person/1770888"
+         },
+         {
+          "name": "Anne Bienert",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung",
+          "url": "https://gepris.dfg.de/person/320228488"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität Dresden — Institut für Planetare Geodäsie (đo cao vệ tinh)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Horwath",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Antarctic Ice Sheet change through innovations in satellite altimetry [562161246] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Planetare Geodäsie",
+          "url": "https://gepris.dfg.de/person/85235096"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -632,6 +1533,56 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Universität Bonn — Institut für Geodäsie und Geoinformation (chủ nhiệm dự án DFG về viễn thám)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ribana Roscher",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: MapInWild: Mapping and Interpreting Wilderness from Space [458156377] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation / Lehrstuhl für Machine Learning in Agriculture",
+          "url": "https://gepris.dfg.de/person/255146391"
+         },
+         {
+          "name": "Jürgen Kusche",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Multi-technique vertical land motion from InSAR and geodetic data [524616797] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation",
+          "url": "https://gepris.dfg.de/person/1579119"
+         },
+         {
+          "name": "Makan Karegar",
+          "role": "Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Surface water dynamics using new generation satellite altimetry [495857882] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation",
+          "url": "https://gepris.dfg.de/person/433633667"
+         },
+         {
+          "name": "Heiner Kuhlmann",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Calibration of Laser Scanners (P 02) [518820245] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation",
+          "url": "https://gepris.dfg.de/person/1717211"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -669,12 +1620,12 @@
          {
           "name": "Lars Kaleschke",
           "role": "Nhà nghiên cứu; phụ trách viễn thám băng biển",
-          "url": "https://awi.de/en/science/climate-sciences/polar-meteorology/main-research-focus/earth-observing-systems.html"
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/lars-kaleschke.html"
          },
          {
           "name": "Stefan Hendricks",
           "role": "Chưa rõ — phân ban Vật lý băng biển; viễn thám độ dày băng biển",
-          "url": "https://awi.de/en/science/climate-sciences/polar-meteorology/main-research-focus/earth-observing-systems.html"
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/stefan-hendricks.html"
          },
          {
           "name": "Stefanie Linow",
@@ -685,6 +1636,188 @@
         "external": [],
         "sources": [
          "https://awi.de/en/science/climate-sciences/polar-meteorology/main-research-focus/earth-observing-systems.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Đội ngũ ban Vật lý băng biển (trang đội ngũ, 12/2026)",
+       "kind": "Danh bạ nhân sự",
+       "parent": "AWI",
+       "topics": "Viễn thám băng biển (CryoSat-2, SMOS, đo bay điện từ), quan trắc băng tại chỗ, mô hình băng biển.",
+       "url": "https://www.awi.de/en/science/climate-sciences/sea-ice-physics/team.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Haas",
+          "role": "Trưởng ban Vật lý băng biển (Section Lead)",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/christian-haas.html"
+         },
+         {
+          "name": "Marcel Nicolaus",
+          "role": "Trưởng ban Vật lý băng biển (Section Lead)",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/marcel-nicolaus.html"
+         },
+         {
+          "name": "Lilian Schubert",
+          "role": "Trưởng ban Vật lý băng biển (Section Lead)",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/lilian-schubert.html"
+         },
+         {
+          "name": "Stefanie Arndt",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/stefanie-arndt.html"
+         },
+         {
+          "name": "Gerit Birnbaum",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/gerit-birnbaum.html"
+         },
+         {
+          "name": "Michael Karcher",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/michael-karcher.html"
+         },
+         {
+          "name": "Frank Kauker",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/frank-kauker.html"
+         },
+         {
+          "name": "Thomas Krumpen",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/thomas-krumpen.html"
+         },
+         {
+          "name": "Julienne Stroeve",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/julienne-stroeve.html"
+         },
+         {
+          "name": "Luisa von Albedyll",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/luisa-von-albedyll.html"
+         },
+         {
+          "name": "Lena Happ",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/lena-happ.html"
+         },
+         {
+          "name": "Larysa Istomina",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/larysa-istomina.html"
+         },
+         {
+          "name": "Anton Komarov",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/anton-komarov.html"
+         },
+         {
+          "name": "Nina Maaß",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/nina-maass.html"
+         },
+         {
+          "name": "Evgenii Salganik",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/evgenii-salganik.html"
+         },
+         {
+          "name": "Xiangshan Tian-Kunze",
+          "role": "Nhà khoa học",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/xiangshan-tian-kunze.html"
+         },
+         {
+          "name": "Anton Birkedal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/anton-birkedal.html"
+         },
+         {
+          "name": "Soroosh Mehravar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/soroosh-mehravar.html"
+         },
+         {
+          "name": "Daria Paul",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/daria-paul.html"
+         },
+         {
+          "name": "Sacha van der Vleuten",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/sacha-van-der-vleuten.html"
+         },
+         {
+          "name": "Luisa Wagner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/luisa-wagner.html"
+         },
+         {
+          "name": "Florian Zimmer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/florian-zimmer.html"
+         },
+         {
+          "name": "Anja Batzke",
+          "role": "Hỗ trợ kỹ thuật",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/anja-batzke.html"
+         },
+         {
+          "name": "Jan Rohde",
+          "role": "Hỗ trợ kỹ thuật",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/jan-rohde.html"
+         },
+         {
+          "name": "Martin Schiller",
+          "role": "Hỗ trợ kỹ thuật",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/martin-schiller.html"
+         },
+         {
+          "name": "Laura Strik",
+          "role": "Hỗ trợ kỹ thuật",
+          "url": "https://www.awi.de/en/about-us/organisation/staff/single-view/laura-strik.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.awi.de/en/science/climate-sciences/sea-ice-physics/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Alfred-Wegener-Institut — Sektion Glaziologie (viễn thám băng)",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ole Zeising",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Basal melting of Antarctic ice shelves: advancing satellite remote sensing [582012805] — GEPRIS, đơn vị: Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung / Sektion Glaziologie",
+          "url": "https://gepris.dfg.de/person/572472068"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -750,6 +1883,43 @@
         "external": [],
         "sources": [
          "https://seaice.uni-bremen.de/christine-pohl"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bremen",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heinrich Bovensmann",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: MAMAP-2D: Imaging atmospheric CO2 and CH4 distributions with passive remote sensing [442831673] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie",
+          "url": "https://gepris.dfg.de/person/1685615"
+         },
+         {
+          "name": "Hartmut Bösch",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie",
+          "url": "https://gepris.dfg.de/person/174348078"
+         },
+         {
+          "name": "John Philip Burrows",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie",
+          "url": "https://gepris.dfg.de/person/1021923"
+         },
+         {
+          "name": "Marco Vountas",
+          "role": "Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik (IUP)",
+          "url": "https://gepris.dfg.de/person/189570003"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -1215,42 +2385,42 @@
          },
          {
           "name": "Bao Hanqing",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Eng. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/bao-hanqing-ef307eec.html"
          },
          {
           "name": "Paul Eisenschink",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/paul-eisenschink-1d96adc3.html"
          },
          {
           "name": "Benedikt Hartweg",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/benedikt-hartweg-7a903cd7.html"
          },
          {
           "name": "Thomas Ramsauer",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/thomas-ramsauer-7029b6f7.html"
          },
          {
           "name": "Christoph Schierghofer",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/christoph-schierghofer-caed3410.html"
          },
          {
           "name": "Ji Shuxin",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/ji-shuxin-2d50a2fb.html"
          },
          {
           "name": "Tatiana Triviño",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng B.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/tatiana-trivino-a9b1fffa.html"
          },
          {
           "name": "Vinzenz Zerres",
-          "role": "Thành viên nhóm Lehnert (trang không ghi chức vụ)",
+          "role": "Chưa rõ chức vụ — thành viên nhóm Lehnert; trang LMU ghi bằng M.Sc. (chưa có tiến sĩ)",
           "url": "https://www.geo.lmu.de/geographie/en/people/contact-page/vinzenz-zerres-b617743e.html"
          },
          {
@@ -1262,6 +2432,171 @@
         "external": [],
         "sources": [
          "https://www.geo.lmu.de/geographie/en/latest-news/news-overview/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität München — chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Knoke",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur für Waldinventur und nachhaltige Nutzung",
+          "url": "https://gepris.dfg.de/person/1815437"
+         },
+         {
+          "name": "Katharina Anders",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Technische Universität München / TUM School of Engineering and Design / Professur für Fernerkundungsanwendungen",
+          "url": "https://gepris.dfg.de/person/517206656"
+         },
+         {
+          "name": "Cornelius Senf",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Quantifying changes in forest structure and their impact on microclimate [509915426] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur Earth Observation for Ecosystem Management",
+          "url": "https://gepris.dfg.de/person/314224320"
+         },
+         {
+          "name": "Denise Dettmering",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
+          "url": "https://gepris.dfg.de/person/233469947"
+         },
+         {
+          "name": "Felix Müller",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
+          "url": "https://gepris.dfg.de/person/507806725"
+         },
+         {
+          "name": "Christoph Holst",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: 3D vibration response of structures from terrestrial laser scanning [536704264] — GEPRIS, đơn vị: Technische Universität München / Lehrstuhl für Ingenieurgeodäsie",
+          "url": "https://gepris.dfg.de/person/490898317"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität der Bundeswehr München — Professur für Erdbeobachtung",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Schmitt",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: MapInWild: Mapping and Interpreting Wilderness from Space [458156377] — GEPRIS, đơn vị: Universität der Bundeswehr München / Fakultät für Luft- und Raumfahrttechnik / Professur für Erdbeobachtung",
+          "url": "https://gepris.dfg.de/person/318556166"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Bayerische Akademie der Wissenschaften — Kommission für Erdmessung und Glaziologie",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Mayer",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Combining glaciological field surveys, remote sensing and regional climate modelling [530581485] — GEPRIS, đơn vị: Bayerische Akademie der Wissenschaften / Kommission für Erdmessung und Glaziologie",
+          "url": "https://gepris.dfg.de/person/1873579"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität München — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Uwe Stilla",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2016, theo Thư viện Quốc gia Đức (DNB); vẫn có 14 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technical University of Munich; luận án: “Context-based classification of urban structure types using spaceborne InSAR images”",
+          "url": "https://orcid.org/0000-0002-1184-0924"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -1312,6 +2647,88 @@
         "external": [],
         "sources": [
          "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter_alt/shese/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Đội ngũ Bộ môn Quan sát Trái Đất (trang đội ngũ, 12/2026)",
+       "kind": "Bộ môn",
+       "parent": "Friedrich-Schiller",
+       "topics": "Viễn thám radar và quang học, rừng, đất ngập nước.",
+       "url": "https://www.chemgeo.uni-jena.de/en/29161/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Glaser",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Annett Habenstein",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Carsten Pathe",
+          "role": "Tiến sĩ (nhà khoa học của bộ môn)",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Paul Renner",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Martyna Stelmaszczuk-Górska",
+          "role": "Tiến sĩ (nhà khoa học của bộ môn)",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Marco Wolsza",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.chemgeo.uni-jena.de/en/29161/team"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Datenwissenschaften Jena — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "institute",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Thiel",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 31 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR); luận án: “Evaluation of the Potential of ALOS PALSAR L-band Quadpol Radar Data for the Retrieval of Growing St”",
+          "url": "https://orcid.org/0000-0001-5144-8145"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -1420,6 +2837,73 @@
         "note": "",
         "checked": "2026-12-06"
        }
+      },
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sandro Martinis",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Deutsches Fernerkundungsdatenzentrum",
+          "url": "https://gepris.dfg.de/person/507739837"
+         },
+         {
+          "name": "Thomas Jagdhuber",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Remote sensing of vegetation canopy properties (P02) [533895086] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Institut für Hochfrequenztechnik und Radarsysteme",
+          "url": "https://gepris.dfg.de/person/497214905"
+         },
+         {
+          "name": "Sahra Abdullahi",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Penetration bias in interferometric X-band SAR elevation models [457342986] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Deutsches Fernerkundungsdatenzentrum (DFD)",
+          "url": "https://gepris.dfg.de/person/449804797"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "institute",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oliver Reitebuch",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2006, theo Thư viện Quốc gia Đức (DNB); vẫn có 50 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR); luận án: “Performance assessment of the Aeolus Doppler wind lidar prototype”",
+          "url": "https://orcid.org/0000-0002-8503-0094"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
       }
      ],
      "networks": []
@@ -1471,6 +2955,425 @@
         "external": [],
         "sources": [
          "https://www.gfz.de/en/press/news/details/personalia-new-gfz-section-remote-sensing-and-geoinformatics-headed-by-doris-dransch"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Lãnh đạo và trưởng nhóm Ban 1.4",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GFZ",
+       "topics": "Viễn thám siêu phổ (EnMAP), radar cho hiểm hoạ địa chất, viễn thám rừng và sử dụng đất.",
+       "url": "https://www.gfz.de/en/sec14",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sabine Chabrillat",
+          "role": "Trưởng nhóm Ứng dụng viễn thám siêu phổ; giáo sư (Leibniz Universität Hannover và GFZ)",
+          "url": "https://www.gfz.de/en/staff/sabine.chabrillat/sec14"
+         },
+         {
+          "name": "Mahdi Motagh",
+          "role": "Giáo sư viễn thám radar (Leibniz Universität Hannover và GFZ)",
+          "url": "https://www.gfz.de/staff/mahdi.motagh/sec14"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gfz.de/staff/martin.herold"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Nhân sự Ban Viễn thám và Địa tin học (danh sách ban, 12/2026)",
+       "kind": "Danh bạ nhân sự",
+       "parent": "GFZ",
+       "topics": "Toàn bộ nhân sự và nghiên cứu sinh theo danh sách chính thức của ban 1.4.",
+       "url": "https://www.gfz.de/en/section/remote-sensing-and-geoinformatics/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Asmaa Abdelbaki",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/asmaa.abdelbaki/sec14"
+         },
+         {
+          "name": "Theodora Angelopoulou",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/theodora.angelopoulou/sec14"
+         },
+         {
+          "name": "Saeid Asadzadeh",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/saeid.asadzadeh/sec14"
+         },
+         {
+          "name": "Eric Beamesderfer",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/eric.beamesderfer/sec14"
+         },
+         {
+          "name": "Alison Beamish",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/alison.beamish/sec14"
+         },
+         {
+          "name": "Robert Behling",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/robert.behling/sec14"
+         },
+         {
+          "name": "Katja Berger",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/katja.berger/sec14"
+         },
+         {
+          "name": "Simon Besnard",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/simon.besnard/sec14"
+         },
+         {
+          "name": "Cara Bielig",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/cara.bielig/sec14"
+         },
+         {
+          "name": "Mathias Bochow",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.gfz.de/en/staff/mathias.bochow/sec14"
+         },
+         {
+          "name": "Benjamin Brede",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/benjamin.brede/sec14"
+         },
+         {
+          "name": "Christian Budach",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/christian.budach/sec14"
+         },
+         {
+          "name": "Lea Enguehard",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/lea.enguehard/sec14"
+         },
+         {
+          "name": "Amanuel Woldeselassie Gebremichael",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/amanuel.woldeselassie.gebremichael/sec14"
+         },
+         {
+          "name": "Yulia Grushetskaya",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/yulia.grushetskaya/sec14"
+         },
+         {
+          "name": "Stephane Guillaso",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/stephane.guillaso/sec14"
+         },
+         {
+          "name": "Daniel Harnisch",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/daniel.harnisch/sec14"
+         },
+         {
+          "name": "Viola Heinrich",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/viola.heinrich2/sec14"
+         },
+         {
+          "name": "Manuel Helbig",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/manuel.helbig/sec14"
+         },
+         {
+          "name": "Patrick Hogan",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/patrick.hogan/sec14"
+         },
+         {
+          "name": "Johannes Knoch",
+          "role": "Nhân viên của ban (B. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/johannes.knoch/sec14"
+         },
+         {
+          "name": "Mieke Kuschnerus",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/mieke.kuschnerus/sec14"
+         },
+         {
+          "name": "Friederike Kästner",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/friederike.kaestner/sec14"
+         },
+         {
+          "name": "Nicole Köllner",
+          "role": "Nhân viên của ban (Dipl.-Geol.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/nicole.koellner/sec14"
+         },
+         {
+          "name": "Jianan Li",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.gfz.de/en/staff/jianan.li/sec14"
+         },
+         {
+          "name": "Guo Lin",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/guo.lin/sec14"
+         },
+         {
+          "name": "Linda Lück",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/linda.lueck/sec14"
+         },
+         {
+          "name": "Sylvia Magnussen",
+          "role": "Nhân viên của ban (Dipl.-Ing.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/sylvia.magnussen/sec14"
+         },
+         {
+          "name": "Natalia Malaga Duran",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/natalia.malaga.duran/sec14"
+         },
+         {
+          "name": "Francisco Alejandro Mena Toro",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/francisco.alejandro.mena.toro/sec14"
+         },
+         {
+          "name": "Robert Milewski",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/robert.milewski/sec14"
+         },
+         {
+          "name": "Akpona Okujeni",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/akpona.okujeni/sec14"
+         },
+         {
+          "name": "Daniela Rabe",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/daniela.rabe/sec14"
+         },
+         {
+          "name": "Daniela Requena Suarez",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/daniela.requena.suarez/sec14"
+         },
+         {
+          "name": "Dibakar Kamalini Ritushree",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/dibakar.kamalini.ritushree/sec14"
+         },
+         {
+          "name": "Sigrid Roessner",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/sigrid.roessner/sec14"
+         },
+         {
+          "name": "Martin Roffeis",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/martin.roffeis/sec14"
+         },
+         {
+          "name": "Mohammadmehdi Saberioon",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/mohammadmehdi.saberioon/sec14"
+         },
+         {
+          "name": "Torsten Sachs",
+          "role": "Giáo sư; nhà khoa học của ban",
+          "url": "https://www.gfz.de/en/staff/torsten.sachs/sec14"
+         },
+         {
+          "name": "Daniel Scheffler",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/daniel.scheffler/sec14"
+         },
+         {
+          "name": "Joraine Schmoldt",
+          "role": "Nhân viên của ban (M. Sc.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/joraine.schmoldt/sec14"
+         },
+         {
+          "name": "Karl Segl",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/karl.segl/sec14"
+         },
+         {
+          "name": "Alina Shevchenko",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/alina.shevchenko/sec14"
+         },
+         {
+          "name": "Xuguo Shi",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.gfz.de/en/staff/xuguo.shi/sec14"
+         },
+         {
+          "name": "Mike Sips",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/mike.sips/sec14"
+         },
+         {
+          "name": "Qian Song",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/qian.song/sec14"
+         },
+         {
+          "name": "Timothee Stassin",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/timothee.stassin/sec14"
+         },
+         {
+          "name": "Michael Thayne",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/michael.thayne/sec14"
+         },
+         {
+          "name": "Mikhail Urbazaev",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/mikhail.urbazaev/sec14"
+         },
+         {
+          "name": "Tobias Weiß",
+          "role": "Nhân viên của ban (Dipl.-Ing.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/tobias.weiss/sec14"
+         },
+         {
+          "name": "Jennifer Lisa Wenzel",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/jennifer.lisa.wenzel/sec14"
+         },
+         {
+          "name": "Johannes Wilk",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/johannes.wilk2/sec14"
+         },
+         {
+          "name": "Christian Wille",
+          "role": "Nhân viên của ban (Dipl.-Ing.); trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/christian.wille/sec14"
+         },
+         {
+          "name": "Bo Zhang",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.gfz.de/en/staff/bo.zhang/sec14"
+         },
+         {
+          "name": "Mathias Zöllner",
+          "role": "Nhà khoa học (tiến sĩ) của ban; trang không ghi chức danh",
+          "url": "https://www.gfz.de/en/staff/mathias.zoellner/sec14"
+         },
+         {
+          "name": "Ekin Celikkan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/ekin.celikkan/sec14"
+         },
+         {
+          "name": "Breno Izidoro Domingos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/breno.izidoro.domingos/sec14"
+         },
+         {
+          "name": "Helge Dämpfling",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/helge.daempfling/sec14"
+         },
+         {
+          "name": "Christoph Lotz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/christoph.lotz/sec14"
+         },
+         {
+          "name": "Olga Nepomshina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/olga.nepomshina/sec14"
+         },
+         {
+          "name": "Thomas Piernicke",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/thomas.piernicke/sec14"
+         },
+         {
+          "name": "Nithin Dinesan Pillai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/nithin.dinesan.pillai/sec14"
+         },
+         {
+          "name": "Zhilin Tian",
+          "role": "Nghiên cứu sinh (khách)",
+          "url": "https://www.gfz.de/en/staff/zhilin.tian/sec14"
+         },
+         {
+          "name": "Larissa Torney",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/larissa.torney/sec14"
+         },
+         {
+          "name": "Camilo Ernesto Zamora Ospina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gfz.de/en/staff/camilo.ernesto.zamora.ospina/sec14"
+         },
+         {
+          "name": "Yuyan Zhu",
+          "role": "Nghiên cứu sinh (khách)",
+          "url": "https://www.gfz.de/en/staff/yuyan.zhu/sec14"
+         },
+         {
+          "name": "Dana Albrecht",
+          "role": "Trợ lý ban",
+          "url": "https://www.gfz.de/en/staff/dana.albrecht/sec14"
+         },
+         {
+          "name": "Christin Skala",
+          "role": "Trợ lý ban",
+          "url": "https://www.gfz.de/en/staff/christin.skala/sec14"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gfz.de/en/section/remote-sensing-and-geoinformatics/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Humboldt-Universität zu Berlin / Potsdam-Institut für Klimafolgenforschung — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wolfgang Lucht",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2015, theo Thư viện Quốc gia Đức (DNB); vẫn có 39 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Humboldt-Universität zu Berlin; luận án: “Controls on global greening, phenology and the enhanced seasonal CO2 amplitude”",
+          "url": "https://orcid.org/0000-0002-3398-8575"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -1745,6 +3648,1603 @@
         "external": [],
         "sources": [
          "https://www.geographie.uni-wuerzburg.de/en/fernerkundung/research/current-projects"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hamburg",
+   "city": "Hamburg",
+   "coordinates": [
+    9.99,
+    53.55
+   ],
+   "institutions": [
+    {
+     "name": "Universität Hamburg — Institut für Geographie, AG Fernerkundung",
+     "type": "university",
+     "research": "Viễn thám mặt đất, địa tin học, mô hình không gian; kết hợp ảnh vệ tinh, máy bay, UAV và đo đạc thực địa.",
+     "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung.html",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html",
+     "scopeNote": "Theo trang Team của nhóm (12/2026).",
+     "units": [
+      {
+       "name": "AG Fernerkundung (nhóm Dubovyk)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Hamburg",
+       "topics": "Viễn thám mặt đất, theo dõi môi trường đa cảm biến.",
+       "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olena Dubovyk",
+          "role": "Giáo sư Viễn thám mặt đất (Professor for Terrestrial Remote Sensing); trưởng nhóm",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Nima Ahmadian",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Binita Khanal",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Fatemeh Saba",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Nikhil Raghuvanshi",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Hamburg — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Detlef Stammer",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2016, theo Thư viện Quốc gia Đức (DNB); vẫn có 35 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Universität Hamburg; luận án: “Sea Surface Salinity Variability and Underlying Mechanisms”",
+          "url": "https://orcid.org/0000-0002-5777-5347"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "darmstadt",
+   "city": "Darmstadt",
+   "coordinates": [
+    8.65,
+    49.87
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Darmstadt — Fachgebiet Fernerkundung und Bildanalyse",
+     "type": "university",
+     "research": "Viễn thám và phân tích ảnh: ảnh vệ tinh, ảnh nhiệt, đám mây điểm, học sâu cho quan sát Trái Đất.",
+     "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp",
+     "scopeNote": "Theo trang nhân sự của bộ môn (12/2026); bỏ người được ghi là cựu nhân viên.",
+     "units": [
+      {
+       "name": "Bộ môn Viễn thám và Phân tích ảnh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Darmstadt",
+       "topics": "Viễn thám, phân tích ảnh, học sâu.",
+       "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dorota Iwaszczuk",
+          "role": "Giáo sư; trưởng bộ môn Viễn thám và Phân tích ảnh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Samer Karam",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Katrin Krzepek",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Timo Kullmann",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Qipeng Mei",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Rewanth Ravindran",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Janik Steier",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Lara Weber",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh (đang nghỉ phép chăm con)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Arash Javanmard-Ghareshiran",
+          "role": "Nghiên cứu sinh bên ngoài",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Kevin Qiu",
+          "role": "Nghiên cứu sinh bên ngoài (Fraunhofer IOSB)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         }
+        ],
+        "external": [
+         {
+          "name": "Dimitri Bulatov",
+          "role": "Giảng viên bán thời gian (bên ngoài)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Frank Zimmermann",
+          "role": "Giảng viên bán thời gian (bên ngoài; ESA)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         }
+        ],
+        "sources": [
+         "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stuttgart",
+   "city": "Stuttgart",
+   "coordinates": [
+    9.18,
+    48.78
+   ],
+   "institutions": [
+    {
+     "name": "Universität Stuttgart — Institut für Photogrammetrie und Geoinformatik (ifp)",
+     "type": "university",
+     "research": "Quang trắc, viễn thám (radar, LiDAR), thị giác máy tính quang trắc, địa tin học.",
+     "url": "https://www.ifp.uni-stuttgart.de/en/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ifp.uni-stuttgart.de/en/institute/contact",
+     "scopeNote": "Chỉ các trưởng nhóm có trang cá nhân hiện hành; trang danh sách nhân sự đầy đủ không đọc được (12/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Stuttgart",
+       "topics": "Viễn thám, quang trắc, địa tin học.",
+       "url": "https://www.ifp.uni-stuttgart.de/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Uwe Sörgel",
+          "role": "Giáo sư; viện trưởng; trưởng nhóm Viễn thám",
+          "url": "https://www.ifp.uni-stuttgart.de/en/institute/team/Soergel-00003"
+         },
+         {
+          "name": "Norbert Haala",
+          "role": "Giáo sư (apl. Prof. Dr.-Ing.); phó viện trưởng; nhóm Thị giác máy tính quang trắc",
+          "url": "https://www.ifp.uni-stuttgart.de/en/research/photogrammetric_computer_vision"
+         },
+         {
+          "name": "Volker Walter",
+          "role": "Trưởng nhóm Địa tin học (Dr.-Ing.)",
+          "url": "https://www.ifp.uni-stuttgart.de/institut/team/Walter-00001"
+         },
+         {
+          "name": "David Collmar",
+          "role": "Trưởng nhóm Địa tin học (Dr.-Ing.)",
+          "url": "https://www.ifp.uni-stuttgart.de/institut/team/Collmar/"
+         },
+         {
+          "name": "Jyun-Ping Jahn",
+          "role": "Nhân viên nghiên cứu (M.Sc.)",
+          "url": "https://www.ifp.uni-stuttgart.de/en/institute/team/Jahn/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifp.uni-stuttgart.de/en/institute/contact"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Stuttgart — Geodätisches Institut (GIS)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nico Sneeuw",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Estimation of river discharge and surface water storage from spaceborne data [397592801] — GEPRIS, đơn vị: Universität Stuttgart / Geodätisches Institut (GIS)",
+          "url": "https://gepris.dfg.de/person/1639968"
+         },
+         {
+          "name": "Mohammad javad Tourian",
+          "role": "Giảng viên PD (Privatdozent), tiến sĩ; chủ nhiệm dự án DFG đang chạy: Estimation of river discharge and surface water storage from spaceborne data [397592801] — GEPRIS, đơn vị: Universität Stuttgart / Geodätisches Institut (GIS)",
+          "url": "https://gepris.dfg.de/person/292820170"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Hohenheim — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Volker Wulfmeyer",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 72 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Stuttgart; luận án: “Aircraft air data system based on the measurement of Raman and elastic backscatter via active optica”",
+          "url": "https://orcid.org/0000-0003-4882-2524"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Stuttgart — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dieter Fritsch",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 7 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Stuttgart; luận án: “Integration of digital photogrammetry and terrestrial laser scanning for cultural heritage data reco”",
+          "url": "https://orcid.org/0000-0001-5069-3915"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leipzig",
+   "city": "Leipzig",
+   "coordinates": [
+    12.37,
+    51.34
+   ],
+   "institutions": [
+    {
+     "name": "Remote Sensing Centre for Earth System Research (RSC4Earth) — Universität Leipzig & UFZ",
+     "type": "institute",
+     "research": "Trung tâm viễn thám chung của Khoa Vật lý và Khoa học hệ Trái Đất (Đại học Leipzig) và Trung tâm Helmholtz Nghiên cứu Môi trường (UFZ): viễn thám hệ sinh thái, khoa học dữ liệu hệ Trái Đất, thủy văn và lớp phủ đất.",
+     "url": "https://rsc4earth.de/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://rsc4earth.de/",
+     "scopeNote": "Theo trang đội ngũ RSC4Earth (12/2026); không đưa nhân viên văn phòng.",
+     "units": [
+      {
+       "name": "Nhóm Viễn thám trong nghiên cứu địa chất và hệ sinh thái (Đại học Leipzig)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RSC4Earth",
+       "topics": "Viễn thám và khoa học dữ liệu hệ Trái Đất.",
+       "url": "https://rsc4earth.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hannes Feilhauer",
+          "role": "Giáo sư Viễn thám trong nghiên cứu địa chất và hệ sinh thái (Professor for Remote Sensing in Geo- and Ecosystem Research) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/hannes-feilhauer/"
+         },
+         {
+          "name": "Armin Anwar",
+          "role": "Nghiên cứu sinh (PhD Candidate, Jena Experiment) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/armin-anwar/"
+         },
+         {
+          "name": "Claudia Guimarães-Steinicke",
+          "role": "Chủ nhiệm đề tài và giảng viên (Principal Investigator, Jena Experiment; Lecturer) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/claudia-guimaraes-steinicke/"
+         },
+         {
+          "name": "Julia S. Joswig",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral scientist) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/julia-s.-joswig/"
+         },
+         {
+          "name": "Antonia D. Ludwig",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral scientist, SQUEEZE) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/antonia-d.-ludwig/"
+         },
+         {
+          "name": "Swapna Mahanand",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral associate) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/swapna-mahanand/"
+         },
+         {
+          "name": "Karin Mora",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow, DeepFeatures) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/karin-mora/"
+         },
+         {
+          "name": "Soroor Rahmanian",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/soroor-rahmanian/"
+         },
+         {
+          "name": "Kai J. Weber",
+          "role": "Nghiên cứu sinh (PhD candidate, BioSmoke) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/kai-j.-weber/"
+         },
+         {
+          "name": "René Voigt",
+          "role": "Kỹ thuật viên phòng thí nghiệm (Physical lab technician) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/rene-voigt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsc4earth.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Nhóm Khoa học dữ liệu hệ Trái Đất (Đại học Leipzig)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RSC4Earth",
+       "topics": "Viễn thám và khoa học dữ liệu hệ Trái Đất.",
+       "url": "https://rsc4earth.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel D. Mahecha",
+          "role": "Giáo sư Khoa học dữ liệu hệ Trái Đất (Professor for Earth System Data Science) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/miguel-d.-mahecha/"
+         },
+         {
+          "name": "Tobias Braun",
+          "role": "Nghiên cứu viên dự án (Research fellow, ARNETLAB) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/tobias-braun/"
+         },
+         {
+          "name": "Ida Flik",
+          "role": "Nghiên cứu viên dự án (Research fellow, NFDI4Earth) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/ida-flik/"
+         },
+         {
+          "name": "Sarah Habershon",
+          "role": "Trợ lý nghiên cứu (Research assistant, COCAP) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/sarah-habershon/"
+         },
+         {
+          "name": "Guido Kraemer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral associate) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/guido-kraemer/"
+         },
+         {
+          "name": "David Montero",
+          "role": "Nghiên cứu viên dự án (Research fellow, Flexpool) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/david-montero/"
+         },
+         {
+          "name": "Clemens Mosig",
+          "role": "Nghiên cứu sinh (PhD student, ML4Earth) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/clemens-mosig/"
+         },
+         {
+          "name": "Julia Peters",
+          "role": "Nghiên cứu viên dự án (Research fellow) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/julia-peters/"
+         },
+         {
+          "name": "Maximilian Söchting",
+          "role": "Nghiên cứu sinh (PhD candidate, DeepESDL) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/maximilian-sochting/"
+         },
+         {
+          "name": "Daria Svidzinska",
+          "role": "Nhà nghiên cứu khách (Guest researcher, Humboldt) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/daria-svidzinska/"
+         },
+         {
+          "name": "Khalil Teber",
+          "role": "Nghiên cứu viên dự án (Research fellow, ARCEME) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/khalil-teber/"
+         },
+         {
+          "name": "Sebastian Wieneke",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral associate) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/sebastian-wieneke/"
+         },
+         {
+          "name": "Sophie Wolf",
+          "role": "Nhà khoa học (Scientist, NFDI4Biodiversity) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/sophie-wolf/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsc4earth.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Bộ môn Viễn thám, Trung tâm Helmholtz UFZ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RSC4Earth",
+       "topics": "Viễn thám và khoa học dữ liệu hệ Trái Đất.",
+       "url": "https://rsc4earth.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jian Peng",
+          "role": "Giáo sư Thủy văn và Viễn thám; trưởng Bộ môn Viễn thám UFZ (Professor for Hydrology and Remote Sensing / Head of Remote Sensing Department) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/jian-peng/"
+         },
+         {
+          "name": "Francisco José Cuesta-Valero",
+          "role": "Nghiên cứu viên dự án (Research Fellow) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/francisco-jose-cuesta-valero/"
+         },
+         {
+          "name": "Daniel Doktor",
+          "role": "Nhà khoa học cấp cao, trưởng nhóm Land Cover & Dynamics (Senior Scientist & Group Leader) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/daniel-doktor/"
+         },
+         {
+          "name": "Almudena García-García",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral scientist) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/almudena-garcia-garcia/"
+         },
+         {
+          "name": "Maximilian Lange",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral scientist, Land Cover & Dynamics) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/maximilian-lange/"
+         },
+         {
+          "name": "Xueying Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral scientist) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/xueying-li/"
+         },
+         {
+          "name": "Elisabeth Rahmsdorf",
+          "role": "Nghiên cứu sinh (PhD candidate, Land Cover & Dynamics) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/elisabeth-rahmsdorf/"
+         },
+         {
+          "name": "Andreas Schmidt",
+          "role": "Kỹ thuật viên khoa học và kỹ sư phần mềm nghiên cứu (Scientific Technician & Research Software Engineer) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/andreas-schmidt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsc4earth.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Nhóm Địa tin học và Viễn thám (Đại học Leipzig)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RSC4Earth",
+       "topics": "Viễn thám và khoa học dữ liệu hệ Trái Đất.",
+       "url": "https://rsc4earth.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Vohland",
+          "role": "Giáo sư Địa tin học và Viễn thám (Professor for Geoinformatics and Remote Sensing) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/michael-vohland/"
+         },
+         {
+          "name": "Christopher Hutengs",
+          "role": "Nghiên cứu sinh (PhD candidate) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/christopher-hutengs/"
+         },
+         {
+          "name": "Michael Seidel",
+          "role": "Nghiên cứu sinh (PhD candidate) — trang RSC4Earth",
+          "url": "https://rsc4earth.de/author/michael-seidel/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsc4earth.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Leibniz-Institut für Troposphärenforschung (TROPOS) — Abteilung Fernerkundung atmosphärischer Prozesse",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anja Hünerbein",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Satellite-based cloud remote sensing & 3D effects (P4) [534020578] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS) / Abteilung Fernerkundung atmosphärischer Prozesse",
+          "url": "https://gepris.dfg.de/person/18243194"
+         },
+         {
+          "name": "Andreas Macke",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS)",
+          "url": "https://gepris.dfg.de/person/1653098"
+         },
+         {
+          "name": "Hartwig Deneke",
+          "role": "Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS) / Abteilung Fernerkundung atmosphärischer Prozesse",
+          "url": "https://gepris.dfg.de/person/221909651"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Leipzig — Leipziger Institut für Meteorologie (viễn thám khí quyển)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kevin Wolf",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Filling spatial and temporal gaps of satellite-based retrievals of vegetation indices [582922396] — GEPRIS, đơn vị: Universität Leipzig / Fakultät für Physik und Erdsystemwissenschaften / Leipziger Institut für Meteorologie",
+          "url": "https://gepris.dfg.de/person/575545070"
+         },
+         {
+          "name": "André Ehrlich",
+          "role": "Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Universität Leipzig / Leipziger Institut für Meteorologie",
+          "url": "https://gepris.dfg.de/person/17485001"
+         },
+         {
+          "name": "Matthias Tesche",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Properties of in-cirrus contrails from airborne remote-sensing data (PICARD) [520829878] — GEPRIS, đơn vị: Universität Leipzig / Leipziger Institut für Meteorologie",
+          "url": "https://gepris.dfg.de/person/427947351"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "karlsruhe",
+   "city": "Karlsruhe",
+   "coordinates": [
+    8.4,
+    49.01
+   ],
+   "institutions": [
+    {
+     "name": "Karlsruher Institut für Technologie (KIT) — Institut für Photogrammetrie und Fernerkundung (IPF)",
+     "type": "university",
+     "research": "Viện Đo ảnh và Viễn thám của KIT: viễn thám và cảm biến chủ động (SAR, LiDAR), đo ảnh, thị giác máy, địa tin học, viễn thám khí quyển (nhóm GRUSS, Cermak).",
+     "url": "https://www.ipf.kit.edu/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ipf.kit.edu/english/staff.php",
+     "scopeNote": "Theo bảng nhân sự IPF (bản lưu 10/2026). Trang chỉ ghi học vị, không ghi chức vụ: người có tiến sĩ ghi \"Tiến sĩ\", người có bằng thạc sĩ ghi \"bằng cao nhất M.Sc.\" và không tính là hướng dẫn được.",
+     "units": [
+      {
+       "name": "Nhân sự IPF",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KIT",
+       "topics": "SAR, LiDAR, đo ảnh, thị giác máy, viễn thám khí quyển.",
+       "url": "https://www.ipf.kit.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefan Hinz",
+          "role": "Giáo sư (Prof. Dr.-Ing.) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Jan Cermak",
+          "role": "Giáo sư (Prof. Dr.) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Markus Ulrich",
+          "role": "Giáo sư (Prof. Dr.-Ing.) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Boris Jutzi",
+          "role": "Giáo sư (Prof. Dr.-Ing.) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Sina Keller",
+          "role": "Tiến sĩ (Dr. rer. nat.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Susanne Benz",
+          "role": "Tiến sĩ (Dr.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Moritz Aberle",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Zeynep Akbulut",
+          "role": "Tiến sĩ (Ph.D.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Hendrik Andersen",
+          "role": "Tiến sĩ (Dr. rer. nat.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Patrick Erik Bradley",
+          "role": "Tiến sĩ (Dr. rer. nat.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Olimpia Bruno",
+          "role": "Tiến sĩ (Dr. rer. nat.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Jayati Chawla",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Nils Dörr",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Verena Dohmwirth",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Anis Farshian Abbasi",
+          "role": "Chưa rõ — danh sách nhân sự IPF không ghi chức danh — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Patricia Elisabeth Glocke",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Anatol Severin Günthner",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Dennis Haitz",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Max Hermann",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Markus Hillemann",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Joceline Antonia Hinz",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Miriam Jäger",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Bettina Kamm",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Philipp Keller",
+          "role": "Nghiên cứu sinh (Wissenschaftlicher Mitarbeiter / PhD Student) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/1586_2153.php"
+         },
+         {
+          "name": "Frederick Kistner",
+          "role": "Chưa rõ chức vụ — trang ghi bằng Diplom-Umweltwissenschaftler — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Svea Krikau",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Steven Landgraf",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Robert Ludwig Langendörfer",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Jens Leitloff",
+          "role": "Nhân sự học thuật (Akademischer Mitarbeiter), tiến sĩ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/1586_leitloff_jens.php"
+         },
+         {
+          "name": "Diana Lieber",
+          "role": "Chưa rõ chức vụ — trang ghi bằng Dipl.-Min. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Emma Sophie Lustig",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Monica Maharani",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Eva Pauli",
+          "role": "Tiến sĩ (Dr. rer. nat.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Ivana Petrovska",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Aglaja Solana Roth",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Simone Roverelli",
+          "role": "Chưa rõ — danh sách nhân sự IPF không ghi chức danh — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Jan Andre Rudolph",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Sylvia Marlene Hochstuhl",
+          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin), tiến sĩ — danh sách nhân sự IPF",
+          "url": "https://ipf.kit.edu/mitarbeiter_schmitz_sylvia.php"
+         },
+         {
+          "name": "Qi Sun",
+          "role": "Chưa rõ — danh sách nhân sự IPF không ghi chức danh — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Antje Thiele",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Long Vu Huu",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/mitarbeiter_vu_huu_long.php"
+         },
+         {
+          "name": "Gisela Maria Wachinger",
+          "role": "Tiến sĩ (Dr.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Uwe Weidner",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Martin Weinmann",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Sven Wursthorn",
+          "role": "Tiến sĩ (Dr.-Ing.); nhân sự khoa học IPF, trang không ghi chức vụ — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Qilin Zhang",
+          "role": "Chưa rõ chức vụ; nhân sự IPF, bằng cao nhất M.Sc. — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Hans-Peter Bähr",
+          "role": "Giáo sư liên kết với IPF (Prof. Dr.-Ing. habil., Dr. h.c.; IPF-Affiliate) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         },
+         {
+          "name": "Frank Hase",
+          "role": "Giáo sư liên kết với IPF (apl. Prof. Dr.; IPF-Affiliate) — danh sách nhân sự IPF",
+          "url": "https://www.ipf.kit.edu/english/staff.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipf.kit.edu/english/staff.php"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Karlsruher Institut für Technologie (KIT) — Institut für Geographie und Geoökologie (IFGG)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Johannes Antenor Senn",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: RAINER – Remote sensing based area wide prediction of forest vegetation [568805599] — GEPRIS, đơn vị: Karlsruher Institut für Technologie / Institut für Geographie und Geoökologie (IFGG)",
+          "url": "https://gepris.dfg.de/person/534021249"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "marburg",
+   "city": "Marburg",
+   "coordinates": [
+    8.77,
+    50.81
+   ],
+   "institutions": [
+    {
+     "name": "Philipps-Universität Marburg — Klimageographie und Umweltmodellierung / Laboratory for Climatology and Remote Sensing (LCRS)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander Kokhanovsky",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Hyperspectral remote sensing of polar regions using EnMAP [562569824] — GEPRIS, đơn vị: Philipps-Universität Marburg / Fachgebiet Klimageographie und Umweltmodellierung",
+          "url": "https://gepris.dfg.de/person/53571681"
+         },
+         {
+          "name": "Jörg Bendix",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Philipps-Universität Marburg / Fachgebiet Klimageographie und Umweltmodellierung",
+          "url": "https://gepris.dfg.de/person/1375829"
+         },
+         {
+          "name": "Sebastian Egli",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: A new longterm satellite fog climatology for Europe [449977557] — GEPRIS, đơn vị: Philipps-Universität Marburg / Labor für Climatology and Remote Sensing (LCRS)",
+          "url": "https://gepris.dfg.de/person/441469710"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Philipps-Universität Marburg — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Nauss",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 11 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Philipps University of Marburg; luận án: “A machine learning based 24-h-technique for an area-wide rainfall retrieval using MSG SEVIRI data ov”",
+          "url": "https://orcid.org/0000-0003-3422-0960"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "goettingen",
+   "city": "Göttingen",
+   "coordinates": [
+    9.93,
+    51.54
+   ],
+   "institutions": [
+    {
+     "name": "HAWK Hochschule für angewandte Wissenschaft und Kunst — Fakultät Ressourcenmanagement (Göttingen)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul Magdon",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Core Project 3: Instrumentation and Remote Sensing [193897623] — GEPRIS, đơn vị: HAWK Hochschule für angewandte Wissenschaft und Kunst Hildesheim/Holzminden/Göttingen / Fakultät Ressourcenmanagement",
+          "url": "https://gepris.dfg.de/person/277993131"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Georg-August-Universität Göttingen — Abteilung Waldinventur und Fernerkundung",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Kleinn",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Core Project 3: Instrumentation and Remote Sensing [193897623] — GEPRIS, đơn vị: Georg-August-Universität Göttingen / Burckhardt-Institut / Abteilung Waldinventur und Fernerkundung",
+          "url": "https://gepris.dfg.de/person/1354167"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Georg-August-Universität Göttingen — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Kappas",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2015, theo Thư viện Quốc gia Đức (DNB); vẫn có 35 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Göttingen; luận án: “Impact of climate and land use change on water resources, crop production and land degradation in a ”",
+          "url": "https://orcid.org/0000-0002-3173-4870"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "offenbach",
+   "city": "Offenbach am Main",
+   "coordinates": [
+    8.77,
+    50.1
+   ],
+   "institutions": [
+    {
+     "name": "Deutscher Wetterdienst (DWD) — viễn thám vệ tinh",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Stengel",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Satellite-based cloud remote sensing & 3D effects (P4) [534020578] — GEPRIS, đơn vị: Deutscher Wetterdienst (DWD)",
+          "url": "https://gepris.dfg.de/person/513052292"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cottbus",
+   "city": "Cottbus",
+   "coordinates": [
+    14.33,
+    51.76
+   ],
+   "institutions": [
+    {
+     "name": "BTU Cottbus-Senftenberg — Fachgebiet Atmosphärische Prozesse",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katja Trachte",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Brandenburgische Technische Universität Cottbus-Senftenberg / Fachgebiet Atmosphärische Prozesse",
+          "url": "https://gepris.dfg.de/person/227694061"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "koeln",
+   "city": "Köln",
+   "coordinates": [
+    6.96,
+    50.94
+   ],
+   "institutions": [
+    {
+     "name": "Universität zu Köln — Institut für Geophysik und Meteorologie, AG Integrierte Fernerkundung",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Susanne Crewell",
+          "role": "Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Universität zu Köln / Institut für Geophysik und Meteorologie / Arbeitsgruppe Integrierte Fernerkundung",
+          "url": "https://gepris.dfg.de/person/1589484"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität zu Köln — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georg Bareth",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2016, theo Thư viện Quốc gia Đức (DNB); vẫn có 28 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Cologne; luận án: “Implementing an Agro-Environmental Information System (AEIS) Based on GIS, Remote Sensing, and Model”",
+          "url": "https://orcid.org/0000-0003-3692-8655"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "krefeld",
+   "city": "Krefeld",
+   "coordinates": [
+    6.56,
+    51.33
+   ],
+   "institutions": [
+    {
+     "name": "Hochschule Niederrhein — Institut für Mustererkennung (iPattern)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Steffen Goebbels",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Detailed 3D building models for the land registry from remote sensing data [565633716] — GEPRIS, đơn vị: Hochschule Niederrhein / Institut für Mustererkennung (iPattern)",
+          "url": "https://gepris.dfg.de/person/542658622"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "erlangen",
+   "city": "Erlangen",
+   "coordinates": [
+    11.0,
+    49.6
+   ],
+   "institutions": [
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg — Institut für Geographie (viễn thám băng hà)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Sommer",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Multi-sensor time series analysis of glacier elevation change from space [589965816] — GEPRIS, đơn vị: Friedrich-Alexander-Universität Erlangen-Nürnberg / Institut für Geographie",
+          "url": "https://gepris.dfg.de/person/556509067"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "braunschweig",
+   "city": "Braunschweig",
+   "coordinates": [
+    10.52,
+    52.27
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Braunschweig — Institut für Geodäsie und Photogrammetrie",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
+     "url": "https://gepris.dfg.de/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://gepris.dfg.de/",
+     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Markus Gerke",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Optical 3D-bridge-inspect: UAV-based inspection of complex infrastructure [501682769] — GEPRIS, đơn vị: Technische Universität Braunschweig / Institut für Geodäsie und Photogrammetrie",
+          "url": "https://gepris.dfg.de/person/21910669"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bayreuth",
+   "city": "Bayreuth",
+   "coordinates": [
+    11.58,
+    49.94
+   ],
+   "institutions": [
+    {
+     "name": "Universität Bayreuth — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+     "type": "university",
+     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
+     "url": "https://portal.dnb.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portal.dnb.de",
+     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
+     "units": [
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cyrus Samimi",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2015, theo Thư viện Quốc gia Đức (DNB); vẫn có 16 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Bayreuth; luận án: “Assessment of Woody Biomass and Solar Energy Resources with Remote Sensing and GIS Techniques : A Re”",
+          "url": "https://orcid.org/0000-0001-7001-7893"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"

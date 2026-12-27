@@ -984,6 +984,127 @@ Khách mời / thành viên liên kết:
 
 Nguồn: [1](https://astronomische-gesellschaft.de/de/aktivitaeten/publ/jb/inst/bonn/mpifr/jb-mpifr-2024.pdf).
 
+### [Nhân sự các bộ phận và nhóm (trang web 12/2026)](https://www.mpifr-bonn.mpg.de/forschungsabteilungen)
+
+Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Radioastronomie.
+
+Nhân sự có trang cá nhân trên các trang bộ phận nghiên cứu, nhóm nghiên cứu, phát triển kỹ thuật và kính Effelsberg của MPIfR.
+
+- Gundolf Wieching — Kỹ thuật — trưởng bộ phận (Abteilungsleiter) — Elektronik, Technology Development Division
+- Andre Bauerfeind — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Christiane Davidis — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Holger Homburg — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Elektrogruppe
+- Petra Kolvenbach — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Uwe Mauer — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Jörg Züll — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Dirk Brauer — Kỹ thuật — tổ trưởng (Werkstattleiter) — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Klaus Bruns — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Jannis Nettersheim — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Stefan Neunheuser — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Andreas Pesch — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Nico Poensgen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Pascal Rose — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Dirk Goebel — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Sascha Jung — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Marcus Keseberg — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Ralf Kisky — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Andre Kuellenberg — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Wilfried Schmitz — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Norbert Tacken — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Peter Vogt — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Thomas Wedel — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Orsolya Feher — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Radio-Observatorium Effelsberg, Wissenschaftlicher Service
+- Erik Mann — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Radio-Observatorium Effelsberg, Wissenschaftlicher Service
+- Amit Bansod — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Zegeye Mekasha Kidane — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Jörg Klein — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Monika Rutowska — Kỹ sư / nhân viên kỹ thuật — Elektronik, Projektgruppe; Effelsberg Systembetrieb
+- Walter Schmitz — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Marco Zier — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Peter Müller — Khách (Gast) — Radio-Observatorium Effelsberg
+- Jinchen Jiang — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Serena Valtolina — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Thomas Abbott — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Lynn Hansen — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Radioastronomische Fundamentalphysik
+- Kamalpreet Kaur — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Ekaterina Moerova — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Radioastronomische Fundamentalphysik
+- Elly M. Berkhuijsen — Cựu nhân viên, nay là khách thường trực (Ehemaliger Mitarbeiter – Ständiger Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Axel Jessner — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Ferdinand Juenemann — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Pranav Limaye — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Aristeidis Noutsos — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Jason Michael Price — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Shalini Sengupta — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Joris Verbiest — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Jompoj Wongphecauxson — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Amy Steele — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Björn Adebahr — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Marco Alfonso Alban Morales — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Janik Karoly — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Wonju Kim — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sophia Katharina Krieger — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Xiao Li — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Yiqing Song — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Simone Veronese — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sebastian Arriagada-Neira — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Ewald Brunner — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Alejandra Fernandez-Rio — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Abdul Gani — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Nissia Indradjaja — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Linn Roos — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Vicente Woolvett — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Huixin Zhang — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Mahek Dange — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Fynn Dobrindt — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Ruth Jacobs — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Tanish Nandre — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Eirini Rodiou — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Vishalika Sharma — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Yanhanle Lauryn Zhao — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Veselina Kalinova — Khách (Gast) — Forschungsabteilung Millimeter- und Submillimeter-Astronomie
+- Vanessa Annika Schulz — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Veena Vadamattom — Khách (Gast) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Christine Wilson — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sujin Eie — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik (Lise-Meitner-Forschungsgruppe)
+- Henrik Silas Alt — Nghiên cứu sinh (Doktorand) — Digitale Signalverarbeitung, Technology Development Division
+- Andreas Bell — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Technology Development Division
+- Claus Connot — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Matthias Heininger — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Ingo Krämer — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Technology Development Division
+- Eddy Nußbaum — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Walter Solscheid — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Tammam Alaissami — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, System Integration Team
+- Theodore Chang — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Niclas Alexander Esser — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Willem Esterhuyse — Kỹ sư / nhân viên kỹ thuật — Project Team
+- Daniel Fischer — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, Mechanical Team
+- Feng Gao — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Joaquín García — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Tobias Glaubach — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Andreas Henseler — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Robin Hürten — Nghiên cứu sinh (Doktorand) — Elektronik, Projektgruppe
+- Sebastian Hüskes — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, System Integration Team
+- Michael Kuntschev — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Sonja Lenz — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Linus Littauer — Kỹ sư / nhân viên kỹ thuật — Digital Signal & Controls Team
+- Nick Mutebi — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, Mechanical Team
+- Michael Nalbach — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Artur Onyszczak — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Sreedev Sreekumar Nair — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Sener Türk — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Balazs Viertl — Kỹ sư / nhân viên kỹ thuật — Mechanical Team, Technology Development Division
+- Tobias Winchen — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Peter Winkelmann — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Jason Wu — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Yanik Yiannakis — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Claus Castenholz — Kỹ sư / nhân viên kỹ thuật — Submillimeter-Technologie, Technology Development Division
+- Carlos Duran — Khách (Gast) — Submillimeter-Technologie
+- Andrej Goerlitz — Kỹ sư / nhân viên kỹ thuật — Mechanical Team, Submillimeter-Technologie
+- Nicolas Reyes — Kỹ thuật — tổ trưởng (Teamleiter) — Submillimeter-Technologie, System Integration Team
+- Andreas Schmitz — Kỹ sư / nhân viên kỹ thuật — Submillimeter-Technologie, Technology Team
+
+Nguồn: [1](https://www.mpifr-bonn.mpg.de/forschungsabteilungen).
+
 ## Technische Universität Braunschweig — Institut für Geophysik und extraterrestrische Physik — Braunschweig
 
 [Cơ cấu](https://tu-braunschweig.de/igep/institut): Institut für Geophysik und extraterrestrische Physik (IGeP); giám đốc điều hành: Ferdinand Plaschke
@@ -3679,7 +3800,7 @@ Nhóm nghiên cứu độc lập. Trực thuộc: Max-Planck-Institut für Astro
 - Arda Erkan — Học viên thạc sĩ
 - Nikolas Leonidas Sommerauer — Trợ lý nghiên cứu sinh viên
 
-Nguồn: [1](https://www.mpia.de/galactic-nuclei/members).
+Nguồn: [1](https://www.mpia.de/galactic-nuclei/members), [2](https://www.mpia.de/person/40631/1415667).
 
 ### [ExoWorlds Imaging (Chauvin)](https://www.mpia.de/en/independent-research-groups/exoworlds-imaging/group)
 
@@ -3723,7 +3844,7 @@ Trang thành viên có thể chưa cập nhật; thêm hai người mới vào n
 - Annika Oetjens — Sinh viên (BSc)
 - Richard Hoppe — Thực tập sinh
 
-Nguồn: [1](https://www.mpia.de/en/LMG/stellar-spectroscopy-and-populations/members), [2](https://www2.mpia-hd.mpg.de/~bergemann/jobs.html).
+Nguồn: [1](https://www.mpia.de/en/LMG/stellar-spectroscopy-and-populations/members), [2](https://www2.mpia-hd.mpg.de/~bergemann/jobs.html), [3](https://www.mpia.de/person/40632/1415667).
 
 ### [Extragalactic Group (de Graaff)](https://www.mpia.de/extragalactic-group/members)
 
@@ -3753,6 +3874,142 @@ Trang nhóm chỉ có hồ sơ của trưởng nhóm.
 - Thomas Henning — Giám đốc danh dự; trưởng nhóm
 
 Nguồn: [1](https://www.mpia.de/6253118/thomas-k).
+
+### [Nhân sự toàn viện (danh bạ 12/2026)](https://www.mpia.de/institute/staff)
+
+Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Astronomie.
+
+Toàn bộ nhân sự theo danh bạ chính thức của MPIA: nhà khoa học, nghiên cứu sinh, kỹ thuật, hành chính và Haus der Astronomie.
+
+- Tobias Adler — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Nejan Agaya — Học viên nghề
+- Isabel Ahmadvand — Học viên nghề
+- Daniel Ahrer — Nhân viên kỹ thuật — Các bộ phận kỹ thuật (Technical Departments)
+- Matthias Alter — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Tilmann Althaus — Editor, Sterne und Weltraum
+- Daniel Stephen Anderson — Head of IT
+- Robert Andrassy — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Research Group: Planet and Star Formation
+- Cynthia Philine Arend — Học viên thạc sĩ
+- Santiago Barboza — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Capucine Barfety — Nghiên cứu viên sau tiến sĩ
+- Harald Baumeister — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Jakob Benda — Học viên nghề
+- Thomas Bertram — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Peter Bizenberger — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Dori Blakely — Nghiên cứu viên sau tiến sĩ
+- Armin Böhm — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Paul Boley — Nhà khoa học khách mời
+- André Boné — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Florian Briegel — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Samantha Brown — Nghiên cứu viên sau tiến sĩ
+- Sigrid Brümmer — Secretary, HdA
+- Conchi Cárdenas Vázquez — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Susanna Casavecchia D'Amico — Assistant to Dr. Myriam Benisty, PFE department
+- Eduardo José Chamorro Villar — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Hugo Coppejans — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- James Davies — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology
+- Franca De Domenico-Langer — Nhân viên khoa học
+- Niall Deacon — Coordinator, OAE
+- Julia Maria Dierich — Sinh viên cử nhân
+- Diane Düe — editorial assistance, SuW
+- Valentine Duhamel — Sinh viên cử nhân
+- Marie Eberhard — Sinh viên cử nhân
+- Monica Ebert — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Heiko Ehret — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Gabriella Fiorentini — Construction coordinator
+- Natalie Fischer — Scientific Staff, HdA
+- Olaf Fischer — Scientific Staff, HdA
+- Wolfgang Gässler — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Jonas Göhringer — Nhân viên kỹ thuật
+- Jorge Pérez González — Nghiên cứu sinh
+- Roland Gredel — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Observatories
+- Mario Heitz — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Anna Helmke — Học viên thạc sĩ
+- Christelle Hiemstra — Assistant to the Managing Director
+- Ralph Hofferbert — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Antje Hoyer — Secretary, HdA
+- Armin Huber — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Jochen Hust — Học viên nghề
+- Cornelia Jäger — Mentor
+- Klaus Jäger — Scientific coordinator
+- Carola Jordan — Assistant to Prof. Laura Kreidberg, APEx department
+- Magdalena Kersting — Science Staff, OAE
+- Annika Kluth — Học viên nghề
+- Esther Kolar — Workshop staff, HdA
+- Susanne Koltes-Al-Zoubi — Assistant to Prof. H.-W. Rix, GC department
+- Marco König — Deputy Manager, IT
+- Yannis Konrad — Sinh viên cử nhân
+- Heidi Korhonen — Head of the Technical Departments, Project Coordinator, Astronomer
+- Serge Krasnokutski — Nhà khoa học khách mời
+- Simon Kraus — Scientific Staff, HdA
+- Sophia Katharina Krieger — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology; Group: Extragalactic Star Formation
+- Martin Kulas — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Martin Kürster — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
+- Werner Laun — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Wonki Lee — Nghiên cứu viên sau tiến sĩ
+- Michael Lehmitz — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Kirill Letunovskii — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
+- Vanessa Leuschner — Học viên thạc sĩ
+- Carolin Liefke — Deputy Managing scientist, HdA, Deputy Director, OAE
+- Xiaojing Lin — Nghiên cứu viên sau tiến sĩ
+- Rene Litschka — Nhân viên kỹ thuật
+- Colby Malcolm — Nghiên cứu sinh
+- Kiril Maltsev — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology
+- Tomislav Martinovic — Học viên nghề
+- Richard Mathar — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Tobias Maurer — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Mark McCaughrean — Nhà khoa học khách mời
+- Stefan Meister — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Klaus Meixner — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Lars Mohr — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Marvin zur Mühlen — Nghiên cứu sinh
+- Andreas Müller — Editor-in-chief, Sterne und Weltraum
+- Friedrich Müller — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Thomas Müller — Scientific Staff, HdA
+- Carmen Müllerthann — Secretary, HdA
+- Norbert Münch — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Vianak Naranjo — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Maria Nehajcik — Voluntary Year in Nature (FJN)
+- Judith Neidel — Head of graphics department, MPIA
+- Martin Neumann — Editor, Sterne und Weltraum
+- Udo Neumann — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Markus Nielbock — Head of Science Media Service, Press and Outreach Officer
+- Maria Pabst — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
+- Aleksei Pavlov — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Matthias Penselin — teaching staff, HdA
+- Marco Piroth — Chưa rõ — trang nhân sự không ghi chức danh
+- Markus Pössel — Managing scientist, HdA; Senior Outreach Scientist, MPIA, Director, OAE
+- Jose Ricardo Ramos — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Tristan Richter — Học viên nghề
+- Achim Ridinger — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Christopher Ritz — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Ralf-Rainer Rohloff — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Alessandro Ruzza — Nghiên cứu viên sau tiến sĩ
+- Saeed Salimpour — Researcher, OAE (Astron. Education)
+- Gwen Sanderson — Organisational Assistant, OAE
+- Jakob Schatz — Học viên nghề
+- Silvia Scheithauer — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Melina Schipke — Voluntary Year in Nature (FJN)
+- Jürgen Schreiber — Nhân viên kỹ thuật
+- Florian Seitz — teaching staff, HdA
+- Tobias Stadler — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Jakob Staude — Scientific Staff, HdA
+- Jürgen Steinacker — External cooperation partner
+- Horst Steuer — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Mariko Ellen Stork — Học viên thạc sĩ
+- Yuan-Sen Ting — Nhà khoa học khách mời
+- Jakob Trost — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Mathias Voss — Administration Manager
+- Magdalena Vukojevic — Student assistant, HdA
+- Sebastian Weber — Responsible electrician
+- Shirui Wei — Nghiên cứu sinh
+- Martin Wetz — teaching staff, HdA
+- Georg Wilke — Science Staff, OAE
+- Frank Wrhel — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Melis Yardimci — Nghiên cứu viên sau tiến sĩ
+- Nina Zhao — Assistant IMPRS
+
+Nguồn: [1](https://www.mpia.de/institute/staff).
 
 ## Max-Planck-Institut für Kernphysik — Heidelberg
 
