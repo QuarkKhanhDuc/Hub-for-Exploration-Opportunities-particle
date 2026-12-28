@@ -1,0 +1,210 @@
+{
+ "cities": [
+  {
+   "id": "telaviv",
+   "city": "Tel Aviv",
+   "coordinates": [
+    34.8,
+    32.11
+   ],
+   "institutions": [
+    {
+     "name": "Tel Aviv University — Porter School of the Environment and Earth Sciences",
+     "type": "university",
+     "research": "Địa vật lý, khoa học khí quyển và khí hậu, môi trường, thủy văn và khoa học hành tinh.",
+     "url": "https://en-exact-sciences.tau.ac.il/geosciences",
+     "coverage": "full",
+     "structure": "Trường Môi trường và Khoa học Trái Đất Porter, Đại học Tel Aviv.",
+     "structureUrl": "https://en-exact-sciences.tau.ac.il/geosciences/faculty_members",
+     "scopeNote": "Toàn bộ giảng viên cơ hữu trên bảng nhân sự chính thức kèm hồ sơ /profile/.",
+     "units": [
+      {
+       "name": "TAU Porter School — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://en-exact-sciences.tau.ac.il/geosciences/faculty_members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dror Avisar",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/droravi"
+         },
+         {
+          "name": "Roy Barkan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/rbarkan"
+         },
+         {
+          "name": "Alexandra Chudnovsky",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/achudnov"
+         },
+         {
+          "name": "Nili Harnik",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/harnik"
+         },
+         {
+          "name": "Eyal Heifetz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/eyalh"
+         },
+         {
+          "name": "Asaf Inbal",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/asafinbal"
+         },
+         {
+          "name": "Leah Langer",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/llanger"
+         },
+         {
+          "name": "Ariel Lellouch",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/ariellel"
+         },
+         {
+          "name": "Colin Price",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/colin"
+         },
+         {
+          "name": "Lior Rubanenko",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/liorr"
+         },
+         {
+          "name": "Alon Ziv",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/zivalon"
+         },
+         {
+          "name": "Shay[Shay] Zucker",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/shayz"
+         },
+         {
+          "name": "Lev Eppelbaum",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/levap"
+         },
+         {
+          "name": "Pavel[Pavel Kishcha] Kishcha",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/pavelk"
+         },
+         {
+          "name": "Pinhas Alpert",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/pinhas"
+         },
+         {
+          "name": "Zvi Ben-Avraham",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/zviba"
+         },
+         {
+          "name": "Eyal Ben-Dor",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/bendor"
+         },
+         {
+          "name": "Itzhak Benenson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/bennya"
+         },
+         {
+          "name": "Alexander Ershkovich",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/alexer"
+         },
+         {
+          "name": "Tova Fenster",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/tobiws"
+         },
+         {
+          "name": "Akiva Flexer",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/flexer"
+         },
+         {
+          "name": "Dan Kosloff",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/dank"
+         },
+         {
+          "name": "Attay Kovetz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/attay"
+         },
+         {
+          "name": "Dina Kovetz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/dinak"
+         },
+         {
+          "name": "Joel Kronfeld",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/yoelk"
+         },
+         {
+          "name": "Zev Levin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/zevlev"
+         },
+         {
+          "name": "Shmuel[Shmulik] Marco",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/shmulikm"
+         },
+         {
+          "name": "Morris Podolak",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/morris"
+         },
+         {
+          "name": "Moshe Reshef",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/mosher"
+         },
+         {
+          "name": "Simon Krichak",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/shimonk"
+         },
+         {
+          "name": "Lev Pustilnik",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/levpust"
+         },
+         {
+          "name": "Leon Ofman",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/ofman"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en-exact-sciences.tau.ac.il/geosciences/faculty_members"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ISR",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

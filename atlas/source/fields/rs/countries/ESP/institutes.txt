@@ -3,6 +3,7 @@
 @city alcala | Alcalá de Henares | -3.36, 40.48
 @city barcelona | Barcelona | 2.17, 41.39
 @city caceres | Cáceres | -6.37, 39.47
+@city valladolid | Valladolid | -4.72, 41.65
 
 @inst CREAF — GRUMETS (Methods and Applications in Remote Sensing and GIS)
 city: bellaterra
@@ -253,3 +254,32 @@ src:
 p: Antonio Plaza | Giáo sư (Full Professor / Catedrático de Universidad); trưởng phòng thí nghiệm HyperComp | https://www2.umbc.edu/rssipl/people/aplaza/Main.htm
 p: Javier Plaza Miguel | Giáo sư (Full Professor / Catedrático de Universidad) | https://www2.umbc.edu/rssipl/people/jplaza
 p: Juan Mario Haut | Phó giáo sư (Associate Professor / Profesor Contratado Doctor) | https://mhaut.github.io/cv
+
+@inst Universidad de Valladolid — Grupo de Óptica Atmosférica (GOA-UVa)
+city: valladolid
+type: university
+url: https://goa.uva.es/staff/
+research: Viễn thám khí quyển, sol khí (aerosol), bức xạ mặt trời, quang kế (photometer/AERONET) và hiệu chuẩn vệ tinh.
+coverage: full
+structure: Nhóm Quang học Khí quyển (GOA), Khoa Khoa học, Đại học Valladolid.
+structureUrl: https://goa.uva.es/staff/
+scope: Toàn bộ giáo sư, nghiên cứu viên, postdoc và nghiên cứu sinh đang công tác trên trang danh bạ chính thức GOA-UVa; bỏ cựu thành viên ("now at..."), kỹ sư máy tính và kỹ thuật viên phòng thí nghiệm.
+
+#unit GOA-UVa — Quang học khí quyển & viễn thám
+kind: Nhóm nghiên cứu
+topics: Nhánh: Viễn thám khí quyển
+url: https://goa.uva.es/staff/
+src: https://goa.uva.es/staff/
+p: Ángel M. de Frutos | Giáo sư (Professor) | https://goa.uva.es/staff/dr-angel-m-de-frutos
+p: Victoria E. Cachorro | Giáo sư (Professor) | https://goa.uva.es/staff/
+p: Abel Calle | Giáo sư (Professor) | https://goa.uva.es/staff/
+p: Carlos Toledano | Giáo sư (Professor) | https://goa.uva.es/staff/
+p: David Mateos | Giáo sư (Professor) | https://goa.uva.es/staff/
+p: Roberto Roman | Giáo sư (Professor) | https://goa.uva.es/staff/
+p: Ramiro González | Nghiên cứu sau tiến sĩ (Postdoctoral researcher) | https://goa.uva.es/staff/
+p: Daniel González Fernández | Nghiên cứu sau tiến sĩ (Postdoctoral researcher) | https://goa.uva.es/staff/daniel-gonzalez-fernandez/
+p: Sara Herrero Anta | Nghiên cứu sau tiến sĩ (Postdoctoral researcher) | https://goa.uva.es/staff/sara-herrero-anta/
+p: Celia Herrero del Barrio | Nghiên cứu sinh (PhD student) | https://goa.uva.es/staff/celia-herrero-del-barrio/
+p: Bruno Longarela | Nghiên cứu sinh (PhD student) | https://goa.uva.es/staff/bruno-longarela-fuente/
+p: Ángel de Diego | Nghiên cứu sinh (PhD student) | https://goa.uva.es/staff/angel-de-diego/
+p: Sandra Mogo | Phó giáo sư (Associate Professor) | https://goa.uva.es/staff/

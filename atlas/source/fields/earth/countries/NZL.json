@@ -1,0 +1,125 @@
+{
+ "cities": [
+  {
+   "id": "auckland",
+   "city": "Auckland",
+   "coordinates": [
+    174.76,
+    -36.85
+   ],
+   "institutions": [
+    {
+     "name": "University of Auckland — School of Environment",
+     "type": "university",
+     "research": "Địa chất học, núi lửa học, địa vật lý, khí hậu và khoa học môi trường Trái Đất.",
+     "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/school-of-environment.html",
+     "coverage": "partial",
+     "structure": "Trường Môi trường (School of Environment), Đại học Auckland.",
+     "structureUrl": "https://profiles.auckland.ac.nz/search?by=text&type=user&v=&d=Environment",
+     "scopeNote": "Trích xuất từ kết quả trang 1 danh bạ profiles.auckland.ac.nz (lọc Department=Environment; bỏ danh dự, thỉnh giảng và nhân sự hành chính). Ghi chú: Victoria University of Wellington và University of Otago chặn Cloudflare 403.",
+     "units": [
+      {
+       "name": "School of Environment — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://profiles.auckland.ac.nz/search?by=text&type=user&v=&d=Environment",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ludmila Adam",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://profiles.auckland.ac.nz/l-adam"
+         },
+         {
+          "name": "Paul Augustinus",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://profiles.auckland.ac.nz/p-augustinus"
+         },
+         {
+          "name": "Tom Baker",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/t-baker"
+         },
+         {
+          "name": "Laura Bates",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/laura-bates"
+         },
+         {
+          "name": "André Bellvé",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/andre-bellve"
+         },
+         {
+          "name": "Rachael Boswell",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/r-boswell"
+         },
+         {
+          "name": "Gretel Boswijk",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/g-boswijk"
+         },
+         {
+          "name": "Melissa Bowen",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://profiles.auckland.ac.nz/m-bowen"
+         },
+         {
+          "name": "Gary Brierley",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/g-brierley"
+         },
+         {
+          "name": "Martin Brook",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/m-brook"
+         },
+         {
+          "name": "Karin Bryan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/karin-bryan"
+         },
+         {
+          "name": "Kathleen Campbell",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/ka-campbell"
+         },
+         {
+          "name": "Mary Anne Clive",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/m-thompson"
+         },
+         {
+          "name": "Kate Cocker",
+          "role": "Nghiên cứu viên / Giảng viên (Dr)",
+          "url": "https://profiles.auckland.ac.nz/kate-cocker"
+         },
+         {
+          "name": "Giovanni Coco",
+          "role": "Giáo sư (Professor)",
+          "url": "https://profiles.auckland.ac.nz/gcoc101"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://profiles.auckland.ac.nz/search?by=text&type=user&v=&d=Environment"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NZL",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

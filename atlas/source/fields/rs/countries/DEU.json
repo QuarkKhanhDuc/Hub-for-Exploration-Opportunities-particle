@@ -390,6 +390,33 @@
         "note": "",
         "checked": "2026-12-06"
        }
+      },
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dieter Scherer",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2013, theo Thư viện Quốc gia Đức (DNB); vẫn có 40 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Climate variability of Svalbard in the first decade of the 21st century and its impact on Vestfonna ”",
+          "url": "https://orcid.org/0000-0002-3670-0864"
+         },
+         {
+          "name": "Olaf Hellwich",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2011, theo Thư viện Quốc gia Đức (DNB); vẫn có 76 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Segmentation-Based Building Analysis from Polarimetric Synthetic Aperture Radar Images”",
+          "url": "https://orcid.org/0000-0002-2871-9266"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
       }
      ],
      "networks": []
@@ -461,46 +488,6 @@
         "external": [],
         "sources": [
          "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Technische Universität Berlin — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://portal.dnb.de",
-       "researchers": {
-        "people": [
-         {
-          "name": "Dieter Scherer",
-          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2013, theo Thư viện Quốc gia Đức (DNB); vẫn có 40 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Climate variability of Svalbard in the first decade of the 21st century and its impact on Vestfonna ”",
-          "url": "https://orcid.org/0000-0002-3670-0864"
-         },
-         {
-          "name": "Olaf Hellwich",
-          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2011, theo Thư viện Quốc gia Đức (DNB); vẫn có 76 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technische Universität Berlin; luận án: “Segmentation-Based Building Analysis from Polarimetric Synthetic Aperture Radar Images”",
-          "url": "https://orcid.org/0000-0002-2871-9266"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -905,22 +892,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Albert-Ludwigs-Universität Freiburg — chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
-     "type": "university",
-     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
-     "url": "https://gepris.dfg.de/",
-     "coverage": "limited",
-     "structure": "",
-     "structureUrl": "https://gepris.dfg.de/",
-     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
-     "units": [
+      },
       {
-       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "name": "Chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Dự án viễn thám đang được DFG tài trợ.",
@@ -1352,35 +1326,70 @@
     {
      "name": "Technische Universität Dresden — Institut für Photogrammetrie und Fernerkundung",
      "type": "university",
-     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
-     "url": "https://gepris.dfg.de/",
-     "coverage": "limited",
-     "structure": "",
-     "structureUrl": "https://gepris.dfg.de/",
-     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "research": "Quang trắc ảnh (photogrammetry), viễn thám laser/LiDAR, thị giác máy tính không gian và theo dõi biến dạng bề mặt.",
+     "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte",
+     "coverage": "full",
+     "structure": "Bộ môn Quang trắc ảnh (Professur für Photogrammetrie), IPF, Đại học Kỹ thuật Dresden.",
+     "structureUrl": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte",
+     "scopeNote": "Nâng cấp từ limited (2) lên toàn bộ giáo sư và nhân sự khoa học đang công tác tại bộ môn Quang trắc ảnh (IPF); bỏ mục thư ký (Sekretariat) và cựu thành viên.",
      "units": [
       {
-       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
-       "kind": "Nhóm nghiên cứu",
+       "name": "Professur für Photogrammetrie (IPF)",
+       "kind": "Bộ môn",
        "parent": "",
-       "topics": "Dự án viễn thám đang được DFG tài trợ.",
-       "url": "https://gepris.dfg.de/",
+       "topics": "Nhánh: Quang trắc ảnh & viễn thám",
+       "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte",
        "researchers": {
         "people": [
          {
           "name": "Hans-Gerd Maas",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung",
-          "url": "https://gepris.dfg.de/person/1770888"
+          "role": "Giáo sư (Prof. Dr. habil.)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
          },
          {
           "name": "Anne Bienert",
-          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung",
-          "url": "https://gepris.dfg.de/person/320228488"
+          "role": "Nghiên cứu viên (Wissenschaftlicher Mitarbeiter; Dr.)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Milad Davoudkhani",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Frank Liebold",
+          "role": "Nghiên cứu viên (Wissenschaftlicher Mitarbeiter; Dr.)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "David Mader",
+          "role": "Nghiên cứu viên (Wissenschaftlicher Mitarbeiter; Dr.)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Felix Rocco Matzke",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Christian Mulsow",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Sebastian Preußel",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Katja Richter",
+          "role": "Nghiên cứu viên (Wissenschaftlicher Mitarbeiter; Dr.)",
+          "url": "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
          }
         ],
         "external": [],
         "sources": [
-         "https://gepris.dfg.de/"
+         "https://tu-dresden.de/bu/umwelt/geo/ipf/photogrammetrie/die-professur/beschaeftigte"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -1530,22 +1539,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Universität Bonn — Institut für Geodäsie und Geoinformation (chủ nhiệm dự án DFG về viễn thám)",
-     "type": "university",
-     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
-     "url": "https://gepris.dfg.de/",
-     "coverage": "limited",
-     "structure": "",
-     "structureUrl": "https://gepris.dfg.de/",
-     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
-     "units": [
+      },
       {
-       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
+       "name": "Institut für Geodäsie und Geoinformation (DFG)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Dự án viễn thám đang được DFG tài trợ.",
@@ -2211,6 +2207,75 @@
         "note": "",
         "checked": "2026-12-06"
        }
+      },
+      {
+       "name": "Chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được DFG tài trợ.",
+       "url": "https://gepris.dfg.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Knoke",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur für Waldinventur und nachhaltige Nutzung",
+          "url": "https://gepris.dfg.de/person/1815437"
+         },
+         {
+          "name": "Katharina Anders",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Technische Universität München / TUM School of Engineering and Design / Professur für Fernerkundungsanwendungen",
+          "url": "https://gepris.dfg.de/person/517206656"
+         },
+         {
+          "name": "Cornelius Senf",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Quantifying changes in forest structure and their impact on microclimate [509915426] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur Earth Observation for Ecosystem Management",
+          "url": "https://gepris.dfg.de/person/314224320"
+         },
+         {
+          "name": "Denise Dettmering",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
+          "url": "https://gepris.dfg.de/person/233469947"
+         },
+         {
+          "name": "Felix Müller",
+          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
+          "url": "https://gepris.dfg.de/person/507806725"
+         },
+         {
+          "name": "Christoph Holst",
+          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: 3D vibration response of structures from terrestrial laser scanning [536704264] — GEPRIS, đơn vị: Technische Universität München / Lehrstuhl für Ingenieurgeodäsie",
+          "url": "https://gepris.dfg.de/person/490898317"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gepris.dfg.de/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Uwe Stilla",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2016, theo Thư viện Quốc gia Đức (DNB); vẫn có 14 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technical University of Munich; luận án: “Context-based classification of urban structure types using spaceborne InSAR images”",
+          "url": "https://orcid.org/0000-0002-1184-0924"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
       }
      ],
      "networks": []
@@ -2441,66 +2506,6 @@
      "networks": []
     },
     {
-     "name": "Technische Universität München — chủ nhiệm dự án DFG về viễn thám (các khoa khác)",
-     "type": "university",
-     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
-     "url": "https://gepris.dfg.de/",
-     "coverage": "limited",
-     "structure": "",
-     "structureUrl": "https://gepris.dfg.de/",
-     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
-     "units": [
-      {
-       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Dự án viễn thám đang được DFG tài trợ.",
-       "url": "https://gepris.dfg.de/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Thomas Knoke",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur für Waldinventur und nachhaltige Nutzung",
-          "url": "https://gepris.dfg.de/person/1815437"
-         },
-         {
-          "name": "Katharina Anders",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Technische Universität München / TUM School of Engineering and Design / Professur für Fernerkundungsanwendungen",
-          "url": "https://gepris.dfg.de/person/517206656"
-         },
-         {
-          "name": "Cornelius Senf",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Quantifying changes in forest structure and their impact on microclimate [509915426] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur Earth Observation for Ecosystem Management",
-          "url": "https://gepris.dfg.de/person/314224320"
-         },
-         {
-          "name": "Denise Dettmering",
-          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
-          "url": "https://gepris.dfg.de/person/233469947"
-         },
-         {
-          "name": "Felix Müller",
-          "role": "Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut",
-          "url": "https://gepris.dfg.de/person/507806725"
-         },
-         {
-          "name": "Christoph Holst",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: 3D vibration response of structures from terrestrial laser scanning [536704264] — GEPRIS, đơn vị: Technische Universität München / Lehrstuhl für Ingenieurgeodäsie",
-          "url": "https://gepris.dfg.de/person/490898317"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://gepris.dfg.de/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
      "name": "Universität der Bundeswehr München — Professur für Erdbeobachtung",
      "type": "university",
      "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
@@ -2562,41 +2567,6 @@
         "external": [],
         "sources": [
          "https://gepris.dfg.de/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Technische Universität München — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://portal.dnb.de",
-       "researchers": {
-        "people": [
-         {
-          "name": "Uwe Stilla",
-          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2016, theo Thư viện Quốc gia Đức (DNB); vẫn có 14 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: Technical University of Munich; luận án: “Context-based classification of urban structure types using spaceborne InSAR images”",
-          "url": "https://orcid.org/0000-0002-1184-0924"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://portal.dnb.de"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -2869,22 +2839,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "institute",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ",
+       "name": "Institut für Physik der Atmosphäre — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -3717,22 +3674,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Universität Hamburg — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ",
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -3918,6 +3862,28 @@
         "note": "",
         "checked": "2026-12-06"
        }
+      },
+      {
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://portal.dnb.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dieter Fritsch",
+          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 7 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Stuttgart; luận án: “Integration of digital photogrammetry and terrestrial laser scanning for cultural heritage data reco”",
+          "url": "https://orcid.org/0000-0001-5069-3915"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portal.dnb.de"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
       }
      ],
      "networks": []
@@ -3984,41 +3950,6 @@
           "name": "Volker Wulfmeyer",
           "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 72 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Stuttgart; luận án: “Aircraft air data system based on the measurement of Raman and elastic backscatter via active optica”",
           "url": "https://orcid.org/0000-0003-4882-2524"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://portal.dnb.de"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Universität Stuttgart — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://portal.dnb.de",
-       "researchers": {
-        "people": [
-         {
-          "name": "Dieter Fritsch",
-          "role": "Người hướng dẫn luận án tiến sĩ (Akademischer Betreuer) có đề tài viễn thám bảo vệ năm 2014, theo Thư viện Quốc gia Đức (DNB); vẫn có 7 công bố khoa học từ 2023, nơi làm việc gần nhất theo OpenAlex: University of Stuttgart; luận án: “Integration of digital photogrammetry and terrestrial laser scanning for cultural heritage data reco”",
-          "url": "https://orcid.org/0000-0001-5069-3915"
          }
         ],
         "external": [],
@@ -4749,22 +4680,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Philipps-Universität Marburg — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ",
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -4864,22 +4782,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Georg-August-Universität Göttingen — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ",
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -5034,22 +4939,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Universität zu Köln — người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, lấy từ Thư viện Quốc gia Đức.",
-     "url": "https://portal.dnb.de",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://portal.dnb.de",
-     "scopeNote": "DNB chỉ ghi người hướng dẫn cho luận án khoảng 2011–2016; mỗi người đã được kiểm tra vẫn còn công bố từ 2023 và nơi làm việc hiện tại qua OpenAlex. Bỏ người trùng tên với người khác ngành.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ",
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám (DNB)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -5124,7 +5016,7 @@
    "id": "erlangen",
    "city": "Erlangen",
    "coordinates": [
-    11.0,
+    11,
     49.6
    ],
    "institutions": [
@@ -5176,30 +5068,75 @@
     {
      "name": "Technische Universität Braunschweig — Institut für Geodäsie und Photogrammetrie",
      "type": "university",
-     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.",
-     "url": "https://gepris.dfg.de/",
-     "coverage": "limited",
-     "structure": "",
-     "structureUrl": "https://gepris.dfg.de/",
-     "scopeNote": "Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).",
+     "research": "Trắc địa, quang trắc ảnh, viễn thám UAV/vệ tinh, cảm biến ảnh và địa tin học.",
+     "url": "https://www.tu-braunschweig.de/igp/mitarbeiter",
+     "coverage": "full",
+     "structure": "Viện Trắc địa và Quang trắc ảnh (IGP), Đại học Kỹ thuật Braunschweig.",
+     "structureUrl": "https://www.tu-braunschweig.de/igp/mitarbeiter",
+     "scopeNote": "Nâng cấp từ limited (1) lên toàn bộ giáo sư, Akademischer Rat và nhân sự khoa học từ bảng danh bạ IGP; loại bỏ thư ký và kỹ thuật viên.",
      "units": [
       {
-       "name": "Chủ nhiệm dự án DFG về viễn thám (GEPRIS)",
-       "kind": "Nhóm nghiên cứu",
+       "name": "IGP — Trắc địa, quang trắc ảnh & viễn thám",
+       "kind": "Viện nghiên cứu",
        "parent": "",
-       "topics": "Dự án viễn thám đang được DFG tài trợ.",
-       "url": "https://gepris.dfg.de/",
+       "topics": "Nhánh: Quang trắc ảnh & viễn thám",
+       "url": "https://www.tu-braunschweig.de/igp/mitarbeiter",
        "researchers": {
         "people": [
          {
-          "name": "Markus Gerke",
-          "role": "Giáo sư; chủ nhiệm dự án DFG đang chạy: Optical 3D-bridge-inspect: UAV-based inspection of complex infrastructure [501682769] — GEPRIS, đơn vị: Technische Universität Braunschweig / Institut für Geodäsie und Photogrammetrie",
-          "url": "https://gepris.dfg.de/person/21910669"
+          "name": "M. Gerke",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "B. Riedel",
+          "role": "Nghiên cứu viên cao cấp (Akademischer Rat)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "A. Alamouri",
+          "role": "Nghiên cứu viên cao cấp (Akademischer Rat)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "M. Maboudi",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "Pedro M. Achanccaray Diaz",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "K. Mawas",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "C. Berger",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "Y. Loeper",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "M. Savadkouhi",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
+         },
+         {
+          "name": "A. Papnai",
+          "role": "Nghiên cứu viên / NCS (Wissenschaftlicher Mitarbeiter)",
+          "url": "https://www.tu-braunschweig.de/igp/mitarbeiter"
          }
         ],
         "external": [],
         "sources": [
-         "https://gepris.dfg.de/"
+         "https://www.tu-braunschweig.de/igp/mitarbeiter"
         ],
         "note": "",
         "checked": "2026-12-06"

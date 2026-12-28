@@ -1,0 +1,387 @@
+{
+ "cities": [
+  {
+   "id": "taipei",
+   "city": "Taipei",
+   "coordinates": [
+    121.54,
+    25.02
+   ],
+   "institutions": [
+    {
+     "name": "ASIAA — Academia Sinica Institute of Astronomy and Astrophysics",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến và milimet (ALMA, SMA, GLT, EHT), hình thành sao và hành tinh, tiến hóa thiên hà, vũ trụ học và thiết bị thiên văn.",
+     "url": "https://www.asiaa.sinica.edu.tw/",
+     "coverage": "full",
+     "structure": "Viện Thiên văn học và Vật lý Thiên văn thuộc Viện Hàn lâm Sinica (ASIAA), Đài Bắc.",
+     "structureUrl": "https://www.asiaa.sinica.edu.tw/people/fellow.php",
+     "scopeNote": "Gồm Research Fellows và Postdoctoral Fellows chính thức (bỏ Visiting Postdoc/Scholar, Retired Staff, Administration); hồ sơ trỏ tới people/cv.php.",
+     "units": [
+      {
+       "name": "ASIAA — Research Fellows",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cán bộ nghiên cứu chính thức của viện.",
+       "url": "https://www.asiaa.sinica.edu.tw/people/fellow.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ue-Li Pen",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=pen"
+         },
+         {
+          "name": "Chin-Fei Lee",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=cflee"
+         },
+         {
+          "name": "Ming-Jye Wang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mingjye"
+         },
+         {
+          "name": "Wei-Hao Wang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=whwang"
+         },
+         {
+          "name": "Ming-Tang Chen",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mtchen"
+         },
+         {
+          "name": "Patrick Koch",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=pmkoch"
+         },
+         {
+          "name": "Li-Hwai Lin",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=lihwailin"
+         },
+         {
+          "name": "Min-Kai Lin",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mklin"
+         },
+         {
+          "name": "Yen-Ting Lin",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ytl"
+         },
+         {
+          "name": "Sheng-Yuan Liu",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=syliu"
+         },
+         {
+          "name": "Satoki Matsushita",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=satoki"
+         },
+         {
+          "name": "Nagayoshi Ohashi",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ohashi"
+         },
+         {
+          "name": "Teppei Okumura",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=tokumura"
+         },
+         {
+          "name": "Hsien Shang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=shang"
+         },
+         {
+          "name": "Michihiro Takami",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=hiro"
+         },
+         {
+          "name": "Keiichi Umetsu",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=keiichi"
+         },
+         {
+          "name": "Shiang-Yu Wang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=sywang"
+         },
+         {
+          "name": "Keiichi Asada",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=asada"
+         },
+         {
+          "name": "Chian-Chou Chen",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ccchen"
+         },
+         {
+          "name": "Ke-Jung Chen",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=kjchen"
+         },
+         {
+          "name": "Pin-Gao Gu",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=gu"
+         },
+         {
+          "name": "Kazushi Sakamoto",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ksakamoto"
+         },
+         {
+          "name": "Ya-Wen Tang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ywtang"
+         },
+         {
+          "name": "Hsi-Wei Yen",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=hwyen"
+         },
+         {
+          "name": "Yuh-Jing Hwang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=yjhwang"
+         },
+         {
+          "name": "Yi-Kuan Chiang",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ykchiang"
+         },
+         {
+          "name": "Tomomi Sunayama",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=tsunayama"
+         },
+         {
+          "name": "Shang-Min Tsai",
+          "role": "Giáo sư / Nghiên cứu viên cao cấp (ASIAA)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=smtsai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asiaa.sinica.edu.tw/people/fellow.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ASIAA — Postdoctoral Fellows",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu viên sau tiến sĩ.",
+       "url": "https://www.asiaa.sinica.edu.tw/people/postdoc.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiddo Sunny Bouwe Algera",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=hsbalgera"
+         },
+         {
+          "name": "Shih-Ying Hsu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=syhsu"
+         },
+         {
+          "name": "Jun-Sung Moon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=jsmoon"
+         },
+         {
+          "name": "Shoshannah Jane Byrne-Mamahit",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=shoshannahbyrnem"
+         },
+         {
+          "name": "Yuya Fukuhara",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=yfukuhara"
+         },
+         {
+          "name": "Soham Mandal",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=smandal"
+         },
+         {
+          "name": "William Luke Matthewson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=wlmatthewson"
+         },
+         {
+          "name": "Yusuke Mikura",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ymikura"
+         },
+         {
+          "name": "Shouvik Roy Choudhury",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=sroy"
+         },
+         {
+          "name": "Mohammed Ramiz Aktar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mraktar"
+         },
+         {
+          "name": "Daniel Thomas Baker",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=dbaker"
+         },
+         {
+          "name": "Kalyani Balkrishna Bhopi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=kbbhopi"
+         },
+         {
+          "name": "Yo-Ling Chuang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ylchuang"
+         },
+         {
+          "name": "Ni Putu Audita Placida (Nimas) Emas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=npapnemas"
+         },
+         {
+          "name": "Angelo George",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ageorge"
+         },
+         {
+          "name": "Ryuichiro Hada",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=rhada"
+         },
+         {
+          "name": "Yun-Hsin Hsu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=yuhhsu"
+         },
+         {
+          "name": "Min Chul Kam",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mkam"
+         },
+         {
+          "name": "Changseok Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=ckim"
+         },
+         {
+          "name": "Koki Kin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=kkin"
+         },
+         {
+          "name": "Shoichiro Mizukoshi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=smizukoshi"
+         },
+         {
+          "name": "Aisling Murphy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=amurphy"
+         },
+         {
+          "name": "Abdurrahman Naufal",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=anaufal"
+         },
+         {
+          "name": "Thi Bich Ngoc Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=nbngoc"
+         },
+         {
+          "name": "Po-Sheng Ou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=psou"
+         },
+         {
+          "name": "Michele Pizzardo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mpizzardo"
+         },
+         {
+          "name": "Mohit Raj Sah",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=mrsah"
+         },
+         {
+          "name": "Piyali Saha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=psaha"
+         },
+         {
+          "name": "Chan Oul Seo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=coseo"
+         },
+         {
+          "name": "Travis John Thieme",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=tjthieme"
+         },
+         {
+          "name": "Ariane Trudeau",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=atrudeau"
+         },
+         {
+          "name": "Bovornpratch (Klod) Vijarnwannaluk",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=bkvijarnwannaluk"
+         },
+         {
+          "name": "Shih-Hao Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=shwang"
+         },
+         {
+          "name": "Sangjun Cha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/cv.php?i=scha"
+         },
+         {
+          "name": "Franti\u0014sek Dinnbier",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/postdoc.php"
+         },
+         {
+          "name": "Cheryl Lau",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.asiaa.sinica.edu.tw/people/postdoc.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asiaa.sinica.edu.tw/people/postdoc.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TWN",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

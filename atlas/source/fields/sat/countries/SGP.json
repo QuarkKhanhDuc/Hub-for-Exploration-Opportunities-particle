@@ -1,0 +1,110 @@
+{
+ "cities": [
+  {
+   "id": "singapore",
+   "city": "Singapore",
+   "coordinates": [
+    103.82,
+    1.35
+   ],
+   "institutions": [
+    {
+     "name": "Nanyang Technological University (NTU) — Satellite Research Centre (SaRC)",
+     "type": "institute",
+     "research": "Thiết kế vệ tinh nhỏ, truyền thông vệ tinh, điều khiển thái độ, tải trọng quang học và điện tử vũ trụ.",
+     "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory",
+     "coverage": "full",
+     "structure": "Trung tâm Nghiên cứu Vệ tinh (SaRC), Đại học Công nghệ Nanyang (NTU), Singapore.",
+     "structureUrl": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory",
+     "scopeNote": "Toàn bộ giảng viên trong danh bạ chính thức ntu.edu.sg/sarc/about-us/faculty-directory.",
+     "units": [
+      {
+       "name": "SaRC — Faculty Directory",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Công nghệ vệ tinh nhỏ",
+       "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erick Lansard",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Gan Chee Lip",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Guan Yong Liang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Erry Gunawan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Lee Yee Hui",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Ling Keck Voon",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Sunil C. Joshi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Teo Hang Tong Edwin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Lai Changquan",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Leong Wei Lin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Li King Ho, Holden",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         },
+         {
+          "name": "Wen Bihan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntu.edu.sg/sarc/about-us/faculty-directory"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SGP",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

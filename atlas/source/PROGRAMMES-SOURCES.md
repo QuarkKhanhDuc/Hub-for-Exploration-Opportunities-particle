@@ -1,6 +1,6 @@
 # Chương trình thạc sĩ — nguồn và ghi chú kiểm tra
 
-Ngày kiểm tra: 2026-12-20. Bảng gốc: https://docs.google.com/spreadsheets/d/1IvVbYRczKdnWeK148c09PrGkFySbrCLSjklhb7mMeZU/edit?gid=1001
+Ngày kiểm tra: 2026-12-28. Bảng gốc: https://docs.google.com/spreadsheets/d/1IvVbYRczKdnWeK148c09PrGkFySbrCLSjklhb7mMeZU/edit?gid=1001
 
 Phạm vi: chương trình thạc sĩ ở châu Âu có vật lý thiên văn / thiên văn học / vũ trụ học là toàn bộ chương trình hoặc một chuyên ngành có tên; ở Pháp và Đức có thêm chương trình vật lý tổng quát có môn học hoặc thực tập thiên văn (trang chính thức). Mục "Bổ sung" do tìm trên trang chính thức của trường, cần người kiểm tra lại.
 
@@ -223,7 +223,7 @@ University of Twente — Faculty of Geo-Information Science and Earth Observatio
 - Nguồn: [1](https://msc-waves.eu/), [2](https://msc-waves.eu/fees-and-funding), [3](https://msc-waves.eu/admissions/how-to-apply), [4](https://msc-waves.eu/component/content/article/admissions?catid=8), [5](https://msc-waves.eu/eu-funding), [6](https://utwente.dreamapply.com/courses/course/23-msc-waves-water-vulnerability-engineering-spatial-sciences)
 - Ghi chú kiểm tra: Home: 'Two years, three European universities... Earth observation, hydrological modelling, machine learning, nature-based engineering, and water governance'; 'Award: Double MSc Degree, 120 ECTS; Duration: Two years, four semesters'; tracks: Spatial Water Sciences ('Satellite hydrology, geostatistics and machine learning', Y1 Padova, Y2 Twente), Water Vulnerability Engineering (Y1 Ljubljana, Y2 Padova), Spatial Water Governance and Policy (Y1 Ljubljana, Y2 Twente). Admissions page key dates: 'Application portal opens 13 October 2026; Application deadline 15 January 2027 (23:59 CET); ... Programme start 1 October 2027'; 'WAVES is taught entirely in English'. Fees page: EU/EEA €3,000/yr, non-EU €12,000/yr; self-funded totals ~€30,000 / ~€48,000 (24 months); 18 EM scholarships 2027 intake, €1,400/month, full 24 months, cover tuition/participation, insurance, fieldwork; open to any nationality. EU-funding page: coordinator University of Twente Faculty ITC; full partners Padova, Ljubljana. DreamApply: 'Awards MSc (2 Master's Degrees, 1 from each university)', 'Study language English', 'Tuition fee €6,000 per programme' (= EU rate ×2). Sheet RS/EO content: satellite hydrology, Earth observation, 'Measure water from orbit'.
 
-## Bổ sung (170)
+## Bổ sung (276)
 
 ### [Master's Degree Programme in Physics - Astrophysics](https://masters.au.dk/physics) — chuyên ngành Astrophysics
 
@@ -1792,7 +1792,7 @@ Université Paris Cité — Institut de Physique du Globe de Paris (IPGP) (Paris
 
 ### [Master Sciences de la Terre, des planètes, environnement – parcours Origine : des Planètes au Vivant (OPV), Université Paris Cité / IPGP](https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-de-la-terre-et-des-planetes-environnement-K2VO46EI/master-sciences-de-la-terre-des-planetes-environnement-parcours-origine-des-planetes-au-vivant-M66C62IQ.html) — chuyên ngành Origine : des Planètes au Vivant
 
-Université Paris Cité – Institut de Physique du Globe de Paris (Paris, FRA).
+Université Paris Cité — Institut de Physique du Globe de Paris (Paris, FRA).
 
 - Bằng: Master (M1+M2) · 2 năm (M1 + M2); thực tập tối thiểu 2 tháng (M1) và 5 tháng (M2, từ tháng 2) · Tiếng Pháp và tiếng Anh (M1 dạy bằng tiếng Pháp)
 - Học phí: EU/EEA: 255 €/năm (2026-27); ngoài EU nhập học 2027-28: có thể phải đóng phí phân biệt 3 950 €/năm (mức 2026-27) trừ khi được miễn – chưa rõ
@@ -1962,6 +1962,1162 @@ Julius-Maximilians-Universität Würzburg (Würzburg, DEU).
 - Hạn nộp: Nộp trực tuyến đến 15/01 (kỳ hè) và 15/07 (kỳ đông) hằng năm → đợt gần nhất 15/01/2027 (trang không tách ngoài EU/EU)
 - Nguồn: [1](https://www.physik.uni-wuerzburg.de/en/study/master/physics/), [2](https://www.physik.uni-wuerzburg.de/en/study/study-organization/application-deadlines/), [3](https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/application-and-enrolment/international-degree-seeking-students/before-arrival/costs-and-financing/), [4](https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/beitraegeundgebuehren/)
 - Ghi chú kiểm tra: Programme page: standard 4 semesters, teaching language German, start SS+WS, no restricted admission (aptitude assessment); MA Physics 120 ECTS; elective modules incl. Methods of Observational Astronomy, Introduction to Space Physics, Multi-wavelength Astronomy, Theory of Relativity, Cosmology, Theoretical Astrophysics, High Energy Astrophysics, Computational Astrophysics; 'As part of the Master's degree programme, you can specialise in the research focus areas listed below': ... 'Particles, Fields & Astronomy'; separate 'Physics International' programme exists. Deadlines page: '15 July each year for a winter semester and by 15 January each year for a summer semester', no separate international dates. JMU costs page: 'There are no tuition fees at the University of Würzburg'; fees page: 'Semester fees from summer semester 2027 onwards total €187.80'.
+
+### [Master Programme in Space Science and Technology — SpaceMaster (SpaceMaster VI)](https://www.spacemaster.eu/)
+
+Luleå University of Technology (Kiruna Space Campus) (Kiruna, SWE, coordinator); Aalto University (Espoo, FIN, partner); Cranfield University (Cranfield, GBR, partner); Czech Technical University in Prague (Prague, CZE, partner); Université de Toulouse (Toulouse, FRA, partner).
+
+- Bằng: Joint/Double MSc · 2 years (120 ECTS) · English
+- Học phí: Year 1 (LTU, 2027/28): EU/EEA/Swiss: SEK 0; Non-EU: SEK 140,000 + SEK 900 app fee. Year 2 varies by partner: Aalto (EU: €0 + €116 union; Non-EU: €17,000 + €116), Cranfield (UK/Irish: £10,890; Overseas/EU: £17,940), CTU Prague (CZK 132,000), Toulouse (€2,395 + €105 CVEC), LTU (EU: SEK 0; Non-EU: SEK 140,000, single diploma).
+- Hạn nộp: EU & Non-EU (Autumn 2027): 15 Jan 2027 (supporting documents & fee by 1 Feb 2027)
+- Học bổng: [Swedish Institute Scholarship for Global Professionals (SI GP)](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) — Full tuition + SEK 12,000/month living allowance + SEK 15,000 travel grant (34 eligible countries)
+- Học bổng: [Swedish Institute Scholarship: Pioneering Women in STEM (SI PWIS)](https://si.se/en/apply/scholarships/pioneeringwomeninstem/) — Full tuition + SEK 12,000/month living allowance + SEK 15,000 travel grant (female citizens of 10 eligible countries)
+- Nguồn: [1](https://www.spacemaster.eu/), [2](https://www.spacemaster.eu/spacemaster/programme), [3](https://www.spacemaster.eu/spacemaster/tuition--scholarships), [4](https://www.spacemaster.eu/spacemaster/applying--admissions), [5](https://www.ltu.se/en/education/programme/tmrra-master-programme-in-space-science-and-technology)
+
+### [MSc Aerospace Engineering — Track: Space](https://www.tudelft.nl/en/education/programmes/masters/ae/msc-aerospace-engineering/space) — chuyên ngành Space (Profiles: Space Engineering; Spaceflight Dynamics; Planetary Exploration)
+
+Delft University of Technology (TU Delft) (Delft, NLD).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss/Surinamese: €2,771/year (2027/28; €2,694 in 2026/27); Non-EU/EFTA (incl. UK): €26,479/year (2027/28; €25,633 in 2026/27)
+- Hạn nộp: Non-EU/EFTA (international BSc): 15 Jan; EU/EFTA (international BSc): 1 Apr; Dutch BSc & track preference registration: 1 May
+- Học bổng: [Justus & Louise van Effen Excellence Scholarship](https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships) — Full tuition + IND living expenses contribution (€14,200 for 2026/27; 2 awards per faculty; deadline 1 Dec)
+- Nguồn: [1](https://www.tudelft.nl/en/education/programmes/masters/ae/msc-aerospace-engineering/space), [2](https://www.tudelft.nl/en/education/programmes/masters/ae/msc-aerospace-engineering/master-tracks/space/programme), [3](https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances), [4](https://filelist.tudelft.nl/Studentenportal/Faculteitspecifiek/LR/Onderwijs/Education/AE%20TER%20ENG%202026-2027%20final.pdf)
+
+### [Master of Science in Aerospace Engineering (MAE)](https://www.tsaae.fr/en/programmes/masters-degree-in-aerospace-engineering)
+
+ISAE-SUPAERO (Toulouse, FRA).
+
+- Bằng: MSc · 2 years (4 semesters) · English
+- Học phí: EU/EEA/Swiss: €5,468/year (€10,936 total, 2027/28); Non-EU: €15,149/year (€30,298 total, 2027/28) + €100 application fee
+- Hạn nộp: Session 1 / Eiffel Scholarship: 27 Nov 2026 (applications opened 15 Oct 2026); subsequent regular round deadlines: Unknown (not stated on official page)
+- Học bổng: [Eiffel Excellence Scholarship](https://www.tsaae.fr/en/academics/scholarships-financial-aid/) — Unknown (not stated on official TSAAE page; national French government Master's stipend + benefits)
+- Học bổng: [ESA Academy Academic Scholarship (ISAE-SUPAERO)](https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/isae-supaero-announces-new-partnership-with-esa-academy-to-support-future-master-in-aerospace-engineering-students/) — Full tuition coverage (3 awards for ESA Member/Associate State & Canadian nationals; 2027 renewal TBC)
+- Nguồn: [1](https://www.tsaae.fr/en/programmes/masters-degree-in-aerospace-engineering), [2](https://www.tsaae.fr/en/tuition-fees/), [3](https://www.tsaae.fr/en/application-2/), [4](https://www.tsaae.fr/en/academics/scholarships-financial-aid/)
+
+### [ESPACE – Earth Oriented Space Science and Technology](https://www.tum.de/en/studies/degree-programs/detail/espace-earth-oriented-space-science-and-technology-master-of-science-msc)
+
+Technical University of Munich (TUM School of Engineering and Design) (Munich, DEU).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA: €0 + €97/semester fee; Non-EU/EEA: €6,800/semester + €97/semester fee (effective Winter 2027/28)
+- Hạn nộp: EU & Non-EU (Winter intake only): 1 Jan – 31 May
+- Học bổng: [TUM Tuition Fee Waivers (Merit-based / Hardship)](https://www.tum.de/en/studies/fees/tuition) — Full waiver of non-EU tuition fee (€97/semester fee still applies; 2-semester approval)
+- Học bổng: [TUM Scholarship for International Students](https://www.tum.de/en/studies/fees/tuition) — €500–€1,800 per semester (renewable after Semester 1)
+- Học bổng: [Deutschlandstipendium](https://www.tum.de/fileadmin/w00bfo/www/Studium/Im_Studium/Fit_for_TUM_Servicemesse/2026-09-30_FitforTUM.pdf) — €300/month for 12 months
+- Nguồn: [1](https://www.tum.de/en/studies/degree-programs/detail/espace-earth-oriented-space-science-and-technology-master-of-science-msc), [2](https://www.ed.tum.de/en/ed/studies/degree-programs/earth-oriented-space-science-and-technology-m-sc/), [3](https://www.tum.de/en/studies/fees/tuition)
+
+### [Astronautics and Space Engineering MSc](https://cranfieldspace.uk/study.html)
+
+Cranfield University (Cranfield, GBR).
+
+- Bằng: MSc · 1 year full-time (180 UK credits; 3 years part-time option) · English
+- Học phí: UK Home (incl. Irish): £15,000; Overseas/International (incl. non-resident EU): £34,300 (2027/28)
+- Hạn nộp: Rolling for October intake; Cranfield advises applying at least 12 weeks before start date (earlier for visa/ATAS)
+- Học bổng: [Cranfield University GREAT Scholarship 2027](https://www.cranfield.ac.uk/funding/funding-opportunities/cranfield-university-great-scholarship-bangladesh) — £10,000 towards tuition fees (country-specific schemes; Bangladesh deadline 17 May 2027)
+- Học bổng: [Cranfield College of Aeronautics Heritage Scholarship](https://www.cranfield.ac.uk/funding/funding-opportunities/cranfield-college-of-aeronautics-heritage-scholarship) — £5,000 tuition fee bursary (open to UK, EU & international offer holders)
+- Học bổng: [ASEAN-UK: Women in STEM Scholarships](https://www.cranfield.ac.uk/funding/funding-opportunities/british-council-scholarships-for-women-in-stem) — Full tuition + £1,731/month stipend (2026/27 rate) + travel/visa/health coverage (eligible ASEAN countries)
+- Nguồn: [1](https://cranfieldspace.uk/study.html), [2](https://www.cranfield.ac.uk/centres/centre-for-space-systems), [3](https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2027), [4](https://www.cranfield.ac.uk/courses/taught/a-to-z)
+
+### [Astronautics and Space Engineering MSc](https://www.surrey.ac.uk/postgraduate/astronautics-and-space-engineering-msc)
+
+University of Surrey (Guildford, GBR).
+
+- Bằng: MSc · 1 year full-time (180 UK credits; optional 2-year placement route subject to validation) · English
+- Học phí: Feb 2027: UK £12,900, Overseas £25,900; Sep 2027 (1 yr): UK £13,400, Overseas £26,900; Sep 2027 (2 yr w/ placement): UK £14,700, Overseas £28,200 + £1,900 placement fee
+- Hạn nộp: Feb 2027: UK 23 Jan 2027, Overseas closed; Sep 2027: UK 31 Aug 2027, Overseas 23 Jul 2027
+- Học bổng: [International Excellence Award (Postgraduate)](https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-postgraduate) — £5,000 automatic tuition fee waiver for self-funded overseas students (Feb/Sep 2027)
+- Học bổng: [University of Surrey GREAT Scholarships 2027](https://www.surrey.ac.uk/international/scholarships-and-fees/great-scholarships) — £10,000 tuition fee reduction (Bangladesh, Egypt, Ghana; deadline 28 May 2027)
+- Học bổng: [Vietnam Merit Scholarship](https://www.surrey.ac.uk/international/scholarships-and-fees) — £10,000 tuition fee award (September entry; deadline 15 Apr 2027)
+- Nguồn: [1](https://www.surrey.ac.uk/postgraduate/astronautics-and-space-engineering-msc), [2](https://www.surrey.ac.uk/international/scholarships-and-fees), [3](https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-postgraduate)
+
+### [Master of Science in Space Engineering (Laurea Magistrale in Ingegneria Spaziale)](https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/space-engineering)
+
+Politecnico di Milano — Department of Aerospace Science and Technology (Milan, ITA).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA (2026/27): income-based (ISEE) up to €3,883.04/year + €157.04–€217.04 regional tax/stamp/insurance; Non-EU (foreign BSc, without aid): €3,883.04/year + ~€217.04 mandatory fees (~€4,100.08/year max)
+- Hạn nộp: Sep 2027 (foreign BSc): 1st call 1 Oct–1 Dec 2026 (passed); 2nd call (EU & Non-EU) 12 Jan–25 Feb 2027; EU/EEA & Italy residents extra call 1–18 Mar 2027
+- Học bổng: [Politecnico di Milano Merit-Based International Scholarships (2027/28)](https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships) — Full tuition waiver + €8,000/year (Gold) or €10,000/year (Platinum) gross allowance (Early Bird call)
+- Học bổng: [DSU (Diritto allo Studio Universitario) Scholarship](https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/university-financial-aid-diritto-allo-studio-universitario-dsu) — Full tuition waiver + up to €7,419/year + 1 free meal/day (or €4,620 + housing + meal) for ISEE ≤ €26,887.93
+- Học bổng: [Invest Your Talent in Italy (IYT)](https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy) — Tuition exemption + monthly grant + Italian company internship (selected countries)
+- Nguồn: [1](https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/space-engineering), [2](https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees), [3](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines), [4](https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf)
+
+### [Space and Astronautical Engineering (LM-20)](https://corsidilaurea.uniroma1.it/en/course/33484)
+
+Sapienza Università di Roma — Dipartimento di Ingegneria Meccanica e Aerospaziale (Rome, ITA).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA: income-based ISEE (full exemption if ISEE ≤ €24,000; exact upper bracket Unknown (not stated on official English page)); Non-EU: Unknown (not stated on official English page — 2026/27 English regulations under translation)
+- Hạn nộp: Non-EU (visa-seeking): 15 May; EU/EEA & non-visa-seeking: 31 Jul (latest published 2026/27 MoveIN dates; 2027/28 call not yet posted)
+- Học bổng: [LazioDisco Regional Grant](https://www.uniroma1.it/en/pagina/exemptions-and-benefits) — Tuition reduced to €30/year fixed fee + regional stipend/housing (exact cash amount not stated on Sapienza page)
+- Học bổng: [MAECI / Foreign Government Grants](https://www.uniroma1.it/en/pagina/exemptions-and-benefits) — Tuition reduced to €30/year fixed fee for ≥9-month government grant holders
+- Nguồn: [1](https://corsidilaurea.uniroma1.it/en/course/33484), [2](https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web.pdf), [3](https://www.uniroma1.it/en/pagina/tuition-fees-and-benefits), [4](https://www.uniroma1.it/en/pagina/exemptions-and-benefits)
+
+### [Master's Programme in Aerospace Engineering — Space Track](https://www.kth.se/en/studies/master/aerospace-engineering/msc-aerospace-engineering-1.6529) — chuyên ngành Space
+
+KTH Royal Institute of Technology (School of Engineering Sciences) (Stockholm, SWE).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss: SEK 0; Non-EU/EEA/Swiss: SEK 385,000 total (2 years, 2027/28) + SEK 900 application fee
+- Hạn nộp: EU & Non-EU (Autumn 2027): 15 Jan 2027 (supporting documents & fee by 1 Feb 2027)
+- Học bổng: [KTH Scholarship](https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827) — 100% tuition fee waiver for Years 1–2 (no living allowance; deadline 15 Jan 2027)
+- Học bổng: [Swedish Institute Scholarship for Global Professionals (SI GP)](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) — Full tuition + SEK 12,000/month living allowance + SEK 15,000 travel grant (34 eligible countries)
+- Học bổng: [Swedish Institute Scholarship: Pioneering Women in STEM (SI PWIS)](https://si.se/en/apply/scholarships/pioneeringwomeninstem/) — Full tuition + SEK 12,000/month living allowance + SEK 15,000 travel grant (female citizens of 10 eligible countries)
+- Nguồn: [1](https://www.kth.se/en/studies/master/aerospace-engineering/msc-aerospace-engineering-1.6529), [2](https://www.kth.se/en/studies/master/aerospace-engineering/fees-aerospace-engineering-1.910116), [3](https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827)
+
+### [Master of Science ETH in Space Systems](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/space-systems.html)
+
+ETH Zürich (Departments D-EAPS, D-ITET, D-MAVT, D-PHYS) (Zürich, CHE).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: Swiss/Liechtenstein/qualifying resident EU-EFTA: CHF 730/semester; Non-resident international (incl. non-resident EU & non-EU): CHF 2,190/semester (2026/27 & 2027/28)
+- Hạn nộp: International BSc (Autumn 2027): 1–30 Nov 2026 (closed); Swiss BSc: 1–30 Apr 2027
+- Học bổng: [ETH Excellence Scholarship & Opportunity Programme (ESOP)](https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html) — Full tuition waiver + CHF 13,500/semester from Autumn 2027 (top 10% BSc graduates; deadline 30 Nov)
+- Nguồn: [1](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/space-systems.html), [2](https://space.ethz.ch/education/), [3](https://ethz.ch/en/studies/master/application/dates.html), [4](https://ethz.ch/students/en/studies/financial/tuition-fees.html)
+
+### [Master of Space Engineering (MSE)](https://mse.tu-berlin.de/masters-programme/curriculum/)
+
+Technische Universität Berlin — Chair of Space Technology (Berlin, DEU).
+
+- Bằng: MSc (Continuing Education) · 2 years full-time (120 ECTS; part-time & hybrid options available) · English
+- Học phí: EU & Non-EU (2026/27): €24,900 total programme fee + €379.06/semester organisation fee (continuing education programme; requires ≥1 year practical experience)
+- Hạn nộp: EU & Non-EU: Rolling year-round (recommended priority deadlines: 1 Apr for Fall intake, 1 Oct for Spring intake)
+- Học bổng: [DAAD Study Scholarships — Master Studies for All Academic Disciplines](https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200) — €992/month + insurance + travel allowance + €460/year study allowance (TU Berlin MSE offers no internal scholarships)
+- Nguồn: [1](https://mse.tu-berlin.de/masters-programme/curriculum/), [2](https://mse.tu-berlin.de/admission/fees-funding/), [3](https://mse.tu-berlin.de/faqs/)
+
+### [Master's in Satellite Technology — Advanced Space Systems (Satellitentechnologie, SaTec)](https://www.uni-wuerzburg.de/satec/)
+
+Julius-Maximilians-Universität Würzburg — Faculty of Mathematics and Computer Science (Würzburg, DEU).
+
+> Tạm ngừng tuyển sinh: Official JMU Würzburg application page states Satellite Technology (SaTec) is ending soon and directs prospective students to the new MSc in Aerospace Informatics (Luft- und Raumfahrtinformatik, https://www.uni-wuerzburg.de/studium/angebot/faecher/luri/).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU & Non-EU: €0 tuition + €187.80/semester contribution (from Summer 2027; €182.10 in WS 2026/27)
+- Hạn nộp: EU & Non-EU: 15 Mar 2026 (WS 2026/27); 2027/28 intake not posted due to programme phase-out
+- Học bổng: [Deutschlandstipendium (JMU Würzburg)](https://www.uni-wuerzburg.de/deutschlandstipendium/informationen-fuer-studierende/) — €300/month (€3,600/year)
+- Học bổng: [DAAD Study Scholarships — Master Studies for All Academic Disciplines](https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200) — €992/month + insurance + travel allowance + €460/year study allowance
+- Nguồn: [1](https://www.uni-wuerzburg.de/satec/), [2](https://www.uni-wuerzburg.de/satec/application/), [3](https://www.uni-wuerzburg.de/satec/information/), [4](https://www.uni-wuerzburg.de/studium/studienangelegenheiten/beitraegeundgebuehren/)
+
+### [Aerospace (Master of Science)](https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc)
+
+Technical University of Munich (TUM School of Engineering and Design, Campus Garching) (Garching, DEU).
+
+- Bằng: MSc · 2 years (120 ECTS) · English / German (can be studied entirely in English)
+- Học phí: EU/EEA: €0 + €97/semester fee; Non-EU/EEA: €6,800/semester + €97/semester fee (effective Winter 2027/28)
+- Hạn nộp: EU & Non-EU: Winter intake 1 Apr – 31 May; Summer intake 1 Oct – 30 Nov
+- Học bổng: [TUM Tuition Fee Waivers (Merit-based / Hardship)](https://www.tum.de/en/studies/fees/tuition) — Full waiver of non-EU tuition fee (€97/semester fee still applies; 2-semester approval)
+- Học bổng: [TUM Scholarship for International Students](https://www.tum.de/en/studies/fees/tuition) — €500–€1,800 per semester (renewable after Semester 1)
+- Học bổng: [Deutschlandstipendium](https://www.tum.de/fileadmin/w00bfo/www/Studium/Im_Studium/Fit_for_TUM_Servicemesse/2026-09-30_FitforTUM.pdf) — €300/month for 12 months
+- Nguồn: [1](https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc), [2](https://www.tum.de/en/studies/fees/tuition), [3](https://www.tum.de/fileadmin/w00bfo/www/Studium/Im_Studium/Fit_for_TUM_Servicemesse/2026-09-30_FitforTUM.pdf)
+
+### [Luft- und Raumfahrttechnik (Aerospace Engineering)](https://www.uni-stuttgart.de/studium/studienangebot/Luft--und-Raumfahrttechnik-M.Sc./)
+
+University of Stuttgart (Universität Stuttgart) (Stuttgart, DEU).
+
+- Bằng: MSc · 2 years (120 ECTS) · German
+- Học phí: EU/EEA: €0 tuition + €184/semester fee; Non-EU/EEA (Baden-Württemberg): €1,500/semester tuition + €184/semester fee (€3,000/year tuition)
+- Hạn nộp: EU & Non-EU: Winter intake 15 May – 15 Jul; Summer intake 1 Dec – 15 Jan
+- Học bổng: [Deutschlandstipendium (University of Stuttgart)](https://www.student.uni-stuttgart.de/en/financing/deutschlandstipendium/) — €300/month for 1 year (renewable)
+- Học bổng: [DAAD-STIBET I Grants (University of Stuttgart)](https://www.student.uni-stuttgart.de/studienbeginn/document/Scholarship_Info_Nov25.pdf) — €250–€400/month for 2–6 months (does not waive state tuition)
+- Nguồn: [1](https://www.uni-stuttgart.de/studium/studienangebot/Luft--und-Raumfahrttechnik-M.Sc./), [2](https://www.student.uni-stuttgart.de/en/organizing-studies/formalities/tuition-and-fees/tuition-fee/), [3](https://www.uni-stuttgart.de/en/study/application/dates/), [4](https://www.irs.uni-stuttgart.de/en/research/satellitetechnology-and-instruments/smallsatelliteprogram/flying-laptop/)
+
+### [Master in Space Technologies and Business (formerly Interdisciplinary Space Master)](https://www.uni.lu/fstm-en/study-programs/master-in-space-technologies-and-business/)
+
+University of Luxembourg (Faculty of Science, Technology and Medicine / SnT) (Esch-sur-Alzette, LUX).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU & Non-EU (2027/28): €2,000/semester (€8,000 total for 4 semesters)
+- Hạn nộp: Non-EU (2027/28): 1 Feb – 26 Mar 2027; EU (2027/28): 1 Feb – 26 Jul 2027
+- Học bổng: [The Guillaume Dupaix International Excellence Scholarship](https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/) — €5,907/semester (€11,814/year) for up to 2 years toward living and housing (no tuition waiver; deadline 24 Mar 2027)
+- Nguồn: [1](https://www.uni.lu/fstm-en/study-programs/master-in-space-technologies-and-business/), [2](https://www.uni.lu/fstm-en/study-programs/master-in-space-technologies-and-business/admissions/), [3](https://www.uni.lu/life-en/scholarships/the-guillaume-dupaix-international-excellence-scholarship/)
+
+### [Master of Science in Space Studies (Advanced Master)](https://fys.kuleuven.be/ster/education/master-space-studies)
+
+KU Leuven (Institute of Astronomy, Faculty of Science) (Leuven, BEL, coordinator); Ghent University (UGent) (Ghent, BEL, partner).
+
+- Bằng: Joint Advanced Master · 1 year full-time or 2 years part-time (60 ECTS; requires prior Master's degree) · English
+- Học phí: Unknown (not stated on official static page — programme-specific EEA/non-EEA rate served via interactive KU Leuven tuition fee calculator)
+- Hạn nộp: Non-EEA: 1 Mar (recommended); EEA: 1 Jun (recommended); Flemish Master's holders: before August
+- Học bổng: [Roger Dillemans Fund (KU Leuven)](https://giving.kuleuven.be/funds/roger-dillemans/scholarships-international-students) — Tuition fee waiver + living stipend (Note: officially suspended for 2026/27; 2027/28 status not yet confirmed)
+- Nguồn: [1](https://fys.kuleuven.be/ster/education/master-space-studies), [2](https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016979/diploma_omschrijving), [3](https://studiekiezer.ugent.be/infobrochure/en/CNSPAC/2026), [4](https://icts.kuleuven.be/apps/tuitionfees/)
+
+### [Master in Space Engineering (MISE)](https://www.uc3m.es/master/space-engineering)
+
+Universidad Carlos III de Madrid (Leganés Campus) (Leganés, ESP).
+
+- Bằng: MSc (Máster Universitario) · 1.5 years (90 ECTS) · English
+- Học phí: EU: €45.02/ECTS (€4,051.80 total for 90 ECTS); Non-EU: €84.07/ECTS (€7,566.30 total for 90 ECTS) (2026/27 public Madrid rates)
+- Hạn nộp: EU & Non-EU (2027/28): 1st period 1 Dec 2026 – 31 Jan 2027; 2nd period 1 Feb – 31 Mar 2027; 3rd period 1 Apr – 31 May 2027
+- Học bổng: [UC3M Tuition Scholarships (Call AM01-27/28)](https://www.uc3m.es/postgraduate/scholarships/main/2027) — Tuition reduction/grant (190 awards across UC3M Master's; open 2 Dec 2026 – 19 Apr 2027; exact MISE amount in call annex)
+- Học bổng: [UC3M Complete Aid to the Master's Study (AEM_UC3M)](https://www.uc3m.es/postgraduate/aid) — Full Master's tuition/aid for research-oriented degrees (annual spring call)
+- Nguồn: [1](https://www.uc3m.es/master/space-engineering), [2](https://www.uc3m.es/postgraduate/admission/process), [3](https://www.uc3m.es/postgraduate/scholarships/main/2027)
+
+### [Máster Universitario en Sistemas Espaciales (MUSE / Master in Space Systems)](https://blogs.upm.es/muse/)
+
+Universidad Politécnica de Madrid (IDR/UPM & ETSIAE) (Madrid, ESP).
+
+- Bằng: MSc (Máster Universitario) · 2 years (120 ECTS) · Spanish (some courses/seminars in English)
+- Học phí: EU/Spanish: €45.02/ECTS (€2,701.20/60 ECTS; €5,402.40 total); Non-EU non-resident: €84.07/ECTS (€5,044.20/60 ECTS; €10,088.40 total)
+- Hạn nộp: EU & Non-EU (Sep 2027 start): 1st term 20 Jan – 1 Mar 2027; 2nd term 15 Mar – 10 May 2027; 3rd term 24 May – 11 Jul 2027
+- Học bổng: [Becas Colaboración UPM & Ministerio de Educación (MEFP) Grants](https://www.upm.es/FuturosEstudiantes/BecasAyudas/Becas) — Unknown (not stated on UPM overview page; varies by annual national/departmental call)
+- Nguồn: [1](https://blogs.upm.es/muse/), [2](https://blogs.upm.es/muse/plan-estudios/), [3](https://blogs.upm.es/muse/admision/), [4](https://www.upm.es/internacional/Students/StudiesDegrees/UniversityMasters/Calendar), [5](https://www.upm.es/futurosestudiantes/estudios_titulaciones/estudiosoficialesmaster/admision?prefmt=articulo&fmt=detail&id=CON07704)
+
+### [Space Systems Engineering (MSc)](https://www.southampton.ac.uk/courses/space-systems-engineering-masters-msc)
+
+University of Southampton (Southampton, GBR).
+
+- Bằng: MSc · 1 year full-time (8 months taught + 4-month research project) · English
+- Học phí: UK Home: £14,000/year; EU & International: £36,800/year (2027/28)
+- Hạn nộp: Sep 2027 entry: International (ATAS required) 28 Jul 2027; International (other) 18 Aug 2027; UK Home 1 Sep 2027
+- Học bổng: [Dean of FEPS Global Talent Award](https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global) — £10,000 tuition fee reduction (deadline 30 Apr 2027)
+- Học bổng: [75th Anniversary Global Postgraduate Excellence Scholarships](https://www.southampton.ac.uk/study/fees-funding/scholarships/global-excellence) — £7,000 automatic tuition reduction (residents of Bangladesh, Malaysia, Pakistan, Thailand, UAE, USA, or Vietnam)
+- Học bổng: [Chevening Scholarships](https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-chevening) — Full tuition fees + monthly living allowance + travel/visa allowances
+- Nguồn: [1](https://www.southampton.ac.uk/courses/space-systems-engineering-masters-msc), [2](https://www.southampton.ac.uk/courses/fees/postgraduate.page), [3](https://www.southampton.ac.uk/study/fees-funding/postgraduate/scholarships)
+
+### [Space Science and Engineering (MSc)](https://le.ac.uk/courses/space-science-and-engineering-msc/2027)
+
+University of Leicester (Leicester, GBR).
+
+- Bằng: MSc · 1 year full-time (6 months taught + 6-month Major Project) · English
+- Học phí: UK Home: £11,600; International/EU: £25,100 (Sep 2027 entry)
+- Hạn nộp: International (visa-requiring, Sep 2027): 23 Jul 2027; UK Home: Unknown (not stated on official page)
+- Học bổng: [International Postgraduate Taught Merit Scholarship](https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship) — £5,000 automatic tuition fee discount (2026/27 & 2027/28; UK 1st-class equivalent; excludes India & Thailand domiciles)
+- Học bổng: [Chevening Scholarship](https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/chevening) — Full tuition + living stipend + travel/visa allowances
+- Nguồn: [1](https://le.ac.uk/courses/space-science-and-engineering-msc/2027), [2](https://le.ac.uk/study/postgraduates/courses/27-28), [3](https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship)
+
+### [Space Science (MSc)](https://www.gla.ac.uk/postgraduate/taught/space-science/)
+
+University of Glasgow (Glasgow, GBR).
+
+- Bằng: MSc · 1 year full-time (180 UK credits; 2 years part-time option) · English
+- Học phí: UK Home & RUK: £13,092; International & EU: £31,515 (2027/28)
+- Hạn nộp: Sep 2027 entry: International & EU 6 rolling rounds (Round 3 closes 4 Feb 2027; final Round 6 closes 8 Jul 2027); UK Home: 24 Aug 2027
+- Học bổng: [University of Glasgow Global Leadership Scholarship](https://www.gla.ac.uk/scholarships/globalleadershipscholarship/) — £10,000 tuition fee waiver (350 awards; International/EU; Space Science explicitly eligible)
+- Học bổng: [World Changers Glasgow Scholarship](https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/) — £5,000 automatic tuition fee discount (eligible countries incl. Vietnam, India, Brazil, Mexico, Indonesia, Thailand; Space Science eligible)
+- Nguồn: [1](https://www.gla.ac.uk/postgraduate/taught/space-science/), [2](https://www.gla.ac.uk/scholarships/globalleadershipscholarship/), [3](https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/)
+
+### [M.Sc. Aerospace Engineering](https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer/Aerospace-Engineering)
+
+Warsaw University of Technology (Faculty of Power and Aeronautical Engineering) (Warsaw, POL).
+
+- Bằng: MSc · 1.5 years (3 semesters, full-time; October start only) · English
+- Học phí: EU/EFTA: PLN 0; Non-EU: €2,490/semester (~€7,470 total for 3 semesters, 2026/27) + PLN 85 application fee
+- Hạn nộp: October 2027 intake: Unknown (not stated on official page — only February 2027 intake currently listed)
+- Học bổng: [Banach NAWA Scholarship Programme](https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme) — Full public university tuition waiver + PLN 2,500/month stipend + PLN 2,500 travel allowance (36 eligible countries)
+- Học bổng: [Poland My First Choice NAWA Programme](https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme) — Full public university tuition waiver + monthly living stipend (40+ eligible countries; exact PLN rate in annual call)
+- Nguồn: [1](https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer/Aerospace-Engineering), [2](https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer), [3](https://www.students.pw.edu.pl/How-to-Apply/Admission-to-M.Sc), [4](https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme)
+
+### [Aerospace Engineering — Curriculum Space (LM-20)](https://www.unibo.it/en/study/second-cycle-degree/programme/2026/6704) — chuyên ngành Curriculum Space
+
+University of Bologna (Alma Mater Studiorum) — Forlì Campus (Forlì, ITA).
+
+- Bằng: MSc (Laurea Magistrale) · 2 years (120 ECTS) · English
+- Học phí: EU & Non-EU (2026/27): income-based (ISEE / foreign family income), €157.04 first instalment + variable contribution up to ~€3,200/year full tier
+- Hạn nộp: 2027/28 restricted access (80 places): Non-EU residing abroad remote interview 18–19 Feb 2027; EU/equivalent remote interviews 17–18 May 2027 & 9–10 Sep 2027 (exact online cutoffs in 2027/28 call PDF)
+- Học bổng: [International Talents @Unibo](https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/call-for-application/en-bando_international-talents-2526_17-1-25.pdf/@@download/file/EN%20BANDO_INTERNATIONAL%20TALENTS%202526_17-1-25.pdf) — €6,500 gross/year + full tuition waiver for 2 years (30 awards; latest verified call 2025/26)
+- Học bổng: [ER.GO Regional Right-to-Study Scholarships](https://corsi.unibo.it/2cycle/AerospaceEngineering/how-to-enrol) — Income-based grant, housing, and tuition waiver (exact 2026/27 amount not stated on Unibo enrolment page)
+- Nguồn: [1](https://www.unibo.it/en/study/second-cycle-degree/programme/2026/6704), [2](https://corsi.unibo.it/2cycle/AerospaceEngineering/how-to-enrol), [3](https://corsi.unibo.it/2cycle/AerospaceEngineering/new-degree-structure-starting-from-a-y-2020-2021-curriculum-space-and-curriculum-aeronautics), [4](https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions)
+
+### [Aerospace Engineering — Space Curriculum (LM-20)](https://www.unipd.it/en/corsi-di-laurea/aerospace-engineering) — chuyên ngành Space
+
+University of Padua (Università degli Studi di Padova) (Padua, ITA).
+
+- Bằng: MSc (Laurea Magistrale) · 2 years · English
+- Học phí: EU/EEA (2026/27): income-based ISEE €0 to ~€3,000/year (exempt if ISEE ≤ €30,000; €208 first instalment); Non-EU (2026/27): €2,990/year fixed (€996.66/year for low-HDI countries)
+- Hạn nộp: Foreign qualifications / English-taught (2027/28): 2nd window closes 1 Mar 2027; Round 1/3 & domestic deadlines: Unknown (not stated on official page)
+- Học bổng: [Padua International Excellence Scholarship Programme](https://www.unipd.it/en/padua-international-excellence-scholarship-programme) — €8,000 gross/year + full tuition waiver for up to 2 years (up to 73 awards; automatic consideration)
+- Học bổng: [ESU Extraordinary Subsidies](https://www.unipd.it/en/alloggi-esu-sussidi-straordinari) — Unknown (not stated on summary page; emergency/extraordinary regional grants)
+- Nguồn: [1](https://www.unipd.it/en/corsi-di-laurea/aerospace-engineering), [2](https://academics.dii.unipd.it/aerospaziale/en/msc-degree-in-aerospace-engineering/), [3](https://www.unipd.it/en/contribuzione-studentesca), [4](https://www.unipd.it/en/ammissione-studenti-internazionali)
+
+### [Master's Programme in Meteorology, Atmospheric and Climate-System Sciences](https://www.helsinki.fi/en/degree-programmes/meteorology-atmospheric-and-climate-system-sciences-masters-programme)
+
+University of Helsinki (Faculty of Science) (Helsinki, FIN).
+
+- Bằng: MSc · 2 years (120 ECTS) · English (thesis/assignments also allowed in Finnish or Swedish)
+- Học phí: EU/EEA/Swiss: €0; Non-EU/EEA/Swiss: €15,000/year (2027 intake) + mandatory HYY student union & FSHS healthcare fees
+- Hạn nộp: EU & Non-EU (Autumn 2027 international round): 5 Jan – 19 Jan 2027
+- Học bổng: [University of Helsinki Scholarship Programme](https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme) — 50% or 100% tuition fee waiver for 2 years (no living stipend; requires ≥55 ECTS/year)
+- Nguồn: [1](https://www.helsinki.fi/en/degree-programmes/meteorology-atmospheric-and-climate-system-sciences-masters-programme), [2](https://www.helsinki.fi/en/degree-programmes/meteorology-atmospheric-and-climate-system-sciences-masters-programme/studying), [3](https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes), [4](https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme)
+
+### [Meteorology and Oceanography (Master's)](https://www.uib.no/en/studies/programmes/meteorology-and-oceanography-masters)
+
+University of Bergen (Geophysical Institute) (Bergen, NOR).
+
+- Bằng: MSc · 2 years (120 ECTS) · English / Norwegian
+- Học phí: EU/EEA/Swiss: NOK 0; Non-EU/EEA/Swiss: NOK 234,000/year (2027/28, paid in full; plus UDI living-cost proof of NOK 170,368/year)
+- Hạn nộp: Non-EU/EEA (Autumn 2027): 1 Nov – 1 Dec 2026 (closed); EU/EEA & Norway residents: 15 Apr
+- Nguồn: [1](https://www.uib.no/en/studies/programmes/meteorology-and-oceanography-masters), [2](https://www.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students), [3](https://www.uib.no/en/studies/admission-and-application/application-process-for-applicants-with-a-citizenship-from-outside-eueea-and-switzerland)
+
+### [Master of Science (MSc) in Climate Change](https://www.ku.dk/studies/masters/climate-change)
+
+University of Copenhagen (Faculty of Science) (Copenhagen, DNK).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss: DKK 0; Non-EU/EEA/Swiss: Unknown (not stated statically on official full-degree page — JS fee selector; DKK 1,120 app fee; KU 2025/26 guest reference rate is DKK 62,500/semester)
+- Hạn nộp: Non-EU/EEA/Swiss (Sep start): 15 Nov – 15 Jan; EU/EEA/Swiss: 16 Jan – 1 Mar
+- Học bổng: [Danish Government Scholarships (at University of Copenhagen)](https://www.ku.dk/studies/admission/scholarships-for-full-degree-students) — Full tuition fee waiver + DKK 11,225/month living grant (2026 level) for 22 months (automatic consideration for non-EU/EEA applicants)
+- Nguồn: [1](https://www.ku.dk/studies/masters/climate-change), [2](https://www.ku.dk/studies/admission/masters), [3](https://www.ku.dk/studies/admission/application-and-tuition-fees), [4](https://studies.ku.dk/study-abroad/guest/tuition-fees/), [5](https://www.ku.dk/studies/admission/scholarships-for-full-degree-students)
+
+### [Master's Program in Atmospheric Sciences, Oceanography and Climate Physics](https://www.su.se/english/education/course-catalogue/nm/nmtko-allm)
+
+Stockholm University (Department of Meteorology) (Stockholm, SWE).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss: SEK 0; Non-EU/EEA/Swiss: SEK 280,000 total for 2 years (SEK 70,000/semester, Autumn 2027)
+- Hạn nộp: International/1st round (Autumn 2027): 14–15 Jan 2027 (SU catalogue lists 14 Jan; Universityadmissions.se lists 15 Jan); 2nd round (EU/EEA): 15 Mar – 15 Apr 2027
+- Học bổng: [Stockholm University Scholarship Scheme](https://www.su.se/scholarships) — Full tuition fee waiver (no living expenses; non-EU/EEA first-round applicants)
+- Học bổng: [Swedish Institute Scholarships (SI GP / Pioneering Women in STEM)](https://www.su.se/scholarships) — Full tuition + SEK 12,000/month living allowance + travel grant (eligible countries; check annual programme list)
+- Nguồn: [1](https://www.su.se/english/education/course-catalogue/nm/nmtko-allm), [2](https://www.su.se/scholarships), [3](https://utbildning.su.se/english/education/how-to-apply/costs-fees-and-scholarships/tuition-fee-payment-timeline-autumn-semester-2027), [4](https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/)
+
+### [Master of Science ETH in Atmospheric and Climate Science](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/atmosphaere-und-klima.html)
+
+ETH Zürich (Institute for Atmospheric and Climate Science, D-USYS & D-EAPS) (Zürich, CHE).
+
+- Bằng: MSc · 1.5 years (90 ECTS) · English
+- Học phí: Swiss/Liechtenstein/qualifying resident EU-EFTA: CHF 730/semester; Non-resident international (incl. non-resident EU & non-EU): CHF 2,190/semester
+- Hạn nộp: International BSc (Autumn 2027): 1–30 Nov 2026 (closed); Swiss BSc: 1–30 Apr 2027
+- Học bổng: [ETH Excellence Scholarship & Opportunity Programme (ESOP)](https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html) — Full tuition waiver + CHF 13,500/semester from Autumn 2027 (deadline 30 Nov)
+- Học bổng: [Earth Science Excellence Master's Scholarship (EASE)](https://eaps.ethz.ch/en/studies/master/prospective-students/scholarships.html) — Full tuition waiver + study and living costs (exact CHF figure in directive PDF; applied via ESOP)
+- Nguồn: [1](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/atmosphaere-und-klima.html), [2](https://eaps.ethz.ch/en/studies/master/atmospheric-climate-science.html), [3](https://ethz.ch/students/en/studies/financial/tuition-fees.html), [4](https://ethz.ch/en/studies/master/application/dates.html)
+
+### [Master of Science ETH in Earth Sciences](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/earth-sciences.html)
+
+ETH Zürich (Department of Earth and Planetary Sciences, D-EAPS) (Zürich, CHE).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: Swiss/Liechtenstein/qualifying resident EU-EFTA: CHF 730/semester; Non-resident international (incl. non-resident EU & non-EU): CHF 2,190/semester
+- Hạn nộp: International BSc (Autumn 2027): 1–30 Nov 2026 (closed); Swiss BSc: 1–30 Apr 2027
+- Học bổng: [ETH Excellence Scholarship & Opportunity Programme (ESOP)](https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html) — Full tuition waiver + CHF 13,500/semester from Autumn 2027 (deadline 30 Nov)
+- Học bổng: [Earth Science Excellence Master's Scholarship (EASE)](https://eaps.ethz.ch/en/studies/master/prospective-students/scholarships.html) — Full tuition waiver + study and living costs (exact CHF figure in directive PDF; applied via ESOP)
+- Nguồn: [1](https://ethz.ch/en/studies/master/degree-programmes/system-oriented-natural-sciences/earth-sciences.html), [2](https://eaps.ethz.ch/en/studies/master/earth-sciences.html), [3](https://ethz.ch/students/en/studies/financial/tuition-fees.html), [4](https://ethz.ch/en/studies/master/application/dates.html)
+
+### [MSc Climate Physics](https://www.uu.nl/en/masters/climate-physics)
+
+Utrecht University (Faculty of Science / IMAU) (Utrecht, NLD).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss/Surinamese: €2,771/year (2027/28; €2,694 in 2026/27); Non-EU/EEA: €26,100/year on UU tuition page (€25,306 in 2026/27; note UU overview page lists €22,000 for 2027/28)
+- Hạn nộp: Sep 2027: Scholarships 1 Feb; Non-EU 1 Apr; EU 1 Jun. Feb intake: Non-EU 1 Sep; EU 15 Oct
+- Học bổng: [NL Scholarship (Utrecht University)](https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship) — €5,000, €10,000, or €15,000 (first year only; non-EU/EEA Sep starters; deadline 1 Feb)
+- Học bổng: [Bright Minds Fellowships (Utrecht University)](https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/bright-minds-fellowships) — €5,000 or €10,000 (EU/EEA students; ~10 awards; deadline 1 Feb)
+- Nguồn: [1](https://www.uu.nl/en/masters/climate-physics), [2](https://www.uu.nl/en/masters/climate-physics/study-programme), [3](https://www.uu.nl/en/masters/climate-physics/tuition-fees-and-financial-support), [4](https://www.uu.nl/en/masters/climate-physics/application-and-admission/degree-from-a-non-dutch-university)
+
+### [International Master's Program in Geophysics](https://www.geo.lmu.de/geoumwelt/en/studies/degree-programs/master-geophysics/)
+
+Ludwig-Maximilians-Universität München (LMU München) (Munich, DEU, coordinator); Technical University of Munich (TUM School of Engineering and Design) (Munich, DEU, partner).
+
+- Bằng: Joint MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA & Non-EU/EEA: €0 tuition (explicitly exempt from TUM third-country tuition fees) + €97/semester Studierendenwerk contribution
+- Hạn nộp: Winter 2027/28 (opens 1 Nov 2026 via LMU): Non-EU 28 Feb 2027; EU/EEA 15 Jul 2027 (subject to finalisation under campusLMU migration)
+- Học bổng: [Deutschlandstipendium (LMU / TUM)](https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/deutschlandstipendium/application/) — €300/month for 1 year (renewable)
+- Học bổng: [SIST LMU Study & Completion Scholarships](https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/scholarships-for-international-students/) — Need-based grants for enrolled international students (exact monthly rate in call PDF; LMU Nothilfe €650 one-time)
+- Nguồn: [1](https://www.geo.lmu.de/geoumwelt/en/studies/degree-programs/master-geophysics/), [2](https://www.geo.lmu.de/geoumwelt/en/studies/degree-programs/master-geophysics/for-prospective-students/), [3](https://www.ed.tum.de/en/ed/studies/degree-programs/geophysics-m-sc/), [4](https://www.lmu.de/en/workspace-for-students/abc-study-guide/semester-fees-for-the-munich-student-union/)
+
+### [MSc Atmosphere, Ocean and Climate](https://www.reading.ac.uk/ready-to-study/study/subject-area/meteorology-and-climate-pg/msc-atmosphere-oceans-and-climate)
+
+University of Reading (Department of Meteorology) (Reading, GBR).
+
+- Bằng: MSc · 1 year full-time (180 UK credits; 2-year part-time option) · English
+- Học phí: UK/Irish Home: £13,600; EU & International: £32,850 (2027/28)
+- Hạn nộp: Rolling for Sep entry; recommended cutoffs: International (visa) 1 Jul, UK Home 1 Aug
+- Học bổng: [Master's Excellence Scholarship 2027/28](https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/postgraduate-scholarships) — £4,000–£10,000 tuition fee reduction (international students; automatic consideration)
+- Học bổng: [Climate Stripes Scholarship](https://www.reading.ac.uk/ready-to-study/study/Fees-and-funding/scholarships/climate-stripes-scholarship) — £10,000 total (£5,000 tuition reduction + £5,000 living grant; 2027 deadlines TBC)
+- Học bổng: [UK Century Ahead Scholarship 2027/28](https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/postgraduate-scholarships) — £3,500 tuition fee reduction (UK fee-paying students; deadline 30 Apr 2027)
+- Nguồn: [1](https://www.reading.ac.uk/ready-to-study/study/subject-area/meteorology-and-climate-pg/msc-atmosphere-oceans-and-climate), [2](https://www.reading.ac.uk/progspecs/pdf25/PFTAOCM25.pdf), [3](https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply)
+
+### [Oceanography (MSc)](https://www.southampton.ac.uk/courses/oceanography-masters-msc)
+
+University of Southampton (National Oceanography Centre Southampton) (Southampton, GBR).
+
+- Bằng: MSc · 1 year full-time · English
+- Học phí: UK Home: £14,500; EU & International: £35,200 (2027/28; £2,000 deposit for international)
+- Hạn nộp: UK, EU & International (Sep 2027 entry): 28 Jul 2027 (midday UK time; may close early)
+- Học bổng: [Dean of FELS Global Talent Award](https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global) — £10,000 tuition fee reduction (up to 5 awards; self-funded international students; deadline 30 Apr 2027)
+- Học bổng: [75th Anniversary Global Postgraduate Excellence Scholarships](https://www.southampton.ac.uk/study/fees-funding/scholarships/global-excellence) — £7,000 automatic tuition reduction (residents of Bangladesh, Malaysia, Pakistan, Thailand, UAE, USA, or Vietnam)
+- Nguồn: [1](https://www.southampton.ac.uk/courses/oceanography-masters-msc), [2](https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global), [3](https://www.southampton.ac.uk/study/fees-funding/scholarships/global-excellence)
+
+### [Climate and Atmospheric Science (MRes)](https://courses.leeds.ac.uk/g223/climate-and-atmospheric-science-mres)
+
+University of Leeds (School of Earth, Environment and Sustainability) (Leeds, GBR).
+
+- Bằng: MRes · 1 year full-time (180 UK credits) · English
+- Học phí: UK Home: £14,700; International & EU: £33,800 (2027/28)
+- Hạn nộp: Sep 2027 entry: International 30 Jul 2027; UK Home 10 Sep 2027
+- Học bổng: [Masters International Excellence Scholarships 2027](https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027) — £3,000, £6,000, or £16,000 tuition discount (Round 1: 28 Feb 2027; Round 2: 16 May 2027)
+- Học bổng: [Masters International Regional Scholarships 2027](https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027) — £6,000 automatic tuition reduction (eligible countries incl. Vietnam, India, Japan, South Korea, Taiwan, Thailand, Mexico, USA)
+- Học bổng: [Leeds Masters Scholarships](https://www.leeds.ac.uk/scholarship/5/leeds-masters-scholarships-2026) — £7,000 award for eligible UK fee-paying students (2027 cycle opens spring 2027)
+- Nguồn: [1](https://courses.leeds.ac.uk/g223/climate-and-atmospheric-science-mres), [2](https://catalogue.leeds.ac.uk/Programme/202627?code=MOR-ENV%2FCAS), [3](https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027)
+
+### [Master Sciences de l'océan, de l'atmosphère et du climat (SOAC)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/masters/sciences-ocean-atmosphere-climat)
+
+Sorbonne Université (Faculté des Sciences et Ingénierie) (Paris, FRA).
+
+- Bằng: Master (M1+M2) · 2 years (120 ECTS) · French
+- Học phí: EU/EEA/Swiss/Quebec: €255/year + €105 CVEC; Non-EU: €3,941/year + €105 CVEC (2026/27; non-EU partial waiver to €255 available upon request)
+- Hạn nộp: M1 (Mon Master, 2026/27 reference): 17 Feb – 16 Mar 2026 (2027/28 dates not yet published); M2 & Non-EU (eCandidat / Études en France): varies by track and country
+- Học bổng: [Programme de bourses France Excellence Eiffel 2027/2028](https://www.sorbonne-universite.fr/actualites/programme-de-bourses-france-excellence-eiffel) — National French government Master's scholarship for 12–24 months + tuition exemption (SU internal deadline 23 Nov 2026)
+- Học bổng: [Bourses passeports pour le master (Sorbonne Université)](https://sciences.sorbonne-universite.fr/vie-de-campus-sciences/aides-sociales-financieres/bourses-passeports-pour-le-master) — €10,000/year (Faculty of Science & Engineering merit/social grant)
+- Nguồn: [1](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/masters/sciences-ocean-atmosphere-climat), [2](https://sciences.sorbonne-universite.fr/en/masters/master-ocean-atmosphere-and-climate-sciences/meteorology-oceanography-climate-engineering), [3](https://www.sorbonne-universite.fr/formation-et-vie-etudiante/candidater-et-sinscrire/modalites-dinscription-et-couts-des-etudes), [4](https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/master)
+
+### [M.Sc. Ocean and Climate Physics](https://www.uni-hamburg.de/en/campuscenter/studienangebot/studiengang.html?programID=1242674105)
+
+Universität Hamburg (Institute of Oceanography, IfM) (Hamburg, DEU).
+
+- Bằng: MSc · 2 years (4 semesters) · English
+- Học phí: EU/EEA & Non-EU: €0 tuition + €402/semester contribution (Winter 2026/27; includes nationwide semester ticket)
+- Hạn nộp: EU & Non-EU (Winter intake only): 15 Feb – 31 Mar
+- Học bổng: [Deutschlandstipendium (Universität Hamburg)](https://www.uni-hamburg.de/en/deutschlandstipendium/bewerber.html) — €300/month for 1 year (renewable; open to all nationalities)
+- Nguồn: [1](https://www.uni-hamburg.de/en/campuscenter/studienangebot/studiengang.html?programID=1242674105), [2](https://www.ifm.uni-hamburg.de/en/education/master.html), [3](https://www.ifm.uni-hamburg.de/en/education/master/04-application.html), [4](https://www.uni-hamburg.de/en/campuscenter/studienorganisation/studienverlauf/beitraege-gebuehren/semesterbeitrag.html)
+
+### [Master of Science (M.Sc.) Marine Geosciences](https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-marine-geosciences-master-1-fach.pdf)
+
+Christian-Albrechts-Universität zu Kiel (Kiel University) (Kiel, DEU); GEOMAR Helmholtz Centre for Ocean Research Kiel (Kiel, DEU, partner).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA: €403/semester mandatory fee (Winter 2026/27); Non-EU tuition policy: Unknown (not stated on official page retrieved)
+- Hạn nộp: Unknown (not stated on official page retrieved; Winter semester start only per FPO 2027)
+- Nguồn: [1](https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-marine-geosciences-master-1-fach.pdf), [2](https://www.studservice.uni-kiel.de/sta/fachpruefungsordnung-marine-geosciences-master-1-fach-2020.pdf), [3](https://asta.uni-kiel.de/en/service/semesterbeitrag/)
+
+### [Meteorology and Climate Science (MSc)](https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/meteorology-and-climate-science-masters-programme)
+
+University of Vienna (Department of Meteorology and Geophysics) (Vienna, AUT).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/CH: €0 tuition + €26.20/semester ÖH fee (4+2 semesters); Non-EU/EEA: €726.72 tuition + €26.20 ÖH (€752.92/semester)
+- Hạn nộp: Winter 2027/28: Non-EU 31 May – 28 Jun 2027; EU/EEA 12 Jul – 5 Sep 2027. Summer 2027: Non-EU 16 Nov 2026 – 7 Jan 2027; EU/EEA 16 Nov 2026 – 5 Feb 2027
+- Học bổng: [University of Vienna Merit Scholarship (Leistungsstipendium)](https://studienpraeses.univie.ac.at/stipendien/) — Unknown (not stated on official summary page; annual merit award for enrolled students)
+- Nguồn: [1](https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/meteorology-and-climate-science-masters-programme), [2](https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines), [3](https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee)
+
+### [Geosciences (Master's)](https://www.uio.no/english/studies/programmes/geosciences-master/)
+
+University of Oslo (Department of Geosciences) (Oslo, NOR).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss: NOK 0 tuition (+ semester fee); Non-EU/EEA/Swiss: NOK 218,000/year (2027/28; NOK 295,000/year in 2026/27)
+- Hạn nộp: Autumn intake: Non-EU/EEA 15 Oct – 1 Dec; EU/EEA & Swiss 1 Feb – 1 Mar / 15 Apr
+- Nguồn: [1](https://www.uio.no/english/studies/programmes/geosciences-master/), [2](https://www.uio.no/english/studies/programmes/geosciences-master/programme-options/), [3](https://www.uio.no/english/studies/admission/tuition/table-of-costs/), [4](https://www.uio.no/english/studies/admission/master/)
+
+### [MSc Earth Surface and Water](https://www.uu.nl/en/masters/earth-surface-and-water)
+
+Utrecht University (Utrecht, NLD).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA/Swiss: €2,771/year (2027/28; €2,694 in 2026/27); Non-EU/EEA: €26,100/year on UU tuition page (€25,306 in 2026/27; note UU overview page displays €22,000 for 2027/28)
+- Hạn nộp: Sep intake (opens 1 Oct): Scholarships 1 Feb; Non-EU/EEA 1 Apr; EU/EEA 1 Jun
+- Học bổng: [NL Scholarship (Utrecht University)](https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship) — €5,000, €10,000, or €15,000 (first year only; non-EU/EEA; deadline 1 Feb)
+- Học bổng: [Bright Minds Fellowships (Utrecht University)](https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/bright-minds-fellowships) — €5,000 or €10,000 (EU/EEA students; ~10 awards; deadline 1 Feb)
+- Nguồn: [1](https://www.uu.nl/en/masters/earth-surface-and-water), [2](https://students.uu.nl/en/geo/esw/academics/courses), [3](https://www.uu.nl/en/masters/earth-surface-and-water/tuition-fees-and-financial-support), [4](https://www.uu.nl/en/masters/earth-surface-and-water/application-and-admission/degree-from-a-non-dutch-university)
+
+### [Master's in Earth System Sciences (formerly Earth and Environment)](https://www.wur.nl/en/education/master/masters-earth-system-sciences)
+
+Wageningen University & Research (Wageningen, NLD).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA: €2,771/year (2027/28; €2,694 in 2026/27); Non-EU/EEA: €22,560/year (2027/28; €21,900 in 2026/27)
+- Hạn nộp: Sep intake: Non-EU/EFTA Studielink 15 Apr (docs 1 May; scholarship cutoff 1 Dec 2026); EU/EFTA Studielink 15 Jun (docs 1 Jul)
+- Học bổng: [WU Excellence Programme](https://www.wur.nl/en/education/master/study-expenses-masters/scholarships) — Full tuition fee waiver for 24 months (selected non-EU/non-EFTA countries; GPA ≥80%; MSc app before 1 Dec)
+- Học bổng: [Africa Scholarship Programme (ASP) / Anne van den Ban Fund (ABF)](https://www.wur.nl/en/education/master/study-expenses-masters/scholarships) — Full tuition, living allowance, travel, visa, and health insurance for 24 months (eligible countries)
+- Học bổng: [NL Scholarship (Wageningen University)](https://www.wur.nl/en/education/master/study-expenses-masters/scholarships) — €5,000, €10,000, or €15,000 (8 awards; invitation-only from 1 Feb, deadline 1 May)
+- Nguồn: [1](https://www.wur.nl/en/education/master/masters-earth-system-sciences), [2](https://www.wur.nl/en/education/master/study-expenses-masters/tuition-fees-and-study-finances), [3](https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme), [4](https://www.wur.nl/en/education/master/study-expenses-masters/scholarships)
+
+### [Geophysics for Earth and Climate Processes, Risks and Resources (LM-79)](https://www.geoscienze.unipd.it/en/geophysics-natural-risks-and-resources)
+
+University of Padua (Università degli Studi di Padova) (Padua, ITA).
+
+- Bằng: MSc (Laurea Magistrale) · 2 years (120 ECTS) · English
+- Học phí: EU/EEA: income-based ISEE (exact upper cap Unknown — not stated on summary page); Non-EU (2026/27): €2,990/year fixed (€996.66/year for low-HDI countries)
+- Hạn nộp: 2027/28 international calls: Call 1 closed 15 Nov 2026; Call 2 (EU & Non-EU) 1 Dec 2026 – 1 Mar 2027; Call 3 (EU & Italy residents) 1 Apr – 1 Jun 2027
+- Học bổng: [Padua International Excellence Scholarship Programme](https://www.unipd.it/en/padua-international-excellence-scholarship-programme) — €8,000 gross/year + full tuition waiver for up to 2 years (up to 73 awards; automatic consideration)
+- Học bổng: [University of Padua Full Fee Waivers for International Students](https://www.unipd.it/en/esoneri-totali-studenti-internazionali) — Full tuition fee waiver (100 awards; recipient pays regional tax and stamp duty only)
+- Nguồn: [1](https://www.geoscienze.unipd.it/en/geophysics-natural-risks-and-resources), [2](https://www.unipd.it/en/corsi-di-laurea/geophysics-earth-and-climate-processes-risks-and-resources), [3](https://www.unipd.it/en/contribuzione-studentesca), [4](https://www.dissgea.unipd.it/en/international-students-202728-applications)
+
+### [Science of Climate (LM-17 / LM-79)](https://corsi.unibo.it/2cycle/ClimateScience/overview)
+
+University of Bologna (Alma Mater Studiorum) (Bologna, ITA).
+
+- Bằng: MSc (Laurea Magistrale) · 2 years (120 ECTS) · English
+- Học phí: EU/ISEE-based: €157.04 fixed + income-based variable contribution (max cap Unknown — not stated on HTML page); Non-EU flat tax (2026/27): €600 + €157.04 (developing countries) or €1,200 + €157.04 (non-OECD countries)
+- Hạn nộp: 2026/27 reference (2027/28 call not yet published): Non-EU residing abroad 4 Feb – 27 May 2026; EU/equivalent by 30 Sep 2026
+- Học bổng: [International Talents @Unibo](https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/call-for-application/en-bando_international-talents-2526_17-1-25.pdf/@@download/file/EN%20BANDO_INTERNATIONAL%20TALENTS%202526_17-1-25.pdf) — €6,500 gross/year + full tuition waiver for 2 years (30 awards; latest verified call 2025/26)
+- Học bổng: [ER.GO Regional Right to Higher Education Grants](https://www.unibo.it/en/study/study-grants-and-subsidies) — Need-based grant, housing, canteen benefits, and full tuition waiver (exact 2026/27 amount in ER.GO PDF)
+- Nguồn: [1](https://corsi.unibo.it/2cycle/ClimateScience/overview), [2](https://www.unibo.it/en/study/second-cycle-degree/programme/2025/5895), [3](https://corsi.unibo.it/2cycle/ClimateScience/how-to-enrol), [4](https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries)
+
+### [Erasmus Mundus Joint Master in sustainable ocean services and Marine Environment (sosMER, successor to MER+/MER2030)](https://merconsortium.eu/)
+
+Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU) (Plentzia, ESP, coordinator); University of Southampton (Southampton, GBR, partner); Université de Bordeaux (Bordeaux, FRA, partner); Université de Liège (Liège, BEL, partner); Universidade dos Açores (Ponta Delgada, PRT, partner).
+
+- Bằng: EMJM · 2 years (120 ECTS) · English
+- Học phí: Programme Country (EU/EEA): €4,500/year (€9,000 total); Partner Country (Non-EU): €9,000/year (€18,000 total)
+- Hạn nộp: 2027–2029 intake (opens 10 Jan 2027): Eligibility check 20 Feb 2027; EMSS scholarship app 21 Mar 2027; Self-funded app 15 May 2027
+- Học bổng: [Erasmus Mundus Student Scholarships (EMSS)](https://merconsortium.eu/costs/erasmus-mundus-student-scholarships-emss/) — Full tuition/participation fee waiver + €1,400/month living allowance for up to 24 months
+- Nguồn: [1](https://merconsortium.eu/), [2](https://merconsortium.eu/partners/mer-partnership/), [3](https://merconsortium.eu/participation-costs/), [4](https://merconsortium.eu/costs/erasmus-mundus-student-scholarships-emss/), [5](https://erasmus-plus.ec.europa.eu/opportunities/organisations/cooperation-among-organisations-and-institutions/erasmus-mundus-joint-masters)
+
+### [Hydrology and Water Resources Management (MSc)](https://www.imperial.ac.uk/study/courses/postgraduate-taught/hydrology/)
+
+Imperial College London (Department of Civil and Environmental Engineering) (London, GBR).
+
+- Bằng: MSc · 1 year full-time · English
+- Học phí: UK Home: £20,350; Overseas/EU: £47,250 (2027 entry) + £90 application fee
+- Hạn nộp: 2027 entry staged rounds (Home & Overseas): Round 2 closes 6 Jan 2027; Round 3 closes 10 Mar 2027; Round 4 closes 28 Apr 2027
+- Học bổng: [Imperial Inspires Scholarships (Postgraduate Taught)](https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/) — £15,000/year toward tuition/living (Overseas fee-paying students; invitation-based; 300+ awards)
+- Học bổng: [The Aziz Foundation / Imperial College Hydrology Scholarship](https://www.imperial.ac.uk/civil-engineering/prospective-students/postgraduate-taught-admissions/environmental-engineering-msc-courses/aziz-foundation--imperial-college-hydrology-scholarship/) — Full UK Home tuition fee (up to 1 award; deadline 30 Apr 2027)
+- Học bổng: [CEE Departmental MSc Tuition Fee Scholarships](https://www.imperial.ac.uk/civil-engineering/prospective-students/postgraduate-taught-admissions/scholarships-and-funding/) — Partial tuition waiver for Home and Overseas applicants (up to 30 awards)
+- Nguồn: [1](https://www.imperial.ac.uk/study/courses/postgraduate-taught/hydrology/), [2](https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/), [3](https://www.imperial.ac.uk/civil-engineering/prospective-students/postgraduate-taught-admissions/scholarships-and-funding/)
+
+### [Marine Geosciences (M.Sc.)](https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/marine-geosciences-master)
+
+University of Bremen (Faculty 05: Geosciences / MARUM) (Bremen, DEU).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: EU/EEA & Non-EU: €0 tuition + €443.40/semester contribution (Winter 2026/27; €423.40 Summer 2027)
+- Hạn nộp: EU & Non-EU: Winter intake 1 Mar – 30 Apr; Summer intake 1 Dec – 15 Jan
+- Học bổng: [Deutschlandstipendium (University of Bremen)](https://www.uni-bremen.de/en/deutschlandstipendiat) — €300/month (~100 awards annually; 2027/28 call opens July 2027)
+- Học bổng: [DAAD Scholarships (external funding overview)](https://www.uni-bremen.de/en/studies/starting-your-studies/international-studies/internships-abroad/daad-scholarships) — Varies by DAAD programme (listed on Bremen international funding page)
+- Nguồn: [1](https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/marine-geosciences-master), [2](https://www.fb5.uni-bremen.de/page.php?pageid=1056&langid=EN), [3](https://www.uni-bremen.de/en/studies/starting-your-studies/formalitaeten/re-registration-and-semester-fee)
+
+### [Geophysics (MS)](https://english.hi.is/geophysics/ms)
+
+University of Iceland (Háskóli Íslands) (Reykjavík, ISL).
+
+- Bằng: MSc · 2 years (120 ECTS) · English / Icelandic (teaching material in English; international programme)
+- Học phí: Icelandic & EU/EEA/EFTA: ISK 0 tuition + ISK 100,000/year registration fee; Non-EU/EEA/EFTA (2027/28): ISK 3,250,000/year + ISK 20,000 app fee
+- Hạn nộp: 2027/28 intake: International (incl. non-Nordic EU & non-EU) 15 Dec – 1 Feb 2027; Icelandic & Nordic 15 Apr (Autumn) / 15 Oct (Spring)
+- Học bổng: [University of Iceland Scholarship Programme for Non-EEA/EFTA Students](https://english.hi.is/study/apply/scholarship-programme-non-eeaefta-students) — Full 2-year tuition fee waiver (application/registration fees and living expenses not covered; Earth Sciences eligible)
+- Nguồn: [1](https://english.hi.is/geophysics/ms), [2](https://english.hi.is/study/apply/university-fees-including-tuition-fees), [3](https://english.hi.is/study/apply/application-deadline), [4](https://english.hi.is/study/apply/scholarship-programme-non-eeaefta-students)
+
+### [Master of Science (Advanced) in Astronomy and Astrophysics](https://programsandcourses.anu.edu.au/2027/program/vscaa)
+
+Australian National University (ANU) (Canberra, AUS).
+
+- Bằng: MSc (Advanced) · 2 years full-time (96 units) · English
+- Học phí: Domestic: Unknown (not stated in AUD on 2027 programme page); International: AU$57,640/year (2027 indicative)
+- Hạn nộp: 2027 intakes: Domestic Sem 1 13 Feb 2027, Sem 2 17 Jul 2027; International Sem 1 31 Dec 2026, Sem 2 15 May 2027
+- Học bổng: [Master of Science (Advanced) in Astronomy and Astrophysics Scholarship](https://study.anu.edu.au/scholarships/find-scholarship/master-science-advanced-astronomy-and-astrophysics-scholarship) — Up to AU$20,000 over 1 year (continuing students with ≥48 units and WAM ≥80%)
+- Học bổng: [ANU Chancellor's International Scholarship](https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship) — 25% or 50% tuition fee reduction for degree duration (up to 200 awards; automatic consideration)
+- Nguồn: [1](https://programsandcourses.anu.edu.au/2027/program/vscaa), [2](https://study.anu.edu.au/apply/domestic-postgraduate), [3](https://study.anu.edu.au/apply/international-applications)
+
+### [Master of Engineering Science (Space Systems Engineering)](https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-space-systems-engineering) — chuyên ngành Space Systems Engineering
+
+UNSW Sydney (Kensington Campus) (Sydney, AUS).
+
+- Bằng: MEngSc · 2 years full-time (96 UOC; 1.3–1.7 years with cognate RPL) · English
+- Học phí: Domestic CSP: AU$10,000/year; Domestic Full-fee: AU$47,000/year; International: AU$64,000/year (2027 indicative)
+- Hạn nộp: 2027 intakes (Terms 1/2/3): Domestic 26 Jan / 11 May / 24 Aug 2027; International offshore 15 Nov 2026 / 25 Feb 2027 / 10 Jun 2027 (onshore 14 Jan / 29 Apr / 12 Aug 2027)
+- Học bổng: [UNSW International Scientia Coursework Scholarship](https://www.unsw.edu.au/study/your-future/international-scholarships) — Full tuition fee support or AU$20,000/year for minimum degree duration
+- Học bổng: [Australia's Global University Award](https://www.unsw.edu.au/study/your-future/international-scholarships) — AU$10,000 one-off tuition reduction (automatic consideration)
+- Học bổng: [UNSW International Student Award](https://www.unsw.edu.au/study/your-future/international-scholarships) — 20% tuition fee reduction each year (eligible countries, 2026–2027 starters)
+- Nguồn: [1](https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-space-systems-engineering), [2](https://www.unsw.edu.au/study/how-to-apply/application-deadline-dates), [3](https://www.unsw.edu.au/study/international-students/admissions-info)
+
+### [Master of Science (Earth Sciences)](https://study.unimelb.edu.au/find/courses/graduate/master-of-science-earth-sciences/)
+
+The University of Melbourne (Parkville Campus) (Melbourne, AUS).
+
+- Bằng: MSc · 2 years full-time (200 credit points) · English
+- Học phí: Domestic CSP: Unknown (not stated on course page); Domestic Full-fee: AU$42,624/year; International: AU$64,640/year (2027 schedule)
+- Hạn nộp: 2027 Domestic: Jan intake 22 Jan 2027, Jul intake 31 May 2027; International: Unknown (not displayed in domestic-default view)
+- Học bổng: [Science Graduate Scholarship (International)](https://study.unimelb.edu.au/find/courses/graduate/master-of-science-earth-sciences/fees/) — AU$10,000 tuition fee remission (automatic consideration for high-achieving international entrants)
+- Nguồn: [1](https://study.unimelb.edu.au/find/courses/graduate/master-of-science-earth-sciences/), [2](https://handbook.unimelb.edu.au/2027/courses/mc-sciear), [3](https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261216.pdf), [4](https://students.unimelb.edu.au/__data/assets/pdf_file/0003/5665152/2027-Australian-Course-Tuition-Fees-AF_20261216.pdf)
+
+### [Master of Geospatial Science](https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-geospatial-science-mc265)
+
+RMIT University (Melbourne City Campus) (Melbourne, AUS).
+
+- Bằng: Master of Geospatial Science · 2 years full-time (192 credit points) · English
+- Học phí: Domestic (Full-fee only, no CSP): AU$37,440/year; International: AU$47,040/year (2027 indicative)
+- Hạn nộp: International (Sem 1 2027): 3 Mar 2027; Domestic: standard direct postgraduate window (Sem 2 2027 opens Mar 2027)
+- Học bổng: [RMIT Academic Merit Scholarship for Southeast Asia](https://www.rmit.edu.au/scholarships/international-scholarships) — 20% tuition fee reduction (Australian equivalent GPA ≥2.5 / 70%)
+- Học bổng: [RMIT Future Leaders Scholarship](https://www.rmit.edu.au/scholarships/international-scholarships) — 20% tuition fee reduction (students from India and the subcontinent)
+- Nguồn: [1](https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-geospatial-science-mc265), [2](https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates), [3](https://www.rmit.edu.au/scholarships/international-scholarships)
+
+### [Global Science Graduate Course (GSGC) — Department of Astronomy](https://www.s.u-tokyo.ac.jp/GSGC/) — chuyên ngành Global Science Graduate Course (GSGC) — Department of Astronomy
+
+The University of Tokyo (Graduate School of Science, Hongo Campus) (Tokyo, JPN).
+
+- Bằng: MSc (Master's phase of 5-year integrated Master's + PhD) · 2 years (Master's phase; 5 years integrated MSc + PhD) · English
+- Học phí: Admission fee: ¥282,000 (one-time); Annual tuition: ¥535,800/year; Application fee: ¥10,000 (2027 planned rates)
+- Hạn nộp: Oct 2027 intake (GSGC): 7–22 Dec 2026 (closed; Special Selection + MEXT Univ. Rec. was 15–30 Oct 2026)
+- Học bổng: [GSGC Scholarship (School of Science, The University of Tokyo)](https://www.s.u-tokyo.ac.jp/GSGC/overview/index.html) — ¥180,000/month for up to 5 years (cannot be combined with MEXT)
+- Học bổng: [Japanese Government (MEXT) Scholarship](https://www.s.u-tokyo.ac.jp/en/admission/graduate.html) — Full tuition/admission fee waiver + monthly stipend + airfare (via Special Selection / Embassy Recommendation)
+- Nguồn: [1](https://www.s.u-tokyo.ac.jp/GSGC/), [2](https://www.s.u-tokyo.ac.jp/GSGC/overview/index.html), [3](https://www.s.u-tokyo.ac.jp/GSGC/faq/), [4](https://www.s.u-tokyo.ac.jp/en/admission/graduate.html)
+
+### [International Multidisciplinary Engineering (IME) — Aeronautics and Astronautics Course](https://www.ime.t.u-tokyo.ac.jp/Prospectus-2027.html) — chuyên ngành Aeronautics and Astronautics Course (IME)
+
+The University of Tokyo (Graduate School of Engineering, Hongo Campus) (Tokyo, JPN).
+
+- Bằng: MEng · 2 years · English
+- Học phí: Admission fee: ¥282,000; Annual tuition: ¥535,800/year; Exam fee: ¥10,000 (2027 Prospectus; non-Japanese applicants)
+- Hạn nộp: Oct 2027 intake: Sep round (with scholarship) closed Oct 2026; Jan round (self-funded) online registration 5 Jan – 10 Feb 2027, app deadline 17 Feb 2027
+- Học bổng: [MEXT Scholarship (University Recommendation via IME)](https://www.ime.t.u-tokyo.ac.jp/Prospectus-2027.html) — ¥144,000/month + ¥3,000/month area allowance + full admission/tuition waiver (September round only)
+- Học bổng: [UTokyo / Graduate School of Engineering IME Scholarships](https://www.ime.t.u-tokyo.ac.jp/Prospectus-2027.html) — Stipend comparable to MEXT (September round only; 10 awards combined in 2026)
+- Nguồn: [1](https://www.ime.t.u-tokyo.ac.jp/Prospectus-2027.html), [2](https://www.ime.t.u-tokyo.ac.jp/academic_staff_list/aeronauticsandastronautics.html), [3](https://www.t.u-tokyo.ac.jp/en/study-at-utokyo/soe/international-programs)
+
+### [Space Engineering International Course (SEIC)](https://www.kyutech.ac.jp/english/international-exchange/master-doctoral.html)
+
+Kyushu Institute of Technology (Tobata Campus / CeNT) (Kitakyushu, JPN).
+
+- Bằng: MEng / MSc · 2 years (30 credits + Master's thesis) · English
+- Học phí: Admission fee: ¥282,000; Annual tuition: ¥535,800/year (waived for PNST/MEXT fellows); Exam fee: Unknown (not stated on SEIC page)
+- Hạn nộp: Oct 2027 PNST/SEIC fellowship: typically late Nov – early Dec (2027 manual posted Dec 2026); general self-funded SEIC dates: Unknown (not stated on HTML page)
+- Học bổng: [UN/Japan Long-Term Fellowship on Nano-Satellite Technologies (PNST)](https://kyutech-cent.net/seic/pnst.html) — Full admission/tuition waiver + approx. ¥144,000/month stipend + round-trip airfare (3 Master's awards/year for non-space-faring nations, age ≤35)
+- Nguồn: [1](https://www.kyutech.ac.jp/english/international-exchange/master-doctoral.html), [2](https://kyutech-cent.net/seic/about.html), [3](https://kyutech-cent.net/seic/pnst.html), [4](https://www.iizuka.kyutech.ac.jp/en/graduate/entrance)
+
+### [International Graduate Program for Advanced Science (IGPAS) — Department of Geophysics](https://www.sci.tohoku.ac.jp/english/igpas/) — chuyên ngành Department of Geophysics (IGPAS)
+
+Tohoku University (Graduate School of Science, Aobayama Campus) (Sendai, JPN).
+
+- Bằng: MSc · 2 years (or 5-year combined MSc + PhD) · English
+- Học phí: Admission fee: ¥282,000; Annual tuition: ¥535,800/year; Application fee: ¥30,000 (standard Tohoku graduate rates)
+- Hạn nộp: Oct 2027 intake (IGPAS 2027): Pre-app 1 Oct – 15 Nov 2026; Full app 1–30 Nov 2026 (closed; GRE Subject Math/Physics required)
+- Học bổng: [MEXT Scholarship (IGPAS)](https://www.sci.tohoku.ac.jp/english/igpas/) — Full application/admission/tuition waiver + ¥146,000/month stipend + round-trip airfare (6 Master's slots for Oct 2027)
+- Học bổng: [Tohoku University International Excellence Scholarship](https://www.sci.tohoku.ac.jp/english/igpas/) — Unknown (new AY 2027 award expected to support ~top third of eligible international Master's students)
+- Học bổng: [Monbukagakusho Honors Scholarship (JASSO)](https://www.sci.tohoku.ac.jp/english/igpas/) — ¥48,000/month (post-admission screening for self-financed international students)
+- Nguồn: [1](https://www.sci.tohoku.ac.jp/english/igpas/), [2](https://www.sci.tohoku.ac.jp/english/igpas/application.html), [3](https://www.sci.tohoku.ac.jp/english/department/gp.html), [4](https://www.tohoku.ac.jp/en/admissions/tutition_fees.html)
+
+### [Master of Science in Applied Geographic Information Systems](https://fass.nus.edu.sg/geog/msc-in-applied-gis/)
+
+National University of Singapore (Department of Geography) (Singapore, SGP).
+
+- Bằng: MSc · 1 year full-time (40 units; 2 years part-time) · English
+- Học phí: AY2027/28 (incl. 9% GST): International S$54,750 total (20% rebate for NUS alumni); Singapore Citizen & PR S$32,850 net (after 40% rebate)
+- Hạn nộp: Aug 2027 intake (Domestic & International): 1 Nov 2026 – 15 Mar 2027
+- Học bổng: [MSc in Applied GIS Scholarship](https://fass.nus.edu.sg/geog/msc-in-applied-gis/msc-in-applied-gis-scholarship/) — 50% tuition fee waiver (2 merit awards for full-time ASEAN applicants excl. SC/PR; GPA ≥3.0 renewal)
+- Học bổng: [NUS ASEAN Master's Scholarship](https://masters.nus.edu.sg/scholarships-financial-assistance/detail/nus-asean-master-s-scholarship) — Full tuition fee coverage (ASEAN DiscoverNUS alumni; check annual designated programme list)
+- Nguồn: [1](https://fass.nus.edu.sg/geog/msc-in-applied-gis/), [2](https://fass.nus.edu.sg/geog/msc-in-applied-gis/msc-in-applied-gis-scholarship/), [3](https://masters.nus.edu.sg/scholarships-financial-assistance/detail/nus-asean-master-s-scholarship)
+
+### [Master of Science in Environmental Sustainability Science — Satellite Remote Sensing Specialisation](https://www.ntu.edu.sg/ase/admissions/graduate-programmes/master-by-coursework) — chuyên ngành Satellite Remote Sensing
+
+Nanyang Technological University (Asian School of the Environment) (Singapore, SGP).
+
+- Bằng: MSc · 1–2 years full-time (30 AUs; 2–4 years part-time) · English
+- Học phí: AY2027/28 (excl. GST): S$62,100 total (S$60,000 in AY2026/27) + S$2,500 admin fee; SC/PR receive S$5,000 subsidy (up to S$15,000 need-based); NTU alumni 10% concession
+- Hạn nộp: Domestic & International: Aug intake 31 Mar; Jan intake 31 Jul
+- Học bổng: [ASE Financial Award](https://www.ntu.edu.sg/ase/admissions/graduate-programmes/master-by-coursework) — Up to S$5,000 (limited awards noted on programme page)
+- Nguồn: [1](https://www.ntu.edu.sg/ase/admissions/graduate-programmes/master-by-coursework), [2](https://www.ntu.edu.sg/ase/admissions/graduate-programmes)
+
+### [Master of Science in Aerospace Engineering](https://ae.kaist.ac.kr/boards/lists/board_faculty_en/sc_category/1/)
+
+Korea Advanced Institute of Science and Technology (KAIST) (Daejeon, KOR).
+
+- Bằng: M.S. · 2 years (4 semesters) · English / Korean
+- Học phí: 2026 standard engineering rate: General scholar KRW 9,559,000/semester; KAIST scholar KRW 4,348,000/semester; International KAIST Scholarship (KGPS) recipients: full tuition waiver
+- Hạn nộp: International: Spring 2027 closed 1 Sep 2026; Fall 2027 7 Jan – 5 Feb 2027 (application fee USD 80). Domestic: Unknown (not stated on AE English pages)
+- Học bổng: [KAIST Scholarship (KGPS)](https://engineering.kaist.ac.kr/content?menu=155) — Full tuition waiver for 4 semesters + KRW 1,000,000/month stipend (awarded to ~94% of international graduate students)
+- Học bổng: [Global Korea Scholarship (GKS-G)](https://www.studyinkorea.go.kr/ko/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4420) — Full tuition for 4 semesters + monthly stipend + airfare + 1-year Korean language training
+- Nguồn: [1](https://ae.kaist.ac.kr/boards/lists/board_faculty_en/sc_category/1/), [2](https://ae.kaist.ac.kr/resources/wis-layout/file/[English]2026_DepartmentofAerospaceEngineering_Table%20of%20Curriculum.pdf), [3](https://engineering.kaist.ac.kr/content?menu=155), [4](https://ee.kaist.ac.kr/en/admission-08/), [5](https://aicollege.kaist.ac.kr/ax_eng/apply-grad)
+
+### [Master of Science in Astronomy (Department of Physics and Astronomy)](https://astron.snu.ac.kr/%EB%8C%80%ED%95%99%EC%9B%90-%EA%B5%90%EA%B3%BC%EB%AA%A9%EC%86%8C%EA%B0%9C/)
+
+Seoul National University (Department of Physics and Astronomy) (Seoul, KOR).
+
+- Bằng: M.S. · 2 years (24+ credits + Master's thesis) · Korean / English
+- Học phí: Unknown (exact 2026/27 Natural Sciences per-semester tuition not stated on accessible English SNU pages; international app fee KRW 90,000)
+- Hạn nộp: International: Spring 2027 closed 9 Jul 2026; Fall 2027 & Domestic dates: Unknown (not yet published on English SNU notices)
+- Học bổng: [SNU Graduate Scholarship for Excellent Foreign Students (GSFS)](https://en.snu.ac.kr/admission/graduate/scholarships/before_application) — Full tuition exemption for up to 4 semesters + minimum KRW 500,000/month living allowance
+- Học bổng: [Global Korea Scholarship (GKS via SNU)](https://en.snu.ac.kr/admission/graduate/scholarships/before_application) — Full tuition for 4 semesters + monthly living allowance (KRW 1,400,000/month listed on SNU page) + airfare + 1-year Korean language
+- Nguồn: [1](https://astron.snu.ac.kr/%EB%8C%80%ED%95%99%EC%9B%90-%EA%B5%90%EA%B3%BC%EB%AA%A9%EC%86%8C%EA%B0%9C/), [2](https://physics.snu.ac.kr/en/academics/graduate/curriculum), [3](https://en.snu.ac.kr/admission/overview/notice?md=v&bbsidx=172490), [4](https://en.snu.ac.kr/admission/graduate/scholarships/before_application)
+
+### [Master Program, Institute of Astronomy (M.S. in Astronomy)](https://apply.nthu.edu.tw/en/department/18-astronomy)
+
+National Tsing Hua University (Hsinchu, TWN).
+
+- Bằng: M.S. · 1–4 years (typical 2 years; ≥24 credits + thesis) · English
+- Học phí: Domestic (AY 2026/27 College of Science ref): NTD 12,980 base + NTD 1,580/credit per semester; International: NTD 33,000 base + NTD 2,100/credit per semester
+- Hạn nộp: Domestic (AY 116 / 2027/28 Screening): 7–13 Oct 2026; International (Fall 2027): 15 Dec 2026 – 25 Feb 2027
+- Học bổng: [NTHU International Student Scholarship](https://apply.nthu.edu.tw/en/article/102-nthu-scholarship) — NTD 5,000/month + tuition and credit fee waiver
+- Học bổng: [MOE Taiwan Scholarship](https://english.moe.gov.tw/cp-24-16833-23C09-1.html) — Up to NTD 40,000/semester tuition + NTD 15,000–20,000/month stipend
+- Nguồn: [1](https://apply.nthu.edu.tw/en/department/18-astronomy), [2](https://apply.nthu.edu.tw/en/article/215-admission), [3](https://academic-en.site.nthu.edu.tw/p/450-1021-175742,c0.php), [4](https://oga.site.nthu.edu.tw/p/412-1524-18672.php?Lang=en)
+
+### [Master's Program, Department of Space Science and Engineering](https://www.ss.ncu.edu.tw/p/412-1020-2091.php?Lang=en)
+
+National Central University (Taoyuan, TWN).
+
+- Bằng: M.S. · 2 years typical (exact duration not stated on official English page; scholarship max 4 semesters) · Unknown (not stated on official English department page)
+- Học phí: Domestic (AY 115 / 2026–27 College of Earth Sciences): NTD 12,850 base + NTD 1,570/credit per semester; International: NTD 25,700 base + NTD 3,140/credit per semester
+- Hạn nộp: Domestic (AY 116 Screening): announced Sep 2026 (prior year 30 Sep – 7 Oct); International (Fall 2027): Unknown (not stated on official degree page; dual-degree Fall deadline 15 May)
+- Học bổng: [NCU International Student Scholarship](https://oia.ncu.edu.tw/p/412-1026-2205.php?Lang=en) — Up to NTD 15,000/month for max 4 semesters and/or tuition and credit fee waiver
+- Học bổng: [MOE Taiwan Scholarship](https://english.moe.gov.tw/cp-24-16833-23C09-1.html) — Up to NTD 40,000/semester tuition + NTD 15,000–20,000/month stipend
+- Nguồn: [1](https://www.ss.ncu.edu.tw/p/412-1020-2091.php?Lang=en), [2](https://pdc.adm.ncu.edu.tw/static/file/19/1019/img/234/440993272.pdf), [3](https://oia.ncu.edu.tw/p/412-1026-2205.php?Lang=en)
+
+### [Master Program, Department of Atmospheric Sciences](https://www.as.ntu.edu.tw/index.php/admissions-courses/degree-requirement/master)
+
+National Taiwan University (Taipei, TWN).
+
+- Bằng: M.S. · 1–4 years (typical 2 years; ≥24 course credits + 4 seminar credits + 6-credit thesis) · Unknown (not stated on official requirements page)
+- Học phí: Unknown (not stated on official pages retrieved for AY 115/116)
+- Hạn nộp: Domestic (AY 116 Screening): 30 Sep – 7 Oct 2026; International: Unknown (not stated on official pages retrieved)
+- Học bổng: [NTU Scholarship for International Degree Students](https://oia.ntu.edu.tw/en/current-students/international-degree-and-dual-degree-students-wpwq/scholarships-6v27) — Tuition waiver + monthly stipend (exact amount not stated on FAQ)
+- Học bổng: [MOE Taiwan Scholarship](https://english.moe.gov.tw/cp-24-16833-23C09-1.html) — Up to NTD 40,000/semester tuition + NTD 15,000–20,000/month stipend
+- Nguồn: [1](https://www.as.ntu.edu.tw/index.php/admissions-courses/degree-requirement/master), [2](https://exam.aca.ntu.edu.tw/graf/), [3](https://oia.ntu.edu.tw/en/current-students/international-degree-and-dual-degree-students-wpwq/scholarships-6v27)
+
+### [Master in SPACE: Earth Observation – Astrophysics – Satellite Technologies](https://admission.usth.edu.vn/master/master-in-space/)
+
+University of Science and Technology of Hanoi (USTH) (Hanoi, VNM); Université Paris Cité (Paris, FRA, partner); Université Paris-Est Créteil (Paris 12) (Créteil, FRA, partner); Observatoire de Paris – PSL (Paris, FRA, partner).
+
+- Bằng: Master (Double Degree) · 2 years (M1+M2; Bologna/ECTS; direct M2 entry available) · English
+- Học phí: Domestic (Vietnamese, tentative AY 2026/27): VND 59,000,000/year; International: VND 105,000,000/year
+- Hạn nộp: 2026 intake (2027/28 not yet posted): Wave 1: 3 Apr – 15 Jun 2026; Wave 2: 14 Jul – 21 Aug 2026 (Domestic & International)
+- Học bổng: [USTH Merit, Global, and Internship Scholarships](https://admission.usth.edu.vn/regulation-of-usths-scholarship-342/) — Historical benchmark VND 10,000,000–45,000,000 up to 100% tuition waiver (current 2026/27 amounts not listed on regulation page)
+- Nguồn: [1](https://admission.usth.edu.vn/master/master-in-space/), [2](https://admission.usth.edu.vn/admissions-announcement-for-master-degree-programs-in-2026-871/), [3](https://admission.usth.edu.vn/regulation-of-usths-scholarship-342/)
+
+### [MSc Program in Geospatial Information Technology — Photogrammetry and Remote Sensing](https://innogst.whu.edu.cn/en/detail.jsp?id=y0ikrxc1bp) — chuyên ngành Photogrammetry and Remote Sensing
+
+Wuhan University (IAG-WHU / LIESMARS / School of Remote Sensing and Information Engineering) (Wuhan, CHN).
+
+- Bằng: MSc · Unknown (not stated on accessible official page) · English
+- Học phí: Domestic: Unknown (not stated on official page); International: Unknown (not stated on accessible official page)
+- Hạn nộp: Domestic: Unknown (not stated on official page); International: Unknown (not stated on accessible official page)
+- Học bổng: [Chinese Government Scholarship (CSC — Type A & Type B)](https://innogst.whu.edu.cn/en/detail.jsp?id=y0ikrxc1bp) — Full tuition waiver, dormitory, living allowance, and medical insurance (eligible per IAG-WHU page)
+- Học bổng: [Wuhan University Scholarship (Overseas Students)](https://innogst.whu.edu.cn/en/detail.jsp?id=y0ikrxc1bp) — Unknown (competitive; Provisional Acceptance Letter from a professor required)
+- Nguồn: [1](https://innogst.whu.edu.cn/en/detail.jsp?id=y0ikrxc1bp), [2](https://scholars.whu.edu.cn/en/organisations/school-of-remote-sensing-and-information-engineering/), [3](https://rsidea.whu.edu.cn/e-index.html)
+
+### [Master Program on Space Technology Applications (MASTA)](https://rcssteap.buaa.edu.cn/kjkjjyev/Education/MASTA_Program.htm)
+
+Beihang University (RCSSTEAP China / Hangzhou International Campus) (Hangzhou, CHN).
+
+- Bằng: Master · 2–3 years (Phase 1: 9 months coursework; Phase 2: 12 months thesis research; max 3 years) · English
+- Học phí: Domestic: Unknown (targets international/regional participants); International (2027/28): CNY 35,000/year (+ CNY 400 application fee, CNY 800/year insurance)
+- Hạn nộp: International self-funded (2027 intake): 1 Nov 2026 – 30 May 2027; CSC High-Level Postgraduate Program 2027 (Type B): Batch 1 25 Nov 2026, Batch 2 28 Dec 2026, Batch 3 22 Jan 2027; Domestic: Unknown (not stated on official page)
+- Học bổng: [Chinese Government Scholarship — High-level Postgraduate Program at Beihang University (Type B)](https://is.buaa.edu.cn/en/info/1416/2891.htm) — Full tuition waiver, free dormitory (or CNY 700/month off-campus subsidy), medical insurance, and CNY 3,000/month stipend for 2–3 years
+- Học bổng: [Beijing Government Scholarship & Beihang University Foreign Students Scholarship](https://is.buaa.edu.cn/en/info/1003/3572.htm) — Tuition waiver tiers (exact 2026/27 amounts not itemized on official notice)
+- Nguồn: [1](https://rcssteap.buaa.edu.cn/kjkjjyev/Education/MASTA_Program.htm), [2](https://is.buaa.edu.cn/en/info/1029/3071.htm), [3](https://is.buaa.edu.cn/en/info/1416/2891.htm), [4](https://is.buaa.edu.cn/en/info/1003/3572.htm)
+
+### [Master's Degree in Astronomy / Astrophysics (Department of Astronomy / KIAA-PKU)](https://isd.pku.edu.cn/en/detail.php?id=841)
+
+Peking University (Department of Astronomy, School of Physics / KIAA-PKU) (Beijing, CHN).
+
+- Bằng: Master · 2 or 3 years · Chinese (requires HSK 6 > 200 and writing >= 65 per 2027 prospectus; no English-taught Astronomy Master's listed in 2027 English-taught table)
+- Học phí: Domestic: Unknown (not stated on official international page); International (2027): TBD upon approval (latest published Science Master's ref: CNY 33,000/year; CNY 800 application fee)
+- Hạn nộp: International general graduate (2027 intake): 26 Oct – 25 Dec 2026; CSC Type A certificate download: 9 Nov 2026 – 23 Feb 2027; Domestic: Unknown (not stated on official international page)
+- Học bổng: [Chinese Government Scholarship (CSC Type A & Type B)](https://isd.pku.edu.cn/en/detail.php?id=819) — Full or partial tuition waiver, free accommodation, monthly stipend, and medical insurance for 2–3 years
+- Học bổng: [Beijing Government Scholarship (BGS)](https://isdplus.pku.edu.cn/HOME/SCHOLARSHIP/Beijing_Government_Scholarship__BGS_.htm) — Full (CNY 33,000/yr Science ref) or partial tuition waiver and medical insurance
+- Học bổng: [Peking University Scholarship (PKUS)](https://isd.pku.edu.cn/en/detail.php?id=819) — Full or partial tuition waiver, living stipend, and medical insurance for 2–3 years
+- Nguồn: [1](https://isd.pku.edu.cn/en/detail.php?id=841), [2](https://isd.pku.edu.cn/en/detail.php?id=872), [3](https://isd.pku.edu.cn/en/detail.php?id=819), [4](https://isdplus.pku.edu.cn/HOME/SCHOLARSHIP/Beijing_Government_Scholarship__BGS_.htm)
+
+### [M.Tech. in Thermal and Propulsion](https://www.iist.ac.in/academic-programme/m-tech-thermal-and-propulsion)
+
+Indian Institute of Space Science and Technology (IIST) (Thiruvananthapuram, IND).
+
+- Bằng: M.Tech. · 2 years (4 semesters, 68 credits) · English
+- Học phí: Domestic (AY 2026/27): INR 35,000/semester tuition + INR 5,450/semester other fees + INR 8,750/semester hostel (SC/ST/PwD tuition-exempt); International: Not eligible (Indian citizens only)
+- Hạn nộp: Domestic (2026/27 ref; 2027/28 not yet posted): via CCMT-2026 (IIST direct portal was 12 May – 4 Jun 2026; Sponsored closed 17 Mar 2026); International: Not eligible
+- Học bổng: [AICTE PG (GATE) Scholarship](https://www.iist.ac.in/admission/postgraduate-admissions-financial-assistance) — INR 12,400/month for GATE-qualified full-time M.Tech. students
+- Nguồn: [1](https://www.iist.ac.in/academic-programme/m-tech-thermal-and-propulsion), [2](https://iist.ac.in/admission/postgraduate-admissions-fee-structure), [3](https://www.iist.ac.in/sites/default/files/2026-05/PG%20Admission%202026%20-%20Notification%20Final%20on%2011052026.pdf)
+
+### [M.Tech. in Remote Sensing and Geographic Information System (GIS)](https://www.iirs.gov.in/M.tech)
+
+Indian Institute of Remote Sensing (IIRS), ISRO (Dehradun, IND, coordinator); Andhra University (Visakhapatnam, IND, partner).
+
+- Bằng: M.Tech. · 2 years · English
+- Học phí: Domestic self-financed (latest published 2024–26 flyer): INR 164,000 total (INR 144,000 IIRS + INR 20,000 Andhra Univ.); Domestic Govt.-sponsored: INR 20,000; International: USD 14,400 + INR 20,000
+- Hạn nộp: Latest published M.Tech. flyer (2024–26): 27 Jan – 31 Mar 2024 (2026/27 and 2027/28 M.Tech. dates not yet listed on live IIRS calendar)
+- Học bổng: [ICCR Scholarship Schemes (Foreign Nationals)](https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes) — Multiple MEA/ICCR schemes (exact stipends not itemized on summary table)
+- Học bổng: [IIRS Government-Sponsored Tuition Waiver](https://www.iirs.gov.in/M.tech) — Waives INR 144,000 IIRS course fee for eligible Indian government-sponsored candidates
+- Nguồn: [1](https://www.iirs.gov.in/M.tech), [2](https://admissions.iirs.gov.in/documents/2/2_course_flyer.pdf?utm_source=easyapply&utm_medium=referral&utm_campaign=careers&utm_content=career-gis-remote-sensing-specialist), [3](https://admissions.iirs.gov.in/coursecalender)
+
+### [Master of Science (majoring in Astronomy)](https://www.canterbury.ac.nz/study/academic-study/subjects/astronomy-pg) — chuyên ngành Astronomy
+
+University of Canterbury (Christchurch, NZL).
+
+- Bằng: MSc · 2 years full-time (240 pts: Part I 120 pts + Part II thesis 120 pts; 1–2 years Part II direct entry) · English
+- Học phí: Domestic (2027 est.): Part I NZD 10,905 / Part II NZD 10,281 per 120 pts + NZD 1,285.40 SSF; International (2027 est.): NZD 47,600 per 120 pts (2026: NZD 45,300) + NZD 1,285.40 SSF
+- Hạn nộp: Unknown (not stated on official page; Semester 1 Feb and Semester 2 Jul starts managed via myUC)
+- Học bổng: [UC Deans Award](https://www.canterbury.ac.nz/scholarshipsforms/regulations/UC_Deans_Award.pdf) — International tuition assistance (exact amount stated in offer letter)
+- Học bổng: [John Jones Steel Master's Scholarship](https://www.canterbury.ac.nz/scholarshipsforms/regulations/John_Jones_Steel_Scholarship.pdf) — NZD 25,000 for 120 points
+- Học bổng: [Manaaki New Zealand Scholarships](https://www.nzscholarships.govt.nz/) — Full tuition, living allowance, and travel for eligible partner countries
+- Nguồn: [1](https://www.canterbury.ac.nz/study/academic-study/subjects/astronomy-pg), [2](https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-science), [3](https://www.canterbury.ac.nz/study/getting-started/scholarships/international-student-scholarships)
+
+### [Master of Science (majoring in Geophysics)](https://www.wgtn.ac.nz/study/sq/subjects/postgraduate/postgraduate-geophysics) — chuyên ngành Geophysics
+
+Victoria University of Wellington (Wellington, NZL).
+
+- Bằng: MSc · 2 years (240 pts coursework + thesis) or 1 year (120 pts thesis only) · English
+- Học phí: Domestic (2027 est.): NZD 11,742/year + ~NZD 1,310 SSF; International (2027 est.): NZD 48,150/year + ~NZD 1,310 SSF
+- Hạn nộp: 2027 intake: Trimester 1 (Feb) 20 Jan 2027; Trimester 2 (Jul) 4 May 2027 (Intl) / 15 Jun 2027 (Dom); Trimester 3 (Nov) 31 Aug 2027 (Intl) / 10 Oct 2027 (Dom)
+- Học bổng: [VUW Postgraduate International Scholarship](https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-science) — NZD 10,000 automatic tuition deduction
+- Học bổng: [Wellington Master's by Thesis Scholarship](https://www.wgtn.ac.nz/scholarships/current/wellington-masters-by-thesis-scholarship) — NZD 15,000 stipend + domestic tuition fees for 120 points (closes 1 Nov)
+- Học bổng: [Manaaki New Zealand Scholarships](https://www.nzscholarships.govt.nz/) — Full tuition, living allowance, and travel for eligible partner countries
+- Nguồn: [1](https://www.wgtn.ac.nz/study/sq/subjects/postgraduate/postgraduate-geophysics), [2](https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-science), [3](https://www.wgtn.ac.nz/scholarships/current/wellington-masters-by-thesis-scholarship)
+
+### [Master of Science in Aeronautics and Astronautics (S.M.)](https://aeroastro.mit.edu/education/graduate-degrees-requirements/)
+
+Massachusetts Institute of Technology (MIT) (Cambridge, MA, USA).
+
+- Bằng: S.M. · 2 years full-time (66 graduate subject units + 24-unit thesis = 90 units) · English
+- Học phí: Domestic & International (2026–27): USD 66,720 / 9-month academic year (USD 89,775 / 12-month incl. summer) + USD 420 student life fees + USD 5,148 MIT SHIP health insurance (waivable)
+- Hạn nộp: Domestic & International (Fall 2027): 1 Dec 2026 (application opens 1 Sep; ELP waiver deadline 15 Nov; GRE not accepted)
+- Học bổng: [MIT AeroAstro Research Assistantship (RA)](https://aeroastro.mit.edu/education/funding/) — Full tuition, health insurance, and monthly stipend
+- Học bổng: [MIT AeroAstro Teaching Assistantship (TA)](https://aeroastro.mit.edu/education/funding/) — Full tuition, health insurance, and monthly stipend (1-semester assignments)
+- Học bổng: [AeroAstro Diversity Scholars & MIT-Sponsored Internal Fellowships](https://aeroastro.mit.edu/education/funding/) — Full tuition, health insurance, and monthly stipend (1 academic year; Diversity Scholars extendable up to 3 years)
+- Nguồn: [1](https://aeroastro.mit.edu/education/graduate-degrees-requirements/), [2](https://oge.mit.edu/programs/aeronautics-and-astronautics/), [3](https://aeroastro.mit.edu/education/graduate-admission/), [4](https://sfs.mit.edu/graduate-students/cost-of-attendance/grad-cost-of-attendance/), [5](https://aeroastro.mit.edu/education/funding/)
+
+### [Master of Science in Aerospace Engineering Sciences](https://www.colorado.edu/academics/grad-aerospace-engineering-sciences) — chuyên ngành Astrodynamics & Satellite Navigation Systems (ASN) / Remote Sensing, Earth & Space Sciences (RSESS)
+
+University of Colorado Boulder (Boulder, CO, USA).
+
+- Bằng: M.S. · 2 years average (max 4 years; 30 credit hours) · English
+- Học phí: Domestic In-State (2026–27): USD 19,356/year (USD 9,678/sem for 9–18 credits) + USD 890/yr fees; Domestic Out-of-State & International (2026–27): USD 42,000/year (USD 21,000/sem) + USD 890/yr fees (+ USD 40/sem intl compliance fee)
+- Hạn nộp: Domestic & International: Fall admission 1 Dec; Spring admission 1 Oct
+- Học bổng: [Faculty Research Assistantships (RA) & Teaching Facilitator (TF) Positions](https://www.colorado.edu/aerospace/admissions/graduates/funding-your-mastersphd) — Variable; department does not guarantee M.S. funding (TF provides stipend without tuition remission; RA/LASP roles arranged with faculty)
+- Học bổng: [CU Boulder Graduate School Awards & Grants (incl. Figueroa Family Fellowship)](https://www.colorado.edu/graduateschool/funding/awards-grants) — Small research grants and USD 1,500 Figueroa Family Fellowship
+- Nguồn: [1](https://www.colorado.edu/academics/grad-aerospace-engineering-sciences), [2](https://www.colorado.edu/aerospace/academics/graduates/focus-areas/astrodynamics-satellite-navigation-systems), [3](https://www.colorado.edu/aerospace/academics/graduates/focus-areas/remote-sensing-earth-space-sciences), [4](https://www.colorado.edu/aerospace/admissions/graduates/deadlines-fees), [5](https://www.colorado.edu/bursar/costs/graduate-costs/graduate-costs-engineering), [6](https://www.colorado.edu/aerospace/admissions/graduates/funding-your-mastersphd)
+
+### [Master of Science in Aeronautics and Astronautics](https://bulletin.stanford.edu/programs/graduate/aeronautics-and-astronautics/master-of-science)
+
+Stanford University (Stanford, CA, USA).
+
+- Bằng: M.S. · 2 years (45 quarter units; 5 quarters possible with aeronautical engineering background) · English
+- Học phí: Domestic & International (2026–27): USD 69,717 / 3 quarters (USD 23,239/quarter for 11–18 units) or USD 45,300 / 3 quarters (USD 15,100/quarter for 8–10 units)
+- Hạn nộp: Domestic & International (Autumn 2027–28): 1 Dec 2026 (Knight-Hennessy Scholars separate deadline: 6 Oct 2026)
+- Học bổng: [Knight-Hennessy Scholars (KHS)](https://aa.stanford.edu/academics-admissions/graduate-admissions/masters-admissions) — Up to 3 years of graduate funding plus leadership programming (open to all nationalities)
+- Học bổng: [Stanford Aero/Astro Research & Course Assistantships (RA/CA)](https://aa.stanford.edu/academics-admissions/academics-admissions) — Not guaranteed for M.S.; 50% appointments provide 8–10 units/quarter tuition allowance (USD 15,100/quarter in 2026–27) + monthly salary
+- Nguồn: [1](https://bulletin.stanford.edu/programs/graduate/aeronautics-and-astronautics/master-of-science), [2](https://aa.stanford.edu/academics-admissions/graduate-admissions/masters-admissions), [3](https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates), [4](https://aa.stanford.edu/academics-admissions/academics-admissions)
+
+### [Astrophysical Sciences and Technology M.S.](https://www.rit.edu/study/astrophysical-sciences-and-technology-ms)
+
+Rochester Institute of Technology (RIT) (Rochester, NY, USA).
+
+- Bằng: M.S. · 18–24 months full-time (typical 2 years; 30 semester credit hours incl. thesis) · English
+- Học phí: Domestic & International (2026–27 official): USD 64,542/year (USD 32,271/sem for 12–18 credits, or USD 2,690/credit); 2027–28 SRS planning rate: USD 67,769/year (USD 33,884/sem) + USD 550/sem activity & health fees
+- Hạn nộp: Domestic & International (Fall entry only): 15 Jan (priority); 1 Mar (standard)
+- Học bổng: [RIT Graduate Tuition Scholarships](https://www.rit.edu/admissions/financial-aid/graduate-funding-sources) — 10–40% merit-based tuition reduction (average ~30% for accepted AST M.S. students; non-stackable)
+- Học bổng: [RIT Master Up Scholarship](https://www.rit.edu/admissions/masterup) — 30% tuition scholarship for qualifying on-campus M.S. students starting by Aug 2027 (U.S. citizens, permanent residents, and international students currently residing in the U.S.)
+- Học bổng: [RIT Graduate Assistantships (GTA/GRA)](https://www.rit.edu/admissions/financial-aid/graduate-funding-sources) — Competitive wages/stipends (does not cover tuition)
+- Nguồn: [1](https://www.rit.edu/study/astrophysical-sciences-and-technology-ms), [2](https://www.rit.edu/admissions/graduate/estimate-education-costs), [3](https://www.rit.edu/srs/institutional-information-and-rates), [4](https://www.rit.edu/admissions/financial-aid/graduate-funding-sources), [5](https://www.rit.edu/admissions/masterup)
+
+### [Master of Arts in Astronomy](https://www.wesleyan.edu/academics/departments/astronomy/programs-of-study/master-of-arts-in-astronomy.html)
+
+Wesleyan University (Middletown, CT, USA).
+
+- Bằng: M.A. · 2 years full-time (14 credits total incl. coursework, seminars, and thesis research) · English
+- Học phí: Unknown (standalone graduate sticker tuition not stated on official Student Accounts page); eligible full-time 2-year M.A. students receive 100% tuition remission via assistantship/fellowship support
+- Hạn nộp: Domestic & International (Fall 2027): 15 Feb 2027 (opens 1 Sep; portal closes 31 Mar 2027; no application fee; GRE not considered)
+- Học bổng: [Wesleyan Graduate Assistantship / Fellowship Support](https://www.wesleyan.edu/admission/graduate-admission.html) — 100% tuition remission, campus-wide published graduate stipend of USD 46,000/year (varies by program/degree), and 2/3 Student Health Plan contribution for eligible full-time students
+- Nguồn: [1](https://www.wesleyan.edu/academics/departments/astronomy/programs-of-study/master-of-arts-in-astronomy.html), [2](https://www.wesleyan.edu/admission/graduate-admission.html), [3](https://www.wesleyan.edu/studentaccounts/tuition.html)
+
+### [Master of Science in Earth and Space Sciences (Research Program)](https://ess.uw.edu/education/graduate-program/)
+
+University of Washington (Seattle, WA, USA).
+
+- Bằng: M.S. · 2 years typical full-time (breadth & data-analysis courses, seminars, experiential learning, teaching quarter, and thesis/manuscript) · English
+- Học phí: Domestic WA Resident (2026–27 Tier I baseline): USD 19,254 / 3 quarters (USD 6,418/quarter); Domestic Non-Resident & International: USD 33,555 / 3 quarters (USD 11,185/quarter; + USD 1,611/3 quarters ISHIP for international)
+- Hạn nộp: Domestic & International (Autumn start): 1 Dec (opens 1 Sep; international recommended by 15 Nov; GRE suspended)
+- Học bổng: [UW ESS Teaching & Research Assistantships (TA/RA — UAW 4121)](https://ess.uw.edu/education/graduate-program/funding/) — Tuition waiver/reimbursement, monthly salary per UW/UAW schedule, transit pass, and GAIP health coverage (advisor-dependent for M.S. students)
+- Học bổng: [ESS Departmental Awards & Fellowships (incl. J. Dungan Smith Endowed Fellowship)](https://ess.uw.edu/education/graduate-program/funding/) — Over USD 250,000 awarded annually across continuing ESS graduate students for RA quarters, fieldwork, and travel
+- Nguồn: [1](https://ess.uw.edu/education/graduate-program/), [2](https://ess.uw.edu/education/graduate-program/ms-degree-in-ess/), [3](https://ess.uw.edu/admissions/how-to-apply/), [4](https://ess.uw.edu/education/graduate-program/funding/), [5](https://iss.washington.edu/annual-expenses/)
+
+### [Master of Advanced Studies in Climate Science & Policy (MAS CSP)](https://csp.ucsd.edu/our-program/curriculum-2/)
+
+UC San Diego — Scripps Institution of Oceanography (La Jolla, CA, USA).
+
+- Bằng: M.A.S. · 11 months full-time (Jul 2027 – Jun 2028; 50 quarter units incl. summer immersion and Spring Capstone) · English
+- Học phí: Domestic & International (self-supporting flat rate): approx. USD 52,819.04 total program cost incl. fees & health insurance (USD 45,122 with approved health insurance waiver)
+- Hạn nộp: Domestic & International (2027–28 / Summer 2027 start): Early Consideration 20 Jan 2027; Regular Deadline 17 Mar 2027 (GRE not required)
+- Học bổng: [External Fellowships & Fulbright Foreign Student Program](https://csp.ucsd.edu/prospective-students/cost-and-funding/) — Self-supporting programme with no state funding or TA/GA positions; curated external climate fellowships and Fulbright pathways listed
+- Nguồn: [1](https://csp.ucsd.edu/our-program/curriculum-2/), [2](https://csp.ucsd.edu/prospective-students/admissions/), [3](https://csp.ucsd.edu/prospective-students/cost-and-funding/)
+
+### [Master of Applied Science (MASc) in Aerospace Science and Engineering](https://www.utias.utoronto.ca/master-of-applied-science/)
+
+University of Toronto Institute for Aerospace Studies (UTIAS) (Toronto, CAN).
+
+- Bằng: M.A.Sc. · 2 years full-time (20 months / 5 sessions; 2.5 FCEs + thesis; 3-year max) · English
+- Học phí: Domestic (2026–27 incl. incidental fees): CAD 8,622.39/year; International (2026–27 incl. incidental fees): CAD 36,700.39/year
+- Hạn nộp: Domestic & International (Fall / Sep 2027): Part I (SGS) 8 Jan 2027; Part II (UTIAS System incl. references) 15 Jan 2027
+- Học bổng: [UTIAS Guaranteed MASc Funding Package](https://www.utias.utoronto.ca/graduate-students/2026-27-funding-and-financial-support/) — CAD 24,000/year stipend + tuition and fees for first 2 years (base total ~CAD 32,448/yr Domestic; ~CAD 58,900/yr International)
+- Học bổng: [Ontario Graduate Scholarship (OGS)](https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/) — CAD 5,000/session (up to CAD 15,000/year for 3 sessions; open to domestic and eligible study-permit students)
+- Học bổng: [NSERC Canada Graduate Research Scholarship – Master's (CGRS-M)](https://www.utias.utoronto.ca/graduate-students/2026-27-funding-and-financial-support/) — CAD 27,000 for 12 months (Canadian citizens and permanent residents)
+- Nguồn: [1](https://www.utias.utoronto.ca/master-of-applied-science/), [2](https://www.utias.utoronto.ca/admissions/), [3](https://www.utias.utoronto.ca/sfl/), [4](https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/), [5](https://www.utias.utoronto.ca/graduate-students/2026-27-funding-and-financial-support/)
+
+### [Master of Science in Astronomy (MSc)](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-astronomy)
+
+University of British Columbia (Department of Physics & Astronomy) (Vancouver, CAN).
+
+- Bằng: M.Sc. · 2 years full-time (min. 30 credits: 12 credits graduate coursework + 18-credit thesis) · English
+- Học phí: Domestic (2026–27): CAD 5,853.27/year (+ ~CAD 1,203 student fees); International (2026–27): CAD 10,283.28/year (net CAD 7,083.28/year after CAD 3,200 International Tuition Award, + student fees)
+- Hạn nộp: Domestic & International (Fall / Sep 2027 annual cycle): Online application 1 Dec; supporting documents 15 Dec (opens 15 Oct)
+- Học bổng: [UBC PHAS Guaranteed Minimum Funding (TA + RA + Year 1 MSc Tuition Award)](https://phas.ubc.ca/graduate-program-financial-support) — CAD 36,178 (Year 1) / CAD 33,622 (Year 2) total funding for 2026–27 (plus CAD 3,200/yr International Tuition Award for international students)
+- Học bổng: [NSERC CGRS-M (held at UBC)](https://phas.ubc.ca/graduate-program-financial-support) — CAD 27,000/year + Year 1 MSc Tuition Award (CAD 5,738) + RA top-up
+- Nguồn: [1](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-astronomy), [2](https://phas.ubc.ca/graduate-program-prospective-students), [3](https://phas.ubc.ca/graduate-program-financial-support)
+
+### [Master of Science (MSc) in Geomatics Engineering (Thesis-based)](https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/geomatics-engineering-msc-thesis)
+
+University of Calgary (Department of Geomatics Engineering, Schulich School of Engineering) (Calgary, CAN).
+
+- Bằng: M.Sc. · 2 years full-time (4 years max; min. 4 graduate courses + seminars + thesis) · English
+- Học phí: Domestic (eff. Spring 2026, excl. general fees): CAD 3,676.05/year (CAD 1,225.35/term × 3 terms); International (eff. Spring 2026, excl. general fees): CAD 8,575.65/year (CAD 2,858.55/term × 3 terms)
+- Hạn nộp: Sep 1 intake: Domestic 1 Jul / International 1 Mar; Jan 1 intake: Domestic 1 Nov / International 1 Jul; Jul 1 intake: Domestic 1 May / International 1 Jan (supervisor commitment required prior to admission)
+- Học bổng: [Alberta Innovates Graduate Student Scholarships](https://grad.ucalgary.ca/awards-and-funding/award-opportunities/alberta-innovates) — CAD 26,000/year for up to 2 years (unrestricted citizenship; aligned with Alberta emerging technology areas)
+- Học bổng: [Alberta Graduate Excellence Scholarship (AGES)](https://grad.ucalgary.ca/awards-and-funding/award-opportunities/ages) — CAD 11,000–15,000 (open to domestic and international thesis-based students residing in Alberta)
+- Học bổng: [Canada Graduate Research Scholarships – Master's (CGRS-M)](https://grad.ucalgary.ca/awards/search-awards) — CAD 27,000/year (Canadian citizens and permanent residents)
+- Nguồn: [1](https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/geomatics-engineering-msc-thesis), [2](https://schulich.ucalgary.ca/geomatics/programs/graduate), [3](https://calendar.ucalgary.ca/pages/bdf3d650a14247e4912def1671b7ba09), [4](https://grad.ucalgary.ca/awards-and-funding/award-opportunities/ages), [5](https://grad.ucalgary.ca/awards-and-funding/award-opportunities/alberta-innovates)
+
+### [Maestría en Ciencias de la Tierra](https://www.pctierra.unam.mx/oferta-academica/maestria/)
+
+Universidad Nacional Autónoma de México (Posgrado en Ciencias de la Tierra, Ciudad Universitaria) (Mexico City, MEX).
+
+- Bằng: Maestría · 2 years full-time (4 semesters) / 3 years part-time (6 semesters) · Spanish (English reading comprehension ≥B1 required for Spanish speakers; B2/C1 Spanish required for non-native speakers)
+- Học phí: Domestic & International: Unknown (not stated on official programme page or 2028-1 Instructivo; admission registration fee is MXN 515.00)
+- Hạn nộp: 2028-1 annual intake (classes start 9 Aug 2027): Maestría Instructivo registration & upload 2–15 Feb 2027 (payment close 16 Feb 2027; note: homepage banner lists 14 Dec – 7 Jan — verify with coordination)
+- Học bổng: [Becas Nacionales para Estudios de Posgrado — SECIHTI (formerly CONAHCYT)](https://secihti.mx/becas-nacionales/) — MXN 16,047.99/month (4.5 × monthly UMA eff. Feb 2026) + ISSSTE medical coverage for up to 24 months (Mexican and foreign nationals in eligible SNP programmes)
+- Nguồn: [1](https://www.pctierra.unam.mx/oferta-academica/maestria/), [2](https://www.pctierra.unam.mx/docs/PosgradoUNAM_2028_1_instructivo_pctierra_maestria.pdf), [3](https://secihti.mx/becas-nacionales/), [4](https://secihti.mx/wp-content/uploads/2026/02/TABBN-26-20260223T163125.pdf)
+
+### [Master of Science in Aerospace Engineering (MSAE)](https://ae.gatech.edu/master-science-aerospace-engineering)
+
+Georgia Institute of Technology (Atlanta, GA, USA).
+
+- Bằng: M.S. · 33 credit hours (typically 1.5–2 years full-time; thesis or non-thesis) · English
+- Học phí: Domestic In-State (Fall 2026, 12+ hrs): USD 7,280/term + USD 758 fees (USD 14,560/yr tuition); Domestic Out-of-State: USD 16,073/term + USD 758 fees (USD 32,146/yr tuition); International: USD 16,540/term + USD 758 fees + USD 100 intl fee (USD 33,080/yr tuition)
+- Hạn nộp: Domestic & International (Fall 2027): 1 Dec 2026 (priority/financial aid); 1 Mar 2027 (final); Spring 2027: 1 Sep 2026; GRE optional
+- Học bổng: [Georgia Tech AE Graduate Research Assistantship (GRA)](https://ae.gatech.edu/graduate-research-and-teaching-opportunities) — Monthly stipend + tuition waiver (student pays USD 25/term tuition + USD 758 mandatory fees + USD 206.82 insurance in Fall 2026)
+- Học bổng: [Georgia Tech AE Graduate Teaching Assistantship (GTA)](https://ae.gatech.edu/graduate-research-and-teaching-opportunities) — Monthly stipend + tuition waiver (USD 25/term reduced tuition rate; unfunded students may apply from semester 2)
+- Nguồn: [1](https://ae.gatech.edu/master-science-aerospace-engineering), [2](https://ae.gatech.edu/ae-graduate-apply), [3](https://bursar.gatech.edu/Fall_2026), [4](https://ae.gatech.edu/graduate-research-and-teaching-opportunities), [5](https://ae.gatech.edu/directory/category/space-systems-design-lab-ssdl)
+
+### [Master of Science in Aeronautics and Astronautics (MSAA) — Astrodynamics and Space Applications](https://engineering.purdue.edu/AAE/academics/graduate/admissions) — chuyên ngành Astrodynamics and Space Applications
+
+Purdue University (West Lafayette, IN, USA).
+
+- Bằng: M.S. · 30 credit hours (max 3 years residential; thesis or non-thesis) · English
+- Học phí: Domestic In-State (2026–27 Regular, 8+ hrs): USD 9,992/year (USD 4,996/sem); Domestic Non-Resident: USD 28,794/year (USD 14,397/sem); International: USD 29,194/year (USD 14,597/sem incl. USD 400/yr intl fee)
+- Hạn nộp: Domestic & International (Fall 2027): 1 Dec 2026 (priority/funding); 30 Mar 2027 (final on-campus); 1 Jul 2027 (final online); GRE required (waivable)
+- Học bổng: [Purdue AAE Graduate Research Assistantship (GRA)](https://engineering.purdue.edu/AAE/academics/graduate/Graduate-School-Funding) — Faculty-funded research assistantship (exact stipend/remission not itemized on AAE funding page)
+- Học bổng: [Purdue AAE Graduate Teaching Assistantship (GTA) & Quarter Time TA Award](https://engineering.purdue.edu/AAE/academics/graduate/Graduate-School-Funding) — Assigned by Graduate Chair (priority: Ph.D. > M.S. thesis > M.S. non-thesis; exact amount not itemized on page)
+- Nguồn: [1](https://engineering.purdue.edu/AAE/academics/graduate/admissions), [2](https://engineering.purdue.edu/AAE/academics/graduate/rulesguidelines), [3](https://engineering.purdue.edu/AAE/research/astrodynamics), [4](https://engineering.purdue.edu/AAE/academics/graduate/Graduate-School-Funding), [5](https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/)
+
+### [Master of Engineering in Space Engineering](https://clasp.engin.umich.edu/academics/graduate-studies/masters-program/masters-space-engineering/)
+
+University of Michigan (Ann Arbor, MI, USA).
+
+- Bằng: M.Eng. · Min. 31 credits (typically 1–1.5 years full-time; project-based, no thesis) · English
+- Học phí: Domestic In-State (2026–27 College of Engineering, 9+ hrs): USD 36,616/year (USD 18,308/term); Domestic Out-of-State & International: USD 68,038/year (USD 34,019/term)
+- Hạn nộp: Domestic & International: Fall cohort 5 Mar (5 Mar 2027 for Fall 2027); Winter cohort 1 Oct
+- Học bổng: [U-M College of Engineering Bridge to Doctorate Program Fellowship](https://scholarships.engin.umich.edu/masters-students/) — Two terms of funding covering tuition, living stipend, health insurance, and fees (domestic master's applicants automatically considered)
+- Học bổng: [Graduate Student Research Assistant (GSRA) & Instructor (GSI) Positions](https://scholarships.engin.umich.edu/masters-students/) — Limited department/program appointments open to master's students (exact amounts not itemized on central page)
+- Nguồn: [1](https://clasp.engin.umich.edu/academics/graduate-studies/masters-program/masters-space-engineering/), [2](https://ro.umich.edu/tuition-residency/tuition-fees/2026-2027/graduate/full-term/college-engineering-graduate-full-term), [3](https://scholarships.engin.umich.edu/masters-students/), [4](https://clasp.engin.umich.edu/research/instrumentation-observational-methods/)
+
+### [Master of Science in Astronautical Engineering](https://viterbigradadmission.usc.edu/programs/masters/msprograms/astronautical-engineering/ms-astronautical-engineering/)
+
+University of Southern California (USC) (Los Angeles, CA, USA).
+
+- Bằng: M.S. · 27 units (~2 years across 4 semesters; optional thesis or directed research) · English
+- Học phí: Domestic & International (2026–27, on-campus & DEN@Viterbi): USD 2,742/unit (USD 74,034 total tuition for 27 units; USD 77,777 est. total with mandatory fees)
+- Hạn nộp: Domestic & International (Fall 2027): 15 Dec 2026 (scholarship consideration); Final deadline 15 Jan (page header) / 15 Feb (deadlines table); Spring: 15 Oct; GRE optional
+- Học bổng: [USC Viterbi Dean's Scholarships](https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/) — USD 10,000–30,000 (open to all international and U.S. full-time on-campus Viterbi Master's students; Fall deadline 15 Dec)
+- Học bổng: [National GEM Consortium Fellowship at USC Viterbi](https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/) — Full financial support + paid summer internships (U.S. citizens and permanent residents)
+- Học bổng: [USC Viterbi Active Duty Military Scholarship](https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/) — USD 5,000–20,000 partial tuition for eligible U.S. active duty military
+- Nguồn: [1](https://viterbigradadmission.usc.edu/programs/masters/msprograms/astronautical-engineering/ms-astronautical-engineering/), [2](https://viterbigradadmission.usc.edu/wp-content/uploads/2026/03/2026-2027-Tuition-and-Fees-27.pdf), [3](https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/)
+
+### [Master of Science in Atmospheric and Oceanic Sciences](https://www.aos.wisc.edu/academics/graduate/admission/)
+
+University of Wisconsin–Madison (Madison, WI, USA).
+
+- Bằng: M.S. · 2–2.5 years (Research M.S., 30 credits + thesis) or 12 months (Professional M.S., 30 credits + 8–10 week internship) · English
+- Học phí: Research M.S. (2026–27 incl. segregated fees): Domestic WI Resident USD 12,438/yr; MN Reciprocity USD 22,990/yr; Out-of-State & International USD 25,766/yr. Professional M.S.: USD 1,000/credit (USD 30,000 total; under review for potential increase to USD 1,200/cr)
+- Hạn nộp: Research M.S.: Fall priority 1 Jan, Spring final 15 Oct (Domestic & International); Professional M.S.: Fall priority 1 Feb, rolling to Aug (Domestic) / mid-to-late May (International)
+- Học bổng: [AOS Research & Teaching Assistantships (RA/TA)](https://www.aos.wisc.edu/academics/graduate/stipends-fees/) — Half-time RA USD 38,900/12-month or TA USD 14,512/sem (2024–25 ref) + tuition remission and health insurance (Research M.S. only)
+- Học bổng: [The William L. Smith Graduate Scholar (CIMSS) & UW Internal Fellowships](https://www.aos.wisc.edu/academics/graduate/scholarships/) — Departmental nomination upon application (exact dollar value not published on department page)
+- Nguồn: [1](https://www.aos.wisc.edu/academics/graduate/admission/), [2](https://www.aos.wisc.edu/academics/graduate/ms-degree/), [3](https://www.aos.wisc.edu/academics/graduate/stipends-fees/), [4](https://www.aos.wisc.edu/academics/profms/apply/), [5](https://www.aos.wisc.edu/academics/profms/handbook/funding/), [6](https://financialaid.wisc.edu/cost-of-attendance/)
+
+### [Master of Science in Remote Sensing & Geospatial Sciences](https://www.bu.edu/earth/graduate/ms-remote-sensing-geospatial-sciences/)
+
+Boston University (Boston, MA, USA).
+
+- Bằng: M.S. · 1 year full-time (2 semesters; 32 credits / 8 courses; no thesis; 1.5–2 yr options available) · English
+- Học phí: Domestic & International (2026–27): USD 73,024/year (USD 36,512/sem for 12–18 credits) + USD 1,048/yr mandatory fees = USD 74,072/yr (+ USD 4,054/yr health insurance, waivable)
+- Hạn nộp: Domestic & International (Fall entry only): Priority 15 Jan; Regular/Final 15 Mar
+- Học bổng: [BU GRS Merit-Based Partial Tuition Scholarships](https://www.bu.edu/cas/admissions/ma-ms/financial-aid/scholarships-and-fellowships/) — Automatic consideration upon application (example tiers USD 10,000–30,000 or up to 50% tuition)
+- Học bổng: [BU Earth & Environment Teaching Assistantships (TA)](https://www.bu.edu/earth/financial-support-rsgs/) — USD 6,000/semester stipend for leading undergraduate labs and discussions
+- Học bổng: [Double Terrier Scholarship](https://www.bu.edu/cas/admissions/ma-ms/financial-aid/scholarships-and-fellowships/) — 25% tuition scholarship for eligible BU alumni
+- Nguồn: [1](https://www.bu.edu/earth/graduate/ms-remote-sensing-geospatial-sciences/), [2](https://www.bu.edu/earth/application-requirements-rsgs/), [3](https://www.bu.edu/earth/financial-support-rsgs/), [4](https://www.bu.edu/cas/admissions/ma-ms/cost-of-attendance/), [5](https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/)
+
+### [Master of Arts in Climate and Society](https://www.climate.columbia.edu/ma-climate-society)
+
+Columbia University (Columbia Climate School) (New York, NY, USA).
+
+- Bằng: M.A. · 12 months full-time (3 consecutive semesters: Fall, Spring, Summer; 37 credits) · English
+- Học phí: Domestic & International (2026–27 est., pending Board approval): USD 90,080 total tuition (Fall USD 37,840 + Spring USD 37,840 + Summer USD 14,400); approx. USD 101,417 total with fees & waivable health insurance (+ USD 515–525 intl service charge)
+- Hạn nộp: Domestic & International (Fall 2027 cycle): Early Action 1 Jan 2027; Priority (for merit scholarships) 15 Jan 2027; Final 1 Mar 2027
+- Học bổng: [Columbia Climate School Merit-Based Scholarships](https://www.climate.columbia.edu/tuition-financial-aid) — Partial tuition awards for full-time applicants applying by Priority Deadline 15 Jan 2027 (exact range not published)
+- Học bổng: [Columbia Climate School CUNY Scholarship](https://www.climate.columbia.edu/tuition-financial-aid) — Up to USD 50,000 each (up to 3 awards for recent CUNY bachelor's graduates)
+- Học bổng: [Collaborative Research Grant & Travel Grant Program](https://www.climate.columbia.edu/tuition-financial-aid) — Paid faculty-mentored research grants and project travel funding for enrolled master's students
+- Nguồn: [1](https://www.climate.columbia.edu/ma-climate-society), [2](https://www.climate.columbia.edu/application-requirements), [3](https://www.climate.columbia.edu/tuition-financial-aid), [4](https://sfs.columbia.edu/content/cost-attendance-columbia-climate-school)
+
+### [Master of Science in Astronomy and Astrophysics](https://www.sfsu.edu/academics/programs/astronomy-and-astrophysics-ms)
+
+San Francisco State University (SFSU) (San Francisco, CA, USA).
+
+- Bằng: M.S. · Unknown (exact current unit/year duration not stated on live overview page; typically 2 years / 30 units historically) · English
+- Học phí: Domestic CA Resident (2027–28, 7+ units): USD 9,060/yr tuition + USD 2,182/yr mandatory fees = USD 11,242/yr; Out-of-State & International: USD 11,242/yr base + USD 471/unit nonresident surcharge (WICHE WRGP grants in-state rate to eligible Western-state residents)
+- Hạn nộp: Domestic & International (Fall entry only): 1 Apr (full consideration); 15 Apr (final); GRE not required
+- Học bổng: [Western Regional Graduate Program (WRGP)](https://www.sfsu.edu/departments/graduate-studies/graduate-studies-admissions/graduate-studies-funding-your-education) — Waives USD 471/unit nonresident tuition surcharge for eligible residents of 16 Western states/territories
+- Học bổng: [SFSU Graduate Equity Fellowship](https://www.sfsu.edu/departments/graduate-studies/graduate-studies-admissions/graduate-studies-funding-your-education) — Need/merit fellowship for California residents and AB540 students (exact amount not published on main funding page)
+- Học bổng: [Graduate Teaching Associate (GTA) / Graduate Assistant (GA)](https://www.sfsu.edu/departments/graduate-studies/graduate-studies-admissions/graduate-studies-funding-your-education) — Department-level paid teaching/lab positions up to 20 hrs/week (does not waive tuition)
+- Nguồn: [1](https://www.sfsu.edu/academics/programs/astronomy-and-astrophysics-ms), [2](https://www.sfsu.edu/departments/physics-astronomy/programs), [3](https://www.sfsu.edu/admission-aid/cost-attendance), [4](https://www.sfsu.edu/departments/graduate-studies/graduate-studies-admissions/graduate-studies-funding-your-education)
+
+### [Master of Science (M.Sc.) in Atmospheric and Oceanic Sciences (Thesis)](https://www.mcgill.ca/gradapplicants/program/atmospheric-oceanic-sciences-msc)
+
+McGill University (Department of Atmospheric & Oceanic Sciences) (Montreal, CAN).
+
+- Bằng: M.Sc. · 2 years full-time (45–51 credits: 9–27 course credits + thesis) · English
+- Học phí: Quebec Domestic (2026–27): CAD 1,558.80/term (CAD 4,676.40 / 3 terms) + CAD 412.50/term compulsory fees; Out-of-Province Canadian/PR: CAD 4,865.25/term (CAD 14,595.75 / 3 terms) + fees (partial dept subsidy available); International: CAD 10,674.30/term (CAD 32,022.90 / 3 terms) + fees
+- Hạn nộp: Fall 2027 intake only (opens 15 Sep 2026): International 15 Jan 2027; Domestic (Canadian/PR) 28 Feb 2027
+- Học bổng: [McGill AOS Departmental Graduate Stipend](https://www.mcgill.ca/meteo/files/meteo/aos_msc_applicant_information_-_sept_2025.pdf) — CAD 24,100/year for 2 years for full-time M.Sc. students in satisfactory standing without external fellowships
+- Học bổng: [FRQ Master's Research Scholarships (B1 — Nature et technologies)](https://frq.gouv.qc.ca/en/program/masters-research-scholarships-2026-2027-b1-regular-component-and-re-entering-research-component/) — CAD 20,000/year for up to 6 semesters
+- Nguồn: [1](https://www.mcgill.ca/gradapplicants/program/atmospheric-oceanic-sciences-msc), [2](https://www.mcgill.ca/meteo/programs-0/graduate-studies/graduate-programs), [3](https://www.mcgill.ca/meteo/files/meteo/aos_msc_applicant_information_-_sept_2025.pdf), [4](https://www.mcgill.ca/student-accounts/tuition-fees/tuition-and-fees-tables-and-rates/tuition-rates-information/graduate-studies-tuition-rates-fallwinter-2026-27), [5](https://frq.gouv.qc.ca/en/program/masters-research-scholarships-2026-2027-b1-regular-component-and-re-entering-research-component/)
+
+### [M.Sc. in Earth and Space Science](https://futurestudents.yorku.ca/graduate/programs/earth-and-space-science)
+
+York University (Lassonde School of Engineering / CRESS) (Toronto, CAN).
+
+- Bằng: M.Sc. · 2 years full-time (4 years part-time; thesis or research-exercise route) · English
+- Học phí: Domestic (FW 2025–26 latest published): CAD 1,735.14/term incl. supplementary fees (CAD 5,205.42 / 3 terms); International: CAD 6,574.63/term incl. supplementary fees (CAD 19,723.89 / 3 terms) + UHIP health insurance
+- Hạn nộp: Fall 2027: Domestic 15 May 2027 / International 15 Mar 2027; Summer 2027: Domestic 15 Jan 2027 / International 15 Nov 2026; Winter 2027: Domestic 15 Oct 2026 / International 15 Jul 2026
+- Học bổng: [Lassonde / York Graduate Funding Package (TA + RA + Fellowships)](https://lassonde.yorku.ca/academics/graduate-program-in-earth-and-space-science) — Average CAD 22,000/yr (domestic) and CAD 36,000/yr (international) for newly admitted students (~CAD 17,000–18,000 typical take-home after tuition)
+- Học bổng: [Ontario Graduate Scholarship (OGS) / QEII-GSST](https://www.yorku.ca/gradstudies/awards/ontario-graduate-scholarships-ogs-and-qeii-graduate-scholarships-in-science-and-technology-qeiigsst/) — CAD 5,000/term, up to CAD 15,000 over 3 consecutive terms (max 2 years at Master's level)
+- Nguồn: [1](https://futurestudents.yorku.ca/graduate/programs/earth-and-space-science), [2](https://lassonde.yorku.ca/academics/graduate-program-in-earth-and-space-science), [3](https://lassonde.yorku.ca/wp-content/uploads/ESS-brochure.pdf), [4](https://sfs.yorku.ca/fees/courses/2025-2026/fall-winter/graduate-studies/masters), [5](https://www.yorku.ca/gradstudies/awards/ontario-graduate-scholarships-ogs-and-qeii-graduate-scholarships-in-science-and-technology-qeiigsst/)
+
+### [Physics (MSc) — Physics with a concentration in astronomy](https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php) — chuyên ngành Physics with a concentration in astronomy
+
+University of Victoria (Department of Physics & Astronomy) (Victoria, CAN).
+
+- Bằng: M.Sc. · 2 years full-time (thesis required; co-op optional) · English
+- Học phí: Domestic (2026–27 eff. May 2026, excl. ancillary fees): CAD 2,265/term (~CAD 6,795/yr across 3 terms; min. 5 installments); International: CAD 2,857/term (~CAD 8,571/yr across 3 terms)
+- Hạn nộp: Domestic & International (Fall / Sep 2027): Priority/Scholarship & NSERC 1 Dec 2026; extended late consideration until 1 Aug 2027 (no entrance scholarship consideration)
+- Học bổng: [University of Victoria Fellowships & Graduate Entrance Awards](https://www.uvic.ca/science/physics/current/masters/financial/index.php) — CAD 5,000–13,000 in Year 1 (plus CAD 1,740/yr international tuition-offset award for eligible funded international students)
+- Học bổng: [R.M. Petrie Memorial Fellowship](https://www.uvic.ca/science/physics/current/masters/financial/index.php) — Astronomy-specific annual fellowship (varies yearly; renewable for Year 2)
+- Học bổng: [NSERC CGRS-M + UVic President's Research Scholarship Top-Up](https://www.uvic.ca/science/physics/current/masters/financial/index.php) — CAD 27,000 (12 months, Canadian/PR) + CAD 5,000 UVic top-up
+- Nguồn: [1](https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php), [2](https://www.uvic.ca/science/physics/prospective/graduate/index.php), [3](https://www.uvic.ca/science/physics/current/masters/financial/index.php), [4](https://www.uvic.ca/humanities/english/_assets/docs/2026-27gradhandbook3.pdf)
+
+### [Maestría en Ciencias (Astrofísica)](https://posgrado.irya.unam.mx/web/master-degree/)
+
+UNAM — Instituto de Astronomía (Ciudad Universitaria) (Mexico City, MEX); UNAM — Instituto de Radioastronomía y Astrofísica (IRyA) (Morelia, MEX); UNAM — Instituto de Astronomía (Ensenada) (Ensenada, MEX).
+
+- Bằng: Maestría · 2 years full-time (4 semesters; 78 credits + graduation seminar & degree exam) · Spanish
+- Học phí: Domestic & International: Unknown (not stated on official programme or admission pages)
+- Hạn nộp: Domestic & International (biannual calls): 2027-2 intake (starts 2 Feb 2027) registration ran 10–24 Aug 2026; 2028-1 intake (starts Aug 2027) call posted on IRyA Master's page (annual cycle typically May and Nov)
+- Học bổng: [SECIHTI Becas Nacionales para Estudios de Posgrado — Maestría (formerly CONAHCYT)](https://secihti.mx/becas-nacionales/) — MXN 16,047.99/month (4.5 × 2026 monthly UMA; adjusts each Feb; open to Mexican and foreign nationals in SNP-registered programmes)
+- Nguồn: [1](https://posgrado.irya.unam.mx/web/master-degree/), [2](https://astronomia.unam.mx/posgrado-astrofisica-cu/admision-maestria/), [3](https://secihti.mx/becas-nacionales/), [4](https://secihti.mx/wp-content/uploads/2026/02/TABBN-26-20260223T163125.pdf)
+
+### [MSc Space Science & Technology](https://www.ucd.ie/courses/msc-space-science-technology)
+
+University College Dublin (Dublin, IRL).
+
+- Bằng: MSc · 1 year full-time (90 credits) · English
+- Học phí: EU: EUR 10,890/year; Non-EU: EUR 30,095/year (live course page for Sept 2027 intake; subject to change)
+- Hạn nộp: Rolling admissions (opens 1 Oct for following September intake; typically closes late Spring; conditional offers not normally held past 15 Jul)
+- Học bổng: [UCD Global Excellence Scholarships (2027/28)](https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/) — 100% or 50% tuition fee waiver for non-EU offer holders (deadlines: 28 Feb 2027 South Asia/ME/Africa; 31 Mar 2027 other regions)
+- Học bổng: [Government of Ireland International Education Scholarships (GOI-IES)](https://hea.ie/policy/internationalisation/goi-ies/) — EUR 10,000 for 1 year of full-time NFQ Level 9/10 study (2026 call amount; 2027 call pending)
+- Nguồn: [1](https://www.ucd.ie/courses/msc-space-science-technology), [2](https://www.ucd.ie/physics/spacescience/), [3](https://www.ucd.ie/physics/spacescience/howtoapply/), [4](https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/), [5](https://hea.ie/policy/internationalisation/goi-ies/)
+
+### [MSc Geographical Information Systems & Remote Sensing](https://www.courses.maynoothuniversity.ie/msc-geograpinformation-systems--remote-sensing-ft-mhn58/)
+
+Maynooth University (Maynooth, IRL).
+
+- Bằng: MSc · 1 year full-time (90 credits) · English
+- Học phí: EU & Non-EU: Unknown (not stated inline on official course page)
+- Hạn nộp: EU & Non-EU (September 2027 intake): 27 Aug 2027
+- Học bổng: [Government of Ireland International Education Scholarships (GOI-IES)](https://hea.ie/policy/internationalisation/goi-ies/) — EUR 10,000 for 1 year of full-time study (2026 call amount; 2027 call pending)
+- Nguồn: [1](https://www.courses.maynoothuniversity.ie/msc-geograpinformation-systems--remote-sensing-ft-mhn58/), [2](https://5sdiscover.maynoothuniversity.ie/partners/), [3](https://hea.ie/policy/internationalisation/goi-ies/)
+
+### [Master of Science in Geoinformatics](https://www.survey.ntua.gr/en/studies/postgraduate/msc-in-geoinformatics)
+
+National Technical University of Athens (NTUA) (Athens, GRC).
+
+- Bằng: MSc · 1.5 years / 3 semesters (90 ECTS: 8 courses × 7.5 ECTS + MSc thesis) · English
+- Học phí: EU: EUR 0 (no tuition fees); Non-EU: EUR 500/semester (EUR 1,500 total)
+- Hạn nộp: 2026 cycle ref (2027/28 not yet published): International 23 Mar 2026; Greek applicants 3 Jul 2026
+- Học bổng: [NTUA Awards and ELKE Research Committee Scholarships](https://www.survey.ntua.gr/en/studies/postgraduate/scholarships-and-awards) — Merit-based postgraduate awards (exact EUR amounts not published on English overview page)
+- Nguồn: [1](https://www.survey.ntua.gr/en/studies/postgraduate/msc-in-geoinformatics), [2](https://geoinformatics.ntua.gr/admissions), [3](https://geoinformatics.ntua.gr/courses), [4](https://www.survey.ntua.gr/en/studies/postgraduate/scholarships-and-awards)
+
+### [Geoinformatics MSc](https://www.elte.hu/en/geoinformatics-msc)
+
+Eötvös Loránd University (ELTE) (Budapest, HUN).
+
+- Bằng: MSc · 2 years / 4 semesters (120 ECTS) · English
+- Học phí: EU/EEA & Non-EU/EEA: EUR 3,200/semester (EUR 6,400/year; EUR 12,800 total) + EUR 150 application fee
+- Hạn nộp: September 2027 intake: 30 Apr 2027; Stipendium Hungaricum deadline: 15 Jan 2027
+- Học bổng: [Stipendium Hungaricum Scholarship](https://stipendiumhungaricum.hu/news/provisions-covered-by-the-stipendium-hungaricum-scholarship-for-the-2024-2025-academic-year/) — Full tuition waiver + HUF 43,700/month stipend + free dormitory or HUF 40,000/month housing contribution + medical insurance (2024/25 official provisions ref)
+- Học bổng: [Hungarian Diaspora Scholarship Programme](https://www.tok.elte.hu/en/scholarship-for-the-hungarian-diaspora) — HUF 43,700/month stipend (upon request) + dormitory or HUF 40,000/month housing + medical insurance + travel allowance
+- Nguồn: [1](https://www.elte.hu/en/geoinformatics-msc), [2](https://www.inf.elte.hu/dstore/document/227659/Geoinformatika%20MSc%20angol%2C%20nappali%202025-t%C5%91l%20%282026%20szeptember%29%20.pdf), [3](https://stipendiumhungaricum.hu/news/provisions-covered-by-the-stipendium-hungaricum-scholarship-for-the-2024-2025-academic-year/)
+
+### [Master's Programme in Geoinformatics](https://www.aalto.fi/en/study-options/masters-programme-in-geoinformatics)
+
+Aalto University (Espoo, FIN).
+
+- Bằng: M.Sc. (Tech.) · 2 years full-time (120 ECTS: 60 major, 30 elective, 30 thesis) · English
+- Học phí: EU/EEA/CH (2027/28): EUR 0/year; Non-EU/International: EUR 17,000/year
+- Hạn nộp: All applicants (EU/EEA & Non-EU, 2027/28): 7 Dec 2026 – 5 Jan 2027
+- Học bổng: [Aalto University Excellence Scholarship](https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees) — 100% tuition fee waiver for 2 years (merit-based; no living costs)
+- Học bổng: [Fulbright-Aalto University Graduate Award](https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees) — Living allowance and support services for U.S. citizens
+- Nguồn: [1](https://www.aalto.fi/en/study-options/masters-programme-in-geoinformatics), [2](https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees), [3](https://www.aalto.fi/en/programmes/masters-programme-in-geoinformatics/curriculum-2024-2026)
+
+### [Master's Degree Programme in Physics — Specialization Space Sciences](https://opas.peppi.oulu.fi/en/programme/51106?period=2026-2027) — chuyên ngành Specialization Space Sciences
+
+University of Oulu (Oulu, FIN).
+
+- Bằng: M.Sc. · 2 years (120 ECTS: 70 major incl. 30 thesis, 50 optional/other) · Finnish (degree programme administrative language; Space Sciences courses, research project, and 30 ECTS thesis delivered in English)
+- Học phí: EU/EEA/CH & Non-EU/International: EUR 0/year (Finnish-taught degree programme exempt from tuition)
+- Hạn nộp: Finnish 2nd Joint Application (2027 intake, 6 places): 9–23 Mar 2027
+- Nguồn: [1](https://opas.peppi.oulu.fi/en/programme/51106?period=2026-2027), [2](https://www.oulu.fi/fi/hae/maisteriohjelmat/fysiikka), [3](https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants)
+
+### [Engineering and ICT (MTING) — Geomatics](https://www.ntnu.edu/studies/mting) — chuyên ngành Geomatics
+
+Norwegian University of Science and Technology (NTNU) (Trondheim, NOR).
+
+- Bằng: M.Sc. (5-year integrated Master's) · 5 years integrated (300 ECTS; 30-ECTS Master's thesis TBA4925) · Norwegian (individual geomatics courses and thesis may be taught/supervised in English when international students enroll)
+- Học phí: EU/EEA/CH (2027/28): NOK 0/year; Non-EU/International: NOK 212,850/year (Category 2 Natural sciences/technology)
+- Hạn nộp: Norwegian-taught MTING (Samordna Opptak): 15 Apr 2027
+- Nguồn: [1](https://www.ntnu.edu/studies/mting), [2](https://www.ntnu.edu/studies/tuition-fee), [3](https://www.ntnu.edu/studies/courses/TBA4925), [4](https://www.ntnu.edu/studies/courses/TBA4231)
+
+### [Geodesy and Cartography (Geodézie a kartografie)](https://www.fsv.cvut.cz/uchazeci/magisterske-studium/geodezie-a-kartografie/)
+
+Czech Technical University in Prague (CTU) (Prague, CZE).
+
+- Bằng: Ing. (M.Sc. equivalent) · 2 years full-time · Czech
+- Học phí: EU/EEA & Non-EU/International (Czech-taught): CZK 0/year (+ CZK 1,050 application fee)
+- Hạn nộp: All applicants (2027/28): 1 Jan – 31 Mar 2027 (entrance exam 17–21 May 2027; classes start 20 Sep 2027)
+- Học bổng: [CTU FCE Merit Scholarship & Accommodation Scholarship](https://portal.fsv.cvut.cz/en/student/bakalmag/scholar/) — Academic merit payouts (base unit X = CZK 700 for 2026/27 per Dean's Directive 5/2026) plus quarterly accommodation scholarship
+- Nguồn: [1](https://www.fsv.cvut.cz/uchazeci/magisterske-studium/geodezie-a-kartografie/), [2](https://www.fsv.cvut.cz/uchazeci/magisterske-studium/prijimaci-rizeni/), [3](https://portal.fsv.cvut.cz/en/student/bakalmag/scholar/)
+
+### [Master of Science ETH in Geomatics](https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/geomatics.html)
+
+ETH Zürich (Zurich, CHE).
+
+- Bằng: MSc · 2 years (120 ECTS) · English
+- Học phí: Swiss/Liechtenstein qualification or eligible permit (Group 1): CHF 730/semester (CHF 1,460/yr); Other international qualifications (Group 2): CHF 2,190/semester (CHF 4,380/yr)
+- Hạn nộp: Autumn 2027: International bachelor's (incl. ESOP) 1–30 Nov 2026; Swiss bachelor's 1–30 Apr 2027
+- Học bổng: [ETH Excellence Scholarship & Opportunity Programme (ESOP)](https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html) — CHF 13,500/semester (from HS27 onwards) + full tuition fee waiver for regular 3–4 semester duration
+- Nguồn: [1](https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/geomatics.html), [2](https://baug.ethz.ch/en/studies/geomatics/master/specialisations/photogrammetrie-und-fernerkundung.html), [3](https://ethz.ch/students/en/studies/financial/tuition-fees.html), [4](https://ethz.ch/en/studies/master/application/dates.html), [5](https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html)
+
+### [Master of Science in Geography and Geomatics](https://studiekiezer.ugent.be/2027/master-of-science-in-geography-and-geomatics)
+
+Ghent University (UGent) (Ghent, BEL).
+
+- Bằng: MSc · 2 years (120 ECTS) · Dutch
+- Học phí: EEA (2027–28, 60 credits): EUR 1,229.70/year (EUR 317.70 fixed + EUR 15.20/cr); New Non-EEA (2027–28): EUR 12,557.70/year
+- Hạn nộp: Non-EEA (visa required): before 1 Apr; EU/EEA (no visa required): before 1 Jun
+- Nguồn: [1](https://studiekiezer.ugent.be/2027/master-of-science-in-geography-and-geomatics), [2](https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm), [3](https://www.ugent.be/prospect/en/administration/application/application-degree/deadlines.htm)
+
+### [Geomatică / Geomatics](https://geografie.ubbcluj.ro/admitere/?page_id=1610)
+
+Babeș-Bolyai University (UBB) (Cluj-Napoca, ROU).
+
+- Bằng: Master · 2 years / 4 semesters (120 ECTS incl. 10-ECTS dissertation) · Romanian (with 2 compulsory courses in English: GIS Advanced Techniques and WEB GIS)
+- Học phí: EU/Domestic: state-budgeted free seats available (37 budgeted / 15 fee-paying in 2026); fee-paying RON & Non-EU EUR rates Unknown (not stated in accessible static tables)
+- Hạn nộp: EU/Domestic: July & September sessions (exact 2027 dates pending); Non-EU self-sponsored: April–August annually
+- Học bổng: [Romanian Government Scholarships (MFA)](https://www.mae.ro/en/node/10251) — Covers Romanian-language Master's + optional preparatory year for non-EU citizens (2026 call: 16 Feb – 31 Mar 2026; exact monthly stipend not on summary page)
+- Học bổng: [UBB Faculty of Geography Merit & Research Scholarships](https://geografie.ubbcluj.ro/burse) — Internal semester-based performance and research awards
+- Nguồn: [1](https://geografie.ubbcluj.ro/admitere/?page_id=1610), [2](https://geografie.ubbcluj.ro/docs/invatamant/Planuri2627/Promotia%202026-2028%20master/Geomatica%202026-2028.pdf), [3](https://geografie.ubbcluj.ro/admitere/wp-content/uploads/2026/06/Locuri-admitere-master-2026.pdf), [4](https://www.mae.ro/en/node/10251)
+
+### [M.Sc. Geodesy and Cartography — Mobile Mapping and Navigation Systems (MMNS)](https://www.gik.pw.edu.pl/mmns/Admissions-and-Contact) — chuyên ngành Mobile Mapping and Navigation Systems (MMNS)
+
+Warsaw University of Technology (WUT) (Warsaw, POL).
+
+- Bằng: MSc · 1.5 years / 3 semesters (incl. 20-ECTS Master's thesis) · English
+- Học phí: EU/EFTA/Polish (2026/27 MMNS): PLN 2,000/semester (PLN 6,000 total); Non-EU: EUR 1,800/semester (EUR 5,400 total) + PLN 85 application fee
+- Hạn nộp: February 2027 intake: International 2 Nov – 7 Dec 2026 (closed); Polish 11 Jan – 8 Feb 2027
+- Học bổng: [Banach NAWA Scholarship Programme](https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme) — PLN 2,500/month + full tuition fee exemption + PLN 2,500 travel allowance (36 eligible developing countries)
+- Học bổng: [Poland My First Choice NAWA Programme](https://nawa.gov.pl/en/nawa/news/poland-my-first-choice-nawa-2026) — PLN 2,000/month + full tuition fee exemption + one-off travel allowance (developed countries; 2026 call closed 29 May 2026)
+- Nguồn: [1](https://www.gik.pw.edu.pl/mmns/Admissions-and-Contact), [2](https://www.gik.pw.edu.pl/mmns/Course-content), [3](https://www.gik.pw.edu.pl/gik_en/Studies), [4](https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer), [5](https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme)
 
 ## Không đưa lên bản đồ (187)
 

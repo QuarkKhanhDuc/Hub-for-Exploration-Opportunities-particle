@@ -1,0 +1,200 @@
+{
+ "cities": [
+  {
+   "id": "taoyuan",
+   "city": "Taoyuan",
+   "coordinates": [
+    121.22,
+    24.97
+   ],
+   "institutions": [
+    {
+     "name": "National Central University (NCU) — Center for Space and Remote Sensing Research (CSRSR)",
+     "type": "institute",
+     "research": "Viễn thám vệ tinh, vi ba, đo cao vệ tinh, khí quyển và GIS.",
+     "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php",
+     "coverage": "full",
+     "structure": "Trung tâm Nghiên cứu Vũ trụ và Viễn thám (CSRSR), Đại học Quốc lập Trung ương (NCU).",
+     "structureUrl": "https://www1.csrsr.ncu.edu.tw/about/faculty.php",
+     "scopeNote": "Trích xuất từ www1.csrsr.ncu.edu.tw/about/faculty.php (loại Giáo sư danh dự, nghỉ hưu và kiêm nhiệm thỉnh giảng).",
+     "units": [
+      {
+       "name": "CSRSR Faculty",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám vệ tinh, radar và quan sát Trái Đất.",
+       "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kuo-Hsin Tseng",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Yuei-An Liou",
+          "role": "Giáo sư đầu ngành (Chair Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Lung-Chih Tsai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Chung-Pai Chang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Fuan Tsai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Tang-Huang Lin",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Hsuan Ren",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Chih-Yuan Huang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Shou-Hao Chiang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Po-Chun Hsu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Whyjay Zheng",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Chun-Jia Huang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Liang-Chien Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         },
+         {
+          "name": "Shin-Yi Su",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www1.csrsr.ncu.edu.tw/about/faculty.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tainan",
+   "city": "Tainan",
+   "coordinates": [
+    120.22,
+    23
+   ],
+   "institutions": [
+    {
+     "name": "National Cheng Kung University (NCKU) — Department of Geomatics",
+     "type": "university",
+     "research": "Trắc địa, GNSS, đo ảnh, viễn thám và hệ thống thông tin địa lý (GIS).",
+     "url": "https://geomatics.ncku.edu.tw/p/412-1225-31812.php?Lang=en",
+     "coverage": "full",
+     "structure": "Khoa Địa tin học / Trắc địa (Geomatics), Đại học Quốc lập Thành Công (NCKU).",
+     "structureUrl": "https://geomatics.ncku.edu.tw/p/412-1225-31812.php?Lang=en",
+     "scopeNote": "Trích xuất từ geomatics.ncku.edu.tw (chỉ giữ giảng viên cơ hữu; loại Adjunct và nghỉ hưu).",
+     "units": [
+      {
+       "name": "Department of Geomatics — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Trắc địa, GNSS, đo ảnh, viễn thám và GIS.",
+       "url": "https://geomatics.ncku.edu.tw/p/412-1225-31812.php?Lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chi-Kuei Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292140.php?Lang=en"
+         },
+         {
+          "name": "Kai-Wei Chiang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292141.php?Lang=en"
+         },
+         {
+          "name": "Chung-Yen Kuo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292137.php?Lang=en"
+         },
+         {
+          "name": "Jung-Hong Hong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292131.php?Lang=en"
+         },
+         {
+          "name": "Hsueh-Chan Lu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292136.php?Lang=en"
+         },
+         {
+          "name": "Kuo-En Ching",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292133.php?Lang=en"
+         },
+         {
+          "name": "Pei-Fen Kuo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292143.php?Lang=en"
+         },
+         {
+          "name": "Feng-Yu Chu",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://geomatics.ncku.edu.tw/p/404-1225-292144.php?Lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geomatics.ncku.edu.tw/p/412-1225-31812.php?Lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TWN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

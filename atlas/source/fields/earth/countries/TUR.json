@@ -1,0 +1,284 @@
+{
+ "cities": [
+  {
+   "id": "istanbul",
+   "city": "Istanbul",
+   "coordinates": [
+    29.02,
+    41.1
+   ],
+   "institutions": [
+    {
+     "name": "Istanbul Technical University (ITU) — Eurasia Institute of Earth Sciences (AYBE)",
+     "type": "university",
+     "research": "Địa động lực học, kiến tạo mảng, khí hậu và khoa học biển, cổ sinh thái và khoa học hệ thống Trái Đất.",
+     "url": "https://eies.itu.edu.tr/en/staff/academic-staff",
+     "coverage": "full",
+     "structure": "3 bộ môn nghiên cứu (Solid Earth Sciences, Climate and Marine Sciences, Ecology and Evolution) tại AYBE, Đại học Kỹ thuật Istanbul.",
+     "structureUrl": "https://eies.itu.edu.tr/en/staff/academic-staff",
+     "scopeNote": "Toàn bộ giảng viên và trợ lý nghiên cứu từ danh bạ học thuật chính thức của AYBE kèm liên kết akademi.itu.edu.tr; không bao gồm giáo sư danh dự (Emeritus Faculty).",
+     "units": [
+      {
+       "name": "Ecology and Evolution",
+       "kind": "Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Khoa học hệ thống Trái Đất",
+       "url": "https://eies.itu.edu.tr/en/staff/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bülent Arıkan",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/bulentarikan/Bülent-Arıkan/"
+         },
+         {
+          "name": "Oğuz Hakan Göğüş",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/goguso/Oğuz-Hakan-Göğüş/"
+         },
+         {
+          "name": "Orkan Özcan",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/ozcanork/Orkan-Özcan/"
+         },
+         {
+          "name": "Demet Biltekin",
+          "role": "Phó giáo sư (Assoc. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/biltekin/Demet-Biltekin/"
+         },
+         {
+          "name": "Emrah Çoraman",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/coraman/Emrah-Çoraman/"
+         },
+         {
+          "name": "Ömer Kamacı",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/kamaciom/"
+         },
+         {
+          "name": "Dila Doğa Gökgöz",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "https://akademi.itu.edu.tr/gokgoz16/Dila-Do%C4%9Fa-G%C3%B6kg%C3%B6z//"
+         },
+         {
+          "name": "Songül Sönmez",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "https://akademi.itu.edu.tr/sonmezso/Song%C3%BCl-S%C3%B6nmez//"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eies.itu.edu.tr/en/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Climate and Marine Sciences",
+       "kind": "Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Khoa học hệ thống Trái Đất",
+       "url": "https://eies.itu.edu.tr/en/staff/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mehmet Ilıcak",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://akademi.itu.edu.tr/en/milicak/Mehmet-Il%C4%B1cak/"
+         },
+         {
+          "name": "Tayfun Kındap",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/kindap/Tayfun-Kındap/"
+         },
+         {
+          "name": "Ömer Lütfi Şen",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/senomer/Ömer-Lütfi-Şen/"
+         },
+         {
+          "name": "Alper Ünal",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/aunal/Alper-Ünal/"
+         },
+         {
+          "name": "Yasemin Ezber",
+          "role": "Phó giáo sư (Assoc. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/ezber/Yasemin-Ezber/"
+         },
+         {
+          "name": "Nazlı Olğun Kıyak",
+          "role": "Phó giáo sư (Assoc. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/nokiyak/Nazlı-Olğun-Kıyak/"
+         },
+         {
+          "name": "Abdullah Akbaş",
+          "role": "Phó giáo sư (Assoc. Prof. Dr.)",
+          "url": "https://akademi.itu.edu.tr/tr/aakbas/"
+         },
+         {
+          "name": "Yusuf Aydın",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/alizade/"
+         },
+         {
+          "name": "Ömer Yetemen",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/yetemen/Ömer-Yetemen/"
+         },
+         {
+          "name": "Hüseyin Özdemir",
+          "role": "Phó giáo sư (Assoc. Prof. Dr.)",
+          "url": "https://akademi.itu.edu.tr/ozdemirhuseyin/H%C3%BCseyin-%C3%96zdemir/"
+         },
+         {
+          "name": "Metin Baykara",
+          "role": "Nhân sự học thuật (Academic Dr.)",
+          "url": "https://akademi.itu.edu.tr/baykara/"
+         },
+         {
+          "name": "Özkan Çapraz",
+          "role": "Nhân sự học thuật (Academic Dr.)",
+          "url": "https://akademi.itu.edu.tr/caprazo/%C3%96zkan-%C3%87apraz/"
+         },
+         {
+          "name": "Ezgi Akyüz",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/akyuzezg/Ezgi-Akyüz/"
+         },
+         {
+          "name": "Fulya Çingiroğlu",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/cingiroglu/Fulya-Çingiroğlu/"
+         },
+         {
+          "name": "Denizhan Güven",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/guvende/Denizhan-Güven/"
+         },
+         {
+          "name": "Muhammed Denizoğlu",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "https://akademi.itu.edu.tr/denizoglu16/Muhammed-Denizo%C4%9Flu/"
+         },
+         {
+          "name": "Bengisu Şensoy",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "https://akademi.itu.edu.tr/sensoyb16/Bengisu-%C5%9Eensoy/'"
+         },
+         {
+          "name": "Orhan Arsel Tanrıverdi",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/tanriverdi20/Orhan-Arsel-Tanrıverdi/"
+         },
+         {
+          "name": "Emir Toker",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/tokerem/Emir-Toker/"
+         },
+         {
+          "name": "Ece Yavuzsoy Keven",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/yavuzsoy18/Ece-Yavuzsoy-Keven/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eies.itu.edu.tr/en/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Solid Earth Sciences",
+       "kind": "Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Khoa học hệ thống Trái Đất",
+       "url": "https://eies.itu.edu.tr/en/staff/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tahsin Attila Çiner",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/cinert/Tahsin-Attila-Çiner/"
+         },
+         {
+          "name": "Tolga Görüm",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/tgorum/Tolga-Görüm/"
+         },
+         {
+          "name": "Mehmet Sinan Özeren",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/ozerens/Mehmet-Sinan-Özeren/"
+         },
+         {
+          "name": "Mehmet Akif Sarıkaya",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/masarikaya/Mehmet-Akif-Sarıkaya/"
+         },
+         {
+          "name": "Gültekin Topuz",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/topuzg/Gültekin-Topuz/"
+         },
+         {
+          "name": "Cengiz Yıldırım",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/cyildirim/Cengiz-Yıldırım/"
+         },
+         {
+          "name": "Ali Mohammadi",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/mohammadiali/Alı-Mohammadı/"
+         },
+         {
+          "name": "Remziye Akdoğan",
+          "role": "Trợ lý giáo sư (Assist. Prof. Dr.)",
+          "url": "http://akademi.itu.edu.tr/rakdogan/"
+         },
+         {
+          "name": "Sinan Yılmazer",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/yilmazersi/Sinan-Yılmazer/"
+         },
+         {
+          "name": "Turgut Duzman",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/duzman/Turgut-Duzman/"
+         },
+         {
+          "name": "Yusuf Gedik",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "https://akademi.itu.edu.tr/gediky21/Yusuf-Gedik/"
+         },
+         {
+          "name": "Azime Nur Özkulluk",
+          "role": "Trợ lý nghiên cứu / NCS (Research Assistant)",
+          "url": "http://akademi.itu.edu.tr/ozkulluk18/Azime-Nur-Özkulluk/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eies.itu.edu.tr/en/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TUR",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

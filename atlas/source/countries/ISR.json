@@ -1,0 +1,145 @@
+{
+ "cities": [
+  {
+   "id": "telaviv",
+   "city": "Tel Aviv",
+   "coordinates": [
+    34.8,
+    32.11
+   ],
+   "institutions": [
+    {
+     "name": "Tel Aviv University — Department of Astrophysics",
+     "type": "university",
+     "research": "Siêu tân tinh, thiên văn thoáng qua, vũ trụ học, ngoại hành tinh, lỗ đen và vận hành đài Wise Observatory.",
+     "url": "https://en-exact-sciences.tau.ac.il/astrophysics",
+     "coverage": "full",
+     "structure": "Khoa Vật lý Thiên văn thuộc Trường Vật lý & Thiên văn, Đại học Tel Aviv.",
+     "structureUrl": "https://en-exact-sciences.tau.ac.il/astrophysics/faculty_members",
+     "scopeNote": "Toàn bộ giảng viên cơ hữu trên bảng nhân sự chính thức kèm hồ sơ /profile/. Ghi chú: Weizmann Institute timeout khi tải.",
+     "units": [
+      {
+       "name": "TAU Astrophysics — Faculty Members",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giảng viên và nhà nghiên cứu thiên văn – vũ trụ học.",
+       "url": "https://en-exact-sciences.tau.ac.il/astrophysics/faculty_members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Iair Arcavi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/arcavi"
+         },
+         {
+          "name": "Rennan Barkana",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/barkana"
+         },
+         {
+          "name": "Sara Beck",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/sarab"
+         },
+         {
+          "name": "Omer Bromberg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/omerbr"
+         },
+         {
+          "name": "Shany Danieli",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/sdanieli"
+         },
+         {
+          "name": "Amir Levinson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/levinson"
+         },
+         {
+          "name": "Dan Maoz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/maoz"
+         },
+         {
+          "name": "Dovi Poznanski",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/dovi"
+         },
+         {
+          "name": "Tomer Shenar",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/tshenar"
+         },
+         {
+          "name": "Oren Slone",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/orenslone"
+         },
+         {
+          "name": "Jonathan Stern",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/sternjon"
+         },
+         {
+          "name": "Amiel Sternberg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/amiel"
+         },
+         {
+          "name": "Benjamin[Benny] Trakhtenbrot",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/bennyt"
+         },
+         {
+          "name": "Noah[Noah Brosch] Brosch",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/tauvex"
+         },
+         {
+          "name": "Ben-Zion Kozlovsky",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/bentzk"
+         },
+         {
+          "name": "Elia Leibowitz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/elial"
+         },
+         {
+          "name": "Tsevi Mazeh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/mazeh"
+         },
+         {
+          "name": "Hagai[Hagai Netzer] Netzer",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/netzer"
+         },
+         {
+          "name": "Yoel[Yoel Rephaeli] Rephaeli",
+          "role": "Giáo sư (Professor)",
+          "url": "https://en-exact-sciences.tau.ac.il/profile/yoelr"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en-exact-sciences.tau.ac.il/astrophysics/faculty_members"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ISR",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

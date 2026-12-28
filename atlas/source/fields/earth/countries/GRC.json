@@ -1,0 +1,392 @@
+{
+ "cities": [
+  {
+   "id": "athens",
+   "city": "Athens",
+   "coordinates": [
+    23.73,
+    37.98
+   ],
+   "institutions": [
+    {
+     "name": "National Observatory of Athens — Institute of Geodynamics (NOA GEIN)",
+     "type": "institute",
+     "research": "Địa chấn học, địa trắc kiến tạo, quan trắc Trái Đất, núi lửa học và tai biến động đất khu vực Địa Trung Hải.",
+     "url": "https://www.gein.noa.gr/en/",
+     "coverage": "full",
+     "structure": "Viện Địa động lực học thuộc Đài thiên văn Quốc gia Athens (NOA).",
+     "structureUrl": "https://www.gein.noa.gr/en/staff/researchers/",
+     "scopeNote": "Danh sách đầy đủ nghiên cứu viên chính thức (Researchers) trên trang gein.noa.gr, mỗi người kèm hồ sơ cá nhân.",
+     "units": [
+      {
+       "name": "NOA GEIN — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.gein.noa.gr/en/staff/researchers/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marinos Charalampakis",
+          "role": "Nghiên cứu viên (Research Scientist C)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/mr-m-charalampakis/"
+         },
+         {
+          "name": "Athanassios Ganas",
+          "role": "Giám đốc nghiên cứu / Nghiên cứu viên cao cấp (Research Director in Earth Observation)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-athanassios-ganas/"
+         },
+         {
+          "name": "Konstantinos Chousianitis",
+          "role": "Giám đốc nghiên cứu / Nghiên cứu viên cao cấp (Research Director in Tectonic Geodesy)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-konstantinos-chousianitis/"
+         },
+         {
+          "name": "Christos Evangelidis",
+          "role": "Giám đốc nghiên cứu / Nghiên cứu viên cao cấp (Research Director in Seismology)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-christos-evangelidis/"
+         },
+         {
+          "name": "Kostas Lentas",
+          "role": "Nghiên cứu viên (Researcher — trang không ghi hạng)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-kostas-lentas/"
+         },
+         {
+          "name": "Nikolaos Melis",
+          "role": "Giám đốc nghiên cứu / Nghiên cứu viên cao cấp (Research Director in Seismology)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-nikolaos-melis/"
+         },
+         {
+          "name": "Faivronia Gkika",
+          "role": "Nghiên cứu viên (Research Scientist C)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-faidra-gkika/"
+         },
+         {
+          "name": "Nikolaos Kalligeris",
+          "role": "Nghiên cứu viên chính (Principal Researcher in Coastal Geohazards)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-n-kalligeris/"
+         },
+         {
+          "name": "Olga-Joan Ktenidou",
+          "role": "Nghiên cứu viên (Associate Researcher in Engineering Seismology)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-olga-tzoan-ktenidou/"
+         },
+         {
+          "name": "Vasiliki Mouslopoulou",
+          "role": "Nghiên cứu viên cao cấp (Senior Researcher in Plate-Tectonics & Earthquake Geology)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-vasiliki-mouslopoulou/"
+         },
+         {
+          "name": "Aggelos Mouzakiotis",
+          "role": "Nghiên cứu viên (Associate Researcher)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-mouzakiotis-aggelos/"
+         },
+         {
+          "name": "Maria Sachpazi",
+          "role": "Giám đốc nghiên cứu / Nghiên cứu viên cao cấp (Research Director in Seismology- Physics of Earth’s interior)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/dr-maria-sachpazi/"
+         },
+         {
+          "name": "Sotiris Sboras",
+          "role": "Nghiên cứu viên (Research Scientist C)",
+          "url": "https://www.gein.noa.gr/en/staff/researchers/19163/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gein.noa.gr/en/staff/researchers/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "thessaloniki",
+   "city": "Thessaloniki",
+   "coordinates": [
+    22.94,
+    40.64
+   ],
+   "institutions": [
+    {
+     "name": "Aristotle University of Thessaloniki — School of Geology",
+     "type": "university",
+     "research": "Địa vật lý, khoáng vật–thạch luận–địa chất kinh tế, địa chất cấu trúc, lịch sử và ứng dụng.",
+     "url": "https://geo.auth.gr/en/",
+     "coverage": "partial",
+     "structure": "3/6 bộ môn có bảng nhân sự HTML trực tuyến thuộc School of Geology, AUTH (Geophysics; Mineralogy, Petrology & Economic Geology; Structural, Historical & Applied Geology).",
+     "structureUrl": "https://geo.auth.gr/en/departments-and-staff/",
+     "scopeNote": "Gồm Academic Staff và Laboratory Teaching Staff của 3 bộ môn chính; bỏ giáo sư danh dự và nhân sự kỹ thuật hành chính. Các hồ sơ trỏ trực tiếp tới people.auth.gr.",
+     "units": [
+      {
+       "name": "AUTH Geology — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://geo.auth.gr/en/departments-and-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Vargemezis",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/varge/?lang=en"
+         },
+         {
+          "name": "Eleni Aidona",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://people.auth.gr/aidona/?lang=en"
+         },
+         {
+          "name": "Marios Karaoulis",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-geophysics/"
+         },
+         {
+          "name": "Konstantinos Papazachos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kpapaza.webpages.auth.gr/en/home-en/"
+         },
+         {
+          "name": "Panagiotis Tsourlos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/tsourlos/?lang=en"
+         },
+         {
+          "name": "Nectaria Diamanti",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/ndiamant/?lang=en"
+         },
+         {
+          "name": "Ilias Fikos",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/ifikos/?lang=en"
+         },
+         {
+          "name": "Odysseus Galanis",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/ogalanis/?lang=en"
+         },
+         {
+          "name": "Eleni Karagianni",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/elkarag/?lang=en"
+         },
+         {
+          "name": "Ioanna Karagianni",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/ikara/?lang=en"
+         },
+         {
+          "name": "Athanasios Karamesinis",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-geophysics/"
+         },
+         {
+          "name": "Despoina Kementzetzidou",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-geophysics/"
+         },
+         {
+          "name": "Areti Panou",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/arpanou/?lang=en"
+         },
+         {
+          "name": "Parthena Paradisopoulou",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/ppara/?lang=en"
+         },
+         {
+          "name": "Alexandros Stampolidis",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/astamp/?lang=en"
+         },
+         {
+          "name": "Petros Triantafyllidis",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/trian/?lang=en"
+         },
+         {
+          "name": "Dominikos Vamvakaris",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-geophysics/"
+         },
+         {
+          "name": "Chrysanthi Ventouzi",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/xrusven/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geo.auth.gr/en/departments-and-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "AUTH Geology — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://geo.auth.gr/en/departments-and-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Koroneos Antonios",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/koroneos/"
+         },
+         {
+          "name": "Kantiranis Nikolaos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/kantira/?lang=en"
+         },
+         {
+          "name": "Karampelas Stefanos",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://people.auth.gr/skarampelas/?lang=en"
+         },
+         {
+          "name": "Melfos Vasileios",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/melfosv/"
+         },
+         {
+          "name": "Papadopoulou Lambrini",
+          "role": "Giáo sư (Professor)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-mineralogy-petrology-economic-geology/"
+         },
+         {
+          "name": "Pipera Kyriaki",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://people.auth.gr/kpipera"
+         },
+         {
+          "name": "Sakellaris Grigorios Aarne",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://people.auth.gr/gsakellaris/"
+         },
+         {
+          "name": "Sarris Ernestos",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-mineralogy-petrology-economic-geology/"
+         },
+         {
+          "name": "Oikonomidis Stavros",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-mineralogy-petrology-economic-geology/"
+         },
+         {
+          "name": "Vogiatzis Dimitrios",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/dvogias/?lang=en"
+         },
+         {
+          "name": "Maravelis Aggelos",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://people.auth.gr/angmar/?lang=en"
+         },
+         {
+          "name": "Alexandros Chatzipetros",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://people.auth.gr/ac"
+         },
+         {
+          "name": "Kazakis Nerantzis",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://people.auth.gr/kazakis"
+         },
+         {
+          "name": "Kostopoulos S. Dimitris",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/dkostop/"
+         },
+         {
+          "name": "Olga Koukousioura",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://people.auth.gr/okoukous/?lang=en"
+         },
+         {
+          "name": "Papathanasiou George",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://people.auth.gr/gpapatha/"
+         },
+         {
+          "name": "Tranos Markos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://people.auth.gr/tranos/?lang=en"
+         },
+         {
+          "name": "Kaklis Triantafyllos",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-structural-historical-applied-geology/"
+         },
+         {
+          "name": "Katrivanos Emmanuel",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-structural-historical-applied-geology/"
+         },
+         {
+          "name": "Konidaris Georgios",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/gkonidaris"
+         },
+         {
+          "name": "Lazaridis Georgios",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/geolaz/"
+         },
+         {
+          "name": "Makedon Thomas",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/thomas/"
+         },
+         {
+          "name": "Mattas Christos",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-structural-historical-applied-geology/"
+         },
+         {
+          "name": "Papachristou Maria",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-structural-historical-applied-geology/"
+         },
+         {
+          "name": "Sylvestrou Ioanna",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://people.auth.gr/sylvest/?lang=en"
+         },
+         {
+          "name": "Thomaidou Effimia",
+          "role": "Cán bộ giảng dạy thực hành (Laboratory Teaching Staff)",
+          "url": "https://geo.auth.gr/en/departments-and-staff/department-of-structural-historical-applied-geology/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geo.auth.gr/en/departments-and-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GRC",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

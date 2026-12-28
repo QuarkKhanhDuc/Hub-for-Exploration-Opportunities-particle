@@ -1,0 +1,71 @@
+@city mumbai | Mumbai | 72.88, 19.08
+
+@inst IIT Bombay — Centre of Studies in Resources Engineering (CSRE)
+city: mumbai
+type: university
+url: https://www.csre.iitb.ac.in/faculty.php
+research: Viễn thám SAR/quang học, hệ thống thông tin địa lý (GIS), học máy địa không gian, tài nguyên nước và quan sát Trái Đất.
+coverage: full
+structure: Trung tâm Nghiên cứu Kỹ thuật Tài nguyên (CSRE), Viện Công nghệ Ấn Độ Bombay (IIT Bombay).
+structureUrl: https://www.csre.iitb.ac.in/faculty.php
+scope: Toàn bộ giảng viên hiện tại (tab div#present, bỏ Former/Retired) và nghiên cứu sinh PhD từ csre.iitb.ac.in.
+
+#unit CSRE — Faculty
+kind: Trung tâm nghiên cứu
+topics: Nhánh: Viễn thám & GIS
+url: https://www.csre.iitb.ac.in/faculty.php
+src: https://www.csre.iitb.ac.in/faculty.php
+p: Avik Bhattacharya | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Alok Porwal | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Surya S. Durbha | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: B. Krishna Mohan | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Y.S. Rao | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Gulab Singh | Giáo sư (Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Biplab Banerjee | Phó giáo sư (Associate Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Karthikeyan Lanka | Trợ lý giáo sư (Assistant Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Deepak Singh | Trợ lý giáo sư (Assistant Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Soumyashree Kar | Trợ lý giáo sư (Assistant Professor) | https://www.csre.iitb.ac.in/faculty.php
+p: Pritam Das | Trợ lý giáo sư (Assistant Professor) | https://www.csre.iitb.ac.in/faculty.php
+
+#unit CSRE — PhD Students
+kind: Trung tâm nghiên cứu
+topics: Nhánh: Viễn thám & GIS
+url: https://www.csre.iitb.ac.in/phd-students.php
+src: https://www.csre.iitb.ac.in/phd-students.php
+p: Pankhi Kashyap | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Shubhayan Roy Chowdhury | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Hariseetharam Gunduboina | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Shanta Panja | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Saurabh Verma | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Md Aminur Hossain | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Vivekananda Giri | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Aditi Goel | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Soumili Dutta | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Manali Saha | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Anusuya S | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Sandipan Paul | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Ashmitha Nihar | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Suchika Yadav | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+p: Chetan Mahajan | Nghiên cứu sinh (PhD Student) | https://www.csre.iitb.ac.in/phd-students.php
+
+@city roorkee | Roorkee | 77.89, 29.85
+
+@inst IIT Roorkee — Geospatial Engineering Group
+city: roorkee
+type: university
+url: https://civil.iitr.ac.in/GEG/Faculty.aspx
+research: Kỹ thuật địa không gian, viễn thám, trắc địa, đo ảnh và GIS.
+coverage: full
+structure: Nhóm Kỹ thuật Địa không gian (GEG), Khoa Kỹ thuật Xây dựng, IIT Roorkee.
+structureUrl: https://civil.iitr.ac.in/GEG/Faculty.aspx
+scope: Trích xuất từ civil.iitr.ac.in/GEG/Faculty.aspx (loại Emeritus Fellow).
+
+#unit Geospatial Engineering Group — Faculty
+kind: Nhóm nghiên cứu
+topics: Viễn thám, GIS và kỹ thuật địa không gian.
+url: https://civil.iitr.ac.in/GEG/Faculty.aspx
+src: https://civil.iitr.ac.in/GEG/Faculty.aspx
+p: Alok Bhardwaj | Trợ lý giáo sư (Assistant Professor) | https://civil.iitr.ac.in/GEG/Faculty.aspx
+p: Rahul Dev Garg | Giáo sư (Professor) | https://civil.iitr.ac.in/GEG/Faculty.aspx
+p: Siddhartha Khare | Trợ lý giáo sư (Assistant Professor) | https://civil.iitr.ac.in/GEG/Faculty.aspx
+p: Saurabh Vijay | Trợ lý giáo sư (Assistant Professor) | https://civil.iitr.ac.in/GEG/Faculty.aspx

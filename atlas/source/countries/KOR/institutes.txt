@@ -1,0 +1,54 @@
+@city seoul | Seoul | 126.95, 37.46
+
+@inst Seoul National University (SNU) — Astronomy Program
+city: seoul
+type: university
+url: https://astron.snu.ac.kr/
+research: Vật lý Mặt Trời, vũ trụ học quan sát và lý thuyết, thiên hà, lỗ đen siêu nặng, hình thành sao và hành tinh, hóa học thiên văn.
+coverage: leaders
+structure: Chương trình Thiên văn học thuộc Khoa Vật lý & Thiên văn, Đại học Quốc gia Seoul (SNU).
+structureUrl: https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+scope: Gồm toàn bộ 11 giáo sư cơ hữu trên trang faculty chính thức (bỏ giáo sư danh dự, thỉnh giảng và cựu giáo sư).
+
+#unit SNU Astronomy — Faculty
+kind: Nhóm nghiên cứu
+topics: Vật lý Mặt Trời, thiên hà, vũ trụ học, sao và hệ hành tinh.
+url: https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+src: https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Jongchul Chae | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Myungshin Im | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Woong-Tae Kim | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Jounghun Lee | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Jong-Hak Woo | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Masateru Ishiguro | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Sung-Chul Yoon | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Sascha Trippe | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Jeong Eun Lee | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Ho Seong Hwang | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+p: Jubee Sohn | Giáo sư (Professor) | https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/
+
+@inst Yonsei University — Department of Astronomy
+city: seoul
+type: university
+url: https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+research: Động lực học không gian, tiến hóa thiên hà, sao và vũ trụ học.
+coverage: full
+structure: Khoa Thiên văn học, Đại học Yonsei.
+structureUrl: https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+scope: Trích xuất từ danh bạ BK21 chính thức lọc riêng Khoa Thiên văn học.
+
+#unit Department of Astronomy — Faculty
+kind: Khoa
+topics: Tiến hóa thiên hà, sao, động lực học vũ trụ.
+url: https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+src: https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Sang-Young Park | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Sukyoung K. Yi | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Suk-Jin Yoon | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Aeree Chung | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Chandeok Park | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Myungkook James Jee | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Taysun Kimm | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: June Gyu Park | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Hancheol Cho | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3
+p: Minjin Kim | Giáo sư (Professor) | https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3

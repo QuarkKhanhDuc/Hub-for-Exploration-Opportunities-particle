@@ -671,158 +671,2321 @@
    ],
    "institutions": [
     {
-     "name": "Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale",
+     "name": "Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale (DIMEAS)",
      "type": "university",
-     "research": "Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.",
-     "url": "https://www.dimeas.polito.it",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://www.dimeas.polito.it",
-     "scopeNote": "Theo các bài báo của đội CubeSat và trang ESA.",
+     "research": "Kỹ thuật hàng không vũ trụ, cơ học quỹ đạo, động lực đẩy, hệ thống vệ tinh, điều khiển bay và cơ khí ứng dụng.",
+     "url": "https://www.dimeas.polito.it/en/personale/elenco",
+     "coverage": "full",
+     "structure": "Khoa Cơ khí và Kỹ thuật Hàng không Vũ trụ (DIMEAS), Politecnico di Torino.",
+     "structureUrl": "https://www.dimeas.polito.it/en/personale/elenco",
+     "scopeNote": "Nâng cấp từ partial (16) lên toàn bộ giảng viên, nghiên cứu viên/trợ lý nghiên cứu và nghiên cứu sinh từ danh bạ chính thức DIMEAS kèm liên kết hồ sơ polito.it; bỏ giáo sư danh dự, cựu giảng viên, khách mời, cộng tác ngoài trường, giảng viên thỉnh giảng thuần túy và nhân sự hành chính–kỹ thuật. Lưu ý: DIMEAS là khoa liên ngành gồm cả Cơ khí và Hàng không Vũ trụ.",
      "units": [
       {
-       "name": "STAR Lab — Systems and Technologies for Aerospace Research",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Politecnico di Torino",
-       "topics": "Thiết kế, chế tạo và vận hành vệ tinh nhỏ (e-st@r, SPEISAT, ELECTRA), dẫn đường – định vị – điều khiển, hẹn gặp và ghép nối, bay đội hình.",
-       "url": "https://www.polito.it/en/node/8831",
+       "name": "DIMEAS — Giảng viên (Professors & Assistant Professors)",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & hàng không",
+       "url": "https://www.dimeas.polito.it/en/personale/elenco",
        "researchers": {
         "people": [
          {
-          "name": "Sabrina Corpino",
-          "role": "Giáo sư; điều phối STAR Lab và CubeSat Team",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "name": "Giorgio Guglieri",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.guglieri"
          },
          {
-          "name": "Fabrizio Stesina",
-          "role": "Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://iris.polito.it/handle/11583/2657687"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Đội CubeSat và STARlab",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Politecnico di Torino",
-       "topics": "Đội CubeSat (từ 2006–2008, hơn 150 sinh viên) do nhóm Hệ thống và Công nghệ Hàng không Vũ trụ (STARlab) điều phối: e-st@r-I (2012), e-st@r-II, SpeiSat (2023, cho ASI và Tòa Thánh Vatican), ELECTRA (với ESA).",
-       "url": "https://www.dimeas.polito.it",
-       "researchers": {
-        "people": [
-         {
-          "name": "Sergio Chiesa",
-          "role": "Giáo sư bảo trợ e-st@r; trưởng nhóm ASSET (2012)",
-          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+          "name": "Cristina Bignardi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristina.bignardi"
          },
          {
-          "name": "Nicole Viola",
-          "role": "Giáo sư bảo trợ e-st@r (2012)",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "name": "Fabio Alberti",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.alberti"
          },
          {
-          "name": "Luca Bartolucci",
-          "role": "Thành viên nghiên cứu SpeiSat (2024)",
-          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+          "name": "Nicola Amati",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.amati"
          },
          {
-          "name": "Emanuela La Bella",
-          "role": "Thành viên nghiên cứu SpeiSat (2024)",
-          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+          "name": "Dario Anastasio",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.anastasio"
          },
-         {
-          "name": "Raffaele Mozzillo",
-          "role": "Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016)",
-          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
-         },
-         {
-          "name": "Fabio Nichele",
-          "role": "Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016)",
-          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Giảng viên Hệ thống hàng không vũ trụ theo danh bạ MUR (SSD IIND-01/E, 12/2026)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Politecnico di Torino",
-       "topics": "Giảng viên và nghiên cứu viên ngành IIND-01/E theo danh bạ quốc gia của Bộ Đại học Ý.",
-       "url": "https://cercauniversita.mur.gov.it/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Matteo Davide Lorenzo Dalla Vedova",
-          "role": "Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         },
-         {
-          "name": "Davide Ferretto",
-          "role": "Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         },
-         {
-          "name": "Carlo Giovanni Ferro",
-          "role": "Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         },
-         {
-          "name": "Marco Fioriti",
-          "role": "Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         },
-         {
-          "name": "Roberta Fusaro",
-          "role": "Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         },
-         {
-          "name": "Paolo Maggiore",
-          "role": "Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://cercauniversita.mur.gov.it/"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Giảng viên Cơ học bay vũ trụ theo danh bạ MUR (SSD IIND-01/C, 12/2026)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Politecnico di Torino",
-       "topics": "Giảng viên và nghiên cứu viên ngành IIND-01/C theo danh bạ quốc gia của Bộ Đại học Ý.",
-       "url": "https://cercauniversita.mur.gov.it/",
-       "researchers": {
-        "people": [
          {
           "name": "Roberto Armellin",
-          "role": "Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.armellin"
+         },
+         {
+          "name": "Alberto Audenino",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.audenino"
+         },
+         {
+          "name": "Riccardo Augello",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.augello"
+         },
+         {
+          "name": "Francesco Avallone",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.avallone"
+         },
+         {
+          "name": "Giuseppe Battiato",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.battiato"
+         },
+         {
+          "name": "Manuela Battipede",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manuela.battipede"
+         },
+         {
+          "name": "Berruti Teresa Maria",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/teresa.berruti"
+         },
+         {
+          "name": "Bertolino Antonio Carlo",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.bertolino"
+         },
+         {
+          "name": "Monica Boffito",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/monica.boffito"
+         },
+         {
+          "name": "Mauro Bonfanti",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mauro.bonfanti"
+         },
+         {
+          "name": "Angelo Bonfitto",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.bonfitto"
+         },
+         {
+          "name": "Nicola Bosso",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.bosso"
+         },
+         {
+          "name": "Andrea Botta",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.botta"
+         },
+         {
+          "name": "Daniele Botto",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.botto"
+         },
+         {
+          "name": "Boursier Niutta Carlo",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.boursier"
+         },
+         {
+          "name": "Giovanni Bracco",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.bracco"
+         },
+         {
+          "name": "Salvatore Brischetto",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.brischetto"
+         },
+         {
+          "name": "Eugenio Brusa",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eugenio.brusa"
+         },
+         {
+          "name": "Gioacchino Cafiero",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gioacchino.cafiero"
+         },
+         {
+          "name": "Karol Calo'",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/karol.calo"
          },
          {
           "name": "Elisa Capello",
-          "role": "Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), INGEGNERIA MECCANICA E AEROSPAZIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.capello"
+         },
+         {
+          "name": "Fabio Carapellese",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.carapellese"
+         },
+         {
+          "name": "Massimiliana Carello",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimiliana.carello"
+         },
+         {
+          "name": "Irene Carmagnola",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/irene.carmagnola"
+         },
+         {
+          "name": "Erasmo Carrera",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/erasmo.carrera"
+         },
+         {
+          "name": "Lorenzo Casalino",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.casalino"
+         },
+         {
+          "name": "Castellanos Molina Luis Miguel",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luis.castellanos"
+         },
+         {
+          "name": "Cavatorta Maria Pia",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maria.cavatorta"
+         },
+         {
+          "name": "Enrico Cestino",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.cestino"
+         },
+         {
+          "name": "Giorgio Chiandussi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.chiandussi"
+         },
+         {
+          "name": "Claudio Chiastra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudio.chiastra"
+         },
+         {
+          "name": "Valeria Chiono",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valeria.chiono"
+         },
+         {
+          "name": "Alberto Ciampaglia",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.ciampaglia"
+         },
+         {
+          "name": "Gianluca Ciardelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluca.ciardelli"
+         },
+         {
+          "name": "Raffaele Ciardiello",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaele.ciardiello"
+         },
+         {
+          "name": "Davide Clerici",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.clerici"
+         },
+         {
+          "name": "Federico Colombo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.colombo"
+         },
+         {
+          "name": "Giovanni Colucci",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni_colucci"
+         },
+         {
+          "name": "Sabrina Corpino",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sabrina.corpino"
+         },
+         {
+          "name": "Davide Crisafulli",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.crisafulli"
+         },
+         {
+          "name": "Cura' Francesca Maria",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.cura"
+         },
+         {
+          "name": "Domenic D'Ambrosio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenic.dambrosio"
+         },
+         {
+          "name": "Daga Alessandro Paolo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.daga"
+         },
+         {
+          "name": "Dalla Vedova Matteo Davide Lorenzo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.dallavedova"
+         },
+         {
+          "name": "De Benedictis Carlo",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.debenedictis"
+         },
+         {
+          "name": "De Carvalho Pinheiro Henrique",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/henrique.decarvalho"
+         },
+         {
+          "name": "De Martin Andrea",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.demartin"
+         },
+         {
+          "name": "De Nisco Giuseppe",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.denisco"
+         },
+         {
+          "name": "De Pasquale Giorgio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.depasquale"
+         },
+         {
+          "name": "Cristiana Delprete",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristiana.delprete"
+         },
+         {
+          "name": "Deriu Marco Agostino",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.deriu"
+         },
+         {
+          "name": "Di Cicca Gaetano Maria",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gaetano.dicicca"
+         },
+         {
+          "name": "Di Maggio Luigi Gianpio",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.dimaggio"
+         },
+         {
+          "name": "Elisa Digo",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.digo"
+         },
+         {
+          "name": "Luca Dimauro",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.dimauro"
+         },
+         {
+          "name": "Gabriella Eula",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriella.eula"
+         },
+         {
+          "name": "Faedo Nicolas Ezequiel",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicolas.faedo"
+         },
+         {
+          "name": "Alessandro Fasana",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.fasana"
+         },
+         {
+          "name": "Michele Ferlauto",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michele.ferlauto"
+         },
+         {
+          "name": "Andrea Ferrero",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea_ferrero"
+         },
+         {
+          "name": "Davide Ferretto",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.ferretto"
+         },
+         {
+          "name": "Ferro Carlo Giovanni",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.ferro"
+         },
+         {
+          "name": "Matteo Filippi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.filippi"
+         },
+         {
+          "name": "Marco Fioriti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.fioriti"
+         },
+         {
+          "name": "Firrone Christian Maria",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/christian.firrone"
+         },
+         {
+          "name": "Paolo Fonio",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(matricola)/124171"
+         },
+         {
+          "name": "Andrea Forestieri",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.forestieri"
+         },
+         {
+          "name": "Walter Franco",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/walter.franco"
+         },
+         {
+          "name": "Giacomo Frulla",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.frulla"
+         },
+         {
+          "name": "Roberta Fusaro",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberta.fusaro"
+         },
+         {
+          "name": "Diego Gallo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/diego.gallo"
+         },
+         {
+          "name": "Enrico Galvagno",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.galvagno"
+         },
+         {
+          "name": "Chiara Gastaldi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.gastaldi"
+         },
+         {
+          "name": "Laura Gastaldi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/laura.gastaldi"
+         },
+         {
+          "name": "Marco Gherlone",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.gherlone"
+         },
+         {
+          "name": "Ermanno Giorcelli",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ermanno.giorcelli"
+         },
+         {
+          "name": "Giuseppe Giorgi",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.giorgi"
+         },
+         {
+          "name": "Luca Goglio",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.goglio"
+         },
+         {
+          "name": "Hegde Shailesh Sudhakara",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/shailesh.hegde"
+         },
+         {
+          "name": "Michele Iovieno",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michele.iovieno"
+         },
+         {
+          "name": "Roberto Lalli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.lalli"
+         },
+         {
+          "name": "Rossella Laurano",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rossella.laurano"
+         },
+         {
+          "name": "Luigi Lentini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.lentini"
+         },
+         {
+          "name": "Angelo Lerro",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.lerro"
+         },
+         {
+          "name": "Lizzio Fausto Francesco",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fausto.lizzio"
+         },
+         {
+          "name": "Daniela Maffiodo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniela.maffiodo"
+         },
+         {
+          "name": "Matteo Magelli",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.magelli"
+         },
+         {
+          "name": "Paolo Maggiore",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.maggiore"
+         },
+         {
+          "name": "Luca Magri",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca_magri"
+         },
+         {
+          "name": "Manuello Bertetto Andrea",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.manuello"
+         },
+         {
+          "name": "Stefano Marchesiello",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.marchesiello"
+         },
+         {
+          "name": "Roberto Marsilio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.marsilio"
+         },
+         {
+          "name": "Emanuele Martelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emanuele.martelli"
+         },
+         {
+          "name": "Salvatore Martelli",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.martelli"
+         },
+         {
+          "name": "Fahimeh Mashayekhi",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fahimeh.mashayekhi"
+         },
+         {
+          "name": "Massai Diana Nada Caterina",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/diana.massai"
+         },
+         {
+          "name": "Filippo Masseni",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/filippo.masseni"
+         },
+         {
+          "name": "Giuliana Mattiazzo",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuliana.mattiazzo"
+         },
+         {
+          "name": "Clara Mattu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/clara.mattu"
+         },
+         {
+          "name": "Stefano Mauro",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.mauro"
+         },
+         {
+          "name": "Luigi Mazza",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.mazza"
+         },
+         {
+          "name": "Valentina Mazzi",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.mazzi"
+         },
+         {
+          "name": "Matteo Melchiorre",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.melchiorre"
+         },
+         {
+          "name": "Francesco Mocera",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.mocera"
+         },
+         {
+          "name": "Umberto Morbiducci",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umberto.morbiducci"
+         },
+         {
+          "name": "Andrea Mura",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.mura"
+         },
+         {
+          "name": "Bruno Paduano",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/bruno.paduano"
+         },
+         {
+          "name": "Alfonso Pagani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alfonso.pagani"
+         },
+         {
+          "name": "Giuseppe Palaia",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.palaia"
+         },
+         {
+          "name": "Camilla Paoletti",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/camilla.paoletti"
+         },
+         {
+          "name": "Paolino Davide Salvatore",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.paolino"
+         },
+         {
+          "name": "Pastorelli Stefano Paolo",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.pastorelli"
+         },
+         {
+          "name": "Pastrone Dario Giuseppe",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.pastrone"
+         },
+         {
+          "name": "Lorenzo Peroni",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.peroni"
+         },
+         {
+          "name": "Marco Petrolo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.petrolo"
+         },
+         {
+          "name": "Stefano Primatesta",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.primatesta"
+         },
+         {
+          "name": "Giovanni Putame",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.putame"
+         },
+         {
+          "name": "Giuseppe Quaglia",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.quaglia"
+         },
+         {
+          "name": "Massimo Rossetto",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimo.rossetto"
+         },
+         {
+          "name": "Carlo Rosso",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.rosso"
+         },
+         {
+          "name": "Laura Salamina",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/laura.salamina"
+         },
+         {
+          "name": "Luca Santoro",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.santoro"
+         },
+         {
+          "name": "Martina Scapin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.scapin"
+         },
+         {
+          "name": "Stefania Scarsoglio",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefania.scarsoglio"
+         },
+         {
+          "name": "Alessandro Scattina",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.scattina"
+         },
+         {
+          "name": "Jacopo Serpieri",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jacopo.serpieri"
+         },
+         {
+          "name": "Raffaella Sesana",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaella.sesana"
+         },
+         {
+          "name": "Viola Sgarminato",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/viola.sgarminato"
+         },
+         {
+          "name": "Aurelio Soma'",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aurelio.soma"
+         },
+         {
+          "name": "Massimo Sorli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimo.sorli"
+         },
+         {
+          "name": "Aldo Sorniotti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aldo.sorniotti"
+         },
+         {
+          "name": "Fabrizio Stesina",
+          "role": "Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.stesina"
+         },
+         {
+          "name": "Luigi Tagliavini",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.tagliavini"
+         },
+         {
+          "name": "Mara Terzini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mara.terzini"
+         },
+         {
+          "name": "Tonda Turo Chiara",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.tondaturo"
+         },
+         {
+          "name": "Andrea Tonoli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.tonoli"
+         },
+         {
+          "name": "Antonio Tota",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.tota"
+         },
+         {
+          "name": "Andrea Tridello",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.tridello"
+         },
+         {
+          "name": "Andrea Trivella",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.trivella"
+         },
+         {
+          "name": "Mario Troise",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mario.troise"
+         },
+         {
+          "name": "Tuszynski Jacek Adam",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jacek.tuszynski"
+         },
+         {
+          "name": "Mauro Velardocchia",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mauro.velardocchia"
+         },
+         {
+          "name": "Vella Angelo Domenico",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.vella"
+         },
+         {
+          "name": "Simone Venturini",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.venturini"
+         },
+         {
+          "name": "Alessandro Vigliani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.vigliani"
+         },
+         {
+          "name": "Nicole Viola",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicole.viola"
+         },
+         {
+          "name": "Carmen Visconte",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carmen.visconte"
+         },
+         {
+          "name": "Nicolo' Zampieri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicolo.zampieri"
+         },
+         {
+          "name": "Enrico Zappino",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.zappino"
+         },
+         {
+          "name": "Zizzi Eric Adriano",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eric.zizzi"
+         },
+         {
+          "name": "Alice Zoso",
+          "role": "Trợ lý giáo sư (Fixed-term Assistant Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alice.zoso"
+         },
+         {
+          "name": "Stefano Zucca",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.zucca"
          }
         ],
         "external": [],
         "sources": [
-         "https://cercauniversita.mur.gov.it/"
+         "https://www.dimeas.polito.it/en/personale/elenco"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "DIMEAS — Nghiên cứu viên hợp đồng & trợ lý (Research Staff)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & hàng không",
+       "url": "https://www.dimeas.polito.it/en/personale/elenco",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rodolfo Azzara",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rodolfo.azzara"
+         },
+         {
+          "name": "Francesco Bellelli",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.bellelli"
+         },
+         {
+          "name": "Luca Corsaro",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.corsaro"
+         },
+         {
+          "name": "Marco Enea",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.enea"
+         },
+         {
+          "name": "Foligno Paola Pia",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.foligno"
+         },
+         {
+          "name": "Roberto Guida",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.guida"
+         },
+         {
+          "name": "Xueyan Hu",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/xueyan.hu"
+         },
+         {
+          "name": "Kiasat Dolatabadi Shabnam",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/shabnam.kiasat"
+         },
+         {
+          "name": "Valerio Martini",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.martini"
+         },
+         {
+          "name": "Guglielmo Papini",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/guglielmo.papini"
+         },
+         {
+          "name": "Daniele Scano",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.scano"
+         },
+         {
+          "name": "Francesco Scarano",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.scarano"
+         },
+         {
+          "name": "Mattia Trombini",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.trombini"
+         },
+         {
+          "name": "Luca Zerbato",
+          "role": "Nghiên cứu viên hợp đồng / postdoc (Research Contractor)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.zerbato"
+         },
+         {
+          "name": "Kosar Akbari",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/s289978"
+         },
+         {
+          "name": "Enrico Amico",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.amico"
+         },
+         {
+          "name": "Lorenzo Anoe'",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.anoe"
+         },
+         {
+          "name": "Mariachiara Arminio",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariachiara.arminio"
+         },
+         {
+          "name": "Bahojb Ghalibafan Mehran",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mehran.bahojb"
+         },
+         {
+          "name": "Andrea Bezze",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.bezze"
+         },
+         {
+          "name": "Bologna Federico Andrea",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.bologna"
+         },
+         {
+          "name": "Simone Borrelli",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.borrelli"
+         },
+         {
+          "name": "Susanna Brambilla",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/susanna.brambilla"
+         },
+         {
+          "name": "Fabio Bruzzone",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.bruzzone"
+         },
+         {
+          "name": "Carreno Ruiz Manuel",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manuel.carreno"
+         },
+         {
+          "name": "Angelo Carriere",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.carriere"
+         },
+         {
+          "name": "Pietro Casalone",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pietro.casalone"
+         },
+         {
+          "name": "Alice Chirio",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alice.chirio"
+         },
+         {
+          "name": "Valerio Cornagliotto",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.cornagliotto"
+         },
+         {
+          "name": "Andrea Formaggio",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.formaggio"
+         },
+         {
+          "name": "Stefano Gabetti",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.gabetti"
+         },
+         {
+          "name": "Matteo Gaidano",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.gaidano"
+         },
+         {
+          "name": "Carla Galluzzi",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carla.galluzzi"
+         },
+         {
+          "name": "Edoardo Goti",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.goti"
+         },
+         {
+          "name": "Bianca Griffo",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/bianca.griffo"
+         },
+         {
+          "name": "Francesca Laveneziana",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.laveneziana"
+         },
+         {
+          "name": "Edoardo Masoero",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.masoero"
+         },
+         {
+          "name": "Pierpaolo Palmieri",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierpaolo.palmieri"
+         },
+         {
+          "name": "Maria Paterna",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maria.paterna"
+         },
+         {
+          "name": "Gerardina Ruocco",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gerardina.ruocco"
+         },
+         {
+          "name": "Giacomo Saletti",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.saletti"
+         },
+         {
+          "name": "Guido Servetti",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/guido.servetti"
+         },
+         {
+          "name": "Francesca Tivano",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.tivano"
+         },
+         {
+          "name": "Elena Torta",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.torta"
+         },
+         {
+          "name": "Cecilia Traldi",
+          "role": "Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cecilia.traldi"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dimeas.polito.it/en/personale/elenco"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "DIMEAS — Nghiên cứu sinh (PhD Candidates)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & hàng không",
+       "url": "https://www.dimeas.polito.it/en/personale/elenco",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abaquin Myka Mitsiko Arquero",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/myka.abaquin"
+         },
+         {
+          "name": "Paola Abba",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.abba"
+         },
+         {
+          "name": "Nurmukhammad Abdukarimov",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nurmukhammad.abdukarimov"
+         },
+         {
+          "name": "Riccardo Achille",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.achille"
+         },
+         {
+          "name": "Giulia Agostini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.agostini"
+         },
+         {
+          "name": "Ahmed Ibrahim Ali Ibrahim",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ibrahim.ali"
+         },
+         {
+          "name": "Mario Ali'",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mario.ali"
+         },
+         {
+          "name": "Alessandra Alliney",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.alliney"
+         },
+         {
+          "name": "Allora Giacomo Maria",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.allora"
+         },
+         {
+          "name": "Stefano Altopiedi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.altopiedi"
+         },
+         {
+          "name": "Ludovic Ambrosiani",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ludovic.ambrosiani"
+         },
+         {
+          "name": "Francesco Amodio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.amodio"
+         },
+         {
+          "name": "Mattia Anfosso",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.anfosso"
+         },
+         {
+          "name": "Davide Angelini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.angelini"
+         },
+         {
+          "name": "Muhammad Asif",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/muhammad_asif"
+         },
+         {
+          "name": "Simone Astuti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.astuti"
+         },
+         {
+          "name": "Atzori Armando Vittorio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/armando.atzori"
+         },
+         {
+          "name": "Babaei Mohammad Javad",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohammad.babaei"
+         },
+         {
+          "name": "Francesco Balestrieri",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.balestrieri"
+         },
+         {
+          "name": "Bandemegala Sai Tarun Prabhu",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sai.bandemegala"
+         },
+         {
+          "name": "Francesco Bandinelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.bandinelli"
+         },
+         {
+          "name": "Claudia Barattini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudia.barattini"
+         },
+         {
+          "name": "Riccardo Barbera",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.barbera"
+         },
+         {
+          "name": "Sara Bassanelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.bassanelli"
+         },
+         {
+          "name": "Akbar Bayat",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/akbar.bayat"
+         },
+         {
+          "name": "Benais Remy Philippe",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/remy.benais"
+         },
+         {
+          "name": "Valentina Benna",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.benna"
+         },
+         {
+          "name": "Matteo Bertone",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.bertone"
+         },
+         {
+          "name": "Pierantonio Bertuccio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierantonio.bertuccio"
+         },
+         {
+          "name": "Marta Bezzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marta.bezzi"
+         },
+         {
+          "name": "Luca Bigelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.bigelli"
+         },
+         {
+          "name": "Thomas Binetti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/thomas.binetti"
+         },
+         {
+          "name": "Giorgio Bisciaio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.bisciaio"
+         },
+         {
+          "name": "Vincenzo Biscotti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo.biscotti"
+         },
+         {
+          "name": "Alessia Bissacco",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessia.bissacco"
+         },
+         {
+          "name": "Bonfanti Posta Lorenza Egle",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenza.bonfanti"
+         },
+         {
+          "name": "Fabrizio Borgna",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.borgna"
+         },
+         {
+          "name": "Valeria Borio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valeria.borio"
+         },
+         {
+          "name": "Matteo Bortolameazzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.bortolameazzi"
+         },
+         {
+          "name": "Fabio Boscarino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.boscarino"
+         },
+         {
+          "name": "Francesca Bracaglia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.bracaglia"
+         },
+         {
+          "name": "Micol Bracco",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/micol.bracco"
+         },
+         {
+          "name": "Chiara Brusa",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.brusa"
+         },
+         {
+          "name": "Francesco Burruni",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.burruni"
+         },
+         {
+          "name": "Matteo Cafaro",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.cafaro"
+         },
+         {
+          "name": "Francesco Callea",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.callea"
+         },
+         {
+          "name": "Giulia Calvo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.calvo"
+         },
+         {
+          "name": "Chiara Cambini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.cambini"
+         },
+         {
+          "name": "Serena Campioli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/serena.campioli"
+         },
+         {
+          "name": "Giulio Candita",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulio.candita"
+         },
+         {
+          "name": "Caterina Cara'",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/caterina.cara"
+         },
+         {
+          "name": "Elena Caselli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.caselli"
+         },
+         {
+          "name": "Aristea Cedrone",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aristea.cedrone"
+         },
+         {
+          "name": "Celesti Maria Luisa",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marialuisa.celesti"
+         },
+         {
+          "name": "Alessio Centola",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.centola"
+         },
+         {
+          "name": "Renato Cerrato",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/renato.cerrato"
+         },
+         {
+          "name": "Domenico Cesare",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenico.cesare"
+         },
+         {
+          "name": "Alessandra Cesaretti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.cesaretti"
+         },
+         {
+          "name": "Wassim Cherkaoui",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wassim.cherkaoui"
+         },
+         {
+          "name": "Alessandro Cimini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.cimini"
+         },
+         {
+          "name": "Luca Ciravegna",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.ciravegna"
+         },
+         {
+          "name": "Marina Coco",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marina.coco"
+         },
+         {
+          "name": "Martina Coletto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.coletto"
+         },
+         {
+          "name": "Giovanna Colussi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanna.colussi"
+         },
+         {
+          "name": "Comunian Paolo Joao",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.comunian"
+         },
+         {
+          "name": "Luca Congiu",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.congiu"
+         },
+         {
+          "name": "Riccardo Consonni",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.consonni"
+         },
+         {
+          "name": "Costantini Marino Massimo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marino.costantini"
+         },
+         {
+          "name": "Couto Azevedo Leonor",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonor.coutoazevedo"
+         },
+         {
+          "name": "Matteo Crachi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.crachi"
+         },
+         {
+          "name": "Giuseppe Credo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.credo"
+         },
+         {
+          "name": "Francesco Crivellari",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.crivellari"
+         },
+         {
+          "name": "Armando Crupi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/armando.crupi"
+         },
+         {
+          "name": "Federica Cuccovillo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federica.cuccovillo"
+         },
+         {
+          "name": "Giuseppe Cutietta",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.cutietta"
+         },
+         {
+          "name": "Vittoria D'Alessio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vittoria.dalessio"
+         },
+         {
+          "name": "Davide Danzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.danzi"
+         },
+         {
+          "name": "De Carlo Matteo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.decarlo"
+         },
+         {
+          "name": "De Clerck Viola",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/viola.declerck"
+         },
+         {
+          "name": "De Luca Elena",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.deluca"
+         },
+         {
+          "name": "De Marco Raffaele",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaele.demarco"
+         },
+         {
+          "name": "De Vito Cristina",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristina.devito"
+         },
+         {
+          "name": "Dechenaud Georges Joseph Raymond",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/georges.dechenaud"
+         },
+         {
+          "name": "Dehghanpour Abyaneh Mohsen",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohsen.dehghanpour"
+         },
+         {
+          "name": "Vittorio Delnegro",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vittorio.delnegro"
+         },
+         {
+          "name": "Delogu Marco Romano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.delogu"
+         },
+         {
+          "name": "Matteo Depalo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.depalo"
+         },
+         {
+          "name": "Di Gruttola Giardino Nicola",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.digruttola"
+         },
+         {
+          "name": "Di Stefano Francesco",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.distefano"
+         },
+         {
+          "name": "Di Vincenzo Greta",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/greta_divincenzo"
+         },
+         {
+          "name": "Giovanni Distefano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.distefano"
+         },
+         {
+          "name": "Simone Duretto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.duretto"
+         },
+         {
+          "name": "Lorenzo Dutto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.dutto"
+         },
+         {
+          "name": "Riccardo Enrico",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.enrico"
+         },
+         {
+          "name": "Erovigni Francesco Maria",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.erovigni"
+         },
+         {
+          "name": "Daniele Fabbri",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.fabbri"
+         },
+         {
+          "name": "Fabio Faliero",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.faliero"
+         },
+         {
+          "name": "Jiasen Fan",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jiasen.fan"
+         },
+         {
+          "name": "Federico Farina",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.farina"
+         },
+         {
+          "name": "Elena Faustini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.faustini"
+         },
+         {
+          "name": "Martina Ferrauto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.ferrauto"
+         },
+         {
+          "name": "Fabrizio Ferretti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.ferretti"
+         },
+         {
+          "name": "Festa Leonardo Maria",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardomaria.festa"
+         },
+         {
+          "name": "Gianluigi Figliolini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluigi.figliolini"
+         },
+         {
+          "name": "Cecilia Formento",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cecilia.formento"
+         },
+         {
+          "name": "Fornari Giuseppe Riccardo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.fornari"
+         },
+         {
+          "name": "Edoardo Fracchia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.fracchia"
+         },
+         {
+          "name": "Chiara Franceschini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.franceschini"
+         },
+         {
+          "name": "Gianluca Frison",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluca.frison"
+         },
+         {
+          "name": "Salvatore Galazzo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.galazzo"
+         },
+         {
+          "name": "Alessio Galfione",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.galfione"
+         },
+         {
+          "name": "Leonardo Gambarelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.gambarelli"
+         },
+         {
+          "name": "Claudia Gasperin",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudia.gasperin"
+         },
+         {
+          "name": "Marco Gerbino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.gerbino1"
+         },
+         {
+          "name": "Emma Giaccone",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emma.giaccone"
+         },
+         {
+          "name": "Giulia Giambanco",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.giambanco"
+         },
+         {
+          "name": "Edoardo Gianolio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.gianolio"
+         },
+         {
+          "name": "Umberto Gibello",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umberto.gibello"
+         },
+         {
+          "name": "Luca Giraudo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca_giraudo"
+         },
+         {
+          "name": "Silvia Godio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/silvia.godio"
+         },
+         {
+          "name": "Alessandro Grasso",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.grasso"
+         },
+         {
+          "name": "Grillo Coppola Paola",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.grillo"
+         },
+         {
+          "name": "Paolo Gualberto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.gualberto"
+         },
+         {
+          "name": "Alessio Guerra",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.guerra"
+         },
+         {
+          "name": "Ylenia Gugliotta",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ylenia.gugliotta"
+         },
+         {
+          "name": "Sara Guida",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.guida"
+         },
+         {
+          "name": "Zihao Guo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/zihao.guo"
+         },
+         {
+          "name": "Wei Han",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wei.han"
+         },
+         {
+          "name": "Hedayatzadeh Roudsari Mohammad",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohammad.hedayatzadeh"
+         },
+         {
+          "name": "Meissara Houalef",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/meissara.houalef"
+         },
+         {
+          "name": "Jiaxi Huo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jiaxi.huo"
+         },
+         {
+          "name": "Alessio Improta",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.improta"
+         },
+         {
+          "name": "Davide Issoglio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.issoglio"
+         },
+         {
+          "name": "Irene Izzo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/irene.izzo"
+         },
+         {
+          "name": "Dora Karimi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dora.karimi"
+         },
+         {
+          "name": "Karim Kassem",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/karim.kassem"
+         },
+         {
+          "name": "Giovanni Lando",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.lando"
+         },
+         {
+          "name": "Roberta Laneve",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberta.laneve"
+         },
+         {
+          "name": "Federico Lavagno",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.lavagno"
+         },
+         {
+          "name": "Davide Lazzarini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.lazzarini"
+         },
+         {
+          "name": "Marco Lecce",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.lecce"
+         },
+         {
+          "name": "Pietro Leoncini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pietro.leoncini"
+         },
+         {
+          "name": "Michelangelo Levati",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michelangelo.levati"
+         },
+         {
+          "name": "Rujun Li",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rujun.li"
+         },
+         {
+          "name": "Ningning Liu",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ningning.liu"
+         },
+         {
+          "name": "Wentao Liu",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(matricola)/120561"
+         },
+         {
+          "name": "Llerena Velasquez Melanie Andrea",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/melanie.llerena"
+         },
+         {
+          "name": "Andrea Lorenzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.lorenzi"
+         },
+         {
+          "name": "Giacomo Luccisano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.luccisano"
+         },
+         {
+          "name": "Delio Lusicini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/delio.lusicini"
+         },
+         {
+          "name": "Vincenzo Madonia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo.madonia"
+         },
+         {
+          "name": "Maenza Francesca Paola",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.maenza"
+         },
+         {
+          "name": "Marta Malavolta",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marta.malavolta"
+         },
+         {
+          "name": "Francesco Manconi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.manconi"
+         },
+         {
+          "name": "Gabriele Mangia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriele.mangia"
+         },
+         {
+          "name": "Marci' Sebastiano Geremia Isidoro",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sebastiano.marci"
+         },
+         {
+          "name": "Marco Maritano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.maritano"
+         },
+         {
+          "name": "Vincenzo Marra",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo_marra"
+         },
+         {
+          "name": "Matteo Mascolo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.mascolo"
+         },
+         {
+          "name": "Girolamo Mastronuzzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/girolamo.mastronuzzi"
+         },
+         {
+          "name": "Tessa Mati",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/tessa.mati"
+         },
+         {
+          "name": "Matonti Catello Leonardo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/catello.matonti"
+         },
+         {
+          "name": "Emanuele Mattei",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emanuele.mattei"
+         },
+         {
+          "name": "Sara Meinardi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.meinardi"
+         },
+         {
+          "name": "Simone Moglio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.moglio"
+         },
+         {
+          "name": "Mattia Mondin",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.mondin"
+         },
+         {
+          "name": "Francesco Mongelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.mongelli"
+         },
+         {
+          "name": "Sara Montagner",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.montagner"
+         },
+         {
+          "name": "Giulia Moscone",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.moscone"
+         },
+         {
+          "name": "Luigi Muratore",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.muratore"
+         },
+         {
+          "name": "Musio Maria Grazia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariagrazia.musio"
+         },
+         {
+          "name": "Luca Niero",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.niero"
+         },
+         {
+          "name": "Sabrina Nocerino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sabrina.nocerino"
+         },
+         {
+          "name": "Rita Nunziata",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rita.nunziata"
+         },
+         {
+          "name": "Orlando Giorgio Antonio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.orlando"
+         },
+         {
+          "name": "Ottavi Marco Luigi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.ottavi"
+         },
+         {
+          "name": "Angelo Paduano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.paduano"
+         },
+         {
+          "name": "Rosario Pagano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rosario.pagano"
+         },
+         {
+          "name": "Marius Pakstys",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marius.pakstys"
+         },
+         {
+          "name": "Saulius Pakstys",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/saulius.pakstys"
+         },
+         {
+          "name": "Sara Panero",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.panero"
+         },
+         {
+          "name": "Leonardo Pappalardo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.pappalardo"
+         },
+         {
+          "name": "Martina Peletto",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.peletto"
+         },
+         {
+          "name": "Perrozzi Marco Valerio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.perrozzi"
+         },
+         {
+          "name": "Maurizio Pesce",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maurizio.pesce"
+         },
+         {
+          "name": "Pezzuto Matteo Felice",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.pezzuto"
+         },
+         {
+          "name": "Marco Picillo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.picillo"
+         },
+         {
+          "name": "Elisa Pochettino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.pochettino"
+         },
+         {
+          "name": "Alberto Ponso",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.ponso"
+         },
+         {
+          "name": "Federica Portis",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federica.portis"
+         },
+         {
+          "name": "Ragonese Graziana Maria",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/graziana.ragonese"
+         },
+         {
+          "name": "Massimiliano Recupero",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimiliano.recupero"
+         },
+         {
+          "name": "Petre Ricioppo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/petre.ricioppo"
+         },
+         {
+          "name": "Alessandro Rizzo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro_rizzo"
+         },
+         {
+          "name": "Valerio Romano",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.romano"
+         },
+         {
+          "name": "Rondano Maria Chiara",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariachiara.rondano"
+         },
+         {
+          "name": "Francesca Rossi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca_rossi"
+         },
+         {
+          "name": "Valentina Rotti",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.rotti"
+         },
+         {
+          "name": "Martina Rufini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.rufini"
+         },
+         {
+          "name": "Ernesto Russo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ernesto.russo"
+         },
+         {
+          "name": "Enrico Saccaggi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.saccaggi"
+         },
+         {
+          "name": "Annamaria Sambrini",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/annamaria.sambrini"
+         },
+         {
+          "name": "Enrico Sangiorgio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.sangiorgio"
+         },
+         {
+          "name": "Martina Santori",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.santori"
+         },
+         {
+          "name": "Andrea Saponaro",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.saponaro"
+         },
+         {
+          "name": "Jean-Luc Sarvadon",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jeanluc.sarvadon"
+         },
+         {
+          "name": "Salvatore Scalzo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.scalzo"
+         },
+         {
+          "name": "Mattia Scanavino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.scanavino"
+         },
+         {
+          "name": "Francesco Schiavone",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.schiavone"
+         },
+         {
+          "name": "Edoardo Selvaggi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.selvaggi"
+         },
+         {
+          "name": "Andrea Serino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.serino"
+         },
+         {
+          "name": "Sfasciamuro Domenico Edoardo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenico.sfasciamuro"
+         },
+         {
+          "name": "Alessio Sferrazza",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.sferrazza"
+         },
+         {
+          "name": "Nazanin Sheibanian",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nazanin.sheibanian"
+         },
+         {
+          "name": "Federico Sinnona",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.sinnona"
+         },
+         {
+          "name": "Lucrezia Soldato",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lucrezia.soldato"
+         },
+         {
+          "name": "Yunqiu Song",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yunqiu.song"
+         },
+         {
+          "name": "Antonello Spagnulo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonello.spagnulo"
+         },
+         {
+          "name": "Antonio Spitaleri",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.spitaleri"
+         },
+         {
+          "name": "Marco Stimolo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.stimolo"
+         },
+         {
+          "name": "Leonardo Stumpo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.stumpo"
+         },
+         {
+          "name": "Gabriele Tarascio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriele.tarascio"
+         },
+         {
+          "name": "Fatemeh Tavakolian",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fatemeh.tavakolian"
+         },
+         {
+          "name": "Lorenzo Toccaceli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.toccaceli"
+         },
+         {
+          "name": "Stefano Tomassi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.tomassi"
+         },
+         {
+          "name": "Manfredi Tornabene",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manfredi.tornabene"
+         },
+         {
+          "name": "Daniele Tozzi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.tozzi"
+         },
+         {
+          "name": "Francesco Tripoli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.tripoli"
+         },
+         {
+          "name": "Eleonora Troilo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eleonora.troilo"
+         },
+         {
+          "name": "Ludovica Tromba",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ludovica.tromba"
+         },
+         {
+          "name": "Alexandra Tsipourakis",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alexandra.tsipourakis"
+         },
+         {
+          "name": "Anastasia Urbanelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/anastasia.urbanelli"
+         },
+         {
+          "name": "Ferdinando Ursi",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ferdinando.ursi"
+         },
+         {
+          "name": "Umidjon Usmanov",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umidjon.usmanov"
+         },
+         {
+          "name": "Riccardo Vallino",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.vallino"
+         },
+         {
+          "name": "Antonio Vanno",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.vanno"
+         },
+         {
+          "name": "Eugenia Vercelli",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eugenia.vercelli"
+         },
+         {
+          "name": "Pierluigi Vergari",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierluigi.vergari"
+         },
+         {
+          "name": "Marco Verrascina",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.verrascina"
+         },
+         {
+          "name": "Yusheng Wang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wangyusheng"
+         },
+         {
+          "name": "Yuzhi Wang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yuzhi.wang"
+         },
+         {
+          "name": "Luciana Yang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luciana.yang"
+         },
+         {
+          "name": "Zheng Yang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/zheng.yang"
+         },
+         {
+          "name": "Chengyang Ye",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chengyang.ye"
+         },
+         {
+          "name": "Zamani Roud Pushti Dario",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.zamani"
+         },
+         {
+          "name": "Xinyan Zhang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/xinyan.zhang"
+         },
+         {
+          "name": "Yunshuo Zhang",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yunshuo.zhang"
+         },
+         {
+          "name": "Fangzhou Zhu",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fangzhou.zhu"
+         },
+         {
+          "name": "Zoppi Federico Antonio",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.zoppi"
+         },
+         {
+          "name": "Alessandra Zumbo",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.zumbo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dimeas.polito.it/en/personale/elenco"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -993,106 +3156,1491 @@
    ],
    "institutions": [
     {
-     "name": "Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)",
+     "name": "Università di Bologna — Dipartimento di Ingegneria Industriale (DIN, Bologna & Forlì / Aerospace)",
      "type": "university",
-     "research": "Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.",
-     "url": "https://site.unibo.it",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://site.unibo.it",
-     "scopeNote": "Theo các bài báo của phòng thí nghiệm.",
+     "research": "Vi vệ tinh, cơ học bay vũ trụ, động lực đẩy, khí động học, năng lượng và kỹ thuật hàng không vũ trụ (gồm nhóm u3S tại Forlì).",
+     "url": "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Công nghiệp và Hàng không Vũ trụ (DIN), Đại học Bologna (cơ sở Bologna & Forlì).",
+     "structureUrl": "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people",
+     "scopeNote": "Nâng cấp từ partial (9) lên toàn bộ giảng viên, nghiên cứu viên sau tiến sĩ (research fellows) và nghiên cứu sinh từ 2 danh bạ chính thức DIN kèm liên kết unibo.it/sitoweb; bỏ giáo sư thỉnh giảng (adjunct/visiting) và nhân sự kỹ thuật–hành chính. Lưu ý: DIN là khoa liên ngành gồm cả Cơ khí/Công nghiệp bên cạnh Hàng không Vũ trụ (Forlì).",
      "units": [
       {
-       "name": "Microsatellites and Space Microsystems Laboratory (u3S)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Università di Bologna",
-       "topics": "Vi vệ tinh (ALMASat, ESEO), động cơ đẩy vi mô, dẫn đường bằng GPS, phân đoạn mặt đất, dẫn đường không gian sâu cho vệ tinh nhỏ.",
-       "url": "https://www.unibo.it/sitoweb/paolo.tortora",
+       "name": "DIN — Giảng viên & nghiên cứu viên (Faculty)",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp",
+       "url": "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers",
        "researchers": {
         "people": [
          {
-          "name": "Paolo Tortora",
-          "role": "Giáo sư; phụ trách phòng thí nghiệm",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "name": "Riccardo Accorsi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.accorsi2/en"
          },
          {
-          "name": "Dario Modenini",
-          "role": "Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), Ingegneria Industriale",
-          "url": "https://cercauniversita.mur.gov.it/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Đồng tác giả nghiên cứu u3S",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Università di Bologna",
-       "topics": "Hoạt động đào tạo vệ tinh nhỏ (ALMASat-1, ESEO) và thử nghiệm CubeSat liên kết với STARlab Torino.",
-       "url": "https://site.unibo.it",
-       "researchers": {
-        "people": [
-         {
-          "name": "Marco Bosco",
-          "role": "Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015)",
-          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+          "name": "Alessandra Aldieri",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/alessandra.aldieri/en"
          },
          {
-          "name": "Alfredo Locarini",
-          "role": "Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015)",
-          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+          "name": "Maria Alessandra Ancona",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/maria.ancona2/en"
          },
          {
-          "name": "Andrea Curatolo",
-          "role": "Chưa rõ — đồng tác giả bài u3S và STARlab (2024)",
-          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Giảng viên Hệ thống hàng không vũ trụ theo danh bạ MUR (SSD IIND-01/E, 12/2026)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Università di Bologna",
-       "topics": "Giảng viên và nghiên cứu viên ngành IIND-01/E theo danh bạ quốc gia của Bộ Đại học Ý.",
-       "url": "https://cercauniversita.mur.gov.it/",
-       "researchers": {
-        "people": [
+          "name": "Alessandro Ascari",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/a.ascari/en"
+         },
+         {
+          "name": "Antonio Bacciaglia",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/antonio.bacciaglia2/en"
+         },
+         {
+          "name": "Sara Bagassi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/sara.bagassi/en"
+         },
+         {
+          "name": "Luca Barbaresi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/luca.barbaresi/en"
+         },
+         {
+          "name": "Antonio Barletta",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/antonio.barletta/en"
+         },
+         {
+          "name": "Gabriele Bellani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/gabriele.bellani2/en"
+         },
+         {
+          "name": "Gian Marco Bianchi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/gianmarco.bianchi/en"
+         },
+         {
+          "name": "Michele Bianchi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/michele.bianchi/en"
+         },
+         {
+          "name": "Augusto Bianchini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/augusto.bianchini/en"
+         },
+         {
+          "name": "Cesare Biserni",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/cesare.biserni/en"
+         },
+         {
+          "name": "Beatrice Bonfanti Pulvirenti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/beatrice.pulvirenti/en"
+         },
+         {
+          "name": "Giorgio Bornia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.bornia/en"
+         },
+         {
+          "name": "Marco Bortolini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.bortolini3/en"
+         },
+         {
+          "name": "Lisa Branchini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/lisa.branchini2/en"
+         },
+         {
+          "name": "Tommaso Maria Brugo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/tommasomaria.brugo/en"
+         },
+         {
+          "name": "Alessandro Brusa",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.brusa6/en"
+         },
+         {
+          "name": "Giampaolo Campana",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giampaolo.campana/en"
+         },
+         {
+          "name": "Marco Carricato",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.carricato/en"
+         },
+         {
+          "name": "Giuseppe Catania",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giuseppe.catania/en"
+         },
+         {
+          "name": "Nicolò Cavina",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/nicolo.cavina/en"
+         },
+         {
+          "name": "Giulio Cazzoli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/giulio.cazzoli/en"
+         },
+         {
+          "name": "Michele Celli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/michele.celli3/en"
+         },
+         {
+          "name": "Alessandro Ceruti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.ceruti/en"
+         },
+         {
+          "name": "Antonio Cervone",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/a.cervone/en"
+         },
+         {
+          "name": "Lorella Ceschini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/lorella.ceschini/en"
+         },
+         {
+          "name": "Antonello Cherubini",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/antonello.cherubini/en"
+         },
+         {
+          "name": "Michele Conconi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/michele.conconi/en"
+         },
+         {
+          "name": "Enrico Corti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/enrico.corti2/en"
+         },
+         {
+          "name": "Luca Cristofolini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/luca.cristofolini/en"
+         },
+         {
+          "name": "Dario Croccolo",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/dario.croccolo/en"
+         },
+         {
+          "name": "Massimiliano De Agostinis",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/m.deagostinis/en"
+         },
+         {
+          "name": "Elisabetta De Angelis",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/e.deangelis/en"
+         },
+         {
+          "name": "Emanuele Luigi De Angelis",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/emanuele.deangelis4/en"
+         },
+         {
+          "name": "Francesca De Crescenzio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesca.decrescenzio/en"
+         },
+         {
+          "name": "Andrea De Pascale",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/andrea.depascale/en"
+         },
+         {
+          "name": "Gianluca Di Egidio",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/gianluca.diegidio2/en"
+         },
+         {
+          "name": "Raffaella Di Sante",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/raffaella.disante/en"
+         },
+         {
+          "name": "Lorenzo Donati",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/l.donati/en"
+         },
+         {
+          "name": "Matteo Dongellini",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/matteo.dongellini/en"
+         },
+         {
+          "name": "Giampiero Donnici",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/giampiero.donnici/en"
+         },
+         {
+          "name": "Michele Ducceschi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/michele.ducceschi/en"
+         },
+         {
+          "name": "Giampietro Fabbri",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/giampietro.fabbri/en"
+         },
+         {
+          "name": "Maria Pia Falaschetti",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/mariapi.falaschetti2/en"
+         },
+         {
+          "name": "Francesco Falcetelli",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/francesco.falcetelli/en"
+         },
+         {
+          "name": "Stefania Falfari",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/stefania.falfari/en"
+         },
+         {
+          "name": "Emilio Ferrari",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/emilio.ferrari/en"
+         },
+         {
+          "name": "Alessandro Fortunato",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.fortunato/en"
+         },
+         {
+          "name": "Daniela Francia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/d.francia/en"
+         },
+         {
+          "name": "Leonardo Frizziero",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/leonardo.frizziero/en"
+         },
+         {
+          "name": "Francesco Gabriele Galizia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesco.galizia3/en"
+         },
+         {
+          "name": "Mauro Gamberi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/mauro.gamberi/en"
+         },
+         {
+          "name": "Massimo Garai",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/massimo.garai/en"
+         },
+         {
+          "name": "Emanuele Ghedini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/emanuele.ghedini/en"
+         },
+         {
+          "name": "Matteo Gherardi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/matteo.gherardi4/en"
+         },
+         {
+          "name": "Fabrizio Giulietti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/fabrizio.giulietti/en"
+         },
          {
           "name": "Luis Antonio Gomez Casajus",
-          "role": "Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA INDUSTRIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/luis.gomezcasajus/en"
+         },
+         {
+          "name": "Fabio Grandi Gelsomini",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/fabio.grandi11/en"
+         },
+         {
+          "name": "Paolo Guidorzi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/paolo.guidorzi/en"
+         },
+         {
+          "name": "Alessandro Guzzini",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.guzzini2/en"
+         },
+         {
+          "name": "Edoardo Ida",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/edoardo.ida2/en"
          },
          {
           "name": "Riccardo Lasagni Manghi",
-          "role": "Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA INDUSTRIALE",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.lasagni/en"
+         },
+         {
+          "name": "Romolo Laurita",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/romolo.laurita/en"
+         },
+         {
+          "name": "Alfredo Liverani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alfredo.liverani/en"
+         },
+         {
+          "name": "Erica Liverani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/erica.liverani2/en"
+         },
+         {
+          "name": "Marco Lorenzini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.lorenzini/en"
+         },
+         {
+          "name": "Sandro Manservisi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/sandro.manservisi/en"
+         },
+         {
+          "name": "Riccardo Manzini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.manzini/en"
+         },
+         {
+          "name": "Valerio Mariani",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/valerio.mariani4/en"
+         },
+         {
+          "name": "Alberto Martini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alberto.martini6/en"
+         },
+         {
+          "name": "Carla Martini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/carla.martini/en"
+         },
+         {
+          "name": "Mattia Mele",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/mattia.mele/en"
+         },
+         {
+          "name": "Francesco Melino",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesco.melino/en"
+         },
+         {
+          "name": "Giangiacomo Minak",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giangiacomo.minak/en"
+         },
+         {
+          "name": "Guglielmo Minelli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/guglielmo.minelli2/en"
+         },
+         {
+          "name": "Dario Modenini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/dario.modenini/en"
+         },
+         {
+          "name": "Cristina Mora",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/cristina.mora/en"
+         },
+         {
+          "name": "Federica Morandi",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/federica.morandi6/en"
+         },
+         {
+          "name": "Piero Morelli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/piero.morelli/en"
+         },
+         {
+          "name": "Gian Luca Morini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/gianluca.morini3/en"
+         },
+         {
+          "name": "Davide Moro",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/davide.moro/en"
+         },
+         {
+          "name": "Alessandro Morri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.morri4/en"
+         },
+         {
+          "name": "Martino Carlo Moruzzi",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/martinocarlo.moruzzi/en"
+         },
+         {
+          "name": "Claudia Naldi",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/claudia.naldi2/en"
+         },
+         {
+          "name": "Giorgio Olmi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.olmi/en"
+         },
+         {
+          "name": "Saverio Ottaviano",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/saverio.ottaviano2/en"
+         },
+         {
+          "name": "Marco Palanca",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.palanca/en"
+         },
+         {
+          "name": "Marco Pellegrini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.pellegrini3/en"
+         },
+         {
+          "name": "Antonio Peretto",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/antonio.peretto/en"
+         },
+         {
+          "name": "Margherita Peruzzini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/margherita.peruzzini/en"
+         },
+         {
+          "name": "Luca Piancastelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/luca.piancastelli/en"
+         },
+         {
+          "name": "Fabrizio Ponti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/fabrizio.ponti/en"
+         },
+         {
+          "name": "Luca Raimondi",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/luca.raimondi/en"
+         },
+         {
+          "name": "Vittorio Ravaglioli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/vittorio.ravaglioli2/en"
+         },
+         {
+          "name": "Alberto Regattieri",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alberto.regattieri/en"
+         },
+         {
+          "name": "Alessandro Rivola",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.rivola/en"
+         },
+         {
+          "name": "Massimiliano Rossi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/massimiliano.rossi13/en"
+         },
+         {
+          "name": "Eugenia Rossi di Schio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/eugenia.rossidischio/en"
+         },
+         {
+          "name": "Cesare Saccani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/cesare.saccani/en"
          },
          {
           "name": "Marco Sagliano",
-          "role": "Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/E), Ingegneria Industriale",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.sagliano/en"
+         },
+         {
+          "name": "Nicola Sancisi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/nicola.sancisi/en"
+         },
+         {
+          "name": "Gian Maria Santi",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/gianmaria.santi2/en"
+         },
+         {
+          "name": "Giovanni Semprini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giovanni.semprini/en"
+         },
+         {
+          "name": "Giacomo Silvagni",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/giacomo.silvagni2/en"
+         },
+         {
+          "name": "Alessandro Talamelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.talamelli/en"
+         },
+         {
+          "name": "Francesco Teodori",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesco.teodori/en"
+         },
+         {
+          "name": "Luca Tomesani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/luca.tomesani/en"
+         },
+         {
+          "name": "Lavinia Tonelli",
+          "role": "Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track)",
+          "url": "https://www.unibo.it/sitoweb/lavinia.tonelli2/en"
+         },
+         {
+          "name": "Paolo Tortora",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/paolo.tortora/en"
+         },
+         {
+          "name": "Enrico Troiani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/enrico.troiani/en"
+         },
+         {
+          "name": "Marco Troncossi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.troncossi/en"
+         },
+         {
+          "name": "Paolo Valdiserri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/paolo.valdiserri/en"
+         },
+         {
+          "name": "Rocco Vertechy",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/rocco.vertechy/en"
+         },
+         {
+          "name": "Marco Viceconti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.viceconti/en"
+         },
+         {
+          "name": "Ignazio Maria Viola",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/ignaziomaria.viola/en"
+         },
+         {
+          "name": "Alessandro Zanarini",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/a.zanarini/en"
          },
          {
           "name": "Marco Zannoni",
-          "role": "Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), Ingegneria Industriale",
-          "url": "https://cercauniversita.mur.gov.it/"
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/m.zannoni/en"
+         },
+         {
+          "name": "Andrea Zucchelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/a.zucchelli/en"
          }
         ],
         "external": [],
         "sources": [
-         "https://cercauniversita.mur.gov.it/"
+         "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "DIN — Nghiên cứu viên sau tiến sĩ (Research fellows)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp",
+       "url": "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Bernacchia",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/david.bernacchia/en"
+         },
+         {
+          "name": "Mario Castro",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/mario.castro/en"
+         },
+         {
+          "name": "Matteo Dall'Olio",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/matteo.dallolio3/en"
+         },
+         {
+          "name": "Domenico De Salvio",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/domenico.desalvio2/en"
+         },
+         {
+          "name": "Giulia Fratoni",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/giulia.fratoni2/en"
+         },
+         {
+          "name": "Gioia Fusaro",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/gioia.fusaro/en"
+         },
+         {
+          "name": "Marco Gagliardi",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/marco.gagliardi3/en"
+         },
+         {
+          "name": "Giulia Galteri",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/giulia.galteri/en"
+         },
+         {
+          "name": "Samuele Luca Gould",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/samueleluca.gould/en"
+         },
+         {
+          "name": "Carolina Magrini",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/carolina.magrini3/en"
+         },
+         {
+          "name": "Assia Mauro",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/assia.mauro2/en"
+         },
+         {
+          "name": "Ilaria Maria Paponetti",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/ilaria.paponetti2/en"
+         },
+         {
+          "name": "Samuele Rubino",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/samuele.rubino2/en"
+         },
+         {
+          "name": "Riccardo Russo",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.russo19/en"
+         },
+         {
+          "name": "Francesco Semprucci",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/francesco.semprucci2/en"
+         },
+         {
+          "name": "Muhammad Shahbaz",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/muhammad.shahbaz42/en"
+         },
+         {
+          "name": "Matteo Spinelli",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/matteo.spinelli5/en"
+         },
+         {
+          "name": "Zia Uddin",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/zia.uddin3/en"
+         },
+         {
+          "name": "Craig Jonathan Webb",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/craigjonathan.webb/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "DIN — Nghiên cứu sinh (PhD students)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp",
+       "url": "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ateeque Ahmed",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ateeque.ahmed2/en"
+         },
+         {
+          "name": "Ahsan Ali",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ahsan.ali29/en"
+         },
+         {
+          "name": "Giulia Babbi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giulia.babbi4/en"
+         },
+         {
+          "name": "Samuele Baldini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/samuele.baldini2/en"
+         },
+         {
+          "name": "Cesare Maria Balzani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/cesaremaria.balzani/en"
+         },
+         {
+          "name": "Davide Banzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.banzi4/en"
+         },
+         {
+          "name": "Marco Barbieri",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marco.barbieri33/en"
+         },
+         {
+          "name": "Giorgia Bartolotti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giorgia.bartolotti2/en"
+         },
+         {
+          "name": "Davide Bassani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.bassani4/en"
+         },
+         {
+          "name": "Enrico Basso",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/e.basso/en"
+         },
+         {
+          "name": "Anna Berger",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/anna.berger3/en"
+         },
+         {
+          "name": "Pietro Binni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/pietro.binni2/en"
+         },
+         {
+          "name": "Johan Birnie Hernández",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/johan.birnie2/en"
+         },
+         {
+          "name": "Ivan Boschi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ivan.boschi3/en"
+         },
+         {
+          "name": "Filippo Brasina",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/filippo.brasina2/en"
+         },
+         {
+          "name": "Daniela Bruno",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/daniela.bruno8/en"
+         },
+         {
+          "name": "Beatrice Bulzacca",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/beatrice.bulzacca2/en"
+         },
+         {
+          "name": "Emanuele Caligari",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/emanuele.caligari/en"
+         },
+         {
+          "name": "Giulio Callegaro",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giulio.callegaro2/en"
+         },
+         {
+          "name": "Simone Cantarelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/simone.cantarelli3/en"
+         },
+         {
+          "name": "Yuhan Cao",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/yuhan.cao2/en"
+         },
+         {
+          "name": "Lorenzo Capetta",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.capetta/en"
+         },
+         {
+          "name": "Silvia Casadei",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/silvia.casadei21/en"
+         },
+         {
+          "name": "Cristian Cascioli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/cristian.cascioli2/en"
+         },
+         {
+          "name": "Pietro Cassottana",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/pietro.cassottana2/en"
+         },
+         {
+          "name": "Linda Castagnini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/linda.castagnini2/en"
+         },
+         {
+          "name": "Filippo Maria Cataldo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/filippomaria.cataldo/en"
+         },
+         {
+          "name": "Marco Cescon",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marco.cescon3/en"
+         },
+         {
+          "name": "Andrea Cestone",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.cestone2/en"
+         },
+         {
+          "name": "Cristina Chieffo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/cristina.chieffo2/en"
+         },
+         {
+          "name": "Lorenzo Chinaglia",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.chinaglia3/en"
+         },
+         {
+          "name": "Erik Cilia",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/erik.cilia/en"
+         },
+         {
+          "name": "Alessio Ruben Cogo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessioruben.cogo2/en"
+         },
+         {
+          "name": "Giulia Colombini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giulia.colombini6/en"
+         },
+         {
+          "name": "Luca Consoli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/luca.consoli3/en"
+         },
+         {
+          "name": "Angelica Cortellini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/angelica.cortellini/en"
+         },
+         {
+          "name": "Rocco De Ciantis",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/rocco.deciantis2/en"
+         },
+         {
+          "name": "Gabriella Adele D'Errico",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gabriella.derrico4/en"
+         },
+         {
+          "name": "Marella De Santis",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marella.desantis2/en"
+         },
+         {
+          "name": "Alessandro De Toni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/a.detoni/en"
+         },
+         {
+          "name": "Pasquale Di Nardo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/pasquale.dinardo2/en"
+         },
+         {
+          "name": "Sofia Di Scipio",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sofia.discipio2/en"
+         },
+         {
+          "name": "Diego Donnini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/diego.donnini2/en"
+         },
+         {
+          "name": "Dario D'Orsi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/dario.dorsi2/en"
+         },
+         {
+          "name": "Hadi Eidinejad",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hadi.eidinejad2/en"
+         },
+         {
+          "name": "Gioele Esposito",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gioele.esposito2/en"
+         },
+         {
+          "name": "Pietro Fabbri",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/pietro.fabbri14/en"
+         },
+         {
+          "name": "Tommaso Fadda",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/tommaso.fadda2/en"
+         },
+         {
+          "name": "Francesco Felicioni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesco.felicioni3/en"
+         },
+         {
+          "name": "Andrea Ferrari",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.ferrari52/en"
+         },
+         {
+          "name": "Aurora Ferrari",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/aurora.ferrari5/en"
+         },
+         {
+          "name": "Lorenzo Ferrari",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.ferrari28/en"
+         },
+         {
+          "name": "Salvatore Fici",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/salvatore.fici2/en"
+         },
+         {
+          "name": "Lorenzo Folino",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.folino/en"
+         },
+         {
+          "name": "Matteo Fonsetti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/matteo.fonsetti2/en"
+         },
+         {
+          "name": "Andrea Formosi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.formosi/en"
+         },
+         {
+          "name": "Filippo Gaiba",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/filippo.gaiba2/en"
+         },
+         {
+          "name": "Giacomo Gentilini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giacomo.gentilini3/en"
+         },
+         {
+          "name": "Chiara Gianassi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/chiara.gianassi2/en"
+         },
+         {
+          "name": "Luigi Giordani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/luigi.giordani/en"
+         },
+         {
+          "name": "Edoardo Giuliani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/edoardo.giuliani5/en"
+         },
+         {
+          "name": "Francesca Giuliani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.giuliani14/en"
+         },
+         {
+          "name": "Irene Giusti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/irene.giusti4/en"
+         },
+         {
+          "name": "Hamidreza Golesorkhi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hamidreza.golesorkhi/en"
+         },
+         {
+          "name": "Gianmarco Grippo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gianmarco.grippo2/en"
+         },
+         {
+          "name": "Alice Grossi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alice.grossi11/en"
+         },
+         {
+          "name": "Atefeh Sadat Hosseini Sharif",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/atefehsadat.hossein2/en"
+         },
+         {
+          "name": "Amir Komijani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/amir.komijani2/en"
+         },
+         {
+          "name": "Nicola Lai",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/nicola.lai5/en"
+         },
+         {
+          "name": "Mirco Lenzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mirco.lenzi2/en"
+         },
+         {
+          "name": "Yongkang Li",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/yongkang.li2/en"
+         },
+         {
+          "name": "Wuxin Liu",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/wuxin.liu2/en"
+         },
+         {
+          "name": "Andrea Lucarini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.lucarini2/en"
+         },
+         {
+          "name": "Alessandro Lunedei",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.lunedei4/en"
+         },
+         {
+          "name": "Mattia Lusini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mattia.lusini2/en"
+         },
+         {
+          "name": "Minghui Ma",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/minghui.ma2/en"
+         },
+         {
+          "name": "Lorenzo Magnani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.magnani9/en"
+         },
+         {
+          "name": "Mattia Magnani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mattia.magnani12/en"
+         },
+         {
+          "name": "Mariangela Marino",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mariangela.marino2/en"
+         },
+         {
+          "name": "Lorenzo Marmotta",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.marmotta2/en"
+         },
+         {
+          "name": "Riccardo Mazzotti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.mazzotti4/en"
+         },
+         {
+          "name": "Gianmarco Milan",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gianmarco.milan/en"
+         },
+         {
+          "name": "Riccardo Minnozzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.minnozzi/en"
+         },
+         {
+          "name": "Andrea Montalti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.montalti8/en"
+         },
+         {
+          "name": "Matteo Monti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/matteo.monti39/en"
+         },
+         {
+          "name": "Francesca Montigiani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.montigiani/en"
+         },
+         {
+          "name": "Camilla Morbidelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/camilla.morbidelli/en"
+         },
+         {
+          "name": "Giorgio Naim",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.naim2/en"
+         },
+         {
+          "name": "Hamed Namdar",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hamed.namdar2/en"
+         },
+         {
+          "name": "Nhu Toan Nguyen",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/nhutoan.nguyen/en"
+         },
+         {
+          "name": "Alessia Nora",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessia.nora3/en"
+         },
+         {
+          "name": "Julien Ntede Florent",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/julien.ntedeflorent2/en"
+         },
+         {
+          "name": "Thomas Oliva",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/thomas.oliva2/en"
+         },
+         {
+          "name": "Federico Omicini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/federico.omicini2/en"
+         },
+         {
+          "name": "Sebastien Origer",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sebastien.origer/en"
+         },
+         {
+          "name": "Ilkay Turac Ozcelik",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ilkayturac.ozcelik2/en"
+         },
+         {
+          "name": "Baran Özdemir",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/baran.ozdemir2/en"
+         },
+         {
+          "name": "Andrea Paffetti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.paffetti/en"
+         },
+         {
+          "name": "Giacomo Paialunga",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giacomo.paialunga3/en"
+         },
+         {
+          "name": "Stefano Palmiotto",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/stefano.palmiotto/en"
+         },
+         {
+          "name": "Davide Pancaldi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.pancaldi9/en"
+         },
+         {
+          "name": "Paola Papaleo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/paola.papaleo4/en"
+         },
+         {
+          "name": "Margherita Pasini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/margherita.pasini4/en"
+         },
+         {
+          "name": "Anna Pedretti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/anna.pedretti4/en"
+         },
+         {
+          "name": "Pietro Perilli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/pietro.perilli2/en"
+         },
+         {
+          "name": "Simone Petrella",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/simone.petrella4/en"
+         },
+         {
+          "name": "Giacomo Petroselli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giacomo.petroselli2/en"
+         },
+         {
+          "name": "Samuele Piandoro",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/samuele.piandoro2/en"
+         },
+         {
+          "name": "Giovanni Pignoni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giovanni.pignoni2/en"
+         },
+         {
+          "name": "Matteo Piunti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/matteo.piunti2/en"
+         },
+         {
+          "name": "Costantino Piva",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/costantino.piva2/en"
+         },
+         {
+          "name": "Xinghan Qiu",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/xinghan.qiu2/en"
+         },
+         {
+          "name": "Saverio Quaranta",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/saverio.quaranta/en"
+         },
+         {
+          "name": "Alex Ravaioli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alex.ravaioli2/en"
+         },
+         {
+          "name": "Eric Ravaioli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/eric.ravaioli2/en"
+         },
+         {
+          "name": "Marco Ricci",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marco.ricci42/en"
+         },
+         {
+          "name": "Dario Rimondini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/dario.rimondini2/en"
+         },
+         {
+          "name": "Davide Romani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.romani6/en"
+         },
+         {
+          "name": "Manuel Romeo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/manuel.romeo2/en"
+         },
+         {
+          "name": "Tommaso Romoli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/tommaso.romoli2/en"
+         },
+         {
+          "name": "Francesca Rosati",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.rosati11/en"
+         },
+         {
+          "name": "Mario Russo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mario.russo10/en"
+         },
+         {
+          "name": "Clelia Salese",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/clelia.salese2/en"
+         },
+         {
+          "name": "Rahil Sarwar",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/rahil.sarwar2/en"
+         },
+         {
+          "name": "Ivan Savini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ivan.savini3/en"
+         },
+         {
+          "name": "Marcello Savini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marcello.savini2/en"
+         },
+         {
+          "name": "Stefano Scaiola",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/stefano.scaiola3/en"
+         },
+         {
+          "name": "Federico Scalera",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/federico.scalera/en"
+         },
+         {
+          "name": "Davide Scampamorte",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.scampamorte2/en"
+         },
+         {
+          "name": "Riccardo Siena",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/riccardo.siena2/en"
+         },
+         {
+          "name": "Gabriele Sirri",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gabriele.sirri4/en"
+         },
+         {
+          "name": "Valentino Solfrini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/valentino.solfrini2/en"
+         },
+         {
+          "name": "Ernesto Sozio",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ernesto.sozio2/en"
+         },
+         {
+          "name": "Sergio Spagnuolo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sergio.spagnuolo2/en"
+         },
+         {
+          "name": "Lorenzo Suozzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.suozzi2/en"
+         },
+         {
+          "name": "Virginia Tardini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/virginia.tardini2/en"
+         },
+         {
+          "name": "Giovanni Tauro",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giovanni.tauro2/en"
+         },
+         {
+          "name": "Tommaso Ternelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/tommaso.ternelli/en"
+         },
+         {
+          "name": "Luca Tricarico",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/luca.tricarico2/en"
+         },
+         {
+          "name": "Erica Turchi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/erica.turchi/en"
+         },
+         {
+          "name": "Alberto Vagnoni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alberto.vagnoni3/en"
+         },
+         {
+          "name": "Michele Vasile",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/michele.vasile/en"
+         },
+         {
+          "name": "Giuliano Vinci",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giuliano.vinci/en"
+         },
+         {
+          "name": "Alessandro Vitali",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/a.vitali/en"
+         },
+         {
+          "name": "Simone Vitellaro",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/simone.vitellaro2/en"
+         },
+         {
+          "name": "Rohit Kumar Yadav",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/rohitkumar.yadav3/en"
+         },
+         {
+          "name": "Yaldasadat Yarandi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/yaldasadat.yarandi2/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors"
         ],
         "note": "",
         "checked": "2026-12-04"

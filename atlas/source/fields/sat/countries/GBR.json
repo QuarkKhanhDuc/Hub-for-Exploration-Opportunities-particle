@@ -858,118 +858,110 @@
     {
      "name": "University of Southampton — Astronautics Research Group",
      "type": "university",
-     "research": "Động cơ đẩy điện, môi trường vũ trụ, thiết kế nhiệm vụ vệ tinh.",
-     "url": "https://www.southampton.ac.uk",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://www.southampton.ac.uk",
-     "scopeNote": "Giảng viên đủ theo trang nhóm (12/2026); trang không liệt kê nghiên cứu sau tiến sĩ và nghiên cứu sinh.",
+     "research": "Kỹ thuật vũ trụ, mảnh vỡ không gian, động lực quỹ đạo, động cơ đẩy điện/hóa học và thiết kế tàu vũ trụ.",
+     "url": "https://www.southampton.ac.uk/research/groups/astronautics-group",
+     "coverage": "full",
+     "structure": "Nhóm Nghiên cứu Du hành Vũ trụ (Astronautics Research Group), Đại học Southampton.",
+     "structureUrl": "https://www.southampton.ac.uk/research/groups/astronautics-group",
+     "scopeNote": "Nâng cấp từ partial (12) lên toàn bộ nhân sự học thuật và nghiên cứu từ danh bạ chính thức (pages 0–3) kèm liên kết hồ sơ southampton.ac.uk/people/.",
      "units": [
       {
        "name": "Astronautics Research Group",
        "kind": "Nhóm nghiên cứu",
-       "parent": "University of Southampton",
-       "topics": "Môi trường vũ trụ và rác vũ trụ, động cơ đẩy điện, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, tự hành và điều khiển tàu vũ trụ.",
+       "parent": "",
+       "topics": "Nhánh: Kỹ thuật vệ tinh & quỹ đạo",
        "url": "https://www.southampton.ac.uk/research/groups/astronautics-group",
        "researchers": {
         "people": [
          {
+          "name": "Alexander Wittig",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.southampton.ac.uk/people/5xkc8l/doctor-alexander-wittig"
+         },
+         {
           "name": "Andrea Cammarano",
-          "role": "Giáo sư; trưởng nhóm",
-          "url": "https://cdn.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
          },
          {
           "name": "Charlie Ryan",
-          "role": "Giáo sư",
-          "url": "https://cdn.southampton.ac.uk/people/5xg2p2/professor-charlie-ryan"
-         },
-         {
-          "name": "Minkwan Kim",
-          "role": "Giáo sư",
-          "url": "https://cdn.southampton.ac.uk/people/5xhh5s/professor-minkwan-kim"
-         },
-         {
-          "name": "Scott Walker",
-          "role": "Giáo sư",
-          "url": "https://cdn.southampton.ac.uk/people/5x25ck/professor-scott-walker"
-         },
-         {
-          "name": "Alexander Wittig",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://cdn.southampton.ac.uk/people/5xkc8l/doctor-alexander-wittig"
-         },
-         {
-          "name": "Hanna Sykulska-Lawrence",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://cdn.southampton.ac.uk/people/5xjgsc/doctor-hanna-sykulska-lawrence"
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.southampton.ac.uk/people/5xg2p2/professor-charlie-ryan"
          },
          {
           "name": "Cristiano Martinelli",
           "role": "Giảng viên (Lecturer)",
-          "url": "https://cdn.southampton.ac.uk/people/65qvzq/doctor-cristiano-martinelli"
+          "url": "https://www.southampton.ac.uk/people/65qvzq/doctor-cristiano-martinelli"
+         },
+         {
+          "name": "Hanna Sykulska-Lawrence",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.southampton.ac.uk/people/5xjgsc/doctor-hanna-sykulska-lawrence"
          },
          {
           "name": "Isha Gupta",
           "role": "Giảng viên (Lecturer)",
-          "url": "https://cdn.southampton.ac.uk/people/65zssn/doctor-isha-gupta"
+          "url": "https://www.southampton.ac.uk/people/65zssn/doctor-isha-gupta"
+         },
+         {
+          "name": "Minkwan Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.southampton.ac.uk/people/5xhh5s/professor-minkwan-kim"
+         },
+         {
+          "name": "Scott Walker",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.southampton.ac.uk/people/5x25ck/professor-scott-walker"
          },
          {
           "name": "Susmita Naskar",
           "role": "Giảng viên (Lecturer)",
-          "url": "https://cdn.southampton.ac.uk/people/5ys7gp/doctor-susmita-naskar"
+          "url": "https://www.southampton.ac.uk/people/5ys7gp/doctor-susmita-naskar"
          },
          {
           "name": "Taiwo Raphael Tejumola",
           "role": "Giảng viên (Lecturer)",
-          "url": "https://cdn.southampton.ac.uk/people/65j75s/doctor-taiwo-raphael-tejumola"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Thành viên nhóm Du hành vũ trụ (Astronautics)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "University of Southampton",
-       "topics": "Động lực học quỹ đạo, rác vũ trụ, cấu trúc tàu vũ trụ, đẩy, thiết bị khoa học thu nhỏ.",
-       "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group?page=0",
-       "researchers": {
-        "people": [
-         {
-          "name": "Hugh Lewis",
-          "role": "Giáo sư Du hành vũ trụ",
-          "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
+          "url": "https://www.southampton.ac.uk/people/65j75s/doctor-taiwo-raphael-tejumola"
          },
          {
-          "name": "Nina Vaidya",
-          "role": "Giảng viên Du hành vũ trụ và Kỹ thuật tàu vũ trụ",
-          "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
+          "name": "Zhiwei Hu",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5wzlt2/doctor-zhiwei-hu"
+         },
+         {
+          "name": "Ralf Deiterding",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5xfh5x/professor-ralf-deiterding"
+         },
+         {
+          "name": "Jonathon Hare",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5x2nft/professor-jonathon-hare"
+         },
+         {
+          "name": "John Lawson",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5xnv5y/doctor-john-lawson"
+         },
+         {
+          "name": "Bharathram Ganapathisubramani",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5x7wcj/professor-bharath-ganapathisubramani"
+         },
+         {
+          "name": "Charles Keevil",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5wy9wc/professor-bill-keevil"
+         },
+         {
+          "name": "Andrew Hamilton",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.southampton.ac.uk/people/5xk5dj/doctor-andrew-hamilton"
          }
         ],
         "external": [],
         "sources": [
-         "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Thành viên nhóm Astronautics (trang nhóm)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "University of Southampton",
-       "topics": "Môi trường vũ trụ và rác vũ trụ, viễn thám, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, động cơ đẩy, AI và tự hành cho tàu vũ trụ.",
-       "url": "https://www.southampton.ac.uk/research/groups/astronautics-group",
-       "researchers": {
-        "people": [],
-        "external": [],
-        "sources": [
-         "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         "https://www.southampton.ac.uk/research/groups/astronautics-group"
         ],
         "note": "",
         "checked": "2026-12-04"

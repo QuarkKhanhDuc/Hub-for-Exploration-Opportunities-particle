@@ -866,6 +866,643 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Institut de Ciències del Mar (ICM-CSIC)",
+     "type": "institute",
+     "research": "Địa chất biển, địa vật lý đại dương, hải dương học vật lý, tương tác đại dương–khí quyển và công nghệ quan sát biển.",
+     "url": "https://www.icm.csic.es/en/staff",
+     "coverage": "partial",
+     "structure": "2 ban khoa học Trái Đất–đại dương cốt lõi (Marine Geosciences; Physical and Technological Oceanography) tại ICM-CSIC, Barcelona.",
+     "structureUrl": "https://www.icm.csic.es/en/staff",
+     "scopeNote": "Chỉ lấy 2 ban Địa chất biển và Hải dương học vật lý từ danh bạ chính thức (các trang page=0..22 đã truy cập được); loại bỏ General Services, Research Services, Renewable Marine Resources (nghề cá) và Marine Biology. Trang mục lục không ghi học hàm chi tiết nên ghi nhận trung thực là researcher.",
+     "units": [
+      {
+       "name": "Marine Geosciences — Địa chất biển & địa vật lý",
+       "kind": "Ban nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học & địa chất biển",
+       "url": "https://www.icm.csic.es/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rafael Bartolomé De la Peña",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/rafael-bartolome-de-la-pena-2160"
+         },
+         {
+          "name": "Thomas Bodin",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/thomas-bodin-4899"
+         },
+         {
+          "name": "Anja Boekholt",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/anja-boekholt-4927"
+         },
+         {
+          "name": "Hugo Latorre Cortés",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/hugo-latorre-cortes-4764"
+         },
+         {
+          "name": "Céline Marie Caroline Leblanc",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4994"
+         },
+         {
+          "name": "Claudio Lo Iacono",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/claudio-lo-iacono-53"
+         },
+         {
+          "name": "Ana Manrique Hernández",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ana-manrique-henandez-4827"
+         },
+         {
+          "name": "Candela Marco Peretó",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/candela-marco-pereto-4697"
+         },
+         {
+          "name": "Carlos Martín Santos",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/carlos-martin-santos-4810"
+         },
+         {
+          "name": "Elena Martínez Planchart",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/elena-martinez-planchart-1881"
+         },
+         {
+          "name": "Lucía Melgar González",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/lucia-melgar-gonzalez-4987"
+         },
+         {
+          "name": "Walter Menapace",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/walter-menapace-4765"
+         },
+         {
+          "name": "Jason Phipps Morgan",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jason-phipps-morgan-4865"
+         },
+         {
+          "name": "Maik Neukirch",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/maik-neukirch-1425"
+         },
+         {
+          "name": "Albert Palanques Monteys",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/albert-palanques-monteys-2272"
+         },
+         {
+          "name": "Sarah Paradis Vilar",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/sarah-paradis-vilar-1610"
+         },
+         {
+          "name": "Hector Perea Manera",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/hector-perea-manera-1922"
+         },
+         {
+          "name": "Ennio Piazza",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/5034"
+         },
+         {
+          "name": "Manuel Prada Dacasa",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/manuel-prada-dacasa-310"
+         },
+         {
+          "name": "Pere Puig Alenyà",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/pere-puig-alenya-1633"
+         },
+         {
+          "name": "Miriam Romagosa Vergés",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/miriam-romagosa-verges-4961"
+         },
+         {
+          "name": "Jonas Bruno Ruh",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jonas-ruh-4783"
+         },
+         {
+          "name": "Pol Ruiz Vicente",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4990"
+         },
+         {
+          "name": "Valentí Sallarès Casas",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/valenti-sallares-casas-335"
+         },
+         {
+          "name": "Théo Santos",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/theo-santos-4968"
+         },
+         {
+          "name": "Nathalia Helena Secol Mattos",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/nathalia-helena-secol-mattos-4936"
+         },
+         {
+          "name": "Gonzalo Simarro Grande",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/gonzalo-simarro-grande-1621"
+         },
+         {
+          "name": "Cecilia Cabrera Molina",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/cecilia-cabrera-molina-4684"
+         },
+         {
+          "name": "Bru-Xavier Cabús i Bayó",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/5022"
+         },
+         {
+          "name": "Alcinoe Sylvia Calahorrano Betancourt",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/alcinoe-sylvia-calahorrano-betancourt-2120"
+         },
+         {
+          "name": "Arantza Ugalde Aguirre",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/arantza-ugalde-aguirre-2300"
+         },
+         {
+          "name": "Roger Urgeles Esclasans",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/roger-urgeles-esclasans-70"
+         },
+         {
+          "name": "Juan Usó Canós",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4853"
+         },
+         {
+          "name": "Sergi Ventosa Rahuet",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/sergi-ventosa-rahuet-2294"
+         },
+         {
+          "name": "Antonio Villaseñor Hidalgo",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/antonio-villasenor-hidalgo-4662"
+         },
+         {
+          "name": "Shuo Zhang",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/shuo-zhang-5008"
+         },
+         {
+          "name": "David Casas Layola",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/david-casas-layola-368"
+         },
+         {
+          "name": "Jakob Cornelis Christiaanse",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jakob-cornelis-christiaanse-5012"
+         },
+         {
+          "name": "Giovanni Coco",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/giovanni-coco-4945"
+         },
+         {
+          "name": "Silvia De Diago Cáceres",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/silvia-de-diago-caceres-2166"
+         },
+         {
+          "name": "Aina Del Alcázar Julià",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/aina-del-alcazar-julia-4822"
+         },
+         {
+          "name": "Dídac Diego Tortosa",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4973"
+         },
+         {
+          "name": "Ruth Durán Gallego",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ruth-duran-gallego-2242"
+         },
+         {
+          "name": "Simon Rémi Dorian Déchamps",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/5014"
+         },
+         {
+          "name": "Gemma Ercilla Zárraga",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/gemma-ercilla-zarraga-2161"
+         },
+         {
+          "name": "Ferran Estrada Llacer",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ferran-estrada-llacer-2282"
+         },
+         {
+          "name": "Luis Miguel Fernández Prieto",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/luis-miguel-fernandez-prieto-4704"
+         },
+         {
+          "name": "Laura Figuerola Ferrando",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/laura-figuerola-ferrando-4944"
+         },
+         {
+          "name": "Xavier Antoni García Martínez",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/xavier-antoni-garcia-martinez-48"
+         },
+         {
+          "name": "Jorge B. Guillén Aranda",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jorge-b-guillen-aranda-2165"
+         },
+         {
+          "name": "Laura Gómez De la Peña",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/laura-gomez-de-la-pena-1995"
+         },
+         {
+          "name": "José Enrique Isla Saavedra",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jose-enrique-isla-saavedra-271"
+         },
+         {
+          "name": "Clara Estela Jiménez Tejero",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/estela-jimenez-tejero-2126"
+         },
+         {
+          "name": "Alejandra Lago Cameselle",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/alejandra-lago-cameselle-1640"
+         },
+         {
+          "name": "Marine Anne Marie Camille Laporte",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marine-anne-marie-camille-laporte-4953"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icm.csic.es/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Physical and Technological Oceanography — Hải dương học vật lý",
+       "kind": "Ban nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học & địa chất biển",
+       "url": "https://www.icm.csic.es/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pedro Agúndez Fernández",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/5009"
+         },
+         {
+          "name": "Joaquim Ballabrera Poy",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/joaquim-ballabrera-poy-1624"
+         },
+         {
+          "name": "Raúl Bardají Benach",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/raul-bardaji-benach-2100"
+         },
+         {
+          "name": "Joan Bergas Ques",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/joan-bergas-ques-4959"
+         },
+         {
+          "name": "María Concepción Bueno Herrero",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/maria-concepcion-bueno-herrero-4974"
+         },
+         {
+          "name": "Marguerite Aimée Larrière",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marguerite-aimee-larriere-5004"
+         },
+         {
+          "name": "Fabiana Lauro",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/fabiana-lauro-5024"
+         },
+         {
+          "name": "Gerard Llorach Tó",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/gerard-llorach-to-4788"
+         },
+         {
+          "name": "Joan Llort Jordi",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/joan-llort-jordi-4967"
+         },
+         {
+          "name": "Antonio López López",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4864"
+         },
+         {
+          "name": "Teresa María Madurell López",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/teresa-maria-madurell-lopez-240"
+         },
+         {
+          "name": "Evgeniia Makarova",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/evgeniia-makarova-4686"
+         },
+         {
+          "name": "Rubèn Martí Burillo",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4893"
+         },
+         {
+          "name": "Marta Martín Del Rey",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marta-martin-del-rey-2261"
+         },
+         {
+          "name": "Justino Martínez González",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/justino-martinez-gonzalez-2275"
+         },
+         {
+          "name": "Ivan Masmitja Rusiñol",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ivan-masmitja-rusinol-136"
+         },
+         {
+          "name": "David Molina Arias",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4887"
+         },
+         {
+          "name": "Estrella Olmedo Casal",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/estrella-olmedo-casal-306"
+         },
+         {
+          "name": "Miriam Pablos Hernández",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/miriam-pablos-hernandez-2224"
+         },
+         {
+          "name": "José Luis Pelegrí Llopart",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jose-luis-pelegri-llopart-2168"
+         },
+         {
+          "name": "Xavier Pitarch Claramunt",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/xavier-pitarch-claramunt-4896"
+         },
+         {
+          "name": "Sonia Ponce de León Álvarez",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/sonia-ponce-de-leon-alvarez-4948"
+         },
+         {
+          "name": "Marcos Portabella Arnus",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marcos-portabella-arnus-2221"
+         },
+         {
+          "name": "Lucía Quirós Collazos",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/lucia-quiros-collazos-388"
+         },
+         {
+          "name": "Arnau Ruiz Sebastian",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4919"
+         },
+         {
+          "name": "Joaquín Ignacio Salvador Castiella",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/joaquin-ignacio-salvador-castiella-62"
+         },
+         {
+          "name": "Carine Simon",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/carine-simon-2269"
+         },
+         {
+          "name": "Jordi Solé Ollé",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jordi-sole-olle-2170"
+         },
+         {
+          "name": "Korneel Inti Somers",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/korneel-somers-4981"
+         },
+         {
+          "name": "Maria Elena Carbajal Yrigoyen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/maria-elena-carbajal-yrigoyen-4796"
+         },
+         {
+          "name": "Núria Casacuberta Arola",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/nuria-casacuberta-arola-4986"
+         },
+         {
+          "name": "Clara Casals i Baixas",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/clara-casals-baixas-4858"
+         },
+         {
+          "name": "Rafael Suñé González",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/rafael-sune-gonzalez-2156"
+         },
+         {
+          "name": "Borja Sánchez López",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4817"
+         },
+         {
+          "name": "María Sánchez Urrea",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/maria-sanchez-urrea-4767"
+         },
+         {
+          "name": "Marco Talone",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marco-talone-145"
+         },
+         {
+          "name": "Antonio María Turiel Martínez",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/antonio-turiel-martinez-1717"
+         },
+         {
+          "name": "Pau Ubach Robles",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/pau-ubach-robles-4728"
+         },
+         {
+          "name": "Marta Umbert Ceresuela",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/marta-umbert-ceresuela-1904"
+         },
+         {
+          "name": "Álvaro Viúdez Lomba",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/alvaro-viudez-lomba-118"
+         },
+         {
+          "name": "Nicolas Werner Pelletier",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/nicolas-werner-pelletier-4917"
+         },
+         {
+          "name": "Mariona Claret Cortés",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/mariona-claret-cortes-692"
+         },
+         {
+          "name": "Federico Cossu",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/federico-cossu-4658"
+         },
+         {
+          "name": "Júlia Crespin Esteve",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/julia-crespin-esteve-4695"
+         },
+         {
+          "name": "Pedro María Elósegui Larrañeta",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/pedro-elosegui-larraneta-691"
+         },
+         {
+          "name": "Raúl Ferrando Mompo",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/raul-ferrando-mompo-4960"
+         },
+         {
+          "name": "Eva Flo Arcas",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/eva-flo-arcas-399"
+         },
+         {
+          "name": "Carolina Gabarró Prats",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/carolina-gabarro-prats-1711"
+         },
+         {
+          "name": "Savitri Llibertat Galiana Blanch",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/savitri-llibertat-galiana-blanch-1548"
+         },
+         {
+          "name": "Aina García Espriu",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/aina-garcia-espriu-4679"
+         },
+         {
+          "name": "Emilio Ramón García Ladona",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/emilio-garcia-ladona-2234"
+         },
+         {
+          "name": "Jaume García i Theatre",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jaume-garcia-i-theatre-4859"
+         },
+         {
+          "name": "Ifigeneia Giannoukakou Leontsini",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ifigeneia-giannoukakou-leontsini-4813"
+         },
+         {
+          "name": "Verónica González Gambau",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/veronica-gonzalez-gambau-174"
+         },
+         {
+          "name": "Viktor González Gea",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/viktor-gonzalez-gea-4835"
+         },
+         {
+          "name": "Cristina González Haro",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/cristina-gonzalez-haro-331"
+         },
+         {
+          "name": "Gustavo Adolfo González Hurtado",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/profile/4871"
+         },
+         {
+          "name": "Giuseppe Grieco",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/giuseppe-grieco-2031"
+         },
+         {
+          "name": "Laura Gómez Navarro",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/laura-gomez-navarro-9"
+         },
+         {
+          "name": "Ferran Hernández Macià",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/ferran-hernandez-macia-4749"
+         },
+         {
+          "name": "Nina Philippine Hoareau",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/nina-philippine-hoareau-2288"
+         },
+         {
+          "name": "Jordi Iglesias Deutú",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jordi-iglesias-deutu-4863"
+         },
+         {
+          "name": "Jordi Isern Fontanet",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icm.csic.es/en/staff/jordi-isern-fontanet-2195"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icm.csic.es/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }

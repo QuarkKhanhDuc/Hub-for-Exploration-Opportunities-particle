@@ -1,0 +1,315 @@
+{
+ "cities": [
+  {
+   "id": "daejeon",
+   "city": "Daejeon",
+   "coordinates": [
+    127.38,
+    36.35
+   ],
+   "institutions": [
+    {
+     "name": "KAIST — Department of Aerospace Engineering",
+     "type": "university",
+     "research": "Hệ thống vệ tinh, động lực học vũ trụ, GNSS, lực đẩy và khí động học.",
+     "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ, KAIST.",
+     "structureUrl": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en",
+     "scopeNote": "Trích xuất từ ae.kaist.ac.kr/boards/lists/board_faculty_en (loại Emeritus, Memorial/The late, Adjunct, Visiting).",
+     "units": [
+      {
+       "name": "Department of Aerospace Engineering — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Vệ tinh, động lực học bay, lực đẩy và GNSS.",
+       "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jae-myung Ahn",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Seoul Nat'l Univ",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hyo-choong Bang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Chen Ciang Chia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Univ Teknologi Malaysia",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Han-Lim Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Kaist",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Ji-hwan Choi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Sang Hyouk Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Inha Institute of Technology",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Won-Ho Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Daniel Jay Scheeres",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Calvin College",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jae-Hung Han",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jung-Kun Jin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Eun-ji Jun",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Yonsei University",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Chun-Gon Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hyun Jung Kim",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Yonsei Univ",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hyung-jun Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jun-han Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Kyu-Tae Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Korea Aerospace Univ.",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Seong-Su Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Ph.D. Kaist",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Young-Jin Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Oh-Joon Kwon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Chang-Hun Lee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Dae-Young Lee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Postech",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Dongho Lee",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Donghun Lee",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jeonyoon Lee",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Ji-yun Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jung-Ryul Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Busan National Univ",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Sang-Bong Lee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Il-Chul Moon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. U. Yonsei",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Gi-su Park",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Univ. of Sydney",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Kwang-Chun Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Seong-Ook Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "M.S. Kaist",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Akoto Reynolds Addo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Knust",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Dong-hyuk Shin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hye Jin Shin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Jeonbuk National Univ",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hyung Sub Sim",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "B.S. Chung-Ang Univ.",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         },
+         {
+          "name": "Hyosang Yoon",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ae.kaist.ac.kr/boards/lists/board_faculty_en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,310 @@
+{
+ "cities": [
+  {
+   "id": "seoul",
+   "city": "Seoul",
+   "coordinates": [
+    126.98,
+    37.57
+   ],
+   "institutions": [
+    {
+     "name": "Seoul National University — School of Earth and Environmental Sciences (SEES)",
+     "type": "university",
+     "research": "Địa vật lý, địa chất, địa hóa, hải dương học và khoa học khí quyển.",
+     "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime",
+     "coverage": "full",
+     "structure": "Trường Khoa học Trái Đất và Môi trường (SEES), Đại học Quốc gia Seoul.",
+     "structureUrl": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime",
+     "scopeNote": "Trích xuất từ sees.snu.ac.kr/en/research-faculty/faculty/fulltime (chỉ giảng viên cơ hữu, kèm link hồ sơ).",
+     "units": [
+      {
+       "name": "SEES Full-Time Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Địa vật lý, địa chất, hải dương và khí quyển.",
+       "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jinho Ahn",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=63"
+         },
+         {
+          "name": "Yang-Ki Cho",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=75"
+         },
+         {
+          "name": "Kyung-Sik Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=76"
+         },
+         {
+          "name": "Jung-Eun Chu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=89"
+         },
+         {
+          "name": "Youngsook Huh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=78"
+         },
+         {
+          "name": "Chung Yeon Hwang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=81"
+         },
+         {
+          "name": "Jeomshik Hwang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=80"
+         },
+         {
+          "name": "Juwan Jeon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=90"
+         },
+         {
+          "name": "Hae Jin Jeong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=74"
+         },
+         {
+          "name": "Haemyeong Jung",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=73"
+         },
+         {
+          "name": "Heonjoong Kang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=45"
+         },
+         {
+          "name": "Jong-Seong Khim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=52"
+         },
+         {
+          "name": "Daehyun Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=86"
+         },
+         {
+          "name": "Duk-Jin Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=48"
+         },
+         {
+          "name": "Guebuem Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=47"
+         },
+         {
+          "name": "Jung-Hoon Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=51"
+         },
+         {
+          "name": "Sang-Woo Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=49"
+         },
+         {
+          "name": "YoungHee Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=50"
+         },
+         {
+          "name": "Jong-Seong Kug",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=87"
+         },
+         {
+          "name": "Hyunwoo Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=71"
+         },
+         {
+          "name": "KangKun Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=65"
+         },
+         {
+          "name": "Sang-Moo Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=83"
+         },
+         {
+          "name": "Sang-Mook Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=66"
+         },
+         {
+          "name": "Sung Keun Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=67"
+         },
+         {
+          "name": "Kyo-Sun Lim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=88"
+         },
+         {
+          "name": "Hanna Na",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=53"
+         },
+         {
+          "name": "Sung-Hyun Nam",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=54"
+         },
+         {
+          "name": "Jung-Woo Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=58"
+         },
+         {
+          "name": "Rokjin Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=55"
+         },
+         {
+          "name": "Sungsu Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=57"
+         },
+         {
+          "name": "Junkee Rhie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=70"
+         },
+         {
+          "name": "Jung Hun Seo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=85"
+         },
+         {
+          "name": "Minsub Sim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=62"
+         },
+         {
+          "name": "Seok-Woo Son",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=61"
+         },
+         {
+          "name": "Jusun Woo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=64"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sees.snu.ac.kr/en/research-faculty/faculty/fulltime"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Yonsei University — Department of Earth System Sciences",
+     "type": "university",
+     "research": "Khoa học hệ thống Trái Đất, địa vật lý, địa hóa và địa chất môi trường.",
+     "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Hệ thống Trái Đất, Đại học Yonsei.",
+     "structureUrl": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02",
+     "scopeNote": "Trích xuất từ danh bạ BK21 chính thức của Đại học Yonsei.",
+     "units": [
+      {
+       "name": "Department of Earth System Sciences — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Hệ thống Trái Đất, địa vật lý và địa hóa.",
+       "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yungoo Song",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Giehyeon Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Sanghoon Kwon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Yongjae Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Tae-Kyung Hong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Jinwook Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Weon Shik Han",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Changyeol Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Wonsuck Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Eunji Byun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         },
+         {
+          "name": "Hahn Chul Jung",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -7,18 +7,18 @@ url: https://science.gsfc.nasa.gov/
 research: Vật lý thiên văn năng lượng cao, sóng hấp dẫn, vũ trụ học quan sát, ngoại hành tinh, vật lý sao và phát triển các sứ mệnh không gian chủ lực của NASA (JWST, Fermi, Swift, NICER, XRISM, LISA).
 coverage: partial
 structure: Khối Code 660 gồm văn phòng lãnh đạo, HEASARC (Code 660.1), tính toán khoa học (Code 660.2), nhóm phát triển thiết bị (Code 660.3) và 5 phòng thí nghiệm chuyên môn (Code 661, 662, 663, 665, 667).
-structureUrl: https://science.gsfc.nasa.gov/
+structureUrl: https://science.gsfc.nasa.gov/astrophysics/
 scope: Chỉ thu thập nhân sự nghiên cứu nòng cốt đã xác minh trong Ban Khoa học Vật lý thiên văn (Code 660); chưa bao phủ toàn bộ nhà thầu, nghiên cứu sinh và nhân sự kỹ thuật.
 
 #unit Division Leadership & Senior Scientists (Code 660)
 kind: Ban lãnh đạo khối
 parent: Astrophysics Science Division (Code 660)
 topics: quản trị khoa học, JWST, vật lý thiên văn đa thông tin, tia X, vũ trụ học
-url: https://science.gsfc.nasa.gov/
-src: https://science.gsfc.nasa.gov/
-p: Robert Petre | GD | https://science.gsfc.nasa.gov/
-p: Rita M. Sambruna | GD | https://science.gsfc.nasa.gov/
-p: Ryan Joseph Smallcomb | TN | https://science.gsfc.nasa.gov/
+url: https://science.gsfc.nasa.gov/astrophysics/
+src: https://science.gsfc.nasa.gov/astrophysics/
+p: Robert Petre | GD | https://science.gsfc.nasa.gov/astrophysics/
+p: Rita M. Sambruna | GD | https://science.gsfc.nasa.gov/astrophysics/
+p: Ryan Joseph Smallcomb | TN | https://science.gsfc.nasa.gov/astrophysics/
 pp: NCV | John Mather; Jane R. Rigby; Aki Roberge; Francesca Civano; Regina M. Caputo; Amber Straughn; Tess Jaffe
 
 #unit Astroparticle / Multi-Messenger Astrophysics Laboratory (Code 661)
@@ -39,15 +39,15 @@ url: https://science.gsfc.nasa.gov/astrophysics
 src: https://science.gsfc.nasa.gov/astrophysics
 p: Frederick S. Porter | TN | https://science.gsfc.nasa.gov/astrophysics
 pp: NCV | Zaven Arzoumanian; Takashi Okajima; Yang Soong; Keith Gendreau; Craig B. Markwardt; Kimberly A. Weaver; Joanna Berteaud; Isiah Holt
-p: Peter J. Serlemitsos | EM | https://science.gsfc.nasa.gov/
+p: Peter J. Serlemitsos | EM | https://science.gsfc.nasa.gov/astrophysics/
 xx: LK | Michael F. Corcoran; Renata S. Cumbee; Koji Mukai
 
 #unit Gravitational Astrophysics Laboratory (Code 663)
 kind: Phòng thí nghiệm
 parent: Astrophysics Science Division (Code 660)
 topics: sóng hấp dẫn, hố đen, thuyết tương đối rộng, sứ mệnh LISA
-url: https://science.gsfc.nasa.gov/
-src: https://science.gsfc.nasa.gov/
+url: https://science.gsfc.nasa.gov/astrophysics/
+src: https://science.gsfc.nasa.gov/astrophysics/
 pp: NCV | James Ira Thorpe; Jacob P. Slutsky; Jeremy Schnittman; Emily Madison Broadbent; Eleonora Castelli; Casey Daniel McGrath; Corey Austin; Vera Delfavero; Stephen M. Merkowitz; Zachary Nasipak
 x: Bernard Joseph Kelly | LK | https://science.gsfc.nasa.gov/
 
@@ -55,19 +55,19 @@ x: Bernard Joseph Kelly | LK | https://science.gsfc.nasa.gov/
 kind: Phòng thí nghiệm
 parent: Astrophysics Science Division (Code 660)
 topics: vũ trụ học quan sát, thiên hà sơ khai, nền vi sóng vũ trụ, năng lượng tối
-url: https://science.gsfc.nasa.gov/
-src: https://science.gsfc.nasa.gov/
+url: https://science.gsfc.nasa.gov/astrophysics/
+src: https://science.gsfc.nasa.gov/astrophysics/
 pp: TN | Erin C. Smith; Sangeeta Malhotra
 pp: NCV | James E. Rhoads; Giuseppe Cataldo; William J. Fischer; Matthew A. Greenhouse; Edward J. Wollack; Maryam Rahmani; Matias Santiago Calderon
-p: Avrajit Bandyopadhyay | PD | https://science.gsfc.nasa.gov/
+p: Avrajit Bandyopadhyay | PD | https://science.gsfc.nasa.gov/astrophysics/
 x: Stephan R. McCandliss | LK | https://science.gsfc.nasa.gov/
 
 #unit Exoplanets and Stellar Astrophysics Laboratory (Code 667)
 kind: Phòng thí nghiệm
 parent: Astrophysics Science Division (Code 660)
 topics: ngoại hành tinh, khí quyển hành tinh, vật lý sao, khả năng sinh sống
-url: https://science.gsfc.nasa.gov/
-src: https://science.gsfc.nasa.gov/
+url: https://science.gsfc.nasa.gov/astrophysics/
+src: https://science.gsfc.nasa.gov/astrophysics/
 pp: TN | Michael W. McElwain; David T. Leisawitz
 pp: NCV | Avi M. Mandell; Joshua E. Schlieder; Christopher Stark; Kenneth G. Carpenter; Knicole Colón; Richard Keith Barry; Eleonora Alei; Lauren Nicole Aldoroty
 
@@ -78,17 +78,17 @@ url: https://science.jpl.nasa.gov/
 research: Vũ trụ học, ngoại hành tinh, hình thành sao và hành tinh, tiến hóa thiên hà, môi trường liên sao và công nghệ kính thiên văn không gian (SPHEREx, NuSTAR, Spitzer, Roman Coronagraph, Euclid).
 coverage: partial
 structure: Ban Giám đốc Thiên văn và Vật lý (APD) cùng Khối Khoa học Vật lý thiên văn & Không gian (Section 32) gồm các nhóm vũ trụ học, ngoại hành tinh, hình thành sao/hành tinh và tiến hóa thiên hà.
-structureUrl: https://science.jpl.nasa.gov/
+structureUrl: https://science.jpl.nasa.gov/people/
 scope: Thu thập ban lãnh đạo APD và các nhà khoa học nòng cốt công khai trong 4 nhóm nghiên cứu chính; chưa bao phủ hết postdoc và kỹ sư thiết bị.
 
 #unit Directorate Leadership & Senior Scientists
 kind: Ban lãnh đạo khối
 parent: Astronomy and Physics Directorate
 topics: thiên văn học không gian, vật lý cơ bản, vũ trụ học, hồng ngoại, thiết bị siêu dẫn
-url: https://science.jpl.nasa.gov/
-src: https://science.jpl.nasa.gov/
-p: Keyur Patel | GD | https://science.jpl.nasa.gov/
-p: Margaret Meixner | TN | https://science.jpl.nasa.gov/
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+p: Keyur Patel | GD | https://science.jpl.nasa.gov/people/
+p: Margaret Meixner | TN | https://science.jpl.nasa.gov/people/
 pp: NCV | Charles Lawrence; Jason Rhodes; Leonidas Moustakas; Michael Werner; Charles Beichman; Jamie Bock; Ranga-Ram Chary
 x: Jonas Zmuidzinas | LK | https://science.jpl.nasa.gov/
 
@@ -96,9 +96,9 @@ x: Jonas Zmuidzinas | LK | https://science.jpl.nasa.gov/
 kind: Nhóm nghiên cứu
 parent: Astrophysics and Space Sciences Section
 topics: vũ trụ học, năng lượng tối, vật chất tối, nền vi sóng vũ trụ, thấu kính hấp dẫn yếu
-url: https://science.jpl.nasa.gov/
-src: https://science.jpl.nasa.gov/
-p: Alina Kiessling | TN | https://science.jpl.nasa.gov/
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+p: Alina Kiessling | TN | https://science.jpl.nasa.gov/people/
 pp: NCV | Olivier Doré; Eric Huff; Brendan Crill
 
 #unit Exoplanet Systems and Atmospheres Groups
@@ -114,19 +114,19 @@ pp: NCV | Michael Shao; John Trauger; Eugene Serabyn; Samuel Halverson; Vanessa 
 kind: Nhóm nghiên cứu
 parent: Astrophysics and Space Sciences Section
 topics: hình thành sao và hành tinh, đĩa tiền hành tinh, đĩa mảnh vỡ
-url: https://science.jpl.nasa.gov/
-src: https://science.jpl.nasa.gov/
-p: Paul Goldsmith | TN | https://science.jpl.nasa.gov/
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+p: Paul Goldsmith | TN | https://science.jpl.nasa.gov/people/
 pp: NCV | Geoffrey Bryden; Yasuhiro Hasegawa; Karl Stapelfeldt
 
 #unit Galaxy Evolution and Interstellar Medium Group
 kind: Nhóm nghiên cứu
 parent: Astrophysics and Space Sciences Section
 topics: tiến hóa thiên hà, môi trường liên sao, nhân thiên hà hoạt động, sứ mệnh NuSTAR
-url: https://science.jpl.nasa.gov/
-src: https://science.jpl.nasa.gov/
-p: Daniel Stern | TN | https://science.jpl.nasa.gov/
-p: Darren Dowell | NCV | https://science.jpl.nasa.gov/
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+p: Daniel Stern | TN | https://science.jpl.nasa.gov/people/
+p: Darren Dowell | NCV | https://science.jpl.nasa.gov/people/
 
 #unit Nghiên cứu sau tiến sĩ
 kind: Nhóm nghiên cứu
@@ -230,7 +230,7 @@ url: https://www.cfa.harvard.edu
 research: Liên hợp giữa Harvard College Observatory (HCO) và Smithsonian Astrophysical Observatory (SAO) với hơn 850 nhân sự, nghiên cứu từ năng lượng cao (Chandra), quang-hồng ngoại, vô tuyến/milimet (SMA, EHT), lý thuyết & tính toán (ITC) đến vật lý sao, hành tinh và nguyên tử-phân tử.
 coverage: partial
 structure: Tổ chức thành các ban khoa học chính: High Energy Astrophysics (HEA), Optical & Infrared Astronomy (OIR), Radio & Geoastronomy (RG), Theoretical Astrophysics (TA / ITC), Solar, Stellar & Planetary Sciences (SSP), Atomic & Molecular Physics (AMP).
-structureUrl: https://www.cfa.harvard.edu
+structureUrl: https://www.cfa.harvard.edu/people
 scope: Tuyển chọn lãnh đạo CfA, trưởng các ban khoa học, các giáo sư Harvard và nhà vật lý thiên văn cao cấp SAO công khai; chưa bao phủ toàn bộ 850+ nhân sự.
 
 #unit Leadership & Senior Faculty
@@ -238,16 +238,16 @@ kind: Ban lãnh đạo & Giáo sư
 parent: Center for Astrophysics | Harvard & Smithsonian
 topics: tiến hóa thiên hà, ngoại hành tinh, vũ trụ học, hóa học thiên văn, dữ liệu thiên văn
 url: https://astronomy.fas.harvard.edu/people-directory
-src: https://www.cfa.harvard.edu ; https://astronomy.fas.harvard.edu/people-directory
-p: Lisa J. Kewley | GD | https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu/people ; https://astronomy.fas.harvard.edu/people-directory
+p: Lisa J. Kewley | GD | https://www.cfa.harvard.edu/people
 pp: GS | David Charbonneau; Edo Berger; Karin Öberg; Alyssa Goodman; Charlie Conroy; Douglas Finkbeiner; John Johnson; Charles Alcock; Daniel Eisenstein
 
 #unit High Energy Astrophysics Division (HEA) & Chandra X-ray Center
 kind: Ban nghiên cứu
 parent: Center for Astrophysics | Harvard & Smithsonian
 topics: thiên văn tia X, Chandra, hố đen, cụm thiên hà, chuẩn tinh, nhân thiên hà hoạt động
-url: https://www.cfa.harvard.edu
-src: https://www.cfa.harvard.edu
+url: https://www.cfa.harvard.edu/people
+src: https://www.cfa.harvard.edu/people
 pp: TN | Laura Brenneman; Daniel Castro
 pp: NCV | Jonathan McDowell; Giuseppina Fabbiano; Belinda Wilkes; Martin Elvis; Christine Jones; William Forman; Alexey Vikhlinin; Paul Plucinsky; Bradford Wargelin; Jeremy Drake; Thomas Connor; Ian Evans
 
@@ -255,27 +255,27 @@ pp: NCV | Jonathan McDowell; Giuseppina Fabbiano; Belinda Wilkes; Martin Elvis; 
 kind: Ban nghiên cứu
 parent: Center for Astrophysics | Harvard & Smithsonian
 topics: quang học-hồng ngoại, vô tuyến/sub-mm, Event Horizon Telescope, hình thành sao, vật lý nguyên tử-phân tử
-url: https://www.cfa.harvard.edu
-src: https://www.cfa.harvard.edu
+url: https://www.cfa.harvard.edu/people
+src: https://www.cfa.harvard.edu/people
 pp: TN | Daniel Fabricant; Qizhou Zhang; Iouli E. Gordon
-p: Shep Doeleman | NCV | https://www.cfa.harvard.edu
+p: Shep Doeleman | NCV | https://www.cfa.harvard.edu/people
 pp: NCV | Raymond Blundell; Mark Gurwell; Andrew Burkhardt; Yue Cao; Robert Christensen; Warren Brown; Brian McLeod; Michael Stevens; Jun-Hui Zhao; Philip Myers
 
 #unit Institute for Theory and Computation (ITC) / Theoretical Astrophysics
 kind: Trung tâm lý thuyết
 parent: Center for Astrophysics | Harvard & Smithsonian
 topics: vật lý thiên văn lý thuyết, mô phỏng vũ trụ học, hố đen, cấu trúc quy mô lớn, sao đầu tiên
-url: https://www.cfa.harvard.edu
-src: https://www.cfa.harvard.edu
+url: https://www.cfa.harvard.edu/people
+src: https://www.cfa.harvard.edu/people
 pp: GS | Avi Loeb; Lars Hernquist; Ramesh Narayan
 
 #unit Nghiên cứu sau tiến sĩ
 kind: Nhóm nghiên cứu
 parent: Center for Astrophysics | Harvard & Smithsonian
 topics: vật lý thiên văn năng lượng cao, vũ trụ học, NHFP Einstein Fellow (SAO)
-url: https://www.cfa.harvard.edu
-src: https://www.cfa.harvard.edu ; https://www.stsci.edu/stsci-research/fellowships
-p: Martijn Oei | PD | https://www.cfa.harvard.edu
+url: https://www.cfa.harvard.edu/people
+src: https://www.cfa.harvard.edu/people ; https://www.stsci.edu/stsci-research/fellowships
+p: Martijn Oei | PD | https://www.cfa.harvard.edu/people
 
 @inst NSF NOIRLab
 city: tucson

@@ -1,0 +1,1596 @@
+{
+ "cities": [
+  {
+   "id": "kashiwa",
+   "city": "Kashiwa",
+   "coordinates": [
+    139.93,
+    35.9
+   ],
+   "institutions": [
+    {
+     "name": "Kavli IPMU — University of Tokyo",
+     "type": "institute",
+     "research": "Vũ trụ học, vật lý thiên văn năng lượng cao, thiên văn học quan sát, vật chất tối và năng lượng tối.",
+     "url": "https://www.ipmu.jp/en/",
+     "coverage": "full",
+     "structure": "Viện Vật lý và Toán học Vũ trụ Kavli (Kavli IPMU), Đại học Tokyo.",
+     "structureUrl": "https://www.ipmu.jp/en/people/faculty",
+     "scopeNote": "Trích xuất trực tiếp từ JSON chính thức db.ipmu.jp/member/s/member_web.json (lọc đúng chuyên ngành Cosmology, Astrophysics, Astronomy, Astroparticle Physics, High Energy Astrophysics; bỏ khách thỉnh giảng Visiting* và thành viên đã hết hạn).",
+     "units": [
+      {
+       "name": "Kavli IPMU — Astrophysics & Cosmology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vũ trụ học, vật lý thiên văn, thiên văn học và vật lý hạt thiên văn.",
+       "url": "https://www.ipmu.jp/en/people/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Masahiro Takada",
+          "role": "Giáo sư (Professor)",
+          "url": "https://db.ipmu.jp/member/personal/698en.html"
+         },
+         {
+          "name": "Mark Robert Vagins",
+          "role": "Giáo sư (Professor)",
+          "url": "https://db.ipmu.jp/member/personal/27en.html"
+         },
+         {
+          "name": "Naoki Yasuda",
+          "role": "Giáo sư (Professor)",
+          "url": "https://db.ipmu.jp/member/personal/439en.html"
+         },
+         {
+          "name": "Naoki Yoshida",
+          "role": "Giáo sư (Project Professor (Cross Appointment))",
+          "url": "https://db.ipmu.jp/member/personal/102en.html"
+         },
+         {
+          "name": "Shigeki Matsumoto",
+          "role": "Giáo sư (Professor)",
+          "url": "https://db.ipmu.jp/member/personal/227en.html"
+         },
+         {
+          "name": "Tatsuya Hayashi",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6899en.html"
+         },
+         {
+          "name": "Kota Hayashi",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6900en.html"
+         },
+         {
+          "name": "Kanmi Nose",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6901en.html"
+         },
+         {
+          "name": "Eiichiro Komatsu",
+          "role": "Nghiên cứu viên cao cấp (Senior Fellow)",
+          "url": "https://db.ipmu.jp/member/personal/561en.html"
+         },
+         {
+          "name": "Masayuki Nakahata",
+          "role": "Nghiên cứu viên cao cấp (Senior Fellow)",
+          "url": "https://db.ipmu.jp/member/personal/785en.html"
+         },
+         {
+          "name": "Naoshi Sugiyama",
+          "role": "Nghiên cứu viên cao cấp (Senior Fellow)",
+          "url": "https://db.ipmu.jp/member/personal/796en.html"
+         },
+         {
+          "name": "Zhaoxuan Liu",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6838en.html"
+         },
+         {
+          "name": "Chenze Dong",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6992en.html"
+         },
+         {
+          "name": "Kateryna Vovk",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7085en.html"
+         },
+         {
+          "name": "John David Silverman",
+          "role": "Giáo sư (Professor)",
+          "url": "https://db.ipmu.jp/member/personal/594en.html"
+         },
+         {
+          "name": "Tatsuya Aonashi",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7179en.html"
+         },
+         {
+          "name": "Taisei Terawaki",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7182en.html"
+         },
+         {
+          "name": "Shintaro Nakano",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/6968en.html"
+         },
+         {
+          "name": "Takumi Tanaka",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7183en.html"
+         },
+         {
+          "name": "Anamaria Hell",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7380en.html"
+         },
+         {
+          "name": "Jingjing Shi",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "https://db.ipmu.jp/member/personal/6139en.html"
+         },
+         {
+          "name": "Jun'ichi Yokoyama",
+          "role": "Ban giám đốc / Giáo sư (Director)",
+          "url": "https://db.ipmu.jp/member/personal/799en.html"
+         },
+         {
+          "name": "Leander Friedrich Thiele",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "https://db.ipmu.jp/member/personal/6913en.html"
+         },
+         {
+          "name": "Saeko Hayashi",
+          "role": "Giáo sư (Project Professor)",
+          "url": "https://db.ipmu.jp/member/personal/7545en.html"
+         },
+         {
+          "name": "Xue (Sherry) Song",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7605en.html"
+         },
+         {
+          "name": "Kevin Spencer McCarthy",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7718en.html"
+         },
+         {
+          "name": "Nhat Minh Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7163en.html"
+         },
+         {
+          "name": "Marta Monelli",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/6949en.html"
+         },
+         {
+          "name": "Guillermo Pascual Cisneros",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7750en.html"
+         },
+         {
+          "name": "Qi Guo",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7188en.html"
+         },
+         {
+          "name": "Tianyu Zhu",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7774en.html"
+         },
+         {
+          "name": "Enrico Garaldi",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "https://db.ipmu.jp/member/personal/7818en.html"
+         },
+         {
+          "name": "Jiaxi Yu",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7518en.html"
+         },
+         {
+          "name": "Khee-Gan Lee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://db.ipmu.jp/member/personal/1310en.html"
+         },
+         {
+          "name": "Michiru Maruyama",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7904en.html"
+         },
+         {
+          "name": "Takafumi Tsukui",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7986en.html"
+         },
+         {
+          "name": "Rahul Ramesh",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8043en.html"
+         },
+         {
+          "name": "Di He",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/8085en.html"
+         },
+         {
+          "name": "Toshiya Namikawa",
+          "role": "Phó giáo sư (Project Associate Professor)",
+          "url": "https://db.ipmu.jp/member/personal/1857en.html"
+         },
+         {
+          "name": "Otavio Alonso Freire Alves",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7201en.html"
+         },
+         {
+          "name": "Yunjing Wu",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8148en.html"
+         },
+         {
+          "name": "Sunao Sugiyama",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/5761en.html"
+         },
+         {
+          "name": "Fabio Columbro",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7351en.html"
+         },
+         {
+          "name": "Masahiro Kawasaki",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/784en.html"
+         },
+         {
+          "name": "Haruto Ueda",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/8293en.html"
+         },
+         {
+          "name": "Kai Nakatani",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/8310en.html"
+         },
+         {
+          "name": "Koki Nagao",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/8292en.html"
+         },
+         {
+          "name": "Joao Vitor Dinarte Ferri",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7702en.html"
+         },
+         {
+          "name": "Salvatore Samuele Sirletti",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8144en.html"
+         },
+         {
+          "name": "Jia Liu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://db.ipmu.jp/member/personal/3152en.html"
+         },
+         {
+          "name": "Elisa Gouvea Mauricio Ferreira",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://db.ipmu.jp/member/personal/6470en.html"
+         },
+         {
+          "name": "Zhenjie Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8339en.html"
+         },
+         {
+          "name": "Alice Marie Rachelle Moyer Anin",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8389en.html"
+         },
+         {
+          "name": "Christian Michael Capanelli",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7531en.html"
+         },
+         {
+          "name": "Jiten Vijaykumar Dhandha",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8441en.html"
+         },
+         {
+          "name": "Rodrigo Gonzalez Quaglia",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8442en.html"
+         },
+         {
+          "name": "Mingshen Zhou",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://db.ipmu.jp/member/personal/7961en.html"
+         },
+         {
+          "name": "Daniela Galarraga Espinosa",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "https://db.ipmu.jp/member/personal/7819en.html"
+         },
+         {
+          "name": "Michele Citran",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7912en.html"
+         },
+         {
+          "name": "Avinash Anand",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/8505en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipmu.jp/en/people/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sendai",
+   "city": "Sendai",
+   "coordinates": [
+    140.87,
+    38.27
+   ],
+   "institutions": [
+    {
+     "name": "Tohoku University — Astronomical Institute",
+     "type": "university",
+     "research": "Hình thành và tiến hóa thiên hà, sao đầu tiên, lỗ đen siêu khối lượng, thấu kính hấp dẫn, vật chất tối, thiên văn vô tuyến–hồng ngoại và thiết bị thiên văn.",
+     "url": "https://www.astr.tohoku.ac.jp/en/member/",
+     "coverage": "full",
+     "structure": "Viện Thiên văn học, Khoa Thiên văn, Đại học Tohoku (Sendai, Nhật Bản).",
+     "structureUrl": "https://www.astr.tohoku.ac.jp/en/member/",
+     "scopeNote": "Toàn bộ giảng viên, giảng viên FRIS/dự án và nghiên cứu viên sau tiến sĩ từ dữ liệu chính thức astr.tohoku.ac.jp/en/member/ (membersEnData.js).",
+     "units": [
+      {
+       "name": "Astronomical Institute — Faculty & Project Faculty",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn học & Vật lý thiên văn",
+       "url": "https://www.astr.tohoku.ac.jp/en/member/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Masayuki Akiyama",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~akiyama/"
+         },
+         {
+          "name": "Kazuyuki Omukai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/tap/"
+         },
+         {
+          "name": "Tadayuki Kodama",
+          "role": "Giáo sư (Professor)",
+          "url": "http://mahalo.galaxy.bindcloud.jp/pg39.html"
+         },
+         {
+          "name": "Hidekazu Tanaka",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Masaomi Tanaka",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~masaomi.tanaka/"
+         },
+         {
+          "name": "Masashi Chiba",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~chiba/"
+         },
+         {
+          "name": "Misato Fukagawa",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~misato.fukagawa/index.html"
+         },
+         {
+          "name": "Kazumi Kashiyama",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~kashiyama"
+         },
+         {
+          "name": "Dragan Salak",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sites.google.com/site/draganspage/"
+         },
+         {
+          "name": "Kengo Tomida",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~tomida/index.html"
+         },
+         {
+          "name": "Hirofumi Noda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sites.google.com/view/hirofumi-noda/home"
+         },
+         {
+          "name": "Makoto Hattori",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~hken/us.tohoku.abc/newsletter/BCNewsLetters_extra.pdf"
+         },
+         {
+          "name": "Takashi Murayama",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Takahiro Morishita",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Yoshifusa Ita",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~yita/There_can_be_miracles/Welcome.html"
+         },
+         {
+          "name": "Shijun Yoshida",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~yoshida/"
+         },
+         {
+          "name": "Kenji Toma",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.fris.tohoku.ac.jp/toma/index-en.html"
+         },
+         {
+          "name": "Kohei Ichikawa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Shigeo S. Kimura",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/~shigeo/"
+         },
+         {
+          "name": "Sho Fujibayashi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Satoshi Yamada",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Christopher Irwin",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Masaki Kiyuna",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Vigneshwaran Krishnamurthy",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Suchetha Cooray",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Yuxing Zhong",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Nuo Chen",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Xiaoyang Chen",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://github.com/xychcz"
+         },
+         {
+          "name": "Jun Toshikawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astr.tohoku.ac.jp/en/member/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Astronomical Institute — Postdoctoral Researchers",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn học & Vật lý thiên văn",
+       "url": "https://www.astr.tohoku.ac.jp/en/member/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daisei Abe",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Wataru Ishizaki",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Nick Ekanger",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sites.google.com/vt.edu/nickekanger-astrophysics/home"
+         },
+         {
+          "name": "Kazutaka Kimura",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Ayu Konishi",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Koki Sakuta",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Yuri Sato",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Shunichi Horigome",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Hefan Li",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         },
+         {
+          "name": "Hiroto Mitani",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/~hiroto.mitani/"
+         },
+         {
+          "name": "Yuki Yoshida",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/~yuki.yoshida/home_en.html"
+         },
+         {
+          "name": "Dafa Wardana",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.astr.tohoku.ac.jp/en/member/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astr.tohoku.ac.jp/en/member/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "city": "Tokyo",
+   "coordinates": [
+    139.76,
+    35.68
+   ],
+   "institutions": [
+    {
+     "name": "The University of Tokyo — Department of Astronomy",
+     "type": "university",
+     "research": "Vật lý thiên văn lý thuyết và tính toán, hình thành sao và hành tinh, tiến hóa thiên hà, vũ trụ sơ khai, thiên văn vô tuyến – hồng ngoại và sóng hấp dẫn.",
+     "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn học (DoA, cơ sở Hongo) và Viện Thiên văn học / RESCEU trực thuộc Đại học Tokyo.",
+     "structureUrl": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/",
+     "scopeNote": "Trích xuất trực tiếp từ danh bạ chính thức astron.s.u-tokyo.ac.jp/en/members/{doa,graduate,students}/ (chỉ giữ giảng viên, sau tiến sĩ và học viên cao học thuộc DoA, IoA và RESCEU; loại Giáo sư danh dự, sinh viên đại học và các giảng viên kiêm nhiệm từ NAOJ/ISAS/Kavli IPMU để tránh trùng lặp).",
+     "units": [
+      {
+       "name": "Department of Astronomy (DoA, Hongo Campus)",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Vật lý thiên văn, hình thành sao và hành tinh, vũ trụ sơ khai, tiến hóa thiên hà và tính toán thiên văn.",
+       "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomonori Totani",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/totani_tomonori/"
+         },
+         {
+          "name": "Yuri Aikawa",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/aikawa_yuri/"
+         },
+         {
+          "name": "Nobunari Kashikawa",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/kashikawa_nobunari/"
+         },
+         {
+          "name": "Michiko Fujii",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/fujii_michiko/"
+         },
+         {
+          "name": "Kazuhiro Shimasaku",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/shimasaku_kazuhiro/"
+         },
+         {
+          "name": "Hideyuki Umeda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/umeda_hideyuki/"
+         },
+         {
+          "name": "Patricio Sanhueza",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/Sanhueza_Patricio/"
+         },
+         {
+          "name": "Jungmi Kwon",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/kwon_jungmi/"
+         },
+         {
+          "name": "Masao Takata",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/takata_masao/"
+         },
+         {
+          "name": "Noriyuki Matsunaga",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/matsunaga_noriyuki/"
+         },
+         {
+          "name": "Satoshi Ohashi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/ohashi_satoshi/"
+         },
+         {
+          "name": "Tatsuya Matsumoto",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/matsumoto_tatsuya/"
+         },
+         {
+          "name": "Qiuyi Luo",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/Qiuyi Luo/"
+         },
+         {
+          "name": "Yu Cheng",
+          "role": "Trợ lý giáo sư (Project Assistant Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/Yu Cheng /"
+         },
+         {
+          "name": "Naoto Harada",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Jeremy Karam",
+          "role": "Nghiên cứu sau tiến sĩ (JSPS Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Yuka Kaneda",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow (PD))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Arief Bin Ahmad Zailani Hatta",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow (Astronomy))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Kazuki Tomaru",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Kessler Nina Aleexandra",
+          "role": "Nghiên cứu sau tiến sĩ (JSPS Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Lin Shuting",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Flores Rivera Lizxandra",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Ziying Gu",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Sayyed Ali Rafi",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Junya Arita",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Yuto Komichi",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Takeru Nakajima",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Suin Matsui",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Junling Chen",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Sho Ebihara",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Shunta Shimizu",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Meizhi Liu",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Tomoya Hasegawa",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Kehan Zou",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Yuki Nagayasu",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Ryo Emori",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Yuxin Wu",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Hirokazu Kondo",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Yuki Shibanuma",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Itsuki Maruzuka",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Jaeseong Lee",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Fumiya Kishi",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Kentaro Koretomo",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Hirotaka Matsumiya",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Fumiaki Yoshida",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Liu Kongcheng",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         },
+         {
+          "name": "Wang Yongzheng",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astron.s.u-tokyo.ac.jp/en/members/doa/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Institute of Astronomy (IoA) & RESCEU Supervisors",
+       "kind": "Viện trực thuộc",
+       "parent": "",
+       "topics": "Thiên văn vô tuyến, hồng ngoại, sóng hấp dẫn và vũ trụ học.",
+       "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/graduate/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kenta Hotokezaka",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.astron.s.u-tokyo.ac.jp/members/doa/hotokezaka_kenta/"
+         },
+         {
+          "name": "Kotaro Kohno",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~kkohno/"
+         },
+         {
+          "name": "Takashi Miyata",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~tmiyata/"
+         },
+         {
+          "name": "Kentaro Motohara",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www2.nao.ac.jp/~open-info/reslist/detail/MOTOHARA_Kentaro/MOTOHARA_Kentaro.htm"
+         },
+         {
+          "name": "Takeo Minezaki",
+          "role": "Giáo sư nghiên cứu (Project Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~minezaki/"
+         },
+         {
+          "name": "Naoto Kobayashi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~naoto/"
+         },
+         {
+          "name": "Shigeyuki Sako",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~sako"
+         },
+         {
+          "name": "Fumi Egusa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.ioa.s.u-tokyo.ac.jp/~fegusa/"
+         },
+         {
+          "name": "Itsuki Sakon",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ioa.s.u-tokyo.ac.jp/~isakon/index.html"
+         },
+         {
+          "name": "Kengo Tachibana",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Zhuoxi Liang",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Jeung Yun",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Ren Matsusaka",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Shuhei Inoue",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Subaru Ubukata",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Akira Naruse",
+          "role": "Nghiên cứu sinh (Graduate Student (D3))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Taiga Sasaoka",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Riko Senoo",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Chaenae Cha",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Tomoya Yukino",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Sorato Wada",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Youwen Kong",
+          "role": "Nghiên cứu sinh (Graduate Student (D2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Keito Kurashima",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Kensho Tanaka",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Maki Nagata",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Shodai Nezu",
+          "role": "Nghiên cứu sinh (Graduate Student (D1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Tamaki Okumura",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Taiki Kikuchi",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Haruka Suzuki",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Haruka Nagasawa",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Natsu Madokoro",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Yuichi Yasui",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Shun Yoneda",
+          "role": "Nghiên cứu sinh (Graduate Student (M2))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Daiki Ariga",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Taketo Ando",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Yuki Komatsu",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Yosuke Takamura",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Kyoka Wakai",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         },
+         {
+          "name": "Meghna Dixit",
+          "role": "Nghiên cứu sinh (Graduate Student (M1))",
+          "url": "https://www.astron.s.u-tokyo.ac.jp/en/members/students/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astron.s.u-tokyo.ac.jp/en/members/graduate/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kyoto",
+   "city": "Kyoto",
+   "coordinates": [
+    135.77,
+    35.01
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Department of Astronomy",
+     "type": "university",
+     "research": "Siêu tân tinh, thiên văn hồng ngoại, tiến hóa thiên hà, ngoại hành tinh và thiên văn sao.",
+     "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn học, Đại học Kyoto.",
+     "structureUrl": "https://www2.kusastro.kyoto-u.ac.jp/en/staff",
+     "scopeNote": "Trích xuất từ www2.kusastro.kyoto-u.ac.jp/en/staff (loại văn phòng, thư viện và emeritus).",
+     "units": [
+      {
+       "name": "Department of Astronomy — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Siêu tân tinh, thiên văn hồng ngoại, sao và ngoại hành tinh.",
+       "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoshihiro Ueda",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         },
+         {
+          "name": "Keiichi Maeda",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.kusastro.kyoto-u.ac.jp/~keiichi.maeda/index_j.html"
+         },
+         {
+          "name": "Fumihide Iwamuro",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.kusastro.kyoto-u.ac.jp/~iwamuro/"
+         },
+         {
+          "name": "Daisaku Nogami",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.kusastro.kyoto-u.ac.jp/~nogami/"
+         },
+         {
+          "name": "Yuichi Harikane",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sites.google.com/view/yuichi-harikane-en/"
+         },
+         {
+          "name": "Shiu-Hang Lee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.kusastro.kyoto-u.ac.jp/~herman/"
+         },
+         {
+          "name": "Yui Kasagi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         },
+         {
+          "name": "Taichi Kato",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         },
+         {
+          "name": "Takanori Sasaki",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         },
+         {
+          "name": "Yui Kawashima",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         },
+         {
+          "name": "Lucy Mcneill",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www2.kusastro.kyoto-u.ac.jp/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mitaka",
+   "city": "Mitaka",
+   "coordinates": [
+    139.56,
+    35.68
+   ],
+   "institutions": [
+    {
+     "name": "National Astronomical Observatory of Japan (NAOJ) — Division of Science",
+     "type": "observatory",
+     "research": "Vật lý thiên văn lý thuyết, hình thành hành tinh, thiên hà, vũ trụ học và sóng hấp dẫn.",
+     "url": "https://sci.nao.ac.jp/main/en/member-en",
+     "coverage": "full",
+     "structure": "Phòng Khoa học (Division of Science), Đài Thiên văn Quốc gia Nhật Bản (NAOJ).",
+     "structureUrl": "https://sci.nao.ac.jp/main/en/member-en",
+     "scopeNote": "Trích xuất từ sci.nao.ac.jp/main/en/member-en (giữ giáo sư, NAOJ/EACOA/JSPS fellows, postdocs và nghiên cứu sinh; loại Visiting/Emeritus).",
+     "units": [
+      {
+       "name": "Division of Science — Faculty & Fellows",
+       "kind": "Đài thiên văn",
+       "parent": "",
+       "topics": "Hình thành hành tinh, thiên hà, vũ trụ học và lý thuyết.",
+       "url": "https://sci.nao.ac.jp/main/en/member-en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eiichiro Kokubo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cfca.nao.ac.jp/~kokubo/"
+         },
+         {
+          "name": "Hideko Nomura",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sci.nao.ac.jp/MEMBER/hnomura/en/index.html"
+         },
+         {
+          "name": "Masami Ouchi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sci.nao.ac.jp/MEMBER/ouchi/eng/index.html"
+         },
+         {
+          "name": "Masahiro Ikoma",
+          "role": "Giáo sư (Professor)",
+          "url": "https://researchmap.jp/m_ikoma"
+         },
+         {
+          "name": "Nozomu Tominaga",
+          "role": "Giáo sư (Professor)",
+          "url": "https://nozomu-tominaga.jp/index.html"
+         },
+         {
+          "name": "Kohri Kazunori",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sci.nao.ac.jp/MEMBER/kohri/index_e.html"
+         },
+         {
+          "name": "Mami Machida",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yuka Fujii",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Tomoya Takiwaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sites.google.com/site/takiwakitomoya"
+         },
+         {
+          "name": "Akimasa Kataoka",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/MEMBER/kataoka/"
+         },
+         {
+          "name": "Kazunari Iwasaki",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.cfca.nao.ac.jp/~kiwasaki"
+         },
+         {
+          "name": "Takashi Moriya",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://th.nao.ac.jp/MEMBER/moriya/"
+         },
+         {
+          "name": "Jun-Ichi Morino",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Nanase Harada",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://nanaseharada.github.io/index.html"
+         },
+         {
+          "name": "Maria Giovanna Dainotti",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Koh Takahashi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://starevol.wixsite.com/kohtakahashi"
+         },
+         {
+          "name": "Mitsuru Kokubo",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Daichi Kashino",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://researchmap.jp/kashinod"
+         },
+         {
+          "name": "Kazumasa Ohno",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sites.google.com/view/website-kohno/home"
+         },
+         {
+          "name": "Takahiro Ueda",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Takashi Nagao",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://users.utu.fi/tanaga/"
+         },
+         {
+          "name": "Nicolas Kurtovic",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Masato Shirasaki",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Minxi He",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Rimpei Chiba",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yongming Liang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Lei Zu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Huan-Yu Teng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yinhao Wu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Andris Dorozsmai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Thai Tran",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Tiang Fang Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Shunsuke Sasaki",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Kshitiz Kumar Mallick",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Masafumi Niwano",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Li Jun-Peng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yan Yaoting",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Chanoul Seo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Qiliang Fang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Sophia Stuber",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yi Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sci.nao.ac.jp/main/en/member-en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Division of Science — Graduate Students",
+       "kind": "Nghiên cứu sinh",
+       "parent": "",
+       "topics": "Học viên cao học và nghiên cứu sinh tại NAOJ.",
+       "url": "https://sci.nao.ac.jp/main/en/member-en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shun Hatano",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Kuria Watanabe",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Gabriel Guimarães",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yuki Kambara",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Taiki Kagetani",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Ryota Hatami",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Miho Tan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Chih-Teng Ling",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Aoto Yoshino",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Tomokazu Kiyota",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yui Takeda",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Nana Matsuno",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Naoya Kitade",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Ryotaro Chiba",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yuichiro Ishida",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Meizhi Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Taichi Watanabe",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Naoto Maki",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Ibuki Tsuji",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yuta Narasaki",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Xingyi Guo",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Hiroki Kitagawa",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Haruki Katayama",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Shinichiro Katsuoka",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Masayuki Inai",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Yuka Kawachi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Bingyang Tan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         },
+         {
+          "name": "Heng Zhao",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sci.nao.ac.jp/main/en/member-en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sci.nao.ac.jp/main/en/member-en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "JPN",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

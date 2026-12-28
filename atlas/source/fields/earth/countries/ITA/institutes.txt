@@ -3,6 +3,8 @@
 @city torino | Torino | 7.68, 45.07
 @city bari | Bari | 16.87, 41.12
 @city padova | Padova | 11.88, 45.41
+@city roma | Roma | 12.50, 41.90
+@city bologna | Bologna | 11.34, 44.49
 
 @inst Università degli Studi di Padova — Dipartimento di Geoscienze
 city: padova
@@ -408,3 +410,389 @@ src: https://rubrica.unige.it/ssd
 p: Marco Capello | Phó giáo sư (Professore associato); SSD GEOS-04/C | https://rubrica.unige.it/ssd/GEOS-04/C
 p: Laura Cutroneo | Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-04/C | https://rubrica.unige.it/ssd/GEOS-04/C
 p: Sarah Vercelli | Nghiên cứu viên hợp đồng (Assegnista di ricerca); SSD GEOS-04/C | https://rubrica.unige.it/ssd/GEOS-04/C
+
+@inst Sapienza Università di Roma — Dipartimento di Scienze della Terra (DST)
+city: roma
+type: university
+url: https://dst.web.uniroma1.it/it/elenco-docenti
+research: Địa chất học, khoáng vật học, thạch luận, địa vật lý, địa chất ứng dụng, cổ sinh và địa hóa học.
+coverage: full
+structure: Khoa Khoa học Trái Đất (DST), Sapienza Università di Roma, kèm nhân sự IGAG-CNR đặt tại khoa.
+structureUrl: https://dst.web.uniroma1.it/it/persone
+scope: Toàn bộ giảng viên–nghiên cứu viên biên chế (docenti), nghiên cứu sinh/assegnisti (collaboratori di ricerca) và nhân sự IGAG-CNR; bỏ nhân sự kỹ thuật–hành chính (TAB) và giáo sư nghỉ hưu/danh dự.
+
+#unit DST — Giảng viên & nghiên cứu viên
+kind: Khoa
+topics: Nhánh: Địa chất học & địa vật lý
+url: https://dst.web.uniroma1.it/it/elenco-docenti
+src: https://dst.web.uniroma1.it/it/elenco-docenti
+p: Luca Aldega | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/4ef4cc32170c1f8061928749705c52f729b79def59af2186d81bdc24
+p: Giovanni Battista Andreozzi | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/fcbc86dc9545a0452a4df8cf7fd35d37e5ece40b88be1df3af0e7475
+p: Paolo Ballirano | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/2245f0370e04684d712fad5f6d06d51ac504573fcc7a5c197bee162d
+p: Maurizio Battaglia | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/e895af817a396a098875890a8775b58efb85b95b5a0527c656c50120
+p: Stanley Eugene Beaubien | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/02419a0f8299094445804e0028a0b31ec3a6b30167ddaf3e7a06f734
+p: Sabina Bigi | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ec14f8a5636949a3dd12770eebe4d730b4809b9a9ebc2071bd25725d
+p: Ferdinando Bosi | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/97b8120b6a970b0be3021de2d3647c3d5745c7d4d68bf9b5b2126242
+p: Francesca Bozzano | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/51fc1b25c9f745d3c3ee44b521c6e9fae8ef042f35bfc2251d8823d9
+p: Marco Brandano | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/0ec55f7302d474a9965ee95cf3836aad05884af1e5a73808388b9df5
+p: Eugenio Ambrogio Maria Carminati | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/dd75350da4a9f593c14016d7549faf65c4e67251e369ebf5a182e54d
+p: Daniele Casalbore | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/4a46e16f54f8a2967e8ca67d3c0a893eb974de18cdf1b7b84b12df97
+p: Francesca Castorina | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ab1baa9895377116a8a5fb18970b0e07302fb736896d18a9c587bd70
+p: Francesco Latino Chiocci | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/8ec9dcc37d5356e0a8da1c79d3cc357470da188edfb1be375cb716bf
+p: Paolo Ciampi | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/45dce4603fd4fd61eadb6f4acee80882164301e3c72b4ba53f4cf9c0
+p: Cristiano Collettini | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/cfa61304be4efa7aebc43536d1d3efb725d035b1d9e72caa466441d2
+p: Giorgia Confalonieri | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/097754b29fb8243bd2cb1126f9be8e5201fd8a6cb00ae6ae25690e25
+p: Manuel Curzi | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/04ef4597b38c08f934586593a59886e3eb71ff260185ecf44808023a
+p: Luigi Dallai | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/a90007f1313664b65037810a822cf882c72d24dfbb9e05f95e84d447
+p: Caterina De Vito | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/b59f651746167c80afe94487313a0ec85008f0020c526dd7063f0e40
+p: Maurizio Del Monte | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/a836c24c44ca3779083c345cd734b58a95d20598abe086cd5ebfafaa
+p: Marta Della Seta | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/7eb3505f317ef69d6c27a7c989cae87e45fc941b1574e510cb418609
+p: Letizia Di Bella | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/439abf94683383b3f6d3f80b0f359d75c1f95a94653ca18e57048fa4
+p: Carlo Doglioni | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/21bdb24fdcccbc09f8c31d65db1e9cb4e21f4e4795c728ab56a03240
+p: Carlo Esposito | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ad1031065cc9b51dddca3d0fd42d2e735d10951414ba48c9cd36301d
+p: Simone Fabbi | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/ac8502ef8083844700a5a8155b719325ec5222c7d697aa4ffb29dc63
+p: Mario Gaeta | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/7f3fcb3b2022c0ff27a0a56d12a5b475a7939f83a948c8380bc45856
+p: Claudio Garbelli | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/a3da3d56284ecd19d32b14777d788c823092e0e2be9182dde834b5bf
+p: Ebrahim Ghaderpour | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/50f09bea13ee8cd599bedb2a3297f8e89b397e9275c3332540306207
+p: Fabrizio Lirer | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/0867205f7ed1812bf87bf08b1df67b7750b76e6113a9898b69b7e426
+p: Michele Lustrino | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/c56414be6c0bba385fc7c56a02b9addbe553dee2202a8e75b7e17a69
+p: Massimo Marchesi | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/17e753565caf120b6eeb1b892caee0ddd4862e24178d1d31e0dcb554
+p: Gian Marco Marmoni | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/8cd34f81bf34387e1cc996078be7dd6d9ad5ad215f1c8301c4b7967b
+p: Chris James Marone | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/d6357119ce429d23e0a34e915048baa76415024f3f5343c433c693c3
+p: Salvatore Martino | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/690799028e0b44c39cab9ac8b9ad2247a68d982fc45225beb4a5ff74
+p: Paolo Mazzanti | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/6d364a9366ef89d82e963a61ea48e98ad5272ec148c07e5439ffc528
+p: Laura Medeghini | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ff4d2f0d44f80d70b89ed974f6f4503993d102d0102e68255c144787
+p: Giacomo Medici | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/625d49de3534daada8701bc6d5d210e79ae6098b1bfa041a86f876b3
+p: Silvano Mignardi | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/d10e445e6e176395044db510c258d97186b42dc503a5473a3d18e077
+p: Salvatore Milli | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/afa1ba4a8d1086aee8c300c0fa301ba2bb854e019b9acc41bbf02cbd
+p: Silvio Mollo | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/d32cac263562e9848ebcc6650274b4b9d40778e1820d6f3e98c33516
+p: Alessandro Pacella | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/eb3442dc0909c46db1d4f08ae9ad4e637825bc98059d93745b3a5677
+p: Danilo Mauro Palladino | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/358195f997cd8179d656644e44a3915ccfaa468b774254e97a82cbc9
+p: Marco Petitta | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/69f80b2392199d8d8201cfb9603f8b3a3e7ad41f74316d3151e72d2f
+p: Daniela Piacentini | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/f61af8574157ef03bfaa7d5585221dba61e5eaedc09a48f5c8e8c457
+p: Johannes Pignatti | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/b7199e0375e70b18a3f33ab3ff984acfa368ddfaebdb68fd5a1e97ac
+p: Marco Romano | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/7a3966597dda114b431f35759f423ede03e5d70cb62d645ecdbfd0bc
+p: Sara Ronca | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/84505f56cf3a43b55379d0c7ff44d17c6cd89c2d7e3c8fbea6d5571e
+p: Sathish Sadhasivam | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/5db85628c5bb2026417ee9e4945eb9d170d3bc2e5041e88a1568c5ac
+p: Raffaele Sardella | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/e1752bf8f82539f1467b7c4338849c754a8a3608a667ee211e1eac6f
+p: Gabriele Scarascia Mugnozza | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/93a380819382ca0ca25ce1363360f6533fc6f7e1f8f82e72bcde80ca
+p: Marco Maria Scuderi | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/f7a3cedb4bd4cacd9b056054977346ef4920f089f20348574313f401
+p: Gianluca Sottili | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ecf29e75a49288c2358e5da38e5822cb366ba8a4fb9db2428863eb10
+p: Daniele Spatola | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/24465556914ec967e3533bbff8161e642164f57051a1e85e7862ff0b
+p: Vincenzo Stagno | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/ba61f738b9a82f18332fdf48004cb167bebd6f66909a41edf56f6a3e
+p: Ivan Sunye' Puchol | Nghiên cứu viên (Ricercatore) | https://corsidilaurea.uniroma1.it/it/lecturer/8f594786fcdbba66d76e91b59652362a0c8dc7fe16532df9524b2a07
+p: Elisa Tinti | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/689dabfffdf47c503d67a358191f1265b4ade3a0236fc480449da27d
+p: Fabio Trippetta | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/bea18b400b9f1d5f2e4cd817fdb5998223b0133d1412faea24e278c7
+p: Francesco Troiani | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/71062ded62648b1fedd5ecd9f2c2543b5ac2c97eafe4364d6934ab2e
+p: Francesca Vergari | Phó giáo sư (Professore Associato) | https://corsidilaurea.uniroma1.it/it/lecturer/2b53377d6b020a38220aa46fa3d2ce5c45195d5b097b51fe99b9e4fc
+p: Enrico Zambianchi | Giáo sư (Professore Ordinario) | https://corsidilaurea.uniroma1.it/it/lecturer/53f25b198434ee95322ed298203e7b4d7ab861cdeda779bf4f358065
+
+#unit DST — Nghiên cứu sinh & postdoc (collaboratori)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học & địa vật lý
+url: https://dst.web.uniroma1.it/it/collaboratori-ricerca
+src: https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Leonardo Barbini | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Daniel Buggiani | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Sara Capriotti | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Eleonora Cerafogli | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Andrea Cisternino | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Luca Coppola | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Adriana Damato | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Ermanno Danese | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Michele De Solda | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Fabio Fabrizi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giammarco Fagioli | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Emanuele Gaudenzi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Francesca Gori | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Guglielmo Grechi | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Veronica Gregori | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giorgia Guarnieri | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giovanni Guglielmi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Naief Husein Mahmoud Khalaf | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Ramaz Koberidze | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Mariem Laouissi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Riccardo Luppi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Simona Marano | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Barbara Marchesini | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Alice Marconato | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giacomo Mastella | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Edoardo Matani | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Michele Mauro | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Marco Mercuri | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Susanna Milana | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Antonio Molinari | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Linda Morgissi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Francesco Mosconi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Rossana Napolitano | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Gabriele Paoletti | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Raffaela Pavese | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Greta Peruzzi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giulio Poggiali | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Carla Rea | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Francesca Rossi | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Annalisa Sannino | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Ginevra Sbardella | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giulia Schirripa Spagnolo | Nghiên cứu sau tiến sĩ (Assegnista di ricerca) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Giorgia Sfodera | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+p: Riccardo Tomasini | Nghiên cứu sinh (Dottorando) | https://dst.web.uniroma1.it/it/collaboratori-ricerca
+
+#unit IGAG-CNR tại Sapienza DST
+kind: Viện nghiên cứu
+topics: Nhánh: Địa chất học & địa hóa
+url: https://dst.web.uniroma1.it/it/personale-igag-cnr
+src: https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Francesca Argiolas | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Andrea Billi | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Alessia Conti | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Fabio Corbi | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Irene Cornacchia | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Marco Cuffaro | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Martina De Angelis | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Di Genova | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Eleonora Ficini | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Michela Ingrassia | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Michele Livani | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Eleonora Martorelli | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Marco Mola | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Massimiliano Moscatelli | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Matteo Paciucci | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Lorenzo Petracchini | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Martina Pierdomenico | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Domenico Ridente | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: SCARAPANI | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Luca Schiliro' | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Davide Scrocca | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+p: Luca Smeraglia | Nghiên cứu viên (IGAG-CNR) | https://dst.web.uniroma1.it/it/personale-igag-cnr
+
+@inst Università di Bologna — Dipartimento di Scienze Biologiche, Geologiche e Ambientali (BiGeA)
+city: bologna
+type: university
+url: https://bigea.unibo.it/en/department/organisation-and-people
+research: Địa chất học, địa vật lý, địa hóa, cổ sinh, khoa học môi trường, sinh học và hải dương học.
+coverage: full
+structure: Khoa liên ngành Sinh học, Địa chất và Môi trường (BiGeA), Đại học Bologna.
+structureUrl: https://bigea.unibo.it/en/department/organisation-and-people
+scope: Toàn bộ giảng viên, nghiên cứu viên (research fellows) và nghiên cứu sinh từ 3 danh bạ chính thức BiGeA kèm liên kết unibo.it/sitoweb; bỏ nhân sự kỹ thuật–hành chính và giáo sư thỉnh giảng. Lưu ý: BiGeA là khoa liên ngành gồm cả nhóm Sinh học và Môi trường bên cạnh Địa chất.
+
+#unit BiGeA — Giảng viên (Faculty)
+kind: Khoa
+topics: Nhánh: Địa chất, môi trường & sinh học
+url: https://bigea.unibo.it/en/department/organisation-and-people/faculty
+src: https://bigea.unibo.it/en/department/organisation-and-people/faculty
+p: Iris Aloisi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/iris.aloisi2/en
+p: Alessandro Amorosi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.amorosi/en
+p: Marco Antonellini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/m.antonellini/en
+p: Clara Armaroli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/clara.armaroli2/en
+p: Maria Giovanna Belcastro | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/mariagiovanna.belcastro/en
+p: Matteo Berti | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/matteo.berti/en
+p: Alessio Boattini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessio.boattini2/en
+p: Antonio Bonfitto | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/antonio.bonfitto/en
+p: Roberto Braga | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/r.braga/en
+p: Francesco Brardinoni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/francesco.brardinoni/en
+p: Alessandro Buscaroli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessandro.buscaroli/en
+p: Pietro Cacialli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/pietro.cacialli/en
+p: Sara Callegaro | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/s.callegaro/en
+p: Bruno Campo | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/bruno.campo/en
+p: Alberto Canarini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alberto.canarini2/en
+p: Luigi Cantelli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/luigi.cantelli/en
+p: Marco Cantonati | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.cantonati/en
+p: Rossella Capozzi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/rossella.capozzi/en
+p: Alessia Cariani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessia.cariani/en
+p: Erik Caroselli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/erik.caroselli/en
+p: Michele Casini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/m.casini/en
+p: Barbara Cavalazzi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/barbara.cavalazzi/en
+p: Roberto Cazzolla Gatti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/roberto.cazzollagatti/en
+p: Domenico Chiarella | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/domenico.chiarella2/en
+p: Alessandro Chiarucci | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.chiarucci/en
+p: Marina Antonia Colangelo | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/marina.colangelo/en
+p: Federica Costantini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/federica.costantini/en
+p: Sandra Cristino | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/sandra.cristino/en
+p: Stefano Del Duca | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/stefano.delduca/en
+p: Silvia Del Vecchio | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/silvia.delvecchio/en
+p: Jo Hilaire Agnes De Waele | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/jo.dewaele/en
+p: Enrico Dinelli | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/enrico.dinelli/en
+p: Elena Fabbri | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/elena.fabbri/en
+p: Federico Fanti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/federico.fanti/en
+p: Maura Ferri | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/maura.ferri/en
+p: Roberto Feuda | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/roberto.feuda/en
+p: Maria Filippini | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/maria.filippini3/en
+p: Silvia Franzellitti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/silvia.franzellitti/en
+p: Marta Galloni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marta.galloni/en
+p: Alessandro Gargini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.gargini/en
+p: Paolo Garofalo | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/paolo.garofalo/en
+p: Giorgio Gasparotto | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giorgio.gasparotto/en
+p: Lorenzo Gemignani | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/lorenzo.gemignani/en
+p: Fabrizio Ghiselli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/fabrizio.ghiselli/en
+p: Beatrice Maria Sole Giambastiani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/beatrice.giambastiani/en
+p: Cristina Giuliani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/cristina.giuliani2/en
+p: Francesco Giuntoli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/francesco.giuntoli/en
+p: Stefano Goffredo | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/s.goffredo/en
+p: Nicolas Greggio | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/nicolas.greggio/en
+p: Tiziana Guarnieri | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/tiziana.guarnieri/en
+p: Giovanni Liguori | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/g.liguori/en
+p: Federico Lucchi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/federico.lucchi/en
+p: Andrea Luchetti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/andrea.luchetti/en
+p: Pietro Milanesi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/pietro.milanesi/en
+p: Liliana Milani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/liliana.milani/en
+p: Marco Musiani | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/marco.musiani/en
+p: Juri Nascimbene | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/juri.nascimbene/en
+p: Luigi Parrotta | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/luigi.parrotta/en
+p: Marco Passamonti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.passamonti/en
+p: Andrea Pasteris | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/andrea.pasteris/en
+p: Giovanna Pezzi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/giovanna.pezzi/en
+p: Laura Pezzolesi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/laura.pezzolesi/en
+p: Federico Plazzi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/federico.plazzi/en
+p: Massimo Ponti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/massimo.ponti/en
+p: Duccio Rocchini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/duccio.rocchini/en
+p: Claudia Romagnoli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/claudia.romagnoli/en
+p: Veronica Rossi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/veronica.rossi4/en
+p: Matteo Roverato | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/matteo.roverato/en
+p: Miriam Ruocco | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/miriam.ruocco2/en
+p: Francesco Maria Sabatini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/francescomaria.sabatini/en
+p: Stefania Sarno | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/stefania.sarno2/en
+p: Marco Sazzini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.sazzini2/en
+p: Daniele Scarponi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/daniele.scarponi/en
+p: Sonia Silvestri | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/sonia.silvestri5/en
+p: Alessandro Simoni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessandro.simoni/en
+p: Enzo Spisni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/enzo.spisni/en
+p: Annalisa Tassoni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/annalisa.tassoni2/en
+p: Fausto Tinti | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/fausto.tinti/en
+p: Enrico Tordoni | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/enrico.tordoni/en
+p: Claudio Antonio Tranne | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/claudio.tranne/en
+p: Eva Turicchia | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/eva.turicchia2/en
+p: Gianfranco Ulian | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/gianfranco.ulian2/en
+p: Stefano Claudio Vaiani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/stefano.vaiani/en
+p: Paola Valbonesi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/paola.valbonesi/en
+p: Giovanni Valdrè | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/giovanni.valdre/en
+p: Maria Chiara Valerii | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/mariachiara.valerii2/en
+p: Elisabetta Verderio | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/elisabetta.verderio/en
+p: Gianluca Vignaroli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/gianluca.vignaroli/en
+p: Giulio Viola | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/giulio.viola3/en
+p: Alberto Vitale Brovarone | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alberto.vitaleb/en
+
+#unit BiGeA — Nghiên cứu viên sau tiến sĩ (Research fellows)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất, môi trường & sinh học
+url: https://bigea.unibo.it/en/department/organisation-and-people/research-fellows
+src: https://bigea.unibo.it/en/department/organisation-and-people/research-fellows
+p: Marta Barberis | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/marta.barberis2/en
+p: Manuele Bazzichetto | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/manuele.bazzichetto/en
+p: Tommaso Casati | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/tommaso.casati2/en
+p: Matteo Conti | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/matteo.conti26/en
+p: Valentina Crobe | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/valentina.crobe2/en
+p: Carlo Derelitto | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/carlo.derelitto/en
+p: Arun Kumar Devarajan | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/arunkumar.devarajan/en
+p: Thomas Yves Maurice Echelard | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/echelard.thomas/en
+p: Arianna Ferrara | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/arianna.ferrara4/en
+p: Giobbe Forni | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/giobbe.forni2/en
+p: Luana Francesconi | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/luana.francesconi3/en
+p: Luna Girolamini | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/luna.girolamini2/en
+p: Michele Lussu | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/michele.lussu/en
+p: Giangabriele Maffei | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/giangabriele.maffei2/en
+p: Andrea Magli | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/andrea.magli/en
+p: Claudia Pensa | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/claudia.pensa2/en
+p: Ivonne Paola Rojas Martinez | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/ivonne.rojasmartine2/en
+p: Mara Simonazzi | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/mara.simonazzi2/en
+p: Lukrecia Stulic | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/lukrecia.stulic/en
+p: Costantino Zuccari | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/costantino.zuccari2/en
+
+#unit BiGeA — Nghiên cứu sinh (PhD students)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất, môi trường & sinh học
+url: https://bigea.unibo.it/en/department/organisation-and-people/phd-students
+src: https://bigea.unibo.it/en/department/organisation-and-people/phd-students
+p: Linda Albonetti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/linda.albonetti2/en
+p: Gaspare Avanzato | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gaspare.avanzato2/en
+p: Valeria Avetta | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/valeria.avetta2/en
+p: Soulaima Azizi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/soulaima.azizi/en
+p: Francesca Giovanna Bardone | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.bardone/en
+p: Mattia Baricordi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mattia.baricordi2/en
+p: Adele Basho | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/adele.basho2/en
+p: Erika Bellini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/erika.bellini2/en
+p: Giorgia Benati | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giorgia.benati2/en
+p: Maria Benuzzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/maria.benuzzi2/en
+p: Alberto Bernacchi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alberto.bernacchi2/en
+p: Claudia Butera | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/claudia.butera/en
+p: Laura Caligaris | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/laura.caligaris2/en
+p: Sara Cambule | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sara.cambule2/en
+p: Francesco Caraffini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesco.caraffini2/en
+p: Luciano Casoli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/luciano.casoli2/en
+p: Elettra Cavana | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/elettra.cavana2/en
+p: Enrico Cecapolli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/enrico.cecapolli2/en
+p: Rocio Beatriz Cortes Lobos | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/rocio.corteslobos2/en
+p: Antonella D'Amore | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/antonella.damore2/en
+p: Deborah D'Angelo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/deborah.dangelo2/en
+p: Sara Degl'Innocenti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sara.deglinnocenti4/en
+p: Francesca De Witt | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.dewitt2/en
+p: Greta Di Martino | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/greta.dimartino5/en
+p: Hanh Tu Ella Do | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hanhtuella.do2/en
+p: Martina Ettorre | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/martina.ettorre3/en
+p: Regine Anne Faelga | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/regineanne.faelga2/en
+p: Hui Feng | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hui.feng2/en
+p: Lorenzo Frisone | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.frisone2/en
+p: Alice Generi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alice.generi2/en
+p: Erica Genoni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/erica.genoni2/en
+p: Vincent Georges | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/vincent.georges2/en
+p: Alessandra Golini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessandra.golini2/en
+p: Sara Graziosi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sara.graziosi7/en
+p: Victor Hugo Guerrero Palomino | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/victorhugo.guerrero2/en
+p: Georg Johannes Albert Hahn | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/georgjohannes.hahn/en
+p: Maria Vittoria Iacovelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/maria.iacovelli2/en
+p: Olumide Temitope Julius | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/olumide.julius3/en
+p: Nicolò Landi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/nicolo.landi/en
+p: Alice Lani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alice.lani2/en
+p: Giulia Lisi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giulia.lisi2/en
+p: Maria Luce Loche | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marialuce.loche2/en
+p: Cristina Luccarini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/cristina.luccarini2/en
+p: Alessia Lunetta | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessia.lunetta3/en
+p: Francesca Luzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.luzi6/en
+p: Davide Mameli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.mameli3/en
+p: Rebecca Martellotti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/rebecca.martellotti2/en
+p: Mirko Martini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mirko.martini3/en
+p: Andrea Masini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.masini10/en
+p: Mirabello Mattera | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mirabello.mattera2/en
+p: Ilaria Melato | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ilaria.melato2/en
+p: Paola Merelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/paola.merelli2/en
+p: Wout Yi Moe Oo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/woutyi.moeoo2/en
+p: Benedetta Montanarini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/benedett.montanarin2/en
+p: Marco Muscioni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marco.muscioni2/en
+p: Simone Muzzioli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/simone.muzzioli4/en
+p: Sylwia Olewinski | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sylwia.olewinski2/en
+p: Giulia Panelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giulia.panelli2/en
+p: Anna Paniccià | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/anna.paniccia2/en
+p: Andrea Pardini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.pardini5/en
+p: Ilaria Pettazzoni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ilaria.pettazzoni2/en
+p: Lucia Piana | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lucia.piana3/en
+p: Alessandro Piazza | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessandro.piazza7/en
+p: Chiara Piroli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/chiara.piroli2/en
+p: Chiara Pistocchi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/chiara.pistocchi2/en
+p: Lucas Afonso Procopio Victor | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lucas.procopiovicto2/en
+p: Federico Purri | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/federico.purri2/en
+p: Francesca Ranellucci | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.ranellucci/en
+p: Daniele Roccazzello | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/daniele.roccazzello/en
+p: Marta Rodaro | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marta.rodaro2/en
+p: Ivonne Paola Rojas Martinez | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ivonne.rojasmartine2/en
+p: Flavia Ruggirello | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/flavia.ruggirello2/en
+p: Elnaz Saadatmand | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/elnaz.saadatmand2/en
+p: Claudia Sacchetti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/claudia.sacchetti5/en
+p: Serena Scala | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/serena.scala2/en
+p: Alice Scartezzini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alice.scartezzini2/en
+p: Lukas Michael Schweigl | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lukas.schweigl/en
+p: Giorgio Simone | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giorgio.simone2/en
+p: Marco Spoto | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marco.spoto3/en
+p: Jiarui Sun | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/jiarui.sun2/en
+p: Erica Tamagnini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/erica.tamagnini3/en
+p: Alice Turatto | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alice.turatto2/en
+p: Umberto Valdrè | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/umberto.valdre2/en
+p: Amanda Vecchi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/amanda.vecchi3/en
+p: Francesca Maria Veneziano | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.veneziano2/en
+p: Emma Ventura | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/emma.ventura2/en
+p: Giorgio Vianson | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giorgio.vianson2/en
+p: Oscar Wallnoefer | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/oscar.wallnoefer2/en
+p: Qidi Wang | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/qidi.wang2/en
+p: Hui Xia | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hui.xia3/en
+p: Lorenzo Zacchetti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.zacchetti2/en
+p: Shenghao Zhang | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/shenghao.zhang2/en
+p: Jiaming Zhou | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/jiaming.zhou2/en
+p: Yaqiang Zuo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/yaqiang.zuo2/en

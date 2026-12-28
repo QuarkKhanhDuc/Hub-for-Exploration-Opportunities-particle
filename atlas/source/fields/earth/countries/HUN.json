@@ -1,0 +1,414 @@
+{
+ "cities": [
+  {
+   "id": "sopron",
+   "city": "Sopron",
+   "coordinates": [
+    16.59,
+    47.69
+   ],
+   "institutions": [
+    {
+     "name": "HUN-REN Institute of Earth Physics and Space Science (EPSS)",
+     "type": "institute",
+     "research": "Địa vật lý thạch quyển, địa chấn học, trắc địa vệ tinh, vật lý khí quyển, quan trắc Trái Đất và từ trường.",
+     "url": "https://epss.hun-ren.hu/en/",
+     "coverage": "full",
+     "structure": "Viện Vật lý Trái Đất và Khoa học Không gian thuộc mạng nghiên cứu HUN-REN (trụ sở Sopron).",
+     "structureUrl": "https://epss.hun-ren.hu/munkatarsaink/kutatok/",
+     "scopeNote": "Danh sách đầy đủ nghiên cứu viên trên trang kutatok chính thức (mỗi người có link /staff:...); bỏ giáo sư danh dự (emeritus/emerita).",
+     "units": [
+      {
+       "name": "HUN-REN EPSS — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://epss.hun-ren.hu/munkatarsaink/kutatok/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Balázs Brigitta",
+          "role": "Trợ lý nghiên cứu (Kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:balazs.brigitta"
+         },
+         {
+          "name": "Barbély Enikő",
+          "role": "Trợ lý nghiên cứu (Kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:barbely.eniko"
+         },
+         {
+          "name": "Bozsó István",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:bozso.istvan"
+         },
+         {
+          "name": "Pociano Calei Manuel",
+          "role": "Nghiên cứu sinh (PhD; Doktorandusz)",
+          "url": "https://epss.hun-ren.hu/staff:pociano.manuel"
+         },
+         {
+          "name": "Csatlós Marietta",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:csatlos.marietta"
+         },
+         {
+          "name": "Czanik Csenge",
+          "role": "Trợ lý nghiên cứu (Kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:czanik.csenge"
+         },
+         {
+          "name": "Gyarmati Anett",
+          "role": "Trợ lý nghiên cứu (Kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:gyarmati.anett"
+         },
+         {
+          "name": "Jánosi Dániel",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:janosi.daniel"
+         },
+         {
+          "name": "Kovács Dániel",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:kovacs.daniel"
+         },
+         {
+          "name": "Kővágó Ákos",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:kovago.akos"
+         },
+         {
+          "name": "Kuslits Lukács Benedek",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:kuslits.lukacs"
+         },
+         {
+          "name": "Németh Kolos",
+          "role": "Trợ lý nghiên cứu (Kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:nemeth.kolos"
+         },
+         {
+          "name": "Pásztor Marcell",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:pasztor.marcell"
+         },
+         {
+          "name": "Rubóczki Tibor",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:ruboczki.tibor"
+         },
+         {
+          "name": "Szabóné André Karolina",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:szabone.a.karolina"
+         },
+         {
+          "name": "Tomasik Máté",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:tomasik.mate"
+         },
+         {
+          "name": "Tóthi Tamara",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:tothi.tamara"
+         },
+         {
+          "name": "Barta Veronika",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:barta.veronika"
+         },
+         {
+          "name": "Békési Eszter",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:bekesi.eszter"
+         },
+         {
+          "name": "Benedek Judit",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:benedek.judit"
+         },
+         {
+          "name": "Berényi Kitti",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:berenyi.kitti"
+         },
+         {
+          "name": "Berkesi Márta",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Litoszféra-fizika kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:berkesi.marta"
+         },
+         {
+          "name": "Bozóki Tamás",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:bozoki.tamas"
+         },
+         {
+          "name": "Buzás Attila",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:buzas.attila"
+         },
+         {
+          "name": "Csontos András Attila",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:csontos.andras"
+         },
+         {
+          "name": "Czecze Barbara",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:czecze.barbara"
+         },
+         {
+          "name": "Deme Livia Rozália",
+          "role": "Trợ lý nghiên cứu (Innovációs menedzser, kutatási asszisztens)",
+          "url": "https://epss.hun-ren.hu/staff:deme.livia"
+         },
+         {
+          "name": "Galsa Attila",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:galsa.attila"
+         },
+         {
+          "name": "Gribovszki Katalin Eszter",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:gribovszki.katalin"
+         },
+         {
+          "name": "Győri Erzsébet",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:gyori.erzsebet"
+         },
+         {
+          "name": "Haszpra Tímea",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:haszpra.timea"
+         },
+         {
+          "name": "Heilig Balázs",
+          "role": "Nghiên cứu viên cao cấp (Főigazgató-helyettes, tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:heilig.balazs"
+         },
+         {
+          "name": "Hencz Mátyás",
+          "role": "Nghiên cứu viên (Tudományos munkatárs, adatgazdász)",
+          "url": "https://epss.hun-ren.hu/staff:hencz.matyas"
+         },
+         {
+          "name": "Herein Mátyás",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:herein.matyas"
+         },
+         {
+          "name": "Horváth András",
+          "role": "Trợ lý nghiên cứu / Nghiên cứu viên trẻ (Tudományos segédmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:horvath.andras"
+         },
+         {
+          "name": "Kalmár Dániel",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Szeizmológia kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:kalmar.daniel"
+         },
+         {
+          "name": "Kis Árpád",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Űrkutatás-Űrtechnológia kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:kis.arpad"
+         },
+         {
+          "name": "Kovács István János",
+          "role": "Giám đốc viện / Trưởng nhóm (Főigazgató)",
+          "url": "https://epss.hun-ren.hu/staff:kovacs.istvan.janos"
+         },
+         {
+          "name": "Kövér Szilvia",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:kover.szilvia"
+         },
+         {
+          "name": "Lange Thomas Pieter",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:lange.thomas"
+         },
+         {
+          "name": "Lemperger István",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Vezető - Mágneses Nulltér Laboratórium (ZBL))",
+          "url": "https://epss.hun-ren.hu/staff:lemperger.istvan"
+         },
+         {
+          "name": "Muraközy Judit",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:murakozy.judit"
+         },
+         {
+          "name": "Németh Károly",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Geodézia kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:nemeth.karoly"
+         },
+         {
+          "name": "Patkó Levente",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:patko.levente"
+         },
+         {
+          "name": "Porkoláb Kristóf",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:porkolab.kristof"
+         },
+         {
+          "name": "Rafi Muhammad",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:muhammad.rafi"
+         },
+         {
+          "name": "Samuel Celis",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:samuel.celis"
+         },
+         {
+          "name": "Spránitz Tamás",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:spranitz.tamas"
+         },
+         {
+          "name": "Süle Bálint",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:sule.balint"
+         },
+         {
+          "name": "Szabó Csaba",
+          "role": "Cố vấn khoa học / Nghiên cứu viên cao cấp (Tudományos tanácsadó)",
+          "url": "https://epss.hun-ren.hu/staff"
+         },
+         {
+          "name": "Székely Balázs",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff"
+         },
+         {
+          "name": "Szijártó Márk",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:szijarto.mark"
+         },
+         {
+          "name": "Szűcs Eszter",
+          "role": "Nghiên cứu viên (Tudományos munkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:szucs.eszter"
+         },
+         {
+          "name": "Tímár Gábor",
+          "role": "Giáo sư (Professzor)",
+          "url": "https://epss.hun-ren.hu/staff"
+         },
+         {
+          "name": "Vincze Miklós Pál",
+          "role": "Nghiên cứu viên cao cấp (Tudományos főmunkatárs)",
+          "url": "https://epss.hun-ren.hu/staff:vincze.miklos"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epss.hun-ren.hu/munkatarsaink/kutatok/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "HUN-REN EPSS — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://epss.hun-ren.hu/munkatarsaink/kutatok/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bór József",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Légkörfizika kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:bor.jozsef"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epss.hun-ren.hu/munkatarsaink/kutatok/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "HUN-REN EPSS — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://epss.hun-ren.hu/munkatarsaink/kutatok/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fodor László",
+          "role": "Trưởng nhóm / đơn vị nghiên cứu (Földmegfigyelés kutatási egység vezető)",
+          "url": "https://epss.hun-ren.hu/staff:fodor.laszlo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epss.hun-ren.hu/munkatarsaink/kutatok/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "budapest",
+   "city": "Budapest",
+   "coordinates": [
+    19.04,
+    47.5
+   ],
+   "institutions": [
+    {
+     "name": "HUN-REN Kövesligethy Radó Seismological Observatory",
+     "type": "institute",
+     "research": "Địa chấn học, giám sát động đất Hungary và khu vực Trung Âu, cấu trúc vỏ Trái Đất.",
+     "url": "https://seismology.hu/",
+     "coverage": "full",
+     "structure": "Đài quan trắc Địa chấn thuộc mạng HUN-REN FI tại Budapest (đã loại trùng với danh sách EPSS).",
+     "structureUrl": "https://seismology.hu/az-obszervatorium-munkatarsai/",
+     "scopeNote": "Bổ sung các nghiên cứu viên thuộc mục Kutatók chưa có tên trong danh sách EPSS; bỏ sinh viên MSc và khối kỹ thuật.",
+     "units": [
+      {
+       "name": "Seismological Observatory — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://seismology.hu/az-obszervatorium-munkatarsai/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Muhammad Rafi",
+          "role": "Nghiên cứu sinh (PhD; PhD hallgató)",
+          "url": "https://seismology.hu/az-obszervatorium-munkatarsai/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://seismology.hu/az-obszervatorium-munkatarsai/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HUN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

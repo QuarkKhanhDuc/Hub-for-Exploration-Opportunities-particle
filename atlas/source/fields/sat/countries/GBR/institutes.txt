@@ -255,49 +255,38 @@ p: Jennifer Kingston | Giảng viên chính (Senior Lecturer) hệ thống vũ t
 p: Stephen Hobbs | Giáo sư (hệ thống vũ trụ, thiết bị rời quỹ đạo) | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
 p: Leonard Felicetti | Giảng viên (Lecturer) kỹ thuật vũ trụ | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
 p: Nicola Garzaniti | Giảng viên (Lecturer) kỹ thuật vũ trụ | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
-
 @inst University of Southampton — Astronautics Research Group
 city: southampton
 type: university
-url: https://www.southampton.ac.uk
-research: Động cơ đẩy điện, môi trường vũ trụ, thiết kế nhiệm vụ vệ tinh.
-coverage: partial
-structure: 
-structureUrl: https://www.southampton.ac.uk
-scope: Giảng viên đủ theo trang nhóm (12/2026); trang không liệt kê nghiên cứu sau tiến sĩ và nghiên cứu sinh.
+url: https://www.southampton.ac.uk/research/groups/astronautics-group
+research: Kỹ thuật vũ trụ, mảnh vỡ không gian, động lực quỹ đạo, động cơ đẩy điện/hóa học và thiết kế tàu vũ trụ.
+coverage: full
+structure: Nhóm Nghiên cứu Du hành Vũ trụ (Astronautics Research Group), Đại học Southampton.
+structureUrl: https://www.southampton.ac.uk/research/groups/astronautics-group
+scope: Nâng cấp từ partial (12) lên toàn bộ nhân sự học thuật và nghiên cứu từ danh bạ chính thức (pages 0–3) kèm liên kết hồ sơ southampton.ac.uk/people/.
 
 #unit Astronautics Research Group
 kind: Nhóm nghiên cứu
-parent: University of Southampton
-topics: Môi trường vũ trụ và rác vũ trụ, động cơ đẩy điện, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, tự hành và điều khiển tàu vũ trụ.
+topics: Nhánh: Kỹ thuật vệ tinh & quỹ đạo
 url: https://www.southampton.ac.uk/research/groups/astronautics-group
-src: https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
-p: Andrea Cammarano | Giáo sư; trưởng nhóm | https://cdn.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
-p: Charlie Ryan | Giáo sư | https://cdn.southampton.ac.uk/people/5xg2p2/professor-charlie-ryan
-p: Minkwan Kim | Giáo sư | https://cdn.southampton.ac.uk/people/5xhh5s/professor-minkwan-kim
-p: Scott Walker | Giáo sư | https://cdn.southampton.ac.uk/people/5x25ck/professor-scott-walker
-p: Alexander Wittig | Phó giáo sư (Associate Professor) | https://cdn.southampton.ac.uk/people/5xkc8l/doctor-alexander-wittig
-p: Hanna Sykulska-Lawrence | Phó giáo sư (Associate Professor) | https://cdn.southampton.ac.uk/people/5xjgsc/doctor-hanna-sykulska-lawrence
-p: Cristiano Martinelli | Giảng viên (Lecturer) | https://cdn.southampton.ac.uk/people/65qvzq/doctor-cristiano-martinelli
-p: Isha Gupta | Giảng viên (Lecturer) | https://cdn.southampton.ac.uk/people/65zssn/doctor-isha-gupta
-p: Susmita Naskar | Giảng viên (Lecturer) | https://cdn.southampton.ac.uk/people/5ys7gp/doctor-susmita-naskar
-p: Taiwo Raphael Tejumola | Giảng viên (Lecturer) | https://cdn.southampton.ac.uk/people/65j75s/doctor-taiwo-raphael-tejumola
-
-#unit Thành viên nhóm Du hành vũ trụ (Astronautics)
-kind: Nhóm nghiên cứu
-parent: University of Southampton
-topics: Động lực học quỹ đạo, rác vũ trụ, cấu trúc tàu vũ trụ, đẩy, thiết bị khoa học thu nhỏ.
-url: https://cdn.southampton.ac.uk/research/groups/astronautics-group?page=0
-src: https://cdn.southampton.ac.uk/research/groups/astronautics-group
-p: Hugh Lewis | Giáo sư Du hành vũ trụ | https://cdn.southampton.ac.uk/research/groups/astronautics-group
-p: Nina Vaidya | Giảng viên Du hành vũ trụ và Kỹ thuật tàu vũ trụ | https://cdn.southampton.ac.uk/research/groups/astronautics-group
-
-#unit Thành viên nhóm Astronautics (trang nhóm)
-kind: Nhóm nghiên cứu
-parent: University of Southampton
-topics: Môi trường vũ trụ và rác vũ trụ, viễn thám, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, động cơ đẩy, AI và tự hành cho tàu vũ trụ.
-url: https://www.southampton.ac.uk/research/groups/astronautics-group
-src: https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+src: https://www.southampton.ac.uk/research/groups/astronautics-group
+p: Alexander Wittig | Phó giáo sư (Associate Professor) | https://www.southampton.ac.uk/people/5xkc8l/doctor-alexander-wittig
+p: Andrea Cammarano | Giáo sư (Professor) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Charlie Ryan | Giáo sư (Professor) | https://www.southampton.ac.uk/people/5xg2p2/professor-charlie-ryan
+p: Cristiano Martinelli | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65qvzq/doctor-cristiano-martinelli
+p: Hanna Sykulska-Lawrence | Phó giáo sư (Associate Professor) | https://www.southampton.ac.uk/people/5xjgsc/doctor-hanna-sykulska-lawrence
+p: Isha Gupta | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65zssn/doctor-isha-gupta
+p: Minkwan Kim | Giáo sư (Professor) | https://www.southampton.ac.uk/people/5xhh5s/professor-minkwan-kim
+p: Scott Walker | Giáo sư (Professor) | https://www.southampton.ac.uk/people/5x25ck/professor-scott-walker
+p: Susmita Naskar | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/5ys7gp/doctor-susmita-naskar
+p: Taiwo Raphael Tejumola | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65j75s/doctor-taiwo-raphael-tejumola
+p: Zhiwei Hu | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5wzlt2/doctor-zhiwei-hu
+p: Ralf Deiterding | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5xfh5x/professor-ralf-deiterding
+p: Jonathon Hare | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5x2nft/professor-jonathon-hare
+p: John Lawson | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5xnv5y/doctor-john-lawson
+p: Bharathram Ganapathisubramani | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5x7wcj/professor-bharath-ganapathisubramani
+p: Charles Keevil | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5wy9wc/professor-bill-keevil
+p: Andrew Hamilton | Nghiên cứu viên (Researcher) | https://www.southampton.ac.uk/people/5xk5dj/doctor-andrew-hamilton
 
 @inst University of Leicester — Space Park Leicester
 city: leicester

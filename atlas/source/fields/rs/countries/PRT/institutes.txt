@@ -22,21 +22,36 @@ url: https://www.uc.pt/eolab/about
 src: https://www.uc.pt/eolab/about
 p: Vasco Mantas | Tiến sĩ; người sáng lập và trưởng nhóm nghiên cứu (PI) | https://www.uc.pt/eolab/about
 
+#unit Người hướng dẫn luận án tiến sĩ — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.rcaap.pt
+src: https://www.rcaap.pt
+p: Alcides José Sousa Castilho Pereira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2026, theo RCAAP; tổng cộng 4 luận án viễn thám từ 2016; luận án: “Generating fuel types and parameters by fusion of optical and radar da…” | https://www.rcaap.pt/PublicationRecord/estudogl_7c4567ec7b06365c3edf2f3ce1861f47
+p: João Carlos Marques | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2017, theo RCAAP; luận án: “Remote Sensing of Oceanic fronts off Portugal (2003-2014). An integrat…” | https://www.rcaap.pt/PublicationRecord/estudogl_ece7a412a44fe75f7dd1515f7a6f77b3
+p: João Carlos dos Santos Alves Vieira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
+p: João Luís Mendes Pedroso de Lima | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
+p: Maria Isabel Mendes Leal Pereira Pedroso de Lima | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
+p: Rui Pena dos Reis | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Unconventional methods for unconventional plays: surface geochemical p…” | https://www.rcaap.pt/PublicationRecord/estudogl_ca13bd37818fc7ddc26e288466ca8a2d
+p: Paulo Emanuel Fonseca | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Unconventional methods for unconventional plays: surface geochemical p…” | https://www.rcaap.pt/PublicationRecord/estudogl_ca13bd37818fc7ddc26e288466ca8a2d
+p: Domingos Xavier Filomeno Carlos Viegas | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2026, theo RCAAP; luận án: “Generating fuel types and parameters by fusion of optical and radar da…” | https://www.rcaap.pt/PublicationRecord/estudogl_7c4567ec7b06365c3edf2f3ce1861f47
+p: Fernando Figueiredo | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Caracterização de áreas com potencial para extracção de rochas ornamen…” | https://www.rcaap.pt/PublicationRecord/estudogl_5e8c9a45a87c1e831711defa527e6029
+
 @inst Universidade de Lisboa — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
 city: lisboa
 type: university
-url: https://www.rcaap.pt
+url: http://www.igot.ulisboa.pt/docentes
 research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, LiDAR, SAR, màu đại dương, quan sát Trái Đất) bảo vệ tại trường từ 2016.
 coverage: partial
 structure: 
-structureUrl: 
+structureUrl: http://www.igot.ulisboa.pt/docentes
 scope: Lấy từ RCAAP (kho luận án mở quốc gia của Bồ Đào Nha), trường người hướng dẫn trong hồ sơ luận án; chỉ luận án từ 2016, đã lọc đề tài không phải viễn thám và người hướng dẫn ở nước ngoài.
 
 #unit Người hướng dẫn luận án tiến sĩ
 kind: Nhóm nghiên cứu
 topics: Viễn thám
-url: https://www.rcaap.pt
-src: https://www.rcaap.pt
+url: http://www.igot.ulisboa.pt/docentes
+src: http://www.igot.ulisboa.pt/docentes
 p: Margarida Tomé | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2021, theo RCAAP; tổng cộng 2 luận án viễn thám từ 2016; luận án: “Forest biometric characterization through remote sensing applications…” | https://www.rcaap.pt/PublicationRecord/ul_f935606176f5be423d6a4bed0ff6dcaf
 p: Ana Paula Soares Carvalho | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2021, theo RCAAP; luận án: “Forest biometric characterization through remote sensing applications…” | https://www.rcaap.pt/PublicationRecord/ul_f935606176f5be423d6a4bed0ff6dcaf
 p: Carlos Portugal da Camara | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; tổng cộng 2 luận án viễn thám từ 2016; luận án: “The use of remotely sensed land surface temperature for climate monito…” | https://www.rcaap.pt/PublicationRecord/ul_92f372c3f46cf744999fce918512bc03
@@ -67,47 +82,24 @@ p: José Miguel Cardoso Pereira | Người hướng dẫn luận án tiến sĩ 
 p: João Manuel de Brito Carreiras | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2016, theo RCAAP; luận án: “Modelling global pyrogeography using data derived from satellite image…” | https://www.rcaap.pt/PublicationRecord/ul_01f4764f6f896ed928b77ce7686c8591
 p: Carlos Manuel Correia Antunes | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2020, theo RCAAP; luận án: “Métodos de classificação de nuvens de pontos recolhidas por sistemas L…” | https://www.rcaap.pt/PublicationRecord/ul_bcf71ba70c8eb0d124abdad83f189553
 
+
 @inst Universidade do Algarve — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
 city: faro
 type: university
-url: https://www.rcaap.pt
+url: https://cima.ualg.pt/en/equipa
 research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, LiDAR, SAR, màu đại dương, quan sát Trái Đất) bảo vệ tại trường từ 2016.
 coverage: partial
 structure: 
-structureUrl: 
+structureUrl: https://cima.ualg.pt/en/equipa
 scope: Lấy từ RCAAP (kho luận án mở quốc gia của Bồ Đào Nha), trường người hướng dẫn trong hồ sơ luận án; chỉ luận án từ 2016, đã lọc đề tài không phải viễn thám và người hướng dẫn ở nước ngoài.
 
 #unit Người hướng dẫn luận án tiến sĩ
 kind: Nhóm nghiên cứu
 topics: Viễn thám
-url: https://www.rcaap.pt
-src: https://www.rcaap.pt
+url: https://cima.ualg.pt/en/equipa
+src: https://cima.ualg.pt/en/equipa
 p: Ana B. Barbosa | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Ocean surface provinces off Southwest Iberia based on satellite remote…” | https://www.rcaap.pt/PublicationRecord/sapientia_6f50ff6888498ad4740ed66a9f2a3fdc
 
-@inst Universidade de Coimbra — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
-city: coimbra
-type: university
-url: https://www.rcaap.pt
-research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, LiDAR, SAR, màu đại dương, quan sát Trái Đất) bảo vệ tại trường từ 2016.
-coverage: partial
-structure: 
-structureUrl: 
-scope: Lấy từ RCAAP (kho luận án mở quốc gia của Bồ Đào Nha), trường người hướng dẫn trong hồ sơ luận án; chỉ luận án từ 2016, đã lọc đề tài không phải viễn thám và người hướng dẫn ở nước ngoài.
-
-#unit Người hướng dẫn luận án tiến sĩ
-kind: Nhóm nghiên cứu
-topics: Viễn thám
-url: https://www.rcaap.pt
-src: https://www.rcaap.pt
-p: Alcides José Sousa Castilho Pereira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2026, theo RCAAP; tổng cộng 4 luận án viễn thám từ 2016; luận án: “Generating fuel types and parameters by fusion of optical and radar da…” | https://www.rcaap.pt/PublicationRecord/estudogl_7c4567ec7b06365c3edf2f3ce1861f47
-p: João Carlos Marques | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2017, theo RCAAP; luận án: “Remote Sensing of Oceanic fronts off Portugal (2003-2014). An integrat…” | https://www.rcaap.pt/PublicationRecord/estudogl_ece7a412a44fe75f7dd1515f7a6f77b3
-p: João Carlos dos Santos Alves Vieira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
-p: João Luís Mendes Pedroso de Lima | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
-p: Maria Isabel Mendes Leal Pereira Pedroso de Lima | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Remote sensing for environmental monitoring: assessment and applicatio…” | https://www.rcaap.pt/PublicationRecord/estudogl_09a18af7e545ff523b012ea5c0cb7f93
-p: Rui Pena dos Reis | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Unconventional methods for unconventional plays: surface geochemical p…” | https://www.rcaap.pt/PublicationRecord/estudogl_ca13bd37818fc7ddc26e288466ca8a2d
-p: Paulo Emanuel Fonseca | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Unconventional methods for unconventional plays: surface geochemical p…” | https://www.rcaap.pt/PublicationRecord/estudogl_ca13bd37818fc7ddc26e288466ca8a2d
-p: Domingos Xavier Filomeno Carlos Viegas | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2026, theo RCAAP; luận án: “Generating fuel types and parameters by fusion of optical and radar da…” | https://www.rcaap.pt/PublicationRecord/estudogl_7c4567ec7b06365c3edf2f3ce1861f47
-p: Fernando Figueiredo | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2018, theo RCAAP; luận án: “Caracterização de áreas com potencial para extracção de rochas ornamen…” | https://www.rcaap.pt/PublicationRecord/estudogl_5e8c9a45a87c1e831711defa527e6029
 
 @inst Universidade NOVA de Lisboa — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
 city: lisboa
@@ -162,22 +154,23 @@ p: Emanuel Peres | Người hướng dẫn luận án tiến sĩ (orientador) c�
 @inst Universidade do Minho — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
 city: braga
 type: university
-url: https://www.rcaap.pt
+url: https://www.geografia.uminho.pt/docentes/
 research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, LiDAR, SAR, màu đại dương, quan sát Trái Đất) bảo vệ tại trường từ 2016.
 coverage: partial
 structure: 
-structureUrl: 
+structureUrl: https://www.geografia.uminho.pt/docentes/
 scope: Lấy từ RCAAP (kho luận án mở quốc gia của Bồ Đào Nha), trường người hướng dẫn trong hồ sơ luận án; chỉ luận án từ 2016, đã lọc đề tài không phải viễn thám và người hướng dẫn ở nước ngoài.
 
 #unit Người hướng dẫn luận án tiến sĩ
 kind: Nhóm nghiên cứu
 topics: Viễn thám
-url: https://www.rcaap.pt
-src: https://www.rcaap.pt
+url: https://www.geografia.uminho.pt/docentes/
+src: https://www.geografia.uminho.pt/docentes/
 p: Maria Manuela Laranjeira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2020, theo RCAAP; luận án: “Análise por deteção remota do processo de urbanização difusa e seu efe…” | https://www.rcaap.pt/PublicationRecord/rum_d8ad3270f3b9d6e560bfcb0bc0664c4f
 p: Miguel Sopas de Melo Bandeira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2020, theo RCAAP; luận án: “Análise por deteção remota do processo de urbanização difusa e seu efe…” | https://www.rcaap.pt/PublicationRecord/rum_d8ad3270f3b9d6e560bfcb0bc0664c4f
 p: António Bento-Gonçalves | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; tổng cộng 2 luận án viễn thám từ 2016; luận án: “Dinâmicas do solo em áreas ardidas: alterações nas propriedades físico…” | https://www.rcaap.pt/PublicationRecord/rum_83e5414269a3aa64f05d586447f85618
 p: António Vieira | Người hướng dẫn luận án tiến sĩ (orientador) có đề tài viễn thám bảo vệ năm 2024, theo RCAAP; luận án: “Dinâmicas do solo em áreas ardidas: alterações nas propriedades físico…” | https://www.rcaap.pt/PublicationRecord/rum_83e5414269a3aa64f05d586447f85618
+
 
 @inst Universidade Aberta — người hướng dẫn luận án tiến sĩ về viễn thám (RCAAP)
 city: lisboa

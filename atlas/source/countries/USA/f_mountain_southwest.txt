@@ -161,7 +161,7 @@ pp: PD | Alex S. Polanski
 @inst University of Colorado Boulder – Dept. of Astrophysical and Planetary Sciences & JILA
 city: boulder
 type: university
-url: https://www.colorado.edu/aps/faculty
+url: https://www.colorado.edu/aps/department-directory
 research: Vật lý thiên văn lý thuyết và quan sát, khoa học hành tinh, vật lý Mặt trời, hố đen, thiên văn không gian UV/vô tuyến và vũ trụ học
 coverage: full
 structure: Khoa Vật lý thiên văn và Hành tinh (APS) liên kết chặt chẽ với ba viện nghiên cứu trong khuôn viên gồm Trung tâm Vật lý thiên văn và Thiên văn Không gian (CASA), Phòng thí nghiệm Vật lý Khí quyển và Không gian (LASP) và JILA.
@@ -172,8 +172,8 @@ scope: Ghi nhận giảng viên cơ hữu và giảng dạy APS, nhóm vật lý
 kind: Khoa
 parent: University of Colorado Boulder
 topics: Vũ trụ học, thiết bị thiên văn không gian, tiến hóa thiên hà, ngoại hành tinh, vật lý Mặt trời, môi trường không gian và khoa học hành tinh
-url: https://www.colorado.edu/aps/faculty
-src: https://www.colorado.edu/aps/faculty ; https://www.colorado.edu/aps/department-directory
+url: https://www.colorado.edu/aps/department-directory
+src: https://www.colorado.edu/aps/department-directory ; https://www.colorado.edu/aps/department-directory
 pp: TN | David Brain
 pp: GS | Jack Burns; Webster Cash; Julia M. Comerford; Steven Cranmer; Jeremy Darling; Erica Ellingson; Robert Ergun; Kevin France; James Green; Nils Halverson; Mark Rast; Nick Schneider
 pp: PGS | Zachory Berta-Thompson; Ben Brown; Shannon Curry; Adam Kowalski
@@ -196,7 +196,7 @@ kind: Phòng thí nghiệm nghiên cứu
 parent: University of Colorado Boulder
 topics: Khoa học hành tinh, khí quyển Sao Hỏa và Titan, bụi vũ trụ, plasma không gian và thiết bị sứ mệnh NASA (MAVEN, Europa Clipper, New Horizons)
 url: https://lasp.colorado.edu
-src: https://lasp.colorado.edu ; https://www.colorado.edu/aps/faculty
+src: https://lasp.colorado.edu ; https://www.colorado.edu/aps/department-directory
 pp: GD | Bethany Ehlmann
 pp: GS | Mihály Horányi
 pp: PGS | Sascha Kempf
@@ -206,8 +206,8 @@ xx: LK | Jordy Bouwman; Margaret Tolbert
 kind: Nhóm nghiên cứu liên viện
 parent: University of Colorado Boulder & NIST
 topics: Vật lý thiên văn lý thuyết, hố đen và đĩa bồi tụ, động lực học nhân thiên hà, hiện tượng xé rách thủy triều, thuyết tương đối rộng, vật lý sao và hóa học thiên văn
-url: https://www.colorado.edu/aps/faculty
-src: https://www.colorado.edu/aps/faculty ; https://www.colorado.edu/aps/department-directory
+url: https://www.colorado.edu/aps/department-directory
+src: https://www.colorado.edu/aps/department-directory ; https://www.colorado.edu/aps/department-directory
 pp: GS | Mitchell C. Begelman; Jason Dexter; Juri Toomre
 pp: PGS | Ann-Marie Madigan
 pp: TrGS | Taeho Ryu
@@ -406,19 +406,19 @@ pp: EM | Jean A. Eilek; Timothy H. Hankins; David Westpfahl
 @inst University of Utah – Department of Physics and Astronomy
 city: salt_lake_city
 type: university
-url: https://www.astro.utah.edu
+url: https://www.astro.utah.edu/people/
 research: Vũ trụ học khảo sát lớn (DESI, SDSS, LSST), tiến hóa thiên hà, lỗ đen siêu khối lượng, thiên văn tia X/gamma và tia vũ trụ năng lượng cực cao
 coverage: full
 structure: Nhóm Thiên văn học, Vật lý thiên văn và Vũ trụ học cùng nhóm vật lý hạt thiên văn năng lượng cực cao thuộc Khoa Vật lý và Thiên văn học.
-structureUrl: https://www.astro.utah.edu
+structureUrl: https://www.astro.utah.edu/people/
 scope: Bao phủ toàn bộ giảng viên nhóm thiên văn, vật lý thiên văn và vũ trụ học, các giáo sư chủ chốt mảng tia gamma/tia vũ trụ, nghiên cứu sinh sau tiến sĩ giai đoạn 2025–2026 (đã loại nghiên cứu sinh kết thúc nhiệm kỳ 2025) và 20 nghiên cứu sinh tiến sĩ từ danh bạ chính thức của nhóm Astronomy.
 
 #unit Astronomy, Astrophysics, and Cosmology Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Vũ trụ học và cấu trúc quy mô lớn, khảo cổ Ngân Hà, hố đen trung tâm thiên hà, thiên văn miền thời gian, tia X, tia gamma và tia vũ trụ năng lượng cực cao
-url: https://www.astro.utah.edu
-src: https://www.astro.utah.edu
+url: https://www.astro.utah.edu/people/
+src: https://www.astro.utah.edu/people/
 pp: GS | John Belz; Ben Bromley; Kyle Dawson; David Kieda; Anil Seth; Zheng Zheng
 pp: PGS | Gail Zasowski
 pp: TrGS | Tanmoy Laskar; Yao-Yuan Mao; Grace Telford; Daniel Wik
@@ -434,10 +434,11 @@ url: https://www.astro.utah.edu/people/
 src: https://www.astro.utah.edu/people/
 pp: NCS | Alavee Aziz; Bella Carlton; Tsung-Chi Chen; Hayley Coluccio; Samantha Creech; Gavin Farley; Kameron Goold; Ambica Govind; Tyler Hagen; Christian H. Hannah; Xiang Hu; Raymon Isaac; Pengfei Li; Qinxun Li; Aidan McBride; Ashley Meglino; Christian Norseth; David Ohlson; Josh Ratajczak; Amaya Sinha
 
+
 @inst Brigham Young University – Department of Physics and Astronomy
 city: provo
 type: university
-url: https://physics.byu.edu/faculty/astronomy
+url: https://physics.byu.edu/department/directory
 research: Sao biến quang, lỗ đen siêu khối lượng, cấu trúc thiên hà, ngoại hành tinh, sao lùn nâu và thuyết tương đối số
 coverage: partial
 structure: Nhóm nghiên cứu Thiên văn học trong Khoa Vật lý và Thiên văn học, cùng các giảng viên vật lý hấp dẫn và quang học không gian liên quan.
@@ -448,8 +449,8 @@ scope: Bao phủ đầy đủ các giảng viên nhóm Thiên văn học cùng c
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Nhân thiên hà hoạt động và hố đen siêu khối lượng, sao biến quang, hình thái thiên hà, ngoại hành tinh, thiên thể ngoài Sao Hải Vương và thuyết tương đối số
-url: https://physics.byu.edu/faculty/astronomy
-src: https://physics.byu.edu/faculty/astronomy ; https://physics.byu.edu/directory
+url: https://physics.byu.edu/department/directory
+src: https://physics.byu.edu/department/directory ; https://physics.byu.edu/directory
 pp: GS | David D. Allred; David Neilsen
 pp: PGS | Eric G. B. Hintz; Eric W. Hirschmann; Darin A. Ragozzine; Denise C. Stephens
 pp: TrGS | Benjamin Boizelle; Aleksandr Mosenkov

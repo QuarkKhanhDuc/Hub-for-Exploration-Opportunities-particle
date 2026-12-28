@@ -1,0 +1,382 @@
+{
+ "cities": [
+  {
+   "id": "chiba",
+   "city": "Chiba",
+   "coordinates": [
+    140.12,
+    35.61
+   ],
+   "institutions": [
+    {
+     "name": "Chiba University — Center for Environmental Remote Sensing (CEReS)",
+     "type": "institute",
+     "research": "Viễn thám vi ba, SAR, khí quyển, thủy văn và quan sát môi trường từ vệ tinh.",
+     "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/",
+     "coverage": "full",
+     "structure": "Trung tâm Viễn thám Môi trường (CEReS), Đại học Chiba.",
+     "structureUrl": "https://ceres.chiba-u.jp/en/what-ceres/staff/",
+     "scopeNote": "Trích xuất từ ceres.chiba-u.jp/en/what-ceres/staff/ (giữ Faculty, 4VL, Academic Staffs và Research Fellows; loại Adjunct và URA).",
+     "units": [
+      {
+       "name": "CEReS Core Faculty & Academic Staff",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám vi ba, quang học, khí quyển và môi trường.",
+       "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Josaphat Tetuko Sri Sumantyo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cr.chiba-u.jp/lab/Josaphat-laboratory/index.html"
+         },
+         {
+          "name": "Atsushi Higuchi",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.cr.chiba-u.jp/people/higuchi.atsushi/"
+         },
+         {
+          "name": "Koji Kajiwara",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Shigenori Otsuka",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://sites.google.com/view/shigenori-otsuka/"
+         },
+         {
+          "name": "Yuhei Yamamoto",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://yuheiyamamoto.weebly.com/home_eng.html"
+         },
+         {
+          "name": "Hitoshi Irie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Naoko Saitoh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ceres.chiba-u.jp/lab_wp/nsaitoh/"
+         },
+         {
+          "name": "Kazuhito Ichii",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceres.chiba-u.jp/lab_wp/ichii/kazuhitoichii"
+         },
+         {
+          "name": "Wei Yang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Nozomu Takeuchi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://researchmap.jp/cryoconite"
+         },
+         {
+          "name": "Atsushi Okazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Shunji Kotsuki",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kotsuki-lab.com/research/en/"
+         },
+         {
+          "name": "Katsumi Hattori",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Rui Song",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Chiharu Hongo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.cr.chiba-u.jp/lab/Hongo-laboratory/"
+         },
+         {
+          "name": "Satoru Yoshida",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sites.google.com/site/satoruyoshida1106/"
+         },
+         {
+          "name": "Yoshiya Touge",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Taiga Sasagawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://tigersasagawa.github.io/hp/"
+         },
+         {
+          "name": "Yuka Muto",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Daiya Shiojiri",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Daiko Kishikawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Kenta Kurosawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "CEReS Research Fellows",
+       "kind": "Nghiên cứu sau tiến sĩ",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ và nghiên cứu viên tại CEReS.",
+       "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dmitry Belikov",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Daniel Henri",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Beichen Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Mengyu Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Wei Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Licong Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Huhammad Abid Khan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Pascal Jean Andre Oettli",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Ryo Kaneko",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Masanao Ohashi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Akira Takeshima",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Timothy J. Linhardt",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Jagdeep Singh Sodhi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         },
+         {
+          "name": "Yohei Miura",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ceres.chiba-u.jp/en/what-ceres/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kashiwa",
+   "city": "Kashiwa",
+   "coordinates": [
+    139.93,
+    35.9
+   ],
+   "institutions": [
+    {
+     "name": "The University of Tokyo — Center for Spatial Information Science (CSIS)",
+     "type": "institute",
+     "research": "Khoa học thông tin không gian, GIS, dữ liệu địa không gian và viễn thám.",
+     "url": "https://www.csis.u-tokyo.ac.jp/member/",
+     "coverage": "full",
+     "structure": "Trung tâm Khoa học Thông tin Không gian (CSIS), Đại học Tokyo.",
+     "structureUrl": "https://www.csis.u-tokyo.ac.jp/member/",
+     "scopeNote": "Trích xuất từ csis.u-tokyo.ac.jp/member/ (giữ giảng viên chính, kiêm nhiệm và dự án; loại Visiting và URA).",
+     "units": [
+      {
+       "name": "CSIS Faculty & Researchers",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Khoa học thông tin không gian, GIS và viễn thám.",
+       "url": "https://www.csis.u-tokyo.ac.jp/member/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroki Kobayashi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Ikuho Yamada",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Dai Yamazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Kentaro Honma",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Yuya Shibuya",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Yasushi Asami",
+          "role": "Giáo sư nghiên cứu (Research Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Shun Shiramatsu",
+          "role": "Giáo sư nghiên cứu (Research Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Deeksha Deeksha Arya Arya",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Dongyuan Dongyuan Li Li",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Jue Ma",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Chenbo Zhao",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Ruihang Xie",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Helinyi Peng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Garcia Gabilondo Santiago",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Hiroshi Omata",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Ryuichi Matsushima",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Asaki Fujino",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         },
+         {
+          "name": "Miyuki Shirasawa",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.csis.u-tokyo.ac.jp/member/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.csis.u-tokyo.ac.jp/member/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "JPN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

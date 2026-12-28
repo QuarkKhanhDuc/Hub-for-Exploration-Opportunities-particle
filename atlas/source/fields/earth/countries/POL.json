@@ -1,0 +1,627 @@
+{
+ "cities": [
+  {
+   "id": "warszawa",
+   "city": "Warszawa",
+   "coordinates": [
+    21.01,
+    52.23
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Geological Sciences, Polish Academy of Sciences (ING PAN) — Warsaw",
+     "type": "institute",
+     "research": "Địa chất cấu trúc, kiến tạo mảng, địa hóa đồng vị, địa thời học, khoáng vật học, cổ sinh và địa vật lý.",
+     "url": "https://www.ing.pan.pl/en/",
+     "coverage": "full",
+     "structure": "Trụ sở chính Viện Khoa học Địa chất thuộc Viện Hàn lâm Khoa học Ba Lan (ING PAN) tại Warszawa.",
+     "structureUrl": "https://www.ing.pan.pl/en/staff",
+     "scopeNote": "Danh sách nhân sự nghiên cứu thuộc Research Centre in Warszawa trên trang /en/staff; bỏ nhân sự hành chính, kỹ thuật, thư viện và giáo sư danh dự.",
+     "units": [
+      {
+       "name": "ING PAN Warsaw — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marcin Błaszczyk",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Greta Brancaleoni",
+          "role": "Nghiên cứu viên (PhD — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Mohuli Das",
+          "role": "Nghiên cứu viên (PhD — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Anna Filipek",
+          "role": "Nghiên cứu viên (PhD., Eng. — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Michał Gąsiorowski",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Stefano Giunti",
+          "role": "Nghiên cứu viên (PhD — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Wiktoria Gmochowska",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD. — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/wiktoria-gmochowska"
+         },
+         {
+          "name": "Tomasz Grycuk",
+          "role": "Nghiên cứu viên (PhD Informatics Expert)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Karolina Kaucha",
+          "role": "Nghiên cứu viên (MSc., Eng. — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Joanna Kowalczyk",
+          "role": "Nghiên cứu viên (MSc. Geochemist)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Zuzanna Krzynówek",
+          "role": "Nghiên cứu viên (Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Ali Nasiri",
+          "role": "Nghiên cứu sinh (PhD candidate; MSc. — PhD Student)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Milena Obremska",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Jacek Pawlak",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Adam Porowski",
+          "role": "Nghiên cứu viên (PhD Research Specialist)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/adam-porowski"
+         },
+         {
+          "name": "Jakub Pulkowski",
+          "role": "Nghiên cứu viên (Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Magdalena Radzikowska",
+          "role": "Nghiên cứu viên (MSc. Isotope Geochemistry Expert)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Iga Ryczkowska",
+          "role": "Nghiên cứu sinh (PhD candidate; MSc. — PhD student)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Ilona Sekudewicz",
+          "role": "Nghiên cứu viên (PhD Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Elwira Sienkiewicz",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc Associate professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Paula Sierpień",
+          "role": "Nghiên cứu viên (MSc. Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Ayush Srivastava",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Jacek Stienss",
+          "role": "Nghiên cứu viên (Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Maciej Swęd",
+          "role": "Trợ lý giáo sư (Assistant Professor; MSc. — Assistant Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Marta Wojewódka-Przybył",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Anna Wysocka",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/anna-wysocka"
+         },
+         {
+          "name": "Edyta Zawisza",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/edyta-zawisza"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Warsaw — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maciej Bojanowski",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate professor)",
+          "url": "https://www.ing.pan.pl/en/staff/maciej-bojanowski"
+         },
+         {
+          "name": "Beata Gebus‑Czupyt",
+          "role": "Trợ lý giáo sư (Assistant Professor; Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Maciej Krajcarz",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate professor)",
+          "url": "https://www.ing.pan.pl/en/staff/maciej-krajcarz"
+         },
+         {
+          "name": "Łukasz Kruszewski",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD DSc. Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/translate-to-english-lukasz-kruszewski"
+         },
+         {
+          "name": "Ewa Słaby",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/ewa-slaby"
+         },
+         {
+          "name": "Alicja Wudarska",
+          "role": "Trợ lý giáo sư (Assistant Professor; BEng. PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Warsaw — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Piotr Krzywiec",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Łukasz Słonka",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/lukasz-slonka"
+         },
+         {
+          "name": "Aleksandra Stachowska",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/aleksandra-stahowska"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Warsaw — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Joanna Mirosław‑Grabowska",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "krakow",
+   "city": "Kraków",
+   "coordinates": [
+    19.94,
+    50.06
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Geological Sciences, Polish Academy of Sciences (ING PAN) — Kraków",
+     "type": "institute",
+     "research": "Trầm tích học, địa tầng, địa nhiệt thời học, cổ môi trường và địa hóa học.",
+     "url": "https://www.ing.pan.pl/en/krakow/about-the-research-centre",
+     "coverage": "full",
+     "structure": "Trung tâm nghiên cứu Kraków thuộc Viện Khoa học Địa chất (ING PAN).",
+     "structureUrl": "https://www.ing.pan.pl/en/staff",
+     "scopeNote": "Danh sách nhân sự nghiên cứu thuộc Research Centre in Kraków trên trang /en/staff.",
+     "units": [
+      {
+       "name": "ING PAN Kraków — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Esra Ak",
+          "role": "Nghiên cứu sinh (PhD candidate; MSc — PhD Candidate)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Aneta A. Anczkiewicz",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/aneta-a-anczkiewicz"
+         },
+         {
+          "name": "Jan Barmuta",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD, Eng. — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Christopher J. Barnes",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Michał Bukała",
+          "role": "Nghiên cứu viên (PhD)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/michal-bukala"
+         },
+         {
+          "name": "Riccardo Callegari",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Shreeja Das",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Maria Dądela",
+          "role": "Nghiên cứu viên (MSc. Eng. — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Przemysław Gedl",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD, DSc. Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Jan Goleń",
+          "role": "Nghiên cứu viên (Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Agnieszka Gawin-Grębla",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Anna Gumsley",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/anna-salacinska"
+         },
+         {
+          "name": "Maciej Jaranowski",
+          "role": "Nghiên cứu viên (MSc — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff/maciej-jaranowski"
+         },
+         {
+          "name": "Agata Jarzynka",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Anna Jasińska",
+          "role": "Nghiên cứu viên (PhD Research Specialist)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Karol Jewuła",
+          "role": "Trợ lý giáo sư (Assistant Professor; Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/karol-jewula"
+         },
+         {
+          "name": "Artur Kuligiewicz",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Małgorzata Lempart-Drozd",
+          "role": "Trợ lý giáo sư (Assistant Professor; Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Michael Lintner",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/michael-lintner"
+         },
+         {
+          "name": "Milena Matyszczak",
+          "role": "Nghiên cứu viên (PhD — Research Specialist)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Mateusz Mikołajczak",
+          "role": "Trợ lý giáo sư (Assistant Professor; Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Małgorzata Ponikowska",
+          "role": "Nghiên cứu viên (PhD — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Wiesława Radmacher",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/wieslawa-radmacher"
+         },
+         {
+          "name": "Karolina Rybka",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/karolina-rybka"
+         },
+         {
+          "name": "Leonid Shumlyanskyy",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc — Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/leonid-shumlyanskyy/research-project-ncn-polonez"
+         },
+         {
+          "name": "Jérémie Soldner",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD — Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Serhii Mykolayovych Stovba",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc — Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Joanna Szałkowska",
+          "role": "Nghiên cứu viên (MSc. — Assistant)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Marek Szczerba",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/marek-szczerba"
+         },
+         {
+          "name": "Jan Środoń",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/jan-srodon"
+         },
+         {
+          "name": "Fabian Tramm",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/fabian-tramm"
+         },
+         {
+          "name": "Patrycja Wójtowicz",
+          "role": "Nghiên cứu viên (Scholar)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Kraków — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Anczkiewicz",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/robert-anczkiewicz"
+         },
+         {
+          "name": "Arkadiusz Derkowski",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/arkadiusz-derkowski"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Kraków — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stanisław Mazur",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor — Full member of PAS)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ING PAN Kraków — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Igor Niezgodzki",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/igor-niezgodzki"
+         },
+         {
+          "name": "Jarosław Tyszka",
+          "role": "Giáo sư (Professor; PhD, DSc. Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/jaroslaw-tyszka"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wroclaw",
+   "city": "Wrocław",
+   "coordinates": [
+    17.04,
+    51.11
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Geological Sciences, Polish Academy of Sciences (ING PAN) — Wrocław",
+     "type": "institute",
+     "research": "Địa chất tinh thể, thạch luận đá biến chất, địa hóa và cấu trúc mảng Trung Âu.",
+     "url": "https://www.ing.pan.pl/en/",
+     "coverage": "full",
+     "structure": "Trung tâm nghiên cứu Wrocław thuộc Viện Khoa học Địa chất (ING PAN).",
+     "structureUrl": "https://www.ing.pan.pl/en/staff",
+     "scopeNote": "Danh sách nhân sự nghiên cứu thuộc Research Centre in Wrocław trên trang /en/staff.",
+     "units": [
+      {
+       "name": "ING PAN Wrocław — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ing.pan.pl/en/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jakub Ciążela",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/jakub-ciazela"
+         },
+         {
+          "name": "Eman Elsherif",
+          "role": "Nghiên cứu sinh (PhD candidate; MSc. — PhD Candidate)",
+          "url": "https://www.ing.pan.pl/en/staff"
+         },
+         {
+          "name": "Mirosław Jastrzębski",
+          "role": "Phó giáo sư (Associate Professor; PhD, DSc. Associate professor)",
+          "url": "https://www.ing.pan.pl/en/staff/miroslaw-jastrzebski"
+         },
+         {
+          "name": "Anna Kukuła",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant Professor)",
+          "url": "https://www.ing.pan.pl/en/staff/staff-websites/anna-kukula"
+         },
+         {
+          "name": "Anna Łosiak",
+          "role": "Trợ lý giáo sư (Assistant Professor; PhD Assistant professor)",
+          "url": "https://www.ing.pan.pl/en/staff/anna-losiak"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.pan.pl/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "POL",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

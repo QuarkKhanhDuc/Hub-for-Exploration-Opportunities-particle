@@ -100,15 +100,15 @@ url: https://astro.illinois.edu/
 research: Vật lý thiên văn hạt nhân, vũ trụ học và khảo sát thiên văn lớn, lỗ đen và đĩa bồi tụ, thiên văn vô tuyến, quasar, siêu tân tinh, sóng hấp dẫn, tương đối tính số, hình thành sao và ngoại hành tinh.
 coverage: full
 structure: Khoa Thiên văn thuộc Đại học Illinois Urbana-Champaign, phối hợp cùng Trung tâm Khảo sát Vật lý thiên văn (CAPS), Trung tâm Nghiên cứu Tiên tiến về Vũ trụ Illinois (ICASU) và NCSA.
-structureUrl: https://astro.illinois.edu/
+structureUrl: https://astro.illinois.edu/directory/faculty
 scope: Đã ghi nhận đầy đủ giảng viên chính thức, giảng viên giảng dạy, nghiên cứu, liên kết, danh dự, nghiên cứu viên sau tiến sĩ (bao gồm CAPS & NHFP Einstein Fellows), nghiên cứu sinh đã xác minh của Khoa Thiên văn / CAPS cùng giảng viên nòng cốt ICASU (12/2026).
 
 #unit Department of Astronomy Faculty
 parent: University of Illinois Urbana-Champaign
 topics: Vũ trụ học, khảo sát bầu trời, lỗ đen, thiên văn vô tuyến, quasar, hình thành sao, ngoại hành tinh.
-url: https://astro.illinois.edu/
-src: https://astro.illinois.edu/
-p: Leslie Looney | TN | https://astro.illinois.edu/
+url: https://astro.illinois.edu/directory/faculty
+src: https://astro.illinois.edu/directory/faculty
+p: Leslie Looney | TN | https://astro.illinois.edu/directory/faculty
 pp: GS | Brian David Fields; Charles Gammie; Athol J. Kemball; Xin Liu; Telemachos Mouschovias; Paul Milton Ricker; Yue Shen; Joaquin Daniel Vieira
 pp: PGS | Decker French; Gautham Narayan
 pp: TrGS | Kirk S. Barrow; Jiayin Dong; Bryan C. Dunne
@@ -120,8 +120,8 @@ pp: EM | You-Hua Chu; Richard M. Crutcher; Helene R. Dickel; John R. Dickel; Rob
 kind: group
 parent: University of Illinois Urbana-Champaign
 topics: Khảo sát thiên văn lớn, siêu tân tinh, thiên văn thời gian thực, vũ trụ học, ngoại hành tinh.
-url: https://astro.illinois.edu/
-src: https://astro.illinois.edu/ ; https://caps.ncsa.illinois.edu/
+url: https://astro.illinois.edu/directory/faculty
+src: https://astro.illinois.edu/directory/faculty ; https://caps.ncsa.illinois.edu/
 pp: PD | Karolina Garcia; Arran Gross; Jason Hinkle; Ayan Mitra; Samaresh Mondal; Jack O'Brien; Zhiwei Pan; Kedar A. Phadke; Cynthia Trendafilova; Mathilde Van Cuyck; Erik Wasleske
 
 #unit ICASU – Physics Cosmology & Gravitation Faculty
@@ -139,8 +139,8 @@ pp: LK | Roland Haas
 kind: group
 parent: University of Illinois Urbana-Champaign
 topics: Thiên văn học, vật lý thiên văn, khảo sát bầu trời (CAPS), vũ trụ học, ngoại hành tinh, sao đặc.
-url: https://astro.illinois.edu/people/graduate-students
-src: https://astro.illinois.edu/people/graduate-students ; https://caps.ncsa.illinois.edu/
+url: https://astro.illinois.edu/directory/grad-students
+src: https://astro.illinois.edu/directory/grad-students ; https://caps.ncsa.illinois.edu/
 pp: NCS | Henna Abunemeh; Aadya Agrawal; Aidan Berres; Nikolas Cruz Camacho; Feifan Deng; Athena Engholm; Austen Fourkas; Alex Green; Naysha Jain; Yuanzhe Jiang; Seon Woo Kim; Achintya Krishnan; Shurui Lin; Santiago Loane; Nicolas Mazziotti; Darby McCauley; Erica Messmer; Yashasvi Moon; Tanner Murphey; Suprabhas Narisetty; Thinh Nguyen; Liam Nolan; Haille Perkins; Abha Vishwakarma; Qiaoya Wu
 
 @inst University of Michigan – Department of Astronomy & Physics
@@ -407,7 +407,7 @@ scope: Đã ghi nhận giảng viên chính thức, nhà khoa học nghiên cứ
 parent: University of Wisconsin–Madison
 topics: Thiên văn Ngân Hà, vật lý thiên văn năng lượng cao, động lực học thiên hà, MHD, tiến hóa thiên hà, ngoại hành tinh, sao.
 url: https://www.astro.wisc.edu/
-src: https://www.astro.wisc.edu/people/directory/ ; https://www.astro.wisc.edu/people/type/post-docs/
+src: https://www.astro.wisc.edu/people/ ; https://www.astro.wisc.edu/people/type/post-docs/
 p: Snežana Stanimirović | TN | https://www.astro.wisc.edu/
 pp: GS | Sebastian Heinz; Elena D'Onghia; Alex Lazarian; Matthew Bershady; Richard Townsend; Christy Tremonti; Robert Mathieu; Ellen Zweibel
 pp: TrGS | Catherine Grier; Juliette Becker; Melinda Soares-Furtado
@@ -432,8 +432,8 @@ pp: PD | Toni Bertolez-Martinez; Gabriele Montefalcone; Marco Muzio
 kind: group
 parent: University of Wisconsin–Madison
 topics: Thiên văn Ngân Hà, MHD, tiến hóa thiên hà, ngoại hành tinh, sao, thiên văn neutrino (IceCube).
-url: https://www.astro.wisc.edu/people/type/grad-students/
-src: https://www.astro.wisc.edu/people/type/grad-students/ ; https://wipac.wisc.edu/people/
+url: https://www.astro.wisc.edu/people/
+src: https://www.astro.wisc.edu/people/ ; https://wipac.wisc.edu/people/
 pp: NCS | Kaylan-Marie Achong; Nadja Aldarondo Quiñones; Tayt Armitage; Delaney Butterfield; Hongxing Chen; Abriana Joy Himantog; Daniel Ivanov; Arifa Khatee Zathul; Jodie Kiyokawa; Max Kroft; Zach Lewis; Joseph Livesey; Alejandra Lopez Holguin; Ricky Mendez; Erin Motherway; Talia O'Shea; Teddy Peña; Marissa Perry; Eshan Raul; Mohan Richter-Addo; Loren Robinson; Oris Salviano Neto; Phoenix-Avery Sarian; Leo Seen; Francisco Sequeira Murillo; Eli Sofovich; Hank Tang; Fabrizio Vassallo; Shi Yan; Claire Zwicker
 
 @inst University of Wisconsin–Milwaukee – Center for Gravitation, Cosmology & Astrophysics (CGCA)

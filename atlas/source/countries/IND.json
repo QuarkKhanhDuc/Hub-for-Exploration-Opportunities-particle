@@ -1,0 +1,1331 @@
+{
+ "cities": [
+  {
+   "id": "pune",
+   "city": "Pune",
+   "coordinates": [
+    73.83,
+    18.56
+   ],
+   "institutions": [
+    {
+     "name": "IUCAA — Inter-University Centre for Astronomy and Astrophysics",
+     "type": "institute",
+     "research": "Vũ trụ học, sóng hấp dẫn (LIGO-India), vật lý thiên văn năng lượng cao, thiên văn quang học và vô tuyến, vật lý Mặt Trời.",
+     "url": "https://www.iucaa.in/",
+     "coverage": "full",
+     "structure": "Trung tâm Liên đại học về Thiên văn và Vật lý Thiên văn (IUCAA), Pune.",
+     "structureUrl": "https://www.iucaa.in/en/people",
+     "scopeNote": "Gồm Faculty, Post Doctoral Fellows và Research Scholars chính thức (bỏ Emeritus, Honorary, Visiting, Adjunct, Admin, Technical).",
+     "units": [
+      {
+       "name": "IUCAA — Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giảng viên và nhà khoa học chính thức.",
+       "url": "https://www.iucaa.in/en/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. Srianand",
+          "role": "Giám đốc / Giáo sư (Director)",
+          "url": "https://web.iucaa.in/~anand/"
+         },
+         {
+          "name": "Gulab Chand Dewangan",
+          "role": "Giám đốc / Giáo sư (Dean, Core Academic Programmes)",
+          "url": "https://web.iucaa.in/~durgesh/"
+         },
+         {
+          "name": "Durgesh Tripathi",
+          "role": "Giám đốc / Giáo sư (Dean, Visitor Academic Programmes)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Anupam Bhardwaj",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Debarati Chatterjee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://web.iucaa.in/~debarati/"
+         },
+         {
+          "name": "Subhadeep De",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Rajeshwari Dutta",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Bhooshan Gadre",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Neeraj Gupta",
+          "role": "Giáo sư (Professor)",
+          "url": "https://web.iucaa.in/~ngupta/"
+         },
+         {
+          "name": "Shasvath Kapadia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Siddharth Maharana",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Chandreyee Maitra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Ranjeev Misra",
+          "role": "Giáo sư (Senior Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Sanjit Mitra",
+          "role": "Giáo sư (Senior Professor)",
+          "url": "https://web.iucaa.in/~sanjit"
+         },
+         {
+          "name": "Surhud S More",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Dipanjan Mukherjee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Nikhil Mukund",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Sowgat Muzahid",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Vaidehi S. Paliya",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Deepak Pandey",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Aseem Paranjape",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "A. N. Ramaprakash",
+          "role": "Giáo sư (Senior Professor)",
+          "url": "https://web.iucaa.in/~anr/"
+         },
+         {
+          "name": "Kanak Saha",
+          "role": "Giáo sư (Professor)",
+          "url": "https://web.iucaa.in/~kanak/"
+         },
+         {
+          "name": "Nishant K. Singh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Tarun Souradeep",
+          "role": "Giáo sư (Senior Professor)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Jeremie Lasue",
+          "role": "Nghiên cứu viên (Institut de Recherche en Astrophysique et Plantologie (IRAP) Toulouse, France)",
+          "url": "https://www.iucaa.in/en/people"
+         },
+         {
+          "name": "Somak Raychaudhury",
+          "role": "Nghiên cứu viên (Vice-Chancellor Ashoka University, India)",
+          "url": "https://www.iucaa.in/en/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iucaa.in/en/people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IUCAA — Post Doctoral Fellows",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu viên sau tiến sĩ.",
+       "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sanjay -",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Abhijeet Anand",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sree Bhattacherjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Anshuman Borgohain",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Anirban Chakraborty",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Suchismito Chattopadhyay",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Spandan Choudhury",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Susmita Das",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sayantani Datta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sudeb Ranjan Datta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Anindya Ganguly",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Akash Garg",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Shubham Ghatul",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Srashti Goyal",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Edmund Herenz",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Subhajit Kar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Balpreet Kaur",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Ritish Kumar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Dipanjan Mitra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Nived V. N.",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sreejith Nair",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sneha Pandit",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Lalit Pathak",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Parth Pavaskar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sonika Pirdi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Kumar Pranshu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Vandana Ramakrishnan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Ashmita Roy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Tathagata Saha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Sarang Shah",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Poornima Shakya",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Abhishek Sharma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Rahul Sharma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Shailendra Kumar Singh",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         },
+         {
+          "name": "Akriti Singh",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iucaa.in/en/people/people-post-doctoral-fellows"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IUCAA — Research Scholars",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu sinh tiến sĩ.",
+       "url": "https://www.iucaa.in/en/people/people-research-scholars",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mohd Asim Ansari",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Ramesh Bagdi",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Nilaksha Barman",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Ranit Kumar Behera",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Sourav Das",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Vasudev Dubey",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Sudhir Gholap",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Raghav Gogia",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Dhruv Hukkeri",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Anirban Kopty",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Yogita Kumari",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Khushi Lalit",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Sourabh Magare",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Rajesh Maiti",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Nitish Kumar Meher",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Shambhavi Mishra",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Rajesh Mondal",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Shreya Mukherjee",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Samarth Mohan Nanjannavar",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Prashant Nishad",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Kuldeep Nishad",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Annapurna Pandey",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Jishnu Patra",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Gopalkrishna Prabhu",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Jyoti Prakash",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Prathamesh Ratnaparkhi",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Soumil Sahu",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Biplab Sarkar",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Shubham Sati",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Aditya Sagar Shukla",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Soham Singh",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Pranjal Tambe",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Avinash Tiwari",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         },
+         {
+          "name": "Saurabh Yeole",
+          "role": "Nghiên cứu sinh (Research Scholar / PhD)",
+          "url": "https://www.iucaa.in/en/people/people-research-scholars"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iucaa.in/en/people/people-research-scholars"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "NCRA-TIFR — National Centre for Radio Astrophysics",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến (uGMRT, SKA), pulsar, chớp vô tuyến nhanh (FRB), khí hydro trung hòa 21 cm và tiến hóa thiên hà.",
+     "url": "https://www.ncra.tifr.res.in/",
+     "coverage": "full",
+     "structure": "Trung tâm Quốc gia về Vật lý Thiên văn Vô tuyến (NCRA), thuộc Viện TIFR, Pune.",
+     "structureUrl": "https://www.ncra.tifr.res.in/people?filter=Academic",
+     "scopeNote": "Gồm Faculty, Post-doctoral Fellows và Doctoral Students chính thức; mỗi người có hồ sơ cá nhân /people/<id>.",
+     "units": [
+      {
+       "name": "NCRA-TIFR — Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giảng viên và nhà nghiên cứu chính thức.",
+       "url": "https://www.ncra.tifr.res.in/people?filter=Academic",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arun Kumar Naidu",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/465"
+         },
+         {
+          "name": "Barnali Das",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/477"
+         },
+         {
+          "name": "Bhaswati Bhattacharyya",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/250"
+         },
+         {
+          "name": "C. H. Ishwara Chandra",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/253"
+         },
+         {
+          "name": "Dharam Vir Lal",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/259"
+         },
+         {
+          "name": "Dipanjan Mitra",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/261"
+         },
+         {
+          "name": "Divya Oberoi",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/262"
+         },
+         {
+          "name": "Jayanta Roy",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/263"
+         },
+         {
+          "name": "Jayaram N. Chengalur",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/252"
+         },
+         {
+          "name": "M. A. Krishnakumar",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/417"
+         },
+         {
+          "name": "Nissim Kanekar",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/247"
+         },
+         {
+          "name": "Preeti Kharb",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/258"
+         },
+         {
+          "name": "Ruta Kale",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/271"
+         },
+         {
+          "name": "Subhashis Roy",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/264"
+         },
+         {
+          "name": "Surajit Mondal",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/479"
+         },
+         {
+          "name": "Sushma Kurapati",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/478"
+         },
+         {
+          "name": "Tirthankar Roy Choudhury",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/255"
+         },
+         {
+          "name": "Visweshwar Ram Marthi",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/269"
+         },
+         {
+          "name": "Yashwant Gupta",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/249"
+         },
+         {
+          "name": "Yogesh Maan",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/375"
+         },
+         {
+          "name": "Yogesh Wadadekar",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ncra.tifr.res.in/people/267"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ncra.tifr.res.in/people?filter=Academic"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bengaluru",
+   "city": "Bengaluru",
+   "coordinates": [
+    77.59,
+    12.97
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Astrophysics (IIA)",
+     "type": "institute",
+     "research": "Vật lý Mặt Trời, sao và môi trường liên sao, thiên hà, vật lý thiên văn lý thuyết và thiết bị quan sát.",
+     "url": "https://www.iiap.res.in/people/academic/",
+     "coverage": "full",
+     "structure": "Viện Vật lý Thiên văn Ấn Độ (IIA Bengaluru cùng KSO, VBO, CREST, IAO, COSMOS).",
+     "structureUrl": "https://www.iiap.res.in/people/academic/",
+     "scopeNote": "Trích xuất từ iiap.res.in/people/academic/ (loại Visiting/Honorary Professors và Outreach).",
+     "units": [
+      {
+       "name": "IIA Academic Faculty",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Mặt Trời, sao, thiên hà và vật lý thiên văn lý thuyết.",
+       "url": "https://www.iiap.res.in/people/academic/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S P Rajaguru",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/s-p-rajaguru/"
+         },
+         {
+          "name": "B Ravindra",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/b-ravindra/"
+         },
+         {
+          "name": "C Kathiravan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/c-kathiravan/"
+         },
+         {
+          "name": "Jayant Joshi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/jayant-joshi/"
+         },
+         {
+          "name": "K Sasikumar Raja",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/k-sasikumar-raja/"
+         },
+         {
+          "name": "Nagaraju K",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/nagaraju-k/"
+         },
+         {
+          "name": "Panditi Vemareddy",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/panditi-vemareddy/"
+         },
+         {
+          "name": "Piyali Chatterjee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/piyali-chatterjee/"
+         },
+         {
+          "name": "R Ramesh",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/r-ramesh/"
+         },
+         {
+          "name": "Ravinder Kumar Banyal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/ravinder-kumar-banyal/"
+         },
+         {
+          "name": "Shantikumar Singh Ningombam",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/shantikumar-singh-ningombam/"
+         },
+         {
+          "name": "Tanmoy Samanta",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/tanmoy-samanta/"
+         },
+         {
+          "name": "Wageesh Mishra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/wageesh-mishra/"
+         },
+         {
+          "name": "Annapurni Subramaniam",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/annapurni-subramaniam/"
+         },
+         {
+          "name": "Sivarani Thirupathi",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sivarani-thirupathi/"
+         },
+         {
+          "name": "Gajendra Pandey",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/gajendra-pandey/"
+         },
+         {
+          "name": "Archana Soam",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/archana-soam/"
+         },
+         {
+          "name": "Aru Beri",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/aru-beri/"
+         },
+         {
+          "name": "Arun Surya",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arun-surya/"
+         },
+         {
+          "name": "Bala Sudhakara Reddy Arumalla",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/bala-sudhakara-reddy-arumalla/"
+         },
+         {
+          "name": "Bharat Kumar Yerra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/bharat-kumar-yerra/"
+         },
+         {
+          "name": "C Muthumariappan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/c-muthumariappan/"
+         },
+         {
+          "name": "C S Stalin",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/c-s-stalin/"
+         },
+         {
+          "name": "D K Sahu",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/d-k-sahu/"
+         },
+         {
+          "name": "Firoza K Sutaria",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/firoza-k-sutaria/"
+         },
+         {
+          "name": "Maheswar Gopinathan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/maheswar-gopinathan/"
+         },
+         {
+          "name": "Ravi Joshi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/ravi-joshi/"
+         },
+         {
+          "name": "Rekhesh Mohan",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/rekhesh-mohan/"
+         },
+         {
+          "name": "Rengaswamy Sridharan",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/rengaswamy-sridharan/"
+         },
+         {
+          "name": "S Muneer",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/s-muneer/"
+         },
+         {
+          "name": "Smitha Subramanian",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/smitha-subramanian/"
+         },
+         {
+          "name": "Sudhanshu Barway",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sudhanshu-barway/"
+         },
+         {
+          "name": "Umanath S Kamath",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/umanath-s-kamath/"
+         },
+         {
+          "name": "Vivek M",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/vivek-m/"
+         },
+         {
+          "name": "Pravabati Chingangbam",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/pravabati-chingangbam/"
+         },
+         {
+          "name": "Anusha Bhasari L S",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/anusha-bhasari-l-s/"
+         },
+         {
+          "name": "Arkaprabha Sarangi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arkaprabha-sarangi/"
+         },
+         {
+          "name": "Arun Mangalam",
+          "role": "Giáo sư cao cấp (Senior Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arun-mangalam/"
+         },
+         {
+          "name": "Karamveer Kaur",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/karamveer-kaur/"
+         },
+         {
+          "name": "M Sampoorna",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/m-sampoorna/"
+         },
+         {
+          "name": "Sanved Kolekar",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sanved-kolekar/"
+         },
+         {
+          "name": "Sharanya Sur",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sharanya-sur/"
+         },
+         {
+          "name": "Subinoy Das",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iiap.res.in/people/profile/academic/subinoy-das/"
+         },
+         {
+          "name": "Indumathi D",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/indumathi-d/"
+         },
+         {
+          "name": "Pavan D Gramapurohit",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/pavan-d-gramapurohit/"
+         },
+         {
+          "name": "Debika Chowdhury",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/debika-chowdhury/"
+         },
+         {
+          "name": "Anjasha Gangopadhyay",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/anjasha-gangopadhyay/"
+         },
+         {
+          "name": "Jayanth Rao C",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/jayanth-rao-c/"
+         },
+         {
+          "name": "Rahul Bar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/rahul-bar/"
+         },
+         {
+          "name": "Riyas Parves G",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/riyas-parves-g/"
+         },
+         {
+          "name": "Sangamitra S S",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sangamitra-s-s/"
+         },
+         {
+          "name": "Surendharnath S",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/surendharnath-s/"
+         },
+         {
+          "name": "Vaishnav U K",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/vaishnav-u-k/"
+         },
+         {
+          "name": "Venkatesh S",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/venkatesh-s/"
+         },
+         {
+          "name": "Namgyal Dorjey",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/namgyal-dorjey/"
+         },
+         {
+          "name": "Amoghavarsha N",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/amoghavarsha-n/"
+         },
+         {
+          "name": "Pulamathi Vikranth",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/pulamathi-vikranth/"
+         },
+         {
+          "name": "Shashanka R Gurumath",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/shashanka-r-gurumath/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iiap.res.in/people/academic/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IIA Postdoctoral Fellows & Project Scientists",
+       "kind": "Nghiên cứu sau tiến sĩ",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ và nghiên cứu viên dự án.",
+       "url": "https://www.iiap.res.in/people/academic/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhijit Kayal",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/abhijit-kayal/"
+         },
+         {
+          "name": "Akhil Krishna R",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/akhil-krishna-r/"
+         },
+         {
+          "name": "Amar Deo Chandra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/amar-deo-chandra/"
+         },
+         {
+          "name": "Anjan Kumar Paul",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/anjan-kumar-paul/"
+         },
+         {
+          "name": "Anwesh Kumar Mishra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/anwesh-kumar-mishra/"
+         },
+         {
+          "name": "Arijit Halder",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arijit-halder/"
+         },
+         {
+          "name": "Arvind Balasubramanian",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arvind-balasubramanian/"
+         },
+         {
+          "name": "Arvind Kumar Dattatrey",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/arvind-kumar-dattatrey/"
+         },
+         {
+          "name": "Aswathi V",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/aswathi-v/"
+         },
+         {
+          "name": "Avijit Chowdhury",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/avijit-chowdhury/"
+         },
+         {
+          "name": "Avinanda Chakraborty",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/avinanda-chakraborty/"
+         },
+         {
+          "name": "Bihan Banerjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/bihan-banerjee/"
+         },
+         {
+          "name": "Birendra Chhotaray",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/birendra-chhotaray/"
+         },
+         {
+          "name": "Dibya Kirti Mishra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/dibya-kirti-mishra/"
+         },
+         {
+          "name": "Jain Jacob P T",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/jain-jacob-p-t/"
+         },
+         {
+          "name": "Jyotishree Hota",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/jyotishree-hota/"
+         },
+         {
+          "name": "Komal Choraghe",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/komal-choraghe/"
+         },
+         {
+          "name": "Manosh T M",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/manosh-t-m/"
+         },
+         {
+          "name": "Pritam Banerjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/pritam-banerjee/"
+         },
+         {
+          "name": "S.K Jeena",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sk-jeena/"
+         },
+         {
+          "name": "Sandeep Kumar Acharya",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sandeep-kumar-acharya/"
+         },
+         {
+          "name": "Saptarshi Ghosh Dastider",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/saptarshi-ghosh-dastider/"
+         },
+         {
+          "name": "Shinbendugupta Choudhury",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/shinbendugupta-choudhury/"
+         },
+         {
+          "name": "Shubham Kishore",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/shubham-kishore/"
+         },
+         {
+          "name": "Sumanth A T Rotti",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sumanth-a-t-rotti/"
+         },
+         {
+          "name": "Upasna Baweja",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/upasna-baweja/"
+         },
+         {
+          "name": "Yogesh Kumar Maurya",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/yogesh-kumar-maurya/"
+         },
+         {
+          "name": "Parvathy Ramachandran",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/parvathy-ramachandran/"
+         },
+         {
+          "name": "Manjunath Hegde",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/manjunath-hegde/"
+         },
+         {
+          "name": "Prajwel P J",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/prajwel-p-j/"
+         },
+         {
+          "name": "Ramya Sethuram",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/ramya-sethuram/"
+         },
+         {
+          "name": "Rohini G Acharya",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/rohini-g-acharya/"
+         },
+         {
+          "name": "Sanjana Anand",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sanjana-anand/"
+         },
+         {
+          "name": "Sayi Kiruthik",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sayi-kiruthik/"
+         },
+         {
+          "name": "Shamim Haque",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/shamim-haque/"
+         },
+         {
+          "name": "Sutirtha Sengupta",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/sutirtha-sengupta/"
+         },
+         {
+          "name": "V Muthupriyal",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.iiap.res.in/people/profile/academic/v-muthupriyal/"
+         },
+         {
+          "name": "Vaishnavi Kasturirangan",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iiap.res.in/people/profile/academic/vaishnavi-kasturirangan/"
+         },
+         {
+          "name": "Gourav Banerjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/gourav-banerjee/"
+         },
+         {
+          "name": "Gundeboina Vinay Kumar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/gundeboina-vinay-kumar/"
+         },
+         {
+          "name": "Kiran Arun Wani",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.iiap.res.in/people/profile/academic/kiran-arun-wani/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iiap.res.in/people/academic/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Raman Research Institute (RRI) — Astronomy and Astrophysics Group",
+     "type": "institute",
+     "research": "Vũ trụ học quan sát, thiên văn vô tuyến, tia X, vật lý thiên văn năng lượng cao.",
+     "url": "https://www.rri.res.in/research/astronomy-and-astrophysics",
+     "coverage": "full",
+     "structure": "Nhóm Thiên văn học và Vật lý Thiên văn, Viện Nghiên cứu Raman (RRI).",
+     "structureUrl": "https://www.rri.res.in/research/astronomy-and-astrophysics",
+     "scopeNote": "Trích xuất từ rri.res.in/research/astronomy-and-astrophysics (chỉ giảng viên cơ hữu; loại Visiting và Technical).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics — Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn vô tuyến, tia X và vũ trụ học.",
+       "url": "https://www.rri.res.in/research/astronomy-and-astrophysics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Biswajit Paul",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/biswajit-paul"
+         },
+         {
+          "name": "Dibyendu Nandi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/dibyendu-nandi"
+         },
+         {
+          "name": "Kartick Chandra Sarkar",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/kartick-chandra-sarkar"
+         },
+         {
+          "name": "Mayuri S Rao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/mayuri-s-rao"
+         },
+         {
+          "name": "Namrata Roy",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/namrata-roy"
+         },
+         {
+          "name": "Nayantara Gupta",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/nayantara-gupta"
+         },
+         {
+          "name": "Saurabh Singh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/saurabh-singh"
+         },
+         {
+          "name": "Tarun Souradeep",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/tarun-souradeep"
+         },
+         {
+          "name": "Vikram Rana",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/vikram-rana"
+         },
+         {
+          "name": "Sumati Surya",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rri.res.in/people/faculty/sumati-surya"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.rri.res.in/research/astronomy-and-astrophysics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IND",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

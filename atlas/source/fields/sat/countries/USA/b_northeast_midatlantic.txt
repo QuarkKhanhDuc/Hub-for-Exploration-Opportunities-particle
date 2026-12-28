@@ -452,44 +452,45 @@ p: Grace Genszler | Nghiên cứu sinh; SIOSlab | https://sioslab.com/
 @inst Rensselaer Polytechnic Institute (RPI) — MANE
 city: troy
 type: university
-url: https://faculty.rpi.edu/
+url: https://mane.rpi.edu/people
 research: Cơ học quỹ đạo, nhận thức miền không gian cislunar, động lực học đa vật thể của tàu vũ trụ, tối ưu hóa quỹ đạo, điều khiển tự hành và khí nhiệt động học.
 coverage: partial
 structure: 
-structureUrl: https://faculty.rpi.edu/
+structureUrl: https://mane.rpi.edu/people
 scope: Giảng viên MANE và liên ngành chuyên về hàng không vũ trụ, cơ học quỹ đạo và robot (12/2026).
 
 #unit Dept. of Mechanical, Aerospace, and Nuclear Engineering (MANE)
 kind: Khoa đại học
 parent: Rensselaer Polytechnic Institute
 topics: Astrodynamics, cislunar space domain awareness, khí động lực học, tối ưu hóa mô phỏng và điều khiển robot.
-url: https://faculty.rpi.edu/
-src: https://faculty.rpi.edu/
-p: Onkar Sahni | Giáo sư; Giám đốc chương trình Kỹ thuật Hàng không Vũ trụ | https://faculty.rpi.edu/
+url: https://mane.rpi.edu/people
+src: https://mane.rpi.edu/people
+p: Onkar Sahni | Giáo sư; Giám đốc chương trình Kỹ thuật Hàng không Vũ trụ | https://faculty.rpi.edu/onkar-sahni
 p: Sandeep K. Singh | Trợ lý giáo sư; Giám đốc ASCLab | https://faculty.rpi.edu/node/10776
 p: Kurt Anderson | GS | https://faculty.rpi.edu/rene/kurt-anderson
 p: Franck Djeumou Mbouwe | TrGS | https://faculty.rpi.edu/rene/franck-djeumou-mbouwe
-p: Michael Amitay | GS | https://faculty.rpi.edu/
-p: Jason Hicken | GS | https://faculty.rpi.edu/
-p: Ozgur Tumuklu | TrGS | https://faculty.rpi.edu/
-p: Leonid Pogorelyuk | TrGS | https://faculty.rpi.edu/
-p: Shaowu Pan | TrGS | https://faculty.rpi.edu/
-p: Prabhat Hajela | GS | https://faculty.rpi.edu/
-p: Amir Hirsa | GS | https://faculty.rpi.edu/
+p: Michael Amitay | GS | https://faculty.rpi.edu/michael-amitay
+p: Jason Hicken | GS | https://faculty.rpi.edu/jason-hicken
+p: Ozgur Tumuklu | TrGS | https://faculty.rpi.edu/ozgur-tumuklu
+p: Leonid Pogorelyuk | TrGS | https://faculty.rpi.edu/leonid-pogorelyuk
+p: Shaowu Pan | TrGS | https://faculty.rpi.edu/shaowu-pan
+p: Prabhat Hajela | GS | https://faculty.rpi.edu/prabhat-hajela
+p: Amir Hirsa | GS | https://faculty.rpi.edu/amir-hirsa
 x: John T. Wen | Thành viên liên kết; GS (bổ nhiệm chính tại ECSE, liên kết MANE) | https://faculty.rpi.edu/electrical-computer-and-systems-engineering/john-wen
 
 #unit Advanced Space Concepts Laboratory (ASCLab)
 kind: Phòng thí nghiệm
 parent: Rensselaer Polytechnic Institute MANE
 topics: Cơ học quỹ đạo, dẫn đường–điều hướng–điều khiển tự hành (GN&C), nhận thức miền không gian (SDA), tối ưu hóa quỹ đạo lực đẩy thấp và hợp nhất cảm biến 3D.
-url: https://asclabrpi.com/
-src: https://asclabrpi.com/
-p: Kevin Alvarado | NCS | https://asclabrpi.com/
-p: Ickbum Kim | NCS | https://asclabrpi.com/
-p: Scott Blender | NCS | https://asclabrpi.com/
-p: Donald Perpetua | NCS | https://asclabrpi.com/
-p: Tasmay Shah | THS | https://asclabrpi.com/
-p: Madison Donskoy | THS | https://asclabrpi.com/
+url: https://mane.rpi.edu/people
+src: https://mane.rpi.edu/people
+p: Kevin Alvarado | NCS | https://mane.rpi.edu/people
+p: Ickbum Kim | NCS | https://mane.rpi.edu/people
+p: Scott Blender | NCS | https://mane.rpi.edu/people
+p: Donald Perpetua | NCS | https://mane.rpi.edu/people
+p: Tasmay Shah | THS | https://mane.rpi.edu/people
+p: Madison Donskoy | THS | https://mane.rpi.edu/people
+
 
 @inst University at Buffalo (UB) — Mechanical & Aerospace Engineering
 city: buffalo
@@ -761,39 +762,39 @@ p: Yin Bao | GV | https://www.udel.edu/academics/colleges/canr/departments/plant
 @inst Penn State University — Dept. of Aerospace Engineering
 city: university_park
 type: university
-url: https://www.aero.psu.edu/
+url: https://www.aero.psu.edu/department/faculty-list.aspx
 research: Cơ học quỹ đạo và nhận thức miền không gian cislunar (CASS Lab, CARE Lab, PSUDO), tương tác plasma–tàu vũ trụ, CubeSat, động lực học bay và đẩy.
 coverage: partial
 structure: 
-structureUrl: https://www.aero.psu.edu/
+structureUrl: https://www.aero.psu.edu/department/faculty-list.aspx
 scope: Giảng viên cơ hữu, nghiên cứu và liên kết trong Khoa Kỹ thuật Hàng không Vũ trụ Penn State (12/2026); không gồm người đã qua đời hoặc đã chuyển trường.
 
 #unit Dept. of Aerospace Engineering
 kind: Khoa đại học
 parent: The Pennsylvania State University
 topics: Astrodynamics, satellite rendezvous & proximity operations, định lượng độ bất định, đẩy và plasma vũ trụ, điều khiển tự hành và khí động học.
-url: https://www.aero.psu.edu/
+url: https://www.aero.psu.edu/department/faculty-list.aspx
 src: https://www.aero.psu.edu/ ; https://cass.psu.edu
-p: Jack Langelaan | Giáo sư; Trưởng khoa lâm thời | https://www.aero.psu.edu/
+p: Jack Langelaan | Giáo sư; Trưởng khoa lâm thời | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=JWL16
 p: Puneet Singla | Giáo sư; Giám đốc CASS Lab | https://www.aero.psu.edu/directory/faculty-staff/pxs433.html
 p: Roshan Thomas Eapen | Trợ lý giáo sư; Giám đốc CARE Lab & PSUDO | https://www.aero.psu.edu/directory/faculty-staff/rpe5185.html
 p: Sven G. Bilén | Giáo sư; Kỹ thuật thiết kế, điện & hàng không vũ trụ | https://www.aero.psu.edu/directory/faculty-staff/sgb100.html
-p: Amy Pritchett | GS | https://www.aero.psu.edu/
-p: Kenneth Brentner | GS | https://www.aero.psu.edu/
-p: Mark Maughmer | GS | https://www.aero.psu.edu/
-p: Eric Johnson | GS | https://www.aero.psu.edu/
-p: Jose Palacios | PGS | https://www.aero.psu.edu/
-p: Joseph F. Horn | Giáo sư; Phó giám đốc VLRCOE | https://www.aero.psu.edu/
-p: Edward C. Smith | Giáo sư xuất sắc; Giám đốc VLRCOE | https://www.aero.psu.edu/
-p: James Coder | PGS | https://www.aero.psu.edu/
-p: Junyi Geng | TrGS | https://www.aero.psu.edu/
-p: Eric Greenwood | PGS | https://www.aero.psu.edu/
-p: David Hall | TrGS | https://www.aero.psu.edu/
-p: Alan Wagner | PGS | https://www.aero.psu.edu/
-p: Robert Kunz | Giáo sư; Phó trưởng khoa phụ trách sau đại học | https://www.aero.psu.edu/
-p: Stephen Conlon | Giáo sư nghiên cứu (ARL & Aero) | https://www.aero.psu.edu/
-p: Richard Yetter | Giáo sư Cơ khí (liên kết đẩy & cháy) | https://www.aero.psu.edu/
-p: Alok Sinha | Giáo sư Cơ khí (liên kết điều khiển/rung động) | https://www.aero.psu.edu/
+p: Amy Pritchett | GS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=arp78
+p: Kenneth Brentner | GS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=KSB16
+p: Mark Maughmer | GS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=MDM
+p: Eric Johnson | GS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=enj4
+p: Jose Palacios | PGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jlp324
+p: Joseph F. Horn | Giáo sư; Phó giám đốc VLRCOE | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=JFH19
+p: Edward C. Smith | Giáo sư xuất sắc; Giám đốc VLRCOE | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=ECS5
+p: James Coder | PGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jgc5005
+p: Junyi Geng | TrGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jxg1052
+p: Eric Greenwood | PGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=evg5332
+p: David Hall | TrGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=dkh5498
+p: Alan Wagner | PGS | https://www.aero.psu.edu/department/directory-detail-g.aspx?q=azw78
+p: Robert Kunz | Giáo sư; Phó trưởng khoa phụ trách sau đại học | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Stephen Conlon | Giáo sư nghiên cứu (ARL & Aero) | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Richard Yetter | Giáo sư Cơ khí (liên kết đẩy & cháy) | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Alok Sinha | Giáo sư Cơ khí (liên kết điều khiển/rung động) | https://www.aero.psu.edu/department/faculty-list.aspx
 p: Robert Melton | EM | https://www.aero.psu.edu/directory/emeritus-faculty.aspx
 p: Philip Morris | EM | https://www.aero.psu.edu/directory/emeritus-faculty.aspx
 p: Cengiz Camci | EM | https://www.aero.psu.edu/directory/emeritus-faculty.aspx
@@ -802,20 +803,21 @@ p: Cengiz Camci | EM | https://www.aero.psu.edu/directory/emeritus-faculty.aspx
 kind: Phòng thí nghiệm
 parent: Penn State University Aerospace Engineering
 topics: Lan truyền bất định, lọc Bayesian phi tuyến, phục vụ trên quỹ đạo ISAM, dẫn đường cislunar và tối ưu hóa quỹ đạo cho tàu vũ trụ.
-url: https://cass.psu.edu
+url: https://www.aero.psu.edu/department/faculty-list.aspx
 src: https://cass.psu.edu ; https://www.aero.psu.edu/directory/faculty-staff/rpe5185.html
-p: Andrew Glenn | Nghiên cứu sinh; CASS Lab | https://cass.psu.edu
-p: Mauro Patimo | Nghiên cứu sinh; CASS Lab | https://cass.psu.edu
-p: Jonathon Hope | Nghiên cứu sinh; CASS Lab | https://cass.psu.edu
-p: Carson Hunsberger | Nghiên cứu sinh; CARE Lab | https://cass.psu.edu
-p: Ryan Glenn | Nghiên cứu sinh; CASS Lab | https://cass.psu.edu
-p: Graeme Sutterlin | Nghiên cứu sinh; CASS Lab | https://cass.psu.edu
-p: Taritri Bhattacharjee | Nghiên cứu sinh; CARE Lab | https://cass.psu.edu
-p: Nate Osikowicz | Nghiên cứu sinh; ARGoPS | https://cass.psu.edu
-p: Matthew Brownell | Nghiên cứu sinh; ARGoPS | https://cass.psu.edu
-p: Sasidhar Devabhaktuni | Học viên thạc sĩ; ARGoPS | https://cass.psu.edu
-p: Sean Marino | Học viên thạc sĩ; ARGoPS | https://cass.psu.edu
-p: Madeline Mayer | Học viên thạc sĩ; ARGoPS | https://cass.psu.edu
+p: Andrew Glenn | Nghiên cứu sinh; CASS Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Mauro Patimo | Nghiên cứu sinh; CASS Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Jonathon Hope | Nghiên cứu sinh; CASS Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Carson Hunsberger | Nghiên cứu sinh; CARE Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Ryan Glenn | Nghiên cứu sinh; CASS Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Graeme Sutterlin | Nghiên cứu sinh; CASS Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Taritri Bhattacharjee | Nghiên cứu sinh; CARE Lab | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Nate Osikowicz | Nghiên cứu sinh; ARGoPS | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Matthew Brownell | Nghiên cứu sinh; ARGoPS | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Sasidhar Devabhaktuni | Học viên thạc sĩ; ARGoPS | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Sean Marino | Học viên thạc sĩ; ARGoPS | https://www.aero.psu.edu/department/faculty-list.aspx
+p: Madeline Mayer | Học viên thạc sĩ; ARGoPS | https://www.aero.psu.edu/department/faculty-list.aspx
+
 
 @inst Carnegie Mellon University (CMU) — Robotics Institute (Space & Field Robotics)
 city: pittsburgh
@@ -1538,31 +1540,32 @@ x: Olga Uritskaya | Giáo sư thỉnh giảng; NCV NASA GSFC | https://physics.c
 @inst George Mason University (GMU) — Space Weather Lab & CEOSR (Remote Sensing)
 city: fairfax_va
 type: university
-url: https://ceosr.science.gmu.edu
+url: https://ceosr.science.gmu.edu/people/
 research: Thời tiết vũ trụ và tầng khí quyển trên (mô hình tầng điện ly chuẩn quốc tế IRI), khí quyển hành tinh (sứ mệnh New Horizons), hiệu chuẩn dữ liệu vệ tinh khí hậu và viễn thám Trái Đất (CEOSR, CSISS).
 coverage: partial
 structure: 
-structureUrl: https://ceosr.science.gmu.edu
+structureUrl: https://ceosr.science.gmu.edu/people/
 scope: Giảng viên cơ hữu, giáo sư nghiên cứu và liên kết tại Space Weather Lab, CEOSR, GGS, AOES và CSISS thuộc George Mason University (12/2026).
 
 #unit Space Weather Lab & Center for Earth Observing and Spatial Research (CEOSR)
 kind: Trung tâm nghiên cứu
 parent: George Mason University
 topics: Mô hình hóa tầng điện ly (IRI), khí quyển trên và sóng trọng trường, hiệu chuẩn cảm biến vệ tinh và xử lý dữ liệu lớn quan sát Trái Đất.
-url: https://ceosr.science.gmu.edu
+url: https://ceosr.science.gmu.edu/people/
 src: https://ceosr.science.gmu.edu ; https://science.gmu.edu/
-p: Erdal Yiğit | Giáo sư; Giám đốc Space Weather Lab | https://science.gmu.edu/
-p: Dieter Bilitza | Giáo sư nghiên cứu; Space Weather Lab (IRI) | https://science.gmu.edu/
-p: Michael Summers | Giáo sư Vật lý & Thiên văn | https://science.gmu.edu/
-p: John Kwiatkowski | Giám đốc; Trung tâm CEOSR | https://ceosr.science.gmu.edu
-p: Donglian Sun | Giáo sư GGS | https://ceosr.science.gmu.edu
-p: John J. Qu | Giáo sư GGS; Giám đốc sáng lập ESTC | https://ceosr.science.gmu.edu
-p: Cheng-Zhi Zou | Giáo sư nghiên cứu | https://ceosr.science.gmu.edu
-p: Ziheng Sun | Nghiên cứu viên tại CSISS | https://ceosr.science.gmu.edu
-p: Paul Houser | Phó giáo sư GGS | https://ceosr.science.gmu.edu
-p: Zafer Boybeyi | Phó giáo sư AOES | https://ceosr.science.gmu.edu
+p: Erdal Yiğit | Giáo sư; Giám đốc Space Weather Lab | https://ceosr.science.gmu.edu/people/
+p: Dieter Bilitza | Giáo sư nghiên cứu; Space Weather Lab (IRI) | https://ceosr.science.gmu.edu/people/
+p: Michael Summers | Giáo sư Vật lý & Thiên văn | https://ceosr.science.gmu.edu/people/
+p: John Kwiatkowski | Giám đốc; Trung tâm CEOSR | https://ceosr.science.gmu.edu/people/
+p: Donglian Sun | Giáo sư GGS | https://ceosr.science.gmu.edu/people/
+p: John J. Qu | Giáo sư GGS; Giám đốc sáng lập ESTC | https://ceosr.science.gmu.edu/people/
+p: Cheng-Zhi Zou | Giáo sư nghiên cứu | https://ceosr.science.gmu.edu/people/
+p: Ziheng Sun | Nghiên cứu viên tại CSISS | https://ceosr.science.gmu.edu/people/
+p: Paul Houser | Phó giáo sư GGS | https://ceosr.science.gmu.edu/people/
+p: Zafer Boybeyi | Phó giáo sư AOES | https://ceosr.science.gmu.edu/people/
 x: Jim Chen | Giáo sư nghiên cứu liên kết (vật lý plasma/Mặt Trời) | https://science.gmu.edu/
 x: James Klimchuk | Giáo sư nghiên cứu liên kết (vật lý Mặt Trời/MHD) | https://science.gmu.edu/
+
 
 @inst Old Dominion University (ODU) — Dept. of Mechanical and Aerospace Engineering
 city: norfolk_va

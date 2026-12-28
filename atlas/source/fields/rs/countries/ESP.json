@@ -846,6 +846,111 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "valladolid",
+   "city": "Valladolid",
+   "coordinates": [
+    -4.72,
+    41.65
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Valladolid — Grupo de Óptica Atmosférica (GOA-UVa)",
+     "type": "university",
+     "research": "Viễn thám khí quyển, sol khí (aerosol), bức xạ mặt trời, quang kế (photometer/AERONET) và hiệu chuẩn vệ tinh.",
+     "url": "https://goa.uva.es/staff/",
+     "coverage": "full",
+     "structure": "Nhóm Quang học Khí quyển (GOA), Khoa Khoa học, Đại học Valladolid.",
+     "structureUrl": "https://goa.uva.es/staff/",
+     "scopeNote": "Toàn bộ giáo sư, nghiên cứu viên, postdoc và nghiên cứu sinh đang công tác trên trang danh bạ chính thức GOA-UVa; bỏ cựu thành viên (\"now at...\"), kỹ sư máy tính và kỹ thuật viên phòng thí nghiệm.",
+     "units": [
+      {
+       "name": "GOA-UVa — Quang học khí quyển & viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám khí quyển",
+       "url": "https://goa.uva.es/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ángel M. de Frutos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/dr-angel-m-de-frutos"
+         },
+         {
+          "name": "Victoria E. Cachorro",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "Abel Calle",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "Carlos Toledano",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "David Mateos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "Roberto Roman",
+          "role": "Giáo sư (Professor)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "Ramiro González",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://goa.uva.es/staff/"
+         },
+         {
+          "name": "Daniel González Fernández",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://goa.uva.es/staff/daniel-gonzalez-fernandez/"
+         },
+         {
+          "name": "Sara Herrero Anta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://goa.uva.es/staff/sara-herrero-anta/"
+         },
+         {
+          "name": "Celia Herrero del Barrio",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://goa.uva.es/staff/celia-herrero-del-barrio/"
+         },
+         {
+          "name": "Bruno Longarela",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://goa.uva.es/staff/bruno-longarela-fuente/"
+         },
+         {
+          "name": "Ángel de Diego",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://goa.uva.es/staff/angel-de-diego/"
+         },
+         {
+          "name": "Sandra Mogo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://goa.uva.es/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://goa.uva.es/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

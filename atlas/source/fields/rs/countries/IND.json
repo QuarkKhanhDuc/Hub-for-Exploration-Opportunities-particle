@@ -1,0 +1,257 @@
+{
+ "cities": [
+  {
+   "id": "mumbai",
+   "city": "Mumbai",
+   "coordinates": [
+    72.88,
+    19.08
+   ],
+   "institutions": [
+    {
+     "name": "IIT Bombay — Centre of Studies in Resources Engineering (CSRE)",
+     "type": "university",
+     "research": "Viễn thám SAR/quang học, hệ thống thông tin địa lý (GIS), học máy địa không gian, tài nguyên nước và quan sát Trái Đất.",
+     "url": "https://www.csre.iitb.ac.in/faculty.php",
+     "coverage": "full",
+     "structure": "Trung tâm Nghiên cứu Kỹ thuật Tài nguyên (CSRE), Viện Công nghệ Ấn Độ Bombay (IIT Bombay).",
+     "structureUrl": "https://www.csre.iitb.ac.in/faculty.php",
+     "scopeNote": "Toàn bộ giảng viên hiện tại (tab div#present, bỏ Former/Retired) và nghiên cứu sinh PhD từ csre.iitb.ac.in.",
+     "units": [
+      {
+       "name": "CSRE — Faculty",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & GIS",
+       "url": "https://www.csre.iitb.ac.in/faculty.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Avik Bhattacharya",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Alok Porwal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Surya S. Durbha",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "B. Krishna Mohan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Y.S. Rao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Gulab Singh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Biplab Banerjee",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Karthikeyan Lanka",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Deepak Singh",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Soumyashree Kar",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         },
+         {
+          "name": "Pritam Das",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.csre.iitb.ac.in/faculty.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.csre.iitb.ac.in/faculty.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "CSRE — PhD Students",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & GIS",
+       "url": "https://www.csre.iitb.ac.in/phd-students.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pankhi Kashyap",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Shubhayan Roy Chowdhury",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Hariseetharam Gunduboina",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Shanta Panja",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Saurabh Verma",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Md Aminur Hossain",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Vivekananda Giri",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Aditi Goel",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Soumili Dutta",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Manali Saha",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Anusuya S",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Sandipan Paul",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Ashmitha Nihar",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Suchika Yadav",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         },
+         {
+          "name": "Chetan Mahajan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.csre.iitb.ac.in/phd-students.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.csre.iitb.ac.in/phd-students.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "roorkee",
+   "city": "Roorkee",
+   "coordinates": [
+    77.89,
+    29.85
+   ],
+   "institutions": [
+    {
+     "name": "IIT Roorkee — Geospatial Engineering Group",
+     "type": "university",
+     "research": "Kỹ thuật địa không gian, viễn thám, trắc địa, đo ảnh và GIS.",
+     "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx",
+     "coverage": "full",
+     "structure": "Nhóm Kỹ thuật Địa không gian (GEG), Khoa Kỹ thuật Xây dựng, IIT Roorkee.",
+     "structureUrl": "https://civil.iitr.ac.in/GEG/Faculty.aspx",
+     "scopeNote": "Trích xuất từ civil.iitr.ac.in/GEG/Faculty.aspx (loại Emeritus Fellow).",
+     "units": [
+      {
+       "name": "Geospatial Engineering Group — Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám, GIS và kỹ thuật địa không gian.",
+       "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alok Bhardwaj",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx"
+         },
+         {
+          "name": "Rahul Dev Garg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx"
+         },
+         {
+          "name": "Siddhartha Khare",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx"
+         },
+         {
+          "name": "Saurabh Vijay",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://civil.iitr.ac.in/GEG/Faculty.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://civil.iitr.ac.in/GEG/Faculty.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IND",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

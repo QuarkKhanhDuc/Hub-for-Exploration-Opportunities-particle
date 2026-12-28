@@ -202,60 +202,485 @@ src: https://cercauniversita.mur.gov.it/
 p: Andrea Colagrossi | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/C), Scienze e Tecnologie Aerospaziali | https://cercauniversita.mur.gov.it/
 p: Camilla Colombo | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), Scienze e Tecnologie Aerospaziali | https://cercauniversita.mur.gov.it/
 p: Michele Lavagna | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), Scienze e Tecnologie Aerospaziali | https://cercauniversita.mur.gov.it/
-
-@inst Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale
+@inst Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale (DIMEAS)
 city: torino
 type: university
-url: https://www.dimeas.polito.it
-research: Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.
-coverage: partial
-structure: 
-structureUrl: https://www.dimeas.polito.it
-scope: Theo các bài báo của đội CubeSat và trang ESA.
+url: https://www.dimeas.polito.it/en/personale/elenco
+research: Kỹ thuật hàng không vũ trụ, cơ học quỹ đạo, động lực đẩy, hệ thống vệ tinh, điều khiển bay và cơ khí ứng dụng.
+coverage: full
+structure: Khoa Cơ khí và Kỹ thuật Hàng không Vũ trụ (DIMEAS), Politecnico di Torino.
+structureUrl: https://www.dimeas.polito.it/en/personale/elenco
+scope: Nâng cấp từ partial (16) lên toàn bộ giảng viên, nghiên cứu viên/trợ lý nghiên cứu và nghiên cứu sinh từ danh bạ chính thức DIMEAS kèm liên kết hồ sơ polito.it; bỏ giáo sư danh dự, cựu giảng viên, khách mời, cộng tác ngoài trường, giảng viên thỉnh giảng thuần túy và nhân sự hành chính–kỹ thuật. Lưu ý: DIMEAS là khoa liên ngành gồm cả Cơ khí và Hàng không Vũ trụ.
 
-#unit STAR Lab — Systems and Technologies for Aerospace Research
-kind: Nhóm nghiên cứu
-parent: Politecnico di Torino
-topics: Thiết kế, chế tạo và vận hành vệ tinh nhỏ (e-st@r, SPEISAT, ELECTRA), dẫn đường – định vị – điều khiển, hẹn gặp và ghép nối, bay đội hình.
-url: https://www.polito.it/en/node/8831
-src: https://iris.polito.it/handle/11583/2657687
-p: Sabrina Corpino | Giáo sư; điều phối STAR Lab và CubeSat Team | https://cercauniversita.mur.gov.it/
-p: Fabrizio Stesina | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
+#unit DIMEAS — Giảng viên (Professors & Assistant Professors)
+kind: Khoa
+topics: Nhánh: Kỹ thuật vũ trụ & hàng không
+url: https://www.dimeas.polito.it/en/personale/elenco
+src: https://www.dimeas.polito.it/en/personale/elenco
+p: Giorgio Guglieri | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.guglieri
+p: Cristina Bignardi | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristina.bignardi
+p: Fabio Alberti | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.alberti
+p: Nicola Amati | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.amati
+p: Dario Anastasio | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.anastasio
+p: Roberto Armellin | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.armellin
+p: Alberto Audenino | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.audenino
+p: Riccardo Augello | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.augello
+p: Francesco Avallone | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.avallone
+p: Giuseppe Battiato | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.battiato
+p: Manuela Battipede | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manuela.battipede
+p: Berruti Teresa Maria | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/teresa.berruti
+p: Bertolino Antonio Carlo | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.bertolino
+p: Monica Boffito | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/monica.boffito
+p: Mauro Bonfanti | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mauro.bonfanti
+p: Angelo Bonfitto | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.bonfitto
+p: Nicola Bosso | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.bosso
+p: Andrea Botta | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.botta
+p: Daniele Botto | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.botto
+p: Boursier Niutta Carlo | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.boursier
+p: Giovanni Bracco | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.bracco
+p: Salvatore Brischetto | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.brischetto
+p: Eugenio Brusa | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eugenio.brusa
+p: Gioacchino Cafiero | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gioacchino.cafiero
+p: Karol Calo' | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/karol.calo
+p: Elisa Capello | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.capello
+p: Fabio Carapellese | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.carapellese
+p: Massimiliana Carello | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimiliana.carello
+p: Irene Carmagnola | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/irene.carmagnola
+p: Erasmo Carrera | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/erasmo.carrera
+p: Lorenzo Casalino | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.casalino
+p: Castellanos Molina Luis Miguel | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luis.castellanos
+p: Cavatorta Maria Pia | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maria.cavatorta
+p: Enrico Cestino | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.cestino
+p: Giorgio Chiandussi | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.chiandussi
+p: Claudio Chiastra | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudio.chiastra
+p: Valeria Chiono | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valeria.chiono
+p: Alberto Ciampaglia | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.ciampaglia
+p: Gianluca Ciardelli | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluca.ciardelli
+p: Raffaele Ciardiello | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaele.ciardiello
+p: Davide Clerici | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.clerici
+p: Federico Colombo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.colombo
+p: Giovanni Colucci | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni_colucci
+p: Sabrina Corpino | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sabrina.corpino
+p: Davide Crisafulli | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.crisafulli
+p: Cura' Francesca Maria | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.cura
+p: Domenic D'Ambrosio | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenic.dambrosio
+p: Daga Alessandro Paolo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.daga
+p: Dalla Vedova Matteo Davide Lorenzo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.dallavedova
+p: De Benedictis Carlo | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.debenedictis
+p: De Carvalho Pinheiro Henrique | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/henrique.decarvalho
+p: De Martin Andrea | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.demartin
+p: De Nisco Giuseppe | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.denisco
+p: De Pasquale Giorgio | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.depasquale
+p: Cristiana Delprete | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristiana.delprete
+p: Deriu Marco Agostino | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.deriu
+p: Di Cicca Gaetano Maria | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gaetano.dicicca
+p: Di Maggio Luigi Gianpio | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.dimaggio
+p: Elisa Digo | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.digo
+p: Luca Dimauro | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.dimauro
+p: Gabriella Eula | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriella.eula
+p: Faedo Nicolas Ezequiel | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicolas.faedo
+p: Alessandro Fasana | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.fasana
+p: Michele Ferlauto | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michele.ferlauto
+p: Andrea Ferrero | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea_ferrero
+p: Davide Ferretto | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.ferretto
+p: Ferro Carlo Giovanni | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.ferro
+p: Matteo Filippi | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.filippi
+p: Marco Fioriti | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.fioriti
+p: Firrone Christian Maria | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/christian.firrone
+p: Paolo Fonio | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(matricola)/124171
+p: Andrea Forestieri | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.forestieri
+p: Walter Franco | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/walter.franco
+p: Giacomo Frulla | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.frulla
+p: Roberta Fusaro | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberta.fusaro
+p: Diego Gallo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/diego.gallo
+p: Enrico Galvagno | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.galvagno
+p: Chiara Gastaldi | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.gastaldi
+p: Laura Gastaldi | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/laura.gastaldi
+p: Marco Gherlone | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.gherlone
+p: Ermanno Giorcelli | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ermanno.giorcelli
+p: Giuseppe Giorgi | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.giorgi
+p: Luca Goglio | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.goglio
+p: Hegde Shailesh Sudhakara | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/shailesh.hegde
+p: Michele Iovieno | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michele.iovieno
+p: Roberto Lalli | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.lalli
+p: Rossella Laurano | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rossella.laurano
+p: Luigi Lentini | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.lentini
+p: Angelo Lerro | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.lerro
+p: Lizzio Fausto Francesco | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fausto.lizzio
+p: Daniela Maffiodo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniela.maffiodo
+p: Matteo Magelli | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.magelli
+p: Paolo Maggiore | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.maggiore
+p: Luca Magri | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca_magri
+p: Manuello Bertetto Andrea | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.manuello
+p: Stefano Marchesiello | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.marchesiello
+p: Roberto Marsilio | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.marsilio
+p: Emanuele Martelli | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emanuele.martelli
+p: Salvatore Martelli | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.martelli
+p: Fahimeh Mashayekhi | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fahimeh.mashayekhi
+p: Massai Diana Nada Caterina | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/diana.massai
+p: Filippo Masseni | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/filippo.masseni
+p: Giuliana Mattiazzo | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuliana.mattiazzo
+p: Clara Mattu | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/clara.mattu
+p: Stefano Mauro | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.mauro
+p: Luigi Mazza | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.mazza
+p: Valentina Mazzi | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.mazzi
+p: Matteo Melchiorre | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.melchiorre
+p: Francesco Mocera | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.mocera
+p: Umberto Morbiducci | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umberto.morbiducci
+p: Andrea Mura | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.mura
+p: Bruno Paduano | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/bruno.paduano
+p: Alfonso Pagani | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alfonso.pagani
+p: Giuseppe Palaia | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.palaia
+p: Camilla Paoletti | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/camilla.paoletti
+p: Paolino Davide Salvatore | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.paolino
+p: Pastorelli Stefano Paolo | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.pastorelli
+p: Pastrone Dario Giuseppe | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.pastrone
+p: Lorenzo Peroni | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.peroni
+p: Marco Petrolo | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.petrolo
+p: Stefano Primatesta | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.primatesta
+p: Giovanni Putame | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.putame
+p: Giuseppe Quaglia | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.quaglia
+p: Massimo Rossetto | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimo.rossetto
+p: Carlo Rosso | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carlo.rosso
+p: Laura Salamina | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/laura.salamina
+p: Luca Santoro | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.santoro
+p: Martina Scapin | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.scapin
+p: Stefania Scarsoglio | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefania.scarsoglio
+p: Alessandro Scattina | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.scattina
+p: Jacopo Serpieri | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jacopo.serpieri
+p: Raffaella Sesana | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaella.sesana
+p: Viola Sgarminato | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/viola.sgarminato
+p: Aurelio Soma' | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aurelio.soma
+p: Massimo Sorli | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimo.sorli
+p: Aldo Sorniotti | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aldo.sorniotti
+p: Fabrizio Stesina | Trợ lý giáo sư biên chế (RTT / Tenure-track Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.stesina
+p: Luigi Tagliavini | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.tagliavini
+p: Mara Terzini | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mara.terzini
+p: Tonda Turo Chiara | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.tondaturo
+p: Andrea Tonoli | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.tonoli
+p: Antonio Tota | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.tota
+p: Andrea Tridello | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.tridello
+p: Andrea Trivella | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.trivella
+p: Mario Troise | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mario.troise
+p: Tuszynski Jacek Adam | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jacek.tuszynski
+p: Mauro Velardocchia | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mauro.velardocchia
+p: Vella Angelo Domenico | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.vella
+p: Simone Venturini | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.venturini
+p: Alessandro Vigliani | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.vigliani
+p: Nicole Viola | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicole.viola
+p: Carmen Visconte | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carmen.visconte
+p: Nicolo' Zampieri | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicolo.zampieri
+p: Enrico Zappino | Phó giáo sư (Associate Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.zappino
+p: Zizzi Eric Adriano | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eric.zizzi
+p: Alice Zoso | Trợ lý giáo sư (Fixed-term Assistant Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alice.zoso
+p: Stefano Zucca | Giáo sư (Full Professor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.zucca
 
-#unit Đội CubeSat và STARlab
+#unit DIMEAS — Nghiên cứu viên hợp đồng & trợ lý (Research Staff)
 kind: Nhóm nghiên cứu
-parent: Politecnico di Torino
-topics: Đội CubeSat (từ 2006–2008, hơn 150 sinh viên) do nhóm Hệ thống và Công nghệ Hàng không Vũ trụ (STARlab) điều phối: e-st@r-I (2012), e-st@r-II, SpeiSat (2023, cho ASI và Tòa Thánh Vatican), ELECTRA (với ESA).
-url: https://www.dimeas.polito.it
-src: https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
-p: Sergio Chiesa | Giáo sư bảo trợ e-st@r; trưởng nhóm ASSET (2012) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
-p: Nicole Viola | Giáo sư bảo trợ e-st@r (2012) | https://cercauniversita.mur.gov.it/
-p: Luca Bartolucci | Thành viên nghiên cứu SpeiSat (2024) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
-p: Emanuela La Bella | Thành viên nghiên cứu SpeiSat (2024) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
-p: Raffaele Mozzillo | Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
-p: Fabio Nichele | Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+topics: Nhánh: Kỹ thuật vũ trụ & hàng không
+url: https://www.dimeas.polito.it/en/personale/elenco
+src: https://www.dimeas.polito.it/en/personale/elenco
+p: Rodolfo Azzara | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rodolfo.azzara
+p: Francesco Bellelli | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.bellelli
+p: Luca Corsaro | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.corsaro
+p: Marco Enea | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.enea
+p: Foligno Paola Pia | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.foligno
+p: Roberto Guida | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberto.guida
+p: Xueyan Hu | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/xueyan.hu
+p: Kiasat Dolatabadi Shabnam | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/shabnam.kiasat
+p: Valerio Martini | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.martini
+p: Guglielmo Papini | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/guglielmo.papini
+p: Daniele Scano | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.scano
+p: Francesco Scarano | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.scarano
+p: Mattia Trombini | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.trombini
+p: Luca Zerbato | Nghiên cứu viên hợp đồng / postdoc (Research Contractor) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.zerbato
+p: Kosar Akbari | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/s289978
+p: Enrico Amico | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.amico
+p: Lorenzo Anoe' | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.anoe
+p: Mariachiara Arminio | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariachiara.arminio
+p: Bahojb Ghalibafan Mehran | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mehran.bahojb
+p: Andrea Bezze | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.bezze
+p: Bologna Federico Andrea | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.bologna
+p: Simone Borrelli | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.borrelli
+p: Susanna Brambilla | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/susanna.brambilla
+p: Fabio Bruzzone | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.bruzzone
+p: Carreno Ruiz Manuel | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manuel.carreno
+p: Angelo Carriere | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.carriere
+p: Pietro Casalone | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pietro.casalone
+p: Alice Chirio | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alice.chirio
+p: Valerio Cornagliotto | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.cornagliotto
+p: Andrea Formaggio | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.formaggio
+p: Stefano Gabetti | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.gabetti
+p: Matteo Gaidano | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.gaidano
+p: Carla Galluzzi | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/carla.galluzzi
+p: Edoardo Goti | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.goti
+p: Bianca Griffo | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/bianca.griffo
+p: Francesca Laveneziana | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.laveneziana
+p: Edoardo Masoero | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.masoero
+p: Pierpaolo Palmieri | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierpaolo.palmieri
+p: Maria Paterna | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maria.paterna
+p: Gerardina Ruocco | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gerardina.ruocco
+p: Giacomo Saletti | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.saletti
+p: Guido Servetti | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/guido.servetti
+p: Francesca Tivano | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.tivano
+p: Elena Torta | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.torta
+p: Cecilia Traldi | Trợ lý nghiên cứu / nghiên cứu viên (Research Assistant) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cecilia.traldi
 
-#unit Giảng viên Hệ thống hàng không vũ trụ theo danh bạ MUR (SSD IIND-01/E, 12/2026)
+#unit DIMEAS — Nghiên cứu sinh (PhD Candidates)
 kind: Nhóm nghiên cứu
-parent: Politecnico di Torino
-topics: Giảng viên và nghiên cứu viên ngành IIND-01/E theo danh bạ quốc gia của Bộ Đại học Ý.
-url: https://cercauniversita.mur.gov.it/
-src: https://cercauniversita.mur.gov.it/
-p: Matteo Davide Lorenzo Dalla Vedova | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Davide Ferretto | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Carlo Giovanni Ferro | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Marco Fioriti | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Roberta Fusaro | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Paolo Maggiore | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/E), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-
-#unit Giảng viên Cơ học bay vũ trụ theo danh bạ MUR (SSD IIND-01/C, 12/2026)
-kind: Nhóm nghiên cứu
-parent: Politecnico di Torino
-topics: Giảng viên và nghiên cứu viên ngành IIND-01/C theo danh bạ quốc gia của Bộ Đại học Ý.
-url: https://cercauniversita.mur.gov.it/
-src: https://cercauniversita.mur.gov.it/
-p: Roberto Armellin | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
-p: Elisa Capello | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/C), INGEGNERIA MECCANICA E AEROSPAZIALE | https://cercauniversita.mur.gov.it/
+topics: Nhánh: Kỹ thuật vũ trụ & hàng không
+url: https://www.dimeas.polito.it/en/personale/elenco
+src: https://www.dimeas.polito.it/en/personale/elenco
+p: Abaquin Myka Mitsiko Arquero | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/myka.abaquin
+p: Paola Abba | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.abba
+p: Nurmukhammad Abdukarimov | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nurmukhammad.abdukarimov
+p: Riccardo Achille | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.achille
+p: Giulia Agostini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.agostini
+p: Ahmed Ibrahim Ali Ibrahim | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ibrahim.ali
+p: Mario Ali' | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mario.ali
+p: Alessandra Alliney | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.alliney
+p: Allora Giacomo Maria | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.allora
+p: Stefano Altopiedi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.altopiedi
+p: Ludovic Ambrosiani | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ludovic.ambrosiani
+p: Francesco Amodio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.amodio
+p: Mattia Anfosso | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.anfosso
+p: Davide Angelini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.angelini
+p: Muhammad Asif | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/muhammad_asif
+p: Simone Astuti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.astuti
+p: Atzori Armando Vittorio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/armando.atzori
+p: Babaei Mohammad Javad | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohammad.babaei
+p: Francesco Balestrieri | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.balestrieri
+p: Bandemegala Sai Tarun Prabhu | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sai.bandemegala
+p: Francesco Bandinelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.bandinelli
+p: Claudia Barattini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudia.barattini
+p: Riccardo Barbera | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.barbera
+p: Sara Bassanelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.bassanelli
+p: Akbar Bayat | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/akbar.bayat
+p: Benais Remy Philippe | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/remy.benais
+p: Valentina Benna | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.benna
+p: Matteo Bertone | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.bertone
+p: Pierantonio Bertuccio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierantonio.bertuccio
+p: Marta Bezzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marta.bezzi
+p: Luca Bigelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.bigelli
+p: Thomas Binetti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/thomas.binetti
+p: Giorgio Bisciaio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.bisciaio
+p: Vincenzo Biscotti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo.biscotti
+p: Alessia Bissacco | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessia.bissacco
+p: Bonfanti Posta Lorenza Egle | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenza.bonfanti
+p: Fabrizio Borgna | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.borgna
+p: Valeria Borio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valeria.borio
+p: Matteo Bortolameazzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.bortolameazzi
+p: Fabio Boscarino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.boscarino
+p: Francesca Bracaglia | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.bracaglia
+p: Micol Bracco | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/micol.bracco
+p: Chiara Brusa | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.brusa
+p: Francesco Burruni | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.burruni
+p: Matteo Cafaro | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.cafaro
+p: Francesco Callea | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.callea
+p: Giulia Calvo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.calvo
+p: Chiara Cambini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.cambini
+p: Serena Campioli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/serena.campioli
+p: Giulio Candita | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulio.candita
+p: Caterina Cara' | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/caterina.cara
+p: Elena Caselli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.caselli
+p: Aristea Cedrone | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/aristea.cedrone
+p: Celesti Maria Luisa | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marialuisa.celesti
+p: Alessio Centola | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.centola
+p: Renato Cerrato | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/renato.cerrato
+p: Domenico Cesare | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenico.cesare
+p: Alessandra Cesaretti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.cesaretti
+p: Wassim Cherkaoui | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wassim.cherkaoui
+p: Alessandro Cimini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.cimini
+p: Luca Ciravegna | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.ciravegna
+p: Marina Coco | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marina.coco
+p: Martina Coletto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.coletto
+p: Giovanna Colussi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanna.colussi
+p: Comunian Paolo Joao | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.comunian
+p: Luca Congiu | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.congiu
+p: Riccardo Consonni | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.consonni
+p: Costantini Marino Massimo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marino.costantini
+p: Couto Azevedo Leonor | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonor.coutoazevedo
+p: Matteo Crachi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.crachi
+p: Giuseppe Credo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.credo
+p: Francesco Crivellari | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.crivellari
+p: Armando Crupi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/armando.crupi
+p: Federica Cuccovillo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federica.cuccovillo
+p: Giuseppe Cutietta | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.cutietta
+p: Vittoria D'Alessio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vittoria.dalessio
+p: Davide Danzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.danzi
+p: De Carlo Matteo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.decarlo
+p: De Clerck Viola | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/viola.declerck
+p: De Luca Elena | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.deluca
+p: De Marco Raffaele | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/raffaele.demarco
+p: De Vito Cristina | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cristina.devito
+p: Dechenaud Georges Joseph Raymond | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/georges.dechenaud
+p: Dehghanpour Abyaneh Mohsen | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohsen.dehghanpour
+p: Vittorio Delnegro | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vittorio.delnegro
+p: Delogu Marco Romano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.delogu
+p: Matteo Depalo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.depalo
+p: Di Gruttola Giardino Nicola | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nicola.digruttola
+p: Di Stefano Francesco | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.distefano
+p: Di Vincenzo Greta | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/greta_divincenzo
+p: Giovanni Distefano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.distefano
+p: Simone Duretto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.duretto
+p: Lorenzo Dutto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.dutto
+p: Riccardo Enrico | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.enrico
+p: Erovigni Francesco Maria | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.erovigni
+p: Daniele Fabbri | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.fabbri
+p: Fabio Faliero | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabio.faliero
+p: Jiasen Fan | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jiasen.fan
+p: Federico Farina | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.farina
+p: Elena Faustini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elena.faustini
+p: Martina Ferrauto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.ferrauto
+p: Fabrizio Ferretti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fabrizio.ferretti
+p: Festa Leonardo Maria | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardomaria.festa
+p: Gianluigi Figliolini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluigi.figliolini
+p: Cecilia Formento | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/cecilia.formento
+p: Fornari Giuseppe Riccardo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giuseppe.fornari
+p: Edoardo Fracchia | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.fracchia
+p: Chiara Franceschini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chiara.franceschini
+p: Gianluca Frison | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gianluca.frison
+p: Salvatore Galazzo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.galazzo
+p: Alessio Galfione | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.galfione
+p: Leonardo Gambarelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.gambarelli
+p: Claudia Gasperin | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/claudia.gasperin
+p: Marco Gerbino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.gerbino1
+p: Emma Giaccone | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emma.giaccone
+p: Giulia Giambanco | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.giambanco
+p: Edoardo Gianolio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.gianolio
+p: Umberto Gibello | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umberto.gibello
+p: Luca Giraudo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca_giraudo
+p: Silvia Godio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/silvia.godio
+p: Alessandro Grasso | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro.grasso
+p: Grillo Coppola Paola | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paola.grillo
+p: Paolo Gualberto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/paolo.gualberto
+p: Alessio Guerra | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.guerra
+p: Ylenia Gugliotta | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ylenia.gugliotta
+p: Sara Guida | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.guida
+p: Zihao Guo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/zihao.guo
+p: Wei Han | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wei.han
+p: Hedayatzadeh Roudsari Mohammad | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mohammad.hedayatzadeh
+p: Meissara Houalef | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/meissara.houalef
+p: Jiaxi Huo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jiaxi.huo
+p: Alessio Improta | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.improta
+p: Davide Issoglio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.issoglio
+p: Irene Izzo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/irene.izzo
+p: Dora Karimi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dora.karimi
+p: Karim Kassem | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/karim.kassem
+p: Giovanni Lando | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giovanni.lando
+p: Roberta Laneve | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/roberta.laneve
+p: Federico Lavagno | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.lavagno
+p: Davide Lazzarini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/davide.lazzarini
+p: Marco Lecce | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.lecce
+p: Pietro Leoncini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pietro.leoncini
+p: Michelangelo Levati | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/michelangelo.levati
+p: Rujun Li | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rujun.li
+p: Ningning Liu | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ningning.liu
+p: Wentao Liu | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(matricola)/120561
+p: Llerena Velasquez Melanie Andrea | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/melanie.llerena
+p: Andrea Lorenzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.lorenzi
+p: Giacomo Luccisano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giacomo.luccisano
+p: Delio Lusicini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/delio.lusicini
+p: Vincenzo Madonia | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo.madonia
+p: Maenza Francesca Paola | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca.maenza
+p: Marta Malavolta | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marta.malavolta
+p: Francesco Manconi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.manconi
+p: Gabriele Mangia | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriele.mangia
+p: Marci' Sebastiano Geremia Isidoro | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sebastiano.marci
+p: Marco Maritano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.maritano
+p: Vincenzo Marra | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/vincenzo_marra
+p: Matteo Mascolo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.mascolo
+p: Girolamo Mastronuzzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/girolamo.mastronuzzi
+p: Tessa Mati | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/tessa.mati
+p: Matonti Catello Leonardo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/catello.matonti
+p: Emanuele Mattei | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/emanuele.mattei
+p: Sara Meinardi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.meinardi
+p: Simone Moglio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/simone.moglio
+p: Mattia Mondin | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.mondin
+p: Francesco Mongelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.mongelli
+p: Sara Montagner | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.montagner
+p: Giulia Moscone | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giulia.moscone
+p: Luigi Muratore | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luigi.muratore
+p: Musio Maria Grazia | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariagrazia.musio
+p: Luca Niero | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luca.niero
+p: Sabrina Nocerino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sabrina.nocerino
+p: Rita Nunziata | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rita.nunziata
+p: Orlando Giorgio Antonio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/giorgio.orlando
+p: Ottavi Marco Luigi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.ottavi
+p: Angelo Paduano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/angelo.paduano
+p: Rosario Pagano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/rosario.pagano
+p: Marius Pakstys | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marius.pakstys
+p: Saulius Pakstys | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/saulius.pakstys
+p: Sara Panero | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/sara.panero
+p: Leonardo Pappalardo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.pappalardo
+p: Martina Peletto | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.peletto
+p: Perrozzi Marco Valerio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.perrozzi
+p: Maurizio Pesce | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/maurizio.pesce
+p: Pezzuto Matteo Felice | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/matteo.pezzuto
+p: Marco Picillo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.picillo
+p: Elisa Pochettino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/elisa.pochettino
+p: Alberto Ponso | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alberto.ponso
+p: Federica Portis | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federica.portis
+p: Ragonese Graziana Maria | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/graziana.ragonese
+p: Massimiliano Recupero | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/massimiliano.recupero
+p: Petre Ricioppo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/petre.ricioppo
+p: Alessandro Rizzo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandro_rizzo
+p: Valerio Romano | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valerio.romano
+p: Rondano Maria Chiara | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mariachiara.rondano
+p: Francesca Rossi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesca_rossi
+p: Valentina Rotti | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/valentina.rotti
+p: Martina Rufini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.rufini
+p: Ernesto Russo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ernesto.russo
+p: Enrico Saccaggi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.saccaggi
+p: Annamaria Sambrini | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/annamaria.sambrini
+p: Enrico Sangiorgio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/enrico.sangiorgio
+p: Martina Santori | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/martina.santori
+p: Andrea Saponaro | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.saponaro
+p: Jean-Luc Sarvadon | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/jeanluc.sarvadon
+p: Salvatore Scalzo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/salvatore.scalzo
+p: Mattia Scanavino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/mattia.scanavino
+p: Francesco Schiavone | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.schiavone
+p: Edoardo Selvaggi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/edoardo.selvaggi
+p: Andrea Serino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/andrea.serino
+p: Sfasciamuro Domenico Edoardo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/domenico.sfasciamuro
+p: Alessio Sferrazza | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessio.sferrazza
+p: Nazanin Sheibanian | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/nazanin.sheibanian
+p: Federico Sinnona | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.sinnona
+p: Lucrezia Soldato | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lucrezia.soldato
+p: Yunqiu Song | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yunqiu.song
+p: Antonello Spagnulo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonello.spagnulo
+p: Antonio Spitaleri | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.spitaleri
+p: Marco Stimolo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.stimolo
+p: Leonardo Stumpo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/leonardo.stumpo
+p: Gabriele Tarascio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/gabriele.tarascio
+p: Fatemeh Tavakolian | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fatemeh.tavakolian
+p: Lorenzo Toccaceli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/lorenzo.toccaceli
+p: Stefano Tomassi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/stefano.tomassi
+p: Manfredi Tornabene | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/manfredi.tornabene
+p: Daniele Tozzi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/daniele.tozzi
+p: Francesco Tripoli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/francesco.tripoli
+p: Eleonora Troilo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eleonora.troilo
+p: Ludovica Tromba | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ludovica.tromba
+p: Alexandra Tsipourakis | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alexandra.tsipourakis
+p: Anastasia Urbanelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/anastasia.urbanelli
+p: Ferdinando Ursi | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/ferdinando.ursi
+p: Umidjon Usmanov | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/umidjon.usmanov
+p: Riccardo Vallino | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/riccardo.vallino
+p: Antonio Vanno | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/antonio.vanno
+p: Eugenia Vercelli | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/eugenia.vercelli
+p: Pierluigi Vergari | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/pierluigi.vergari
+p: Marco Verrascina | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/marco.verrascina
+p: Yusheng Wang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/wangyusheng
+p: Yuzhi Wang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yuzhi.wang
+p: Luciana Yang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/luciana.yang
+p: Zheng Yang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/zheng.yang
+p: Chengyang Ye | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/chengyang.ye
+p: Zamani Roud Pushti Dario | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/dario.zamani
+p: Xinyan Zhang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/xinyan.zhang
+p: Yunshuo Zhang | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/yunshuo.zhang
+p: Fangzhou Zhu | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/fangzhou.zhu
+p: Zoppi Federico Antonio | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/federico.zoppi
+p: Alessandra Zumbo | Nghiên cứu sinh (PhD candidate) | https://www.dimeas.polito.it/en/personale/scheda/(nominativo)/alessandra.zumbo
 
 @inst Università di Padova — CISAS "Giuseppe Colombo"
 city: padova
@@ -306,46 +731,319 @@ url: https://cercauniversita.mur.gov.it/
 src: https://cercauniversita.mur.gov.it/
 p: Carlo Bettanini Fecia Di Cossato | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/C), INGEGNERIA INDUSTRIALE - DII | https://cercauniversita.mur.gov.it/
 p: Giacomo Colombatti | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/C), INGEGNERIA INDUSTRIALE - DII | https://cercauniversita.mur.gov.it/
-
-@inst Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)
+@inst Università di Bologna — Dipartimento di Ingegneria Industriale (DIN, Bologna & Forlì / Aerospace)
 city: forli
 type: university
-url: https://site.unibo.it
-research: Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.
-coverage: partial
-structure: 
-structureUrl: https://site.unibo.it
-scope: Theo các bài báo của phòng thí nghiệm.
+url: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers
+research: Vi vệ tinh, cơ học bay vũ trụ, động lực đẩy, khí động học, năng lượng và kỹ thuật hàng không vũ trụ (gồm nhóm u3S tại Forlì).
+coverage: full
+structure: Khoa Kỹ thuật Công nghiệp và Hàng không Vũ trụ (DIN), Đại học Bologna (cơ sở Bologna & Forlì).
+structureUrl: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people
+scope: Nâng cấp từ partial (9) lên toàn bộ giảng viên, nghiên cứu viên sau tiến sĩ (research fellows) và nghiên cứu sinh từ 2 danh bạ chính thức DIN kèm liên kết unibo.it/sitoweb; bỏ giáo sư thỉnh giảng (adjunct/visiting) và nhân sự kỹ thuật–hành chính. Lưu ý: DIN là khoa liên ngành gồm cả Cơ khí/Công nghiệp bên cạnh Hàng không Vũ trụ (Forlì).
 
-#unit Microsatellites and Space Microsystems Laboratory (u3S)
-kind: Nhóm nghiên cứu
-parent: Università di Bologna
-topics: Vi vệ tinh (ALMASat, ESEO), động cơ đẩy vi mô, dẫn đường bằng GPS, phân đoạn mặt đất, dẫn đường không gian sâu cho vệ tinh nhỏ.
-url: https://www.unibo.it/sitoweb/paolo.tortora
-src: https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf
-p: Paolo Tortora | Giáo sư; phụ trách phòng thí nghiệm | https://cercauniversita.mur.gov.it/
-p: Dario Modenini | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), Ingegneria Industriale | https://cercauniversita.mur.gov.it/
+#unit DIN — Giảng viên & nghiên cứu viên (Faculty)
+kind: Khoa
+topics: Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp
+url: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers
+src: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/faculty-and-researchers
+p: Riccardo Accorsi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/riccardo.accorsi2/en
+p: Alessandra Aldieri | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/alessandra.aldieri/en
+p: Maria Alessandra Ancona | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/maria.ancona2/en
+p: Alessandro Ascari | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/a.ascari/en
+p: Antonio Bacciaglia | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/antonio.bacciaglia2/en
+p: Sara Bagassi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/sara.bagassi/en
+p: Luca Barbaresi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/luca.barbaresi/en
+p: Antonio Barletta | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/antonio.barletta/en
+p: Gabriele Bellani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/gabriele.bellani2/en
+p: Gian Marco Bianchi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/gianmarco.bianchi/en
+p: Michele Bianchi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/michele.bianchi/en
+p: Augusto Bianchini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/augusto.bianchini/en
+p: Cesare Biserni | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/cesare.biserni/en
+p: Beatrice Bonfanti Pulvirenti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/beatrice.pulvirenti/en
+p: Giorgio Bornia | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giorgio.bornia/en
+p: Marco Bortolini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.bortolini3/en
+p: Lisa Branchini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/lisa.branchini2/en
+p: Tommaso Maria Brugo | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/tommasomaria.brugo/en
+p: Alessandro Brusa | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/alessandro.brusa6/en
+p: Giampaolo Campana | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giampaolo.campana/en
+p: Marco Carricato | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/marco.carricato/en
+p: Giuseppe Catania | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giuseppe.catania/en
+p: Nicolò Cavina | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/nicolo.cavina/en
+p: Giulio Cazzoli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/giulio.cazzoli/en
+p: Michele Celli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/michele.celli3/en
+p: Alessandro Ceruti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessandro.ceruti/en
+p: Antonio Cervone | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/a.cervone/en
+p: Lorella Ceschini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/lorella.ceschini/en
+p: Antonello Cherubini | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/antonello.cherubini/en
+p: Michele Conconi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/michele.conconi/en
+p: Enrico Corti | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/enrico.corti2/en
+p: Luca Cristofolini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/luca.cristofolini/en
+p: Dario Croccolo | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/dario.croccolo/en
+p: Massimiliano De Agostinis | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/m.deagostinis/en
+p: Elisabetta De Angelis | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/e.deangelis/en
+p: Emanuele Luigi De Angelis | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/emanuele.deangelis4/en
+p: Francesca De Crescenzio | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/francesca.decrescenzio/en
+p: Andrea De Pascale | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/andrea.depascale/en
+p: Gianluca Di Egidio | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/gianluca.diegidio2/en
+p: Raffaella Di Sante | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/raffaella.disante/en
+p: Lorenzo Donati | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/l.donati/en
+p: Matteo Dongellini | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/matteo.dongellini/en
+p: Giampiero Donnici | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/giampiero.donnici/en
+p: Michele Ducceschi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/michele.ducceschi/en
+p: Giampietro Fabbri | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/giampietro.fabbri/en
+p: Maria Pia Falaschetti | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/mariapi.falaschetti2/en
+p: Francesco Falcetelli | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/francesco.falcetelli/en
+p: Stefania Falfari | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/stefania.falfari/en
+p: Emilio Ferrari | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/emilio.ferrari/en
+p: Alessandro Fortunato | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.fortunato/en
+p: Daniela Francia | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/d.francia/en
+p: Leonardo Frizziero | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/leonardo.frizziero/en
+p: Francesco Gabriele Galizia | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/francesco.galizia3/en
+p: Mauro Gamberi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/mauro.gamberi/en
+p: Massimo Garai | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/massimo.garai/en
+p: Emanuele Ghedini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/emanuele.ghedini/en
+p: Matteo Gherardi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/matteo.gherardi4/en
+p: Fabrizio Giulietti | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/fabrizio.giulietti/en
+p: Luis Antonio Gomez Casajus | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/luis.gomezcasajus/en
+p: Fabio Grandi Gelsomini | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/fabio.grandi11/en
+p: Paolo Guidorzi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/paolo.guidorzi/en
+p: Alessandro Guzzini | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/alessandro.guzzini2/en
+p: Edoardo Ida | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/edoardo.ida2/en
+p: Riccardo Lasagni Manghi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/riccardo.lasagni/en
+p: Romolo Laurita | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/romolo.laurita/en
+p: Alfredo Liverani | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alfredo.liverani/en
+p: Erica Liverani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/erica.liverani2/en
+p: Marco Lorenzini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.lorenzini/en
+p: Sandro Manservisi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/sandro.manservisi/en
+p: Riccardo Manzini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/riccardo.manzini/en
+p: Valerio Mariani | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/valerio.mariani4/en
+p: Alberto Martini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alberto.martini6/en
+p: Carla Martini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/carla.martini/en
+p: Mattia Mele | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/mattia.mele/en
+p: Francesco Melino | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/francesco.melino/en
+p: Giangiacomo Minak | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giangiacomo.minak/en
+p: Guglielmo Minelli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/guglielmo.minelli2/en
+p: Dario Modenini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/dario.modenini/en
+p: Cristina Mora | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/cristina.mora/en
+p: Federica Morandi | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/federica.morandi6/en
+p: Piero Morelli | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/piero.morelli/en
+p: Gian Luca Morini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/gianluca.morini3/en
+p: Davide Moro | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/davide.moro/en
+p: Alessandro Morri | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/alessandro.morri4/en
+p: Martino Carlo Moruzzi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/martinocarlo.moruzzi/en
+p: Claudia Naldi | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/claudia.naldi2/en
+p: Giorgio Olmi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giorgio.olmi/en
+p: Saverio Ottaviano | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/saverio.ottaviano2/en
+p: Marco Palanca | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.palanca/en
+p: Marco Pellegrini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/marco.pellegrini3/en
+p: Antonio Peretto | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/antonio.peretto/en
+p: Margherita Peruzzini | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/margherita.peruzzini/en
+p: Luca Piancastelli | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/luca.piancastelli/en
+p: Fabrizio Ponti | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/fabrizio.ponti/en
+p: Luca Raimondi | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/luca.raimondi/en
+p: Vittorio Ravaglioli | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/vittorio.ravaglioli2/en
+p: Alberto Regattieri | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alberto.regattieri/en
+p: Alessandro Rivola | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.rivola/en
+p: Massimiliano Rossi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/massimiliano.rossi13/en
+p: Eugenia Rossi di Schio | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/eugenia.rossidischio/en
+p: Cesare Saccani | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/cesare.saccani/en
+p: Marco Sagliano | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/marco.sagliano/en
+p: Nicola Sancisi | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/nicola.sancisi/en
+p: Gian Maria Santi | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/gianmaria.santi2/en
+p: Giovanni Semprini | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/giovanni.semprini/en
+p: Giacomo Silvagni | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/giacomo.silvagni2/en
+p: Alessandro Talamelli | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/alessandro.talamelli/en
+p: Francesco Teodori | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/francesco.teodori/en
+p: Luca Tomesani | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/luca.tomesani/en
+p: Lavinia Tonelli | Trợ lý giáo sư biên chế (Senior Assistant / Tenure-track) | https://www.unibo.it/sitoweb/lavinia.tonelli2/en
+p: Paolo Tortora | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/paolo.tortora/en
+p: Enrico Troiani | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/enrico.troiani/en
+p: Marco Troncossi | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/marco.troncossi/en
+p: Paolo Valdiserri | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/paolo.valdiserri/en
+p: Rocco Vertechy | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/rocco.vertechy/en
+p: Marco Viceconti | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/marco.viceconti/en
+p: Ignazio Maria Viola | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/ignaziomaria.viola/en
+p: Alessandro Zanarini | Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor) | https://www.unibo.it/sitoweb/a.zanarini/en
+p: Marco Zannoni | Phó giáo sư (Associate Professor) | https://www.unibo.it/sitoweb/m.zannoni/en
+p: Andrea Zucchelli | Giáo sư (Full Professor) | https://www.unibo.it/sitoweb/a.zucchelli/en
 
-#unit Đồng tác giả nghiên cứu u3S
+#unit DIN — Nghiên cứu viên sau tiến sĩ (Research fellows)
 kind: Nhóm nghiên cứu
-parent: Università di Bologna
-topics: Hoạt động đào tạo vệ tinh nhỏ (ALMASat-1, ESEO) và thử nghiệm CubeSat liên kết với STARlab Torino.
-url: https://site.unibo.it
-src: https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
-p: Marco Bosco | Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
-p: Alfredo Locarini | Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
-p: Andrea Curatolo | Chưa rõ — đồng tác giả bài u3S và STARlab (2024) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
+topics: Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp
+url: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors
+src: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors
+p: David Bernacchia | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/david.bernacchia/en
+p: Mario Castro | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/mario.castro/en
+p: Matteo Dall'Olio | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/matteo.dallolio3/en
+p: Domenico De Salvio | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/domenico.desalvio2/en
+p: Giulia Fratoni | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/giulia.fratoni2/en
+p: Gioia Fusaro | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/gioia.fusaro/en
+p: Marco Gagliardi | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/marco.gagliardi3/en
+p: Giulia Galteri | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/giulia.galteri/en
+p: Samuele Luca Gould | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/samueleluca.gould/en
+p: Carolina Magrini | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/carolina.magrini3/en
+p: Assia Mauro | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/assia.mauro2/en
+p: Ilaria Maria Paponetti | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/ilaria.paponetti2/en
+p: Samuele Rubino | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/samuele.rubino2/en
+p: Riccardo Russo | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/riccardo.russo19/en
+p: Francesco Semprucci | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/francesco.semprucci2/en
+p: Muhammad Shahbaz | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/muhammad.shahbaz42/en
+p: Matteo Spinelli | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/matteo.spinelli5/en
+p: Zia Uddin | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/zia.uddin3/en
+p: Craig Jonathan Webb | Nghiên cứu sau tiến sĩ (Research fellow) | https://www.unibo.it/sitoweb/craigjonathan.webb/en
 
-#unit Giảng viên Hệ thống hàng không vũ trụ theo danh bạ MUR (SSD IIND-01/E, 12/2026)
+#unit DIN — Nghiên cứu sinh (PhD students)
 kind: Nhóm nghiên cứu
-parent: Università di Bologna
-topics: Giảng viên và nghiên cứu viên ngành IIND-01/E theo danh bạ quốc gia của Bộ Đại học Ý.
-url: https://cercauniversita.mur.gov.it/
-src: https://cercauniversita.mur.gov.it/
-p: Luis Antonio Gomez Casajus | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA INDUSTRIALE | https://cercauniversita.mur.gov.it/
-p: Riccardo Lasagni Manghi | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (IIND-01/E), INGEGNERIA INDUSTRIALE | https://cercauniversita.mur.gov.it/
-p: Marco Sagliano | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (IIND-01/E), Ingegneria Industriale | https://cercauniversita.mur.gov.it/
-p: Marco Zannoni | Phó giáo sư (Professore associato) — danh bạ MUR (IIND-01/E), Ingegneria Industriale | https://cercauniversita.mur.gov.it/
+topics: Nhánh: Kỹ thuật vũ trụ & cơ khí công nghiệp
+url: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors
+src: https://ingegneriaindustriale.unibo.it/en/department/organisation-and-people/phd-students-research-fellows-adjunct-professors
+p: Ateeque Ahmed | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ateeque.ahmed2/en
+p: Ahsan Ali | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ahsan.ali29/en
+p: Giulia Babbi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giulia.babbi4/en
+p: Samuele Baldini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/samuele.baldini2/en
+p: Cesare Maria Balzani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/cesaremaria.balzani/en
+p: Davide Banzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.banzi4/en
+p: Marco Barbieri | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marco.barbieri33/en
+p: Giorgia Bartolotti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giorgia.bartolotti2/en
+p: Davide Bassani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.bassani4/en
+p: Enrico Basso | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/e.basso/en
+p: Anna Berger | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/anna.berger3/en
+p: Pietro Binni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/pietro.binni2/en
+p: Johan Birnie Hernández | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/johan.birnie2/en
+p: Ivan Boschi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ivan.boschi3/en
+p: Filippo Brasina | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/filippo.brasina2/en
+p: Daniela Bruno | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/daniela.bruno8/en
+p: Beatrice Bulzacca | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/beatrice.bulzacca2/en
+p: Emanuele Caligari | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/emanuele.caligari/en
+p: Giulio Callegaro | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giulio.callegaro2/en
+p: Simone Cantarelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/simone.cantarelli3/en
+p: Yuhan Cao | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/yuhan.cao2/en
+p: Lorenzo Capetta | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.capetta/en
+p: Silvia Casadei | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/silvia.casadei21/en
+p: Cristian Cascioli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/cristian.cascioli2/en
+p: Pietro Cassottana | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/pietro.cassottana2/en
+p: Linda Castagnini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/linda.castagnini2/en
+p: Filippo Maria Cataldo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/filippomaria.cataldo/en
+p: Marco Cescon | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marco.cescon3/en
+p: Andrea Cestone | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.cestone2/en
+p: Cristina Chieffo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/cristina.chieffo2/en
+p: Lorenzo Chinaglia | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.chinaglia3/en
+p: Erik Cilia | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/erik.cilia/en
+p: Alessio Ruben Cogo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessioruben.cogo2/en
+p: Giulia Colombini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giulia.colombini6/en
+p: Luca Consoli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/luca.consoli3/en
+p: Angelica Cortellini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/angelica.cortellini/en
+p: Rocco De Ciantis | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/rocco.deciantis2/en
+p: Gabriella Adele D'Errico | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gabriella.derrico4/en
+p: Marella De Santis | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marella.desantis2/en
+p: Alessandro De Toni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/a.detoni/en
+p: Pasquale Di Nardo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/pasquale.dinardo2/en
+p: Sofia Di Scipio | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sofia.discipio2/en
+p: Diego Donnini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/diego.donnini2/en
+p: Dario D'Orsi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/dario.dorsi2/en
+p: Hadi Eidinejad | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hadi.eidinejad2/en
+p: Gioele Esposito | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gioele.esposito2/en
+p: Pietro Fabbri | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/pietro.fabbri14/en
+p: Tommaso Fadda | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/tommaso.fadda2/en
+p: Francesco Felicioni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesco.felicioni3/en
+p: Andrea Ferrari | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.ferrari52/en
+p: Aurora Ferrari | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/aurora.ferrari5/en
+p: Lorenzo Ferrari | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.ferrari28/en
+p: Salvatore Fici | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/salvatore.fici2/en
+p: Lorenzo Folino | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.folino/en
+p: Matteo Fonsetti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/matteo.fonsetti2/en
+p: Andrea Formosi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.formosi/en
+p: Filippo Gaiba | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/filippo.gaiba2/en
+p: Giacomo Gentilini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giacomo.gentilini3/en
+p: Chiara Gianassi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/chiara.gianassi2/en
+p: Luigi Giordani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/luigi.giordani/en
+p: Edoardo Giuliani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/edoardo.giuliani5/en
+p: Francesca Giuliani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.giuliani14/en
+p: Irene Giusti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/irene.giusti4/en
+p: Hamidreza Golesorkhi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hamidreza.golesorkhi/en
+p: Gianmarco Grippo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gianmarco.grippo2/en
+p: Alice Grossi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alice.grossi11/en
+p: Atefeh Sadat Hosseini Sharif | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/atefehsadat.hossein2/en
+p: Amir Komijani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/amir.komijani2/en
+p: Nicola Lai | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/nicola.lai5/en
+p: Mirco Lenzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mirco.lenzi2/en
+p: Yongkang Li | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/yongkang.li2/en
+p: Wuxin Liu | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/wuxin.liu2/en
+p: Andrea Lucarini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.lucarini2/en
+p: Alessandro Lunedei | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessandro.lunedei4/en
+p: Mattia Lusini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mattia.lusini2/en
+p: Minghui Ma | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/minghui.ma2/en
+p: Lorenzo Magnani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.magnani9/en
+p: Mattia Magnani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mattia.magnani12/en
+p: Mariangela Marino | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mariangela.marino2/en
+p: Lorenzo Marmotta | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.marmotta2/en
+p: Riccardo Mazzotti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/riccardo.mazzotti4/en
+p: Gianmarco Milan | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gianmarco.milan/en
+p: Riccardo Minnozzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/riccardo.minnozzi/en
+p: Andrea Montalti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.montalti8/en
+p: Matteo Monti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/matteo.monti39/en
+p: Francesca Montigiani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.montigiani/en
+p: Camilla Morbidelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/camilla.morbidelli/en
+p: Giorgio Naim | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giorgio.naim2/en
+p: Hamed Namdar | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/hamed.namdar2/en
+p: Nhu Toan Nguyen | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/nhutoan.nguyen/en
+p: Alessia Nora | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alessia.nora3/en
+p: Julien Ntede Florent | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/julien.ntedeflorent2/en
+p: Thomas Oliva | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/thomas.oliva2/en
+p: Federico Omicini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/federico.omicini2/en
+p: Sebastien Origer | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sebastien.origer/en
+p: Ilkay Turac Ozcelik | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ilkayturac.ozcelik2/en
+p: Baran Özdemir | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/baran.ozdemir2/en
+p: Andrea Paffetti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/andrea.paffetti/en
+p: Giacomo Paialunga | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giacomo.paialunga3/en
+p: Stefano Palmiotto | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/stefano.palmiotto/en
+p: Davide Pancaldi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.pancaldi9/en
+p: Paola Papaleo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/paola.papaleo4/en
+p: Margherita Pasini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/margherita.pasini4/en
+p: Anna Pedretti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/anna.pedretti4/en
+p: Pietro Perilli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/pietro.perilli2/en
+p: Simone Petrella | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/simone.petrella4/en
+p: Giacomo Petroselli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giacomo.petroselli2/en
+p: Samuele Piandoro | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/samuele.piandoro2/en
+p: Giovanni Pignoni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giovanni.pignoni2/en
+p: Matteo Piunti | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/matteo.piunti2/en
+p: Costantino Piva | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/costantino.piva2/en
+p: Xinghan Qiu | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/xinghan.qiu2/en
+p: Saverio Quaranta | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/saverio.quaranta/en
+p: Alex Ravaioli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alex.ravaioli2/en
+p: Eric Ravaioli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/eric.ravaioli2/en
+p: Marco Ricci | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marco.ricci42/en
+p: Dario Rimondini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/dario.rimondini2/en
+p: Davide Romani | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.romani6/en
+p: Manuel Romeo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/manuel.romeo2/en
+p: Tommaso Romoli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/tommaso.romoli2/en
+p: Francesca Rosati | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/francesca.rosati11/en
+p: Mario Russo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/mario.russo10/en
+p: Clelia Salese | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/clelia.salese2/en
+p: Rahil Sarwar | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/rahil.sarwar2/en
+p: Ivan Savini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ivan.savini3/en
+p: Marcello Savini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/marcello.savini2/en
+p: Stefano Scaiola | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/stefano.scaiola3/en
+p: Federico Scalera | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/federico.scalera/en
+p: Davide Scampamorte | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/davide.scampamorte2/en
+p: Riccardo Siena | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/riccardo.siena2/en
+p: Gabriele Sirri | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/gabriele.sirri4/en
+p: Valentino Solfrini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/valentino.solfrini2/en
+p: Ernesto Sozio | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/ernesto.sozio2/en
+p: Sergio Spagnuolo | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/sergio.spagnuolo2/en
+p: Lorenzo Suozzi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/lorenzo.suozzi2/en
+p: Virginia Tardini | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/virginia.tardini2/en
+p: Giovanni Tauro | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giovanni.tauro2/en
+p: Tommaso Ternelli | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/tommaso.ternelli/en
+p: Luca Tricarico | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/luca.tricarico2/en
+p: Erica Turchi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/erica.turchi/en
+p: Alberto Vagnoni | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/alberto.vagnoni3/en
+p: Michele Vasile | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/michele.vasile/en
+p: Giuliano Vinci | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/giuliano.vinci/en
+p: Alessandro Vitali | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/a.vitali/en
+p: Simone Vitellaro | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/simone.vitellaro2/en
+p: Rohit Kumar Yadav | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/rohitkumar.yadav3/en
+p: Yaldasadat Yarandi | Nghiên cứu sinh (PhD student) | https://www.unibo.it/sitoweb/yaldasadat.yarandi2/en
 
 @inst Università di Napoli Federico II — Dipartimento di Ingegneria Industriale (Space)
 city: napoli

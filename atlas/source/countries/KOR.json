@@ -1,0 +1,185 @@
+{
+ "cities": [
+  {
+   "id": "seoul",
+   "city": "Seoul",
+   "coordinates": [
+    126.95,
+    37.46
+   ],
+   "institutions": [
+    {
+     "name": "Seoul National University (SNU) — Astronomy Program",
+     "type": "university",
+     "research": "Vật lý Mặt Trời, vũ trụ học quan sát và lý thuyết, thiên hà, lỗ đen siêu nặng, hình thành sao và hành tinh, hóa học thiên văn.",
+     "url": "https://astron.snu.ac.kr/",
+     "coverage": "leaders",
+     "structure": "Chương trình Thiên văn học thuộc Khoa Vật lý & Thiên văn, Đại học Quốc gia Seoul (SNU).",
+     "structureUrl": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/",
+     "scopeNote": "Gồm toàn bộ 11 giáo sư cơ hữu trên trang faculty chính thức (bỏ giáo sư danh dự, thỉnh giảng và cựu giáo sư).",
+     "units": [
+      {
+       "name": "SNU Astronomy — Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý Mặt Trời, thiên hà, vũ trụ học, sao và hệ hành tinh.",
+       "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jongchul Chae",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Myungshin Im",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Woong-Tae Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Jounghun Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Jong-Hak Woo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Masateru Ishiguro",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Sung-Chul Yoon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Sascha Trippe",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Jeong Eun Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Ho Seong Hwang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         },
+         {
+          "name": "Jubee Sohn",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Yonsei University — Department of Astronomy",
+     "type": "university",
+     "research": "Động lực học không gian, tiến hóa thiên hà, sao và vũ trụ học.",
+     "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn học, Đại học Yonsei.",
+     "structureUrl": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3",
+     "scopeNote": "Trích xuất từ danh bạ BK21 chính thức lọc riêng Khoa Thiên văn học.",
+     "units": [
+      {
+       "name": "Department of Astronomy — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Tiến hóa thiên hà, sao, động lực học vũ trụ.",
+       "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sang-Young Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Sukyoung K. Yi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Suk-Jin Yoon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Aeree Chung",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Chandeok Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Myungkook James Jee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Taysun Kimm",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "June Gyu Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Hancheol Cho",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         },
+         {
+          "name": "Minjin Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

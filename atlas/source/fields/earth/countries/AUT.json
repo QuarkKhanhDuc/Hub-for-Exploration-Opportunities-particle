@@ -252,6 +252,596 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Universität Wien — Institut für Meteorologie und Geophysik (IMG)",
+     "type": "university",
+     "research": "Khí tượng học, dự báo thời tiết số, chẩn đoán khí hậu, vận chuyển khí quyển, địa chấn học và địa vật lý môi trường.",
+     "url": "https://img.univie.ac.at/en/",
+     "coverage": "partial",
+     "structure": "6 nhóm nghiên cứu công bố danh sách nhân sự tại Viện Khí tượng và Địa vật lý (IMG), Đại học Vienna.",
+     "structureUrl": "https://img.univie.ac.at/en/",
+     "scopeNote": "Tổng hợp từ 6 trang nhóm chính thức của IMG; loại bỏ giáo sư nghỉ hưu (i.R.), khách mời và mục cựu thành viên (Old Friends).",
+     "units": [
+      {
+       "name": "IMG — Seismology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/geophysics/seismology/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mohsen Kazemnia Kakhki",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/geophysics/seismology/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/geophysics/seismology/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IMG — Environmental Geophysics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chi Zhang",
+          "role": "Phó giáo sư (Assoz. Prof. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Nidhal Aga",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Nils Haneklaus",
+          "role": "Nghiên cứu viên (Dr. -Ing.)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Yu Zhang",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Tengjiao Du",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Zixuan Huo",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Jiale Li",
+          "role": "Nghiên cứu viên (Prof. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Wen Liu",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Bin Wang",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         },
+         {
+          "name": "Junwen Zhou",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/environmental-geophysics/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IMG — Atmospheric Transport Processes (FlexTeam)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/atmospheric-transport-processes/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Stohl",
+          "role": "Trưởng nhóm nghiên cứu (Team Leader)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=5540"
+         },
+         {
+          "name": "Michael Blaschek",
+          "role": "Nghiên cứu viên cao cấp (Senior Scientist)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=28753"
+         },
+         {
+          "name": "Marina Dütsch",
+          "role": "Nghiên cứu viên cao cấp (Senior Scientist)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=113391"
+         },
+         {
+          "name": "Alessandra Cera",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1014900"
+         },
+         {
+          "name": "Ioanna Evangelou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1003442"
+         },
+         {
+          "name": "Seyed Omid Nabavi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=55814"
+         },
+         {
+          "name": "Anjumol Raju",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1006239"
+         },
+         {
+          "name": "Miguel Santana De Freitas Amaral",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1025138"
+         },
+         {
+          "name": "Martin Vojta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=111597"
+         },
+         {
+          "name": "Sophie Luise Wittig",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1006072"
+         },
+         {
+          "name": "Francesca Carmela Papatola",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1013318"
+         },
+         {
+          "name": "Alina Reininger",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1008416"
+         },
+         {
+          "name": "Sophie Scharinger",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=111948"
+         },
+         {
+          "name": "Rakesh Subramanian",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1003102"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/atmospheric-transport-processes/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IMG — Experimental Meteorology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/experimentelle-meteorologie/mitarbeiterinnen",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manfred Dorninger",
+          "role": "Trợ lý giáo sư (Ass.-Prof. Mag. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/experimentelle-meteorologie/mitarbeiterinnen"
+         },
+         {
+          "name": "Lena Marie Predl",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/experimentelle-meteorologie/mitarbeiterinnen"
+         },
+         {
+          "name": "Daniel Schützenhofer",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/experimentelle-meteorologie/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/experimentelle-meteorologie/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IMG — Climate Diagnosis",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leopold Haimberger",
+          "role": "Giáo sư (Univ.-Prof. Mag. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         },
+         {
+          "name": "Shirin Elisabeth Hamzeh Marand",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         },
+         {
+          "name": "Michael Mayer",
+          "role": "Nghiên cứu viên (Mag. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         },
+         {
+          "name": "Hamish Prince",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         },
+         {
+          "name": "Ulrich Voggenberger",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         },
+         {
+          "name": "Susanna Winkelbauer",
+          "role": "Nghiên cứu viên (Dr.)",
+          "url": "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/climate-diagnosis/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IMG — Numerical Weather Prediction & Data Assimilation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí tượng học & địa vật lý",
+       "url": "https://img.univie.ac.at/en/research/nwp/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Weißmann",
+          "role": "Giáo sư (Univ.-Prof. Mag. Dr.)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Giorgio Doglioni",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Magdalena Fritz",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Philipp Griewank",
+          "role": "Nghiên cứu viên (Dr.)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Robin Pilch Kedzierski",
+          "role": "Nghiên cứu viên (Dr.)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Stefano Serafin",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Georgios Thalassinos",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Kaushambi Jyoti",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         },
+         {
+          "name": "Yingdi Yi",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://img.univie.ac.at/en/research/nwp/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://img.univie.ac.at/en/research/nwp/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "innsbruck",
+   "city": "Innsbruck",
+   "coordinates": [
+    11.39,
+    47.27
+   ],
+   "institutions": [
+    {
+     "name": "Universität Innsbruck — Department of Atmospheric and Cryospheric Sciences (ACINN)",
+     "type": "university",
+     "research": "Khoa học khí quyển, khí tượng học núi cao, băng hà học, tuyết và động lực học khí hậu.",
+     "url": "https://www.uibk.ac.at/en/acinn/people/",
+     "coverage": "partial",
+     "structure": "Khoa Khoa học Khí quyển và Băng quyển (ACINN), Đại học Innsbruck.",
+     "structureUrl": "https://www.uibk.ac.at/en/acinn/people/",
+     "scopeNote": "Các giảng viên, nhà khoa học, postdoc và nghiên cứu sinh niêm yết trên trang danh bạ ACINN kèm liên kết hồ sơ cá nhân uibk.ac.at; loại trừ mục nghỉ hưu (retired/i.R.), cựu thành viên (former members), cố vấn hành chính và kỹ sư thiết bị.",
+     "units": [
+      {
+       "name": "ACINN — Khí quyển & băng quyển",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Khoa học khí quyển & băng quyển",
+       "url": "https://www.uibk.ac.at/en/acinn/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Karl",
+          "role": "Giáo sư (Univ.-Prof. DI Dr.)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/thomas-karl/"
+         },
+         {
+          "name": "Ulrike Nickus",
+          "role": "Trợ lý giáo sư (Ass. Prof. Dr.)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/ulrike-nickus/"
+         },
+         {
+          "name": "Thomas Spengler",
+          "role": "Giáo sư (Univ.-Prof. Dr.)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/thomas-spengler/"
+         },
+         {
+          "name": "Lindsey Nicholson",
+          "role": "Trợ lý giáo sư (Ass. Prof.)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/lindsey-nicholson/"
+         },
+         {
+          "name": "Ivana Stiperski",
+          "role": "Phó giáo sư (Assoz. Prof. Dr.)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/ivana-stiperski/"
+         },
+         {
+          "name": "Nikolina Ban",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/nikolina-ban/"
+         },
+         {
+          "name": "Emily Collier",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/emily-collier/"
+         },
+         {
+          "name": "Fiona Fix",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/fiona-fix/"
+         },
+         {
+          "name": "Mauro Ghirardelli",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/mauro-ghirardelli/"
+         },
+         {
+          "name": "Alexander Gohm",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/alexander-gohm/"
+         },
+         {
+          "name": "Xianjun He",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/xianjun-he/"
+         },
+         {
+          "name": "Werner Jud",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/werner-jud/"
+         },
+         {
+          "name": "Christian Lamprecht",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/christian-lamprecht/"
+         },
+         {
+          "name": "Karl Lapo",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/karl-lapo/"
+         },
+         {
+          "name": "Manuela Lehner",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/manuela-lehner/"
+         },
+         {
+          "name": "Andrea Marcheggiani",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/andrea-marcheggiani/"
+         },
+         {
+          "name": "Georg Mayr",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/georg-mayr/"
+         },
+         {
+          "name": "Alzbeta Medvedova",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/alzbeta-medvedova/"
+         },
+         {
+          "name": "Samuele Mosso",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/samuele-mosso/"
+         },
+         {
+          "name": "Sarah Paratoni",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/sarah-paratoni/"
+         },
+         {
+          "name": "Robert Peal",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/robert-peal/"
+         },
+         {
+          "name": "Arianna Peron",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/arianna-peron/"
+         },
+         {
+          "name": "Christian Posch",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/christian-posch/"
+         },
+         {
+          "name": "Rainer Prinz",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/rainer-prinz/"
+         },
+         {
+          "name": "Andreas Rauchoecker",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/andreas-rauchoecker/"
+         },
+         {
+          "name": "Niklas Richter",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/niklas-richter/"
+         },
+         {
+          "name": "Sabo Rubner",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/sabo-rubner/"
+         },
+         {
+          "name": "Beth Saunders",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/beth-saunders/"
+         },
+         {
+          "name": "Judith Schmack",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/judith-schmack/"
+         },
+         {
+          "name": "Patrick Schmitt",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/patrick-schmitt/"
+         },
+         {
+          "name": "Lilian Schuster",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/lilian-schuster/"
+         },
+         {
+          "name": "Marie Schroeder",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/marie-schroeder/"
+         },
+         {
+          "name": "Michael Stichaner",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/michael-stichaner/"
+         },
+         {
+          "name": "Isabell Stucke",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/isabell-stucke/"
+         },
+         {
+          "name": "Elias Wahl",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/elias-wahl/"
+         },
+         {
+          "name": "Annelies Voordendag",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/annelies-voordendag/"
+         },
+         {
+          "name": "Helen Ward",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/helen-ward/"
+         },
+         {
+          "name": "Maja Wedel",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/maja-wedel/"
+         },
+         {
+          "name": "Christian Wild",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/christian-wild/"
+         },
+         {
+          "name": "Georg Kaser",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/georg-kaser/"
+         },
+         {
+          "name": "Michael Kuhn",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/michael-kuhn/"
+         },
+         {
+          "name": "Mathias Rotach",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/mathias-rotach/"
+         },
+         {
+          "name": "Gaspard Simonet",
+          "role": "Nghiên cứu viên / NCS (Researcher / PhD student)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/gaspard-simonet/"
+         },
+         {
+          "name": "Martin Tiefengraber",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.uibk.ac.at/en/acinn/people/martin-tiefengraber/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uibk.ac.at/en/acinn/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }

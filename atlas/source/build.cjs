@@ -1,17 +1,38 @@
 const fs = require('fs');
 const d3 = require('./d3.cjs');
 const data = JSON.parse(fs.readFileSync('countries.geojson','utf8'));
-// World views: Europe (default), North America, and World.
+// World views: 6 global regions (Europe default, North America, Asia-Pacific, Latin America, MENA & Africa, World).
 const focusEu = {type:'MultiPoint',coordinates:[[-22,35],[40,35],[-22,70.5],[40,70.5],[10,71.5],[10,34]]};
 const projEu = d3.geoConicConformal().parallels([40,65]).rotate([-12,0]).fitExtent([[20,16],[1180,744]],focusEu).clipExtent([[0,0],[1200,760]]);
 const pathEu = d3.geoPath(projEu);
 const focusNa = {type:'MultiPoint',coordinates:[[-168,14],[-52,14],[-168,72],[-52,72],[-100,74],[-100,13]]};
 const projNa = d3.geoConicConformal().parallels([25,55]).rotate([98,0]).clipAngle(88).fitExtent([[20,16],[1180,744]],focusNa).clipExtent([[0,0],[1200,760]]);
 const pathNa = d3.geoPath(projNa);
+const focusApac = {type:'MultiPoint',coordinates:[[50,55],[180,55],[50,-48],[180,-48],[115,56],[115,-49]]};
+const projApac = d3.geoNaturalEarth1().rotate([-115,0]).fitExtent([[20,16],[1180,744]],focusApac).clipExtent([[0,0],[1200,760]]);
+const pathApac = d3.geoPath(projApac);
+const focusLatam = {type:'MultiPoint',coordinates:[[-100,26],[-33,26],[-100,-56],[-33,-56],[-66,27],[-66,-57]]};
+const projLatam = d3.geoNaturalEarth1().rotate([70,0]).fitExtent([[20,16],[1180,744]],focusLatam).clipExtent([[0,0],[1200,760]]);
+const pathLatam = d3.geoPath(projLatam);
+const focusMenaAf = {type:'MultiPoint',coordinates:[[-18,40],[64,40],[-18,-36],[64,-36],[20,41],[20,-37]]};
+const projMenaAf = d3.geoNaturalEarth1().rotate([-20,0]).fitExtent([[20,16],[1180,744]],focusMenaAf).clipExtent([[0,0],[1200,760]]);
+const pathMenaAf = d3.geoPath(projMenaAf);
 const projWorld = d3.geoNaturalEarth1().fitExtent([[16,16],[1184,744]],{type:'Sphere'});
 const pathWorld = d3.geoPath(projWorld);
+const REGIONS = ['eu','na','apac','latam','mena_af','world'];
+const REGION_PROJS = {eu:[projEu,pathEu],na:[projNa,pathNa],apac:[projApac,pathApac],latam:[projLatam,pathLatam],mena_af:[projMenaAf,pathMenaAf],world:[projWorld,pathWorld]};
 const roundD = d => (d||'').replace(/-?\d+\.\d+/g, m => (+m).toFixed(1));
-const NA_CODES = new Set(['CAN','USA','MEX','GTM','BLZ','HND','SLV','NIC','CRI','PAN','CUB','JAM','HTI','DOM','BHS','PRI','GRL']);
+const EU_EXTRA = new Set(['ARM','AZE','CYP','CYN','GEO','TUR']);
+const NA_ONLY = new Set(['CAN','USA','MEX','GRL']);
+function regionOf(f){
+ const code = f.properties.ADM0_A3, cont = f.properties.CONTINENT, sub = f.properties.SUBREGION;
+ if(cont==='Europe' || EU_EXTRA.has(code)) return 'eu';
+ if(NA_ONLY.has(code)) return 'na';
+ if(cont==='South America' || (cont==='North America' && (sub==='Caribbean' || sub==='Central America'))) return 'latam';
+ if(cont==='Africa' || (sub==='Western Asia' && !EU_EXTRA.has(code)) || code==='IRN') return 'mena_af';
+ if(cont==='Oceania' || cont==='Asia') return 'apac';
+ return 'other';
+}
 // label anchor: pole of inaccessibility (grid search) of the largest projected polygon of a country
 function labelPoint(f, proj){
  const geom=f.geometry;const polys=geom.type==='Polygon'?[geom.coordinates]:geom.type==='MultiPolygon'?geom.coordinates:[];
@@ -175,8 +196,33 @@ for(const fld of fs.existsSync('fields')?fs.readdirSync('fields'):[]){const d={}
 {const people=[];const walk=o=>{if(Array.isArray(o))o.forEach(walk);else if(o&&typeof o==='object'){for(const k of ['people','external'])if(Array.isArray(o[k]))o[k].forEach(p=>{if(p&&p.name&&p.url)people.push(p)});Object.values(o).forEach(walk)}};walk(FIELDS);
  const n={};people.forEach(p=>n[p.url]=(n[p.url]||0)+1);people.forEach(p=>{if(p.profile===undefined)p.profile=n[p.url]===1});
  const own=people.filter(p=>p.profile).length;console.log('Personal links: '+own+' / '+people.length);}
-// Gắn nhóm vai trò cho từng người (k) để giao diện tách người có thể hướng dẫn khỏi nghiên cứu sinh.
-{const {roleClass}=require('./tools/roles.cjs');const cnt={};const walk=o=>{if(Array.isArray(o))o.forEach(walk);else if(o&&typeof o==='object'){for(const k of ['people','external'])if(Array.isArray(o[k]))o[k].forEach(p=>{if(p&&p.name){p.k=k==='external'&&roleClass(p.role)!=='student'?'guest':roleClass(p.role);cnt[p.k]=(cnt[p.k]||0)+1}});Object.values(o).forEach(walk)}};walk(FIELDS);console.log('Roles:',JSON.stringify(cnt));}
+// Country-aware role classification + institution kind tagging (institution vs registry_bucket).
+const {roleClass}=require('./tools/roles.cjs');
+const {auditAtlas,BUCKET_RE}=require('./tools/audit.cjs');
+{const cnt={};
+ for(const countries of Object.values(FIELDS)){
+  for(const [code,c] of Object.entries(countries)){
+   for(const city of c.cities||[]){
+    for(const inst of city.institutions||[]){
+     inst.instKind = BUCKET_RE.test(inst.name) ? 'registry_bucket' : 'institution';
+     for(const u of inst.units||[]){
+      const r=u.researchers||{};
+      for(const k of ['people','external']){
+       for(const p of r[k]||[]){
+        if(p&&p.name){
+         const rc=roleClass(p.role,code);
+         p.k=k==='external'&&rc!=='student'?'guest':rc;
+         cnt[p.k]=(cnt[p.k]||0)+1;
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ console.log('Roles:',JSON.stringify(cnt));
+}
 const finlandGeometry = JSON.parse(fs.readFileSync('finland-geometry.json','utf8'));
 const vietnamIslands = JSON.parse(fs.readFileSync('vietnam-islands.json','utf8'));
 const usaStatesGeo = fs.existsSync('geometry/USA-states.json') ? JSON.parse(fs.readFileSync('geometry/USA-states.json','utf8')) : null;
@@ -205,6 +251,7 @@ function autoViewBox(detailProjection, detailFeature, cities){
  const L=Math.min(...xs)-pad, T=Math.min(...ys)-pad, W=Math.max(...xs)-L+pad, H=Math.max(...ys)-T+pad;
  return W/H<1.25 ? [L,T,W,H].map(v=>+v.toFixed(1)).join(' ') : undefined;
 }
+const countryReg = {};
 const countries = data.features.map(f0 => {
  const isVietnam = f0.properties.ADM0_A3==='VNM';
  const isUsa = f0.properties.ADM0_A3==='USA';
@@ -276,15 +323,24 @@ const countries = data.features.map(f0 => {
   }
  }
  const code = f.properties.ADM0_A3;
+ const reg = regionOf(f);
+ countryReg[code] = reg;
  const dEu = pathEu(f) || '';
- const dNa = roundD(pathNa(f));
  const dWorld = roundD(pathWorld(f));
  if(!dWorld) return '';
  const LPO={RUS:[44,57]};
- const lpEu = (cds.length||pc) ? (LPO[code] ? [...projEu(LPO[code]).map(v=>+v.toFixed(1)),40] : labelPoint(f, projEu)) : null;
- const lpNa = (cds.length||pc) ? labelPoint(f, projNa) : null;
- const lpWorld = (cds.length||pc) ? labelPoint(f, projWorld) : null;
- return `<path class="country${cd?' has-data':''}${pc?' has-prog':''}"${dEu?` d="${dEu}"`:' style="display:none"'} data-d-eu="${dEu}" data-d-na="${dNa}" data-d-world="${dWorld}" data-code="${code}" data-reg="${NA_CODES.has(code)?'na':'eu'}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lpEu?` data-lp="${lpEu.join(',')}" data-lp-eu="${lpEu.join(',')}"`:''}${lpNa?` data-lp-na="${lpNa.join(',')}"`:''}${lpWorld?` data-lp-world="${lpWorld.join(',')}"`:''}><title>${esc(name)}</title></path>`;
+ const ds = {}, lpAttrs = [];
+ for(const r of REGIONS){
+  const [pj, pt] = REGION_PROJS[r];
+  const dVal = r==='eu' ? dEu : r==='world' ? dWorld : roundD(pt(f));
+  ds[r] = dVal;
+  if(cds.length || pc){
+   const lp = (r==='eu' && LPO[code]) ? [...pj(LPO[code]).map(v=>+v.toFixed(1)),40] : labelPoint(f, pj);
+   if(lp) lpAttrs.push(`data-lp-${r}="${lp.join(',')}"`);
+  }
+ }
+ const lpDefault = (lpAttrs.find(a=>a.startsWith('data-lp-eu="'))||'').replace('data-lp-eu=','data-lp=');
+ return `<path class="country"${dEu?` d="${dEu}"`:' style="display:none"'}${REGIONS.map(r=>` data-d-${r}="${ds[r]}"`).join('')} data-code="${code}" data-reg="${reg}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lpDefault?' '+lpDefault:''}${lpAttrs.length?' '+lpAttrs.join(' '):''}><title>${esc(name)}</title></path>`;
 }).join('\n');
 const template = fs.readFileSync('template.html','utf8');
 const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en.json','utf8')) : {};
@@ -297,9 +353,121 @@ const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en
 }
 for(const F of Object.values(FIELDS)) for(const [code,cd] of Object.entries(F)) if(!cd.cities.every(city => city.point?.every(Number.isFinite))) throw new Error('Missing map coordinates: '+code);
 for(const [code,pc] of Object.entries(progData.countries)) if(!pc.cities.every(city => city.point?.every(Number.isFinite))) throw new Error('Missing programme map coordinates: '+code);
+// Run automated audit gate before emitting dist/.
+auditAtlas({ FIELDS, progData, countryReg, regions: REGIONS, reportPath: 'coverage/AUDIT-REPORT.md' });
+
+// Build compact SUMMARY object for instant initial map & stats rendering (lazy-load full data from data/).
+const nameKey = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/,?\s*\b(jr|sr|ii|iii|iv)\b\.?$/i,'').replace(/[^a-z0-9\u0370-\u03ff\u0400-\u04ff]+/g,' ').trim();
+const PROG_TAGS = {
+ astro:['astrophysics','astronomy','cosmology','astroparticle','planetary','space-science'],
+ sat:['satellite-technology'],
+ rs:['remote-sensing'],
+ earth:['earth-sciences','climate','geology','oceanography','meteorology','hydrology','geophysics']
+};
+const SUMMARY = {
+ fields: Object.keys(FIELDS),
+ regions: REGIONS,
+ countryReg,
+ hasData: {},
+ stats: {},
+ prog: { checked: progData.checked, hasProg: {}, stats: {} }
+};
+for(const [fld, countriesObj] of Object.entries(FIELDS)){
+ const activeCountries = [];
+ for(const [code, c] of Object.entries(countriesObj)){
+  let hasP = false;
+  for(const city of c.cities||[]) for(const inst of city.institutions||[]) for(const u of inst.units||[]){
+   const r = u.researchers||{};
+   if((r.people?.length||0)+(r.external?.length||0)>0){ hasP = true; break; }
+  }
+  if(hasP) activeCountries.push(code);
+ }
+ SUMMARY.hasData[fld] = activeCountries.sort();
+ SUMMARY.stats[fld] = {};
+ for(const reg of REGIONS){
+  let nc=0, ni=0, iEmpty=0;
+  const people=new Set(), sup=new Set(), res=new Set();
+  for(const [code, c] of Object.entries(countriesObj)){
+   if(reg!=='world' && (countryReg[code]||'other')!==reg) continue;
+   let cHasP=false;
+   for(const city of c.cities||[]){
+    for(const inst of city.institutions||[]){
+     // Pre-pass inside institution to keep true homonyms with distinct personal URLs separate.
+     const urlsByNk = new Map();
+     for(const u of inst.units||[]){
+      const r=u.researchers||{};
+      for(const x of [...(r.people||[]),...(r.external||[])]){
+       if(x?.name && x.profile && x.url){
+        const nk=nameKey(x.name);
+        if(!urlsByNk.has(nk)) urlsByNk.set(nk,new Set());
+        urlsByNk.get(nk).add(x.url);
+       }
+      }
+     }
+     let instP=0;
+     for(const u of inst.units||[]){
+      const r=u.researchers||{};
+      for(const x of [...(r.people||[]),...(r.external||[])]){
+       if(!x?.name) continue;
+       instP++; cHasP=true;
+       const nk=nameKey(x.name);
+       const pk=(x.profile && x.url && (urlsByNk.get(nk)?.size||0)>1) ? `${nk}|${x.url}` : nk;
+       people.add(pk);
+       if(x.k==='staff') sup.add(pk);
+       if(x.k==='researcher') res.add(pk);
+      }
+     }
+     if(instP>0) ni++; else iEmpty++;
+    }
+   }
+   if(cHasP) nc++;
+  }
+  SUMMARY.stats[fld][reg] = {c:nc, i:ni, iEmpty, p:people.size, s:sup.size, r:res.size};
+ }
+}
+const normUni = s => s.replace(/\s*\(.*\)$/,'').replace(/[–—]/g,'—').trim();
+for(const fld of Object.keys(PROG_TAGS)){
+ const tags = PROG_TAGS[fld];
+ const inFld = p => p.fields.some(f=>tags.includes(f));
+ const allFldProgs = Object.values(progData.programmes).filter(inFld);
+ const pCountries = [...new Set(allFldProgs.flatMap(p=>p.sites.map(s=>s.country)))].sort();
+ SUMMARY.prog.hasProg[fld] = pCountries;
+ SUMMARY.prog.stats[fld] = {};
+ for(const reg of REGIONS){
+  const inReg = code => reg==='world' || (countryReg[code]||'other')===reg;
+  const matched = allFldProgs.filter(p=>p.sites.some(s=>inReg(s.country)));
+  const active = matched.filter(p=>p.status!=='paused');
+  const paused = matched.filter(p=>p.status==='paused');
+  const pc = new Set(active.flatMap(p=>p.sites.map(s=>s.country).filter(inReg))).size;
+  const pu = new Set(active.flatMap(p=>p.sites.filter(s=>inReg(s.country)).map(s=>normUni(s.institution)))).size;
+  const ps = active.filter(p=>p.scholarships?.length).length;
+  SUMMARY.prog.stats[fld][reg] = {pp:active.length, ppPaused:paused.length, pc, pu, ps};
+ }
+}
+
 if(process.env.DUMP_DATA) fs.writeFileSync(process.env.DUMP_DATA, JSON.stringify(countryData)); if(process.env.DUMP_FIELDS) fs.writeFileSync(process.env.DUMP_FIELDS, JSON.stringify(FIELDS));
-fs.writeFileSync('dist/index.html',template.replace('/* VIETNAM LABELS */',JSON.stringify(vietnamLabels)).replace('/* USA STATES */',JSON.stringify(usaStates)).replace('/* I18N */',JSON.stringify(I18N).replaceAll('<','\\u003c')).replace('/* COUNTRY DATA */',JSON.stringify(FIELDS).replaceAll('<','\\u003c')).replace('/* PROGRAMME DATA */',JSON.stringify(progData).replaceAll('<','\\u003c')).replace('<!-- MAP -->',`<path id="ocean" class="ocean" d="${pathEu({type:'Sphere'})}" data-d-eu="${pathEu({type:'Sphere'})}" data-d-na="${roundD(pathNa({type:'Sphere'}))}" data-d-world="${roundD(pathWorld({type:'Sphere'}))}"/><path id="grid" class="grid" d="${pathEu(d3.geoGraticule10())}" data-d-eu="${pathEu(d3.geoGraticule10())}" data-d-na="${roundD(pathNa(d3.geoGraticule10()))}" data-d-world="${roundD(pathWorld(d3.geoGraticule10()))}"/>${countries}`));
-console.log(`Built ${data.features.length} country/territory shapes.`);
+
+// Write split static assets into dist/data/ for lazy loading.
+fs.mkdirSync('dist/data/fields', {recursive:true});
+for(const [fld, countriesObj] of Object.entries(FIELDS)){
+ fs.mkdirSync(`dist/data/fields/${fld}`, {recursive:true});
+ for(const [code, c] of Object.entries(countriesObj)){
+  fs.writeFileSync(`dist/data/fields/${fld}/${code}.json`, JSON.stringify(c));
+ }
+}
+fs.writeFileSync('dist/data/programmes.json', JSON.stringify(progData));
+fs.writeFileSync('dist/data/i18n-en.json', JSON.stringify(I18N));
+fs.writeFileSync('dist/data/usa-states.json', JSON.stringify(usaStates));
+
+const sphere = {type:'Sphere'}, grat = d3.geoGraticule10();
+const oceanAttrs = REGIONS.map(r=>`data-d-${r}="${roundD(REGION_PROJS[r][1](sphere))}"`).join(' ');
+const gridAttrs = REGIONS.map(r=>`data-d-${r}="${roundD(REGION_PROJS[r][1](grat))}"`).join(' ');
+const outHtml = template
+ .replace('/* VIETNAM LABELS */', JSON.stringify(vietnamLabels))
+ .replace('/* SUMMARY DATA */', JSON.stringify(SUMMARY).replaceAll('<','\\u003c'))
+ .replace('<!-- MAP -->', `<path id="ocean" class="ocean" d="${roundD(pathEu(sphere))}" ${oceanAttrs}/><path id="grid" class="grid" d="${roundD(pathEu(grat))}" ${gridAttrs}/>${countries}`);
+fs.writeFileSync('dist/index.html', outHtml);
+console.log(`Built ${data.features.length} country/territory shapes. index.html=${(Buffer.byteLength(outHtml,'utf8')/1024/1024).toFixed(2)} MB (data split into dist/data/).`);
 const report=['# Các đơn vị nghiên cứu tại 7 cơ quan ở Phần Lan',`\nKiểm tra nguồn chính thức: ${unitData.checked}. Các mục phân biệt nhóm, phòng nghiên cứu, đài và trung tâm; không phải số nhóm độc lập để cộng gộp.\n`];
 for(const city of finland.cities) for(const institution of city.institutions){
  report.push(`## ${institution.name} — ${city.city}\n\n[Cơ cấu](${institution.structureUrl}): ${institution.structure}\n`);

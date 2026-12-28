@@ -1,0 +1,580 @@
+{
+ "cities": [
+  {
+   "id": "bengaluru",
+   "city": "Bengaluru",
+   "coordinates": [
+    77.59,
+    12.97
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Science (IISc) — Centre for Earth Sciences (CEaS)",
+     "type": "university",
+     "research": "Địa vật lý, địa động lực học thạch quyển, địa hóa đồng vị, cổ khí hậu, từ trường Trái Đất và hành tinh.",
+     "url": "https://ceas.iisc.ac.in/faculty/",
+     "coverage": "full",
+     "structure": "Trung tâm Khoa học Trái Đất (CEaS), IISc Bengaluru.",
+     "structureUrl": "https://ceas.iisc.ac.in/faculty/",
+     "scopeNote": "Toàn bộ giảng viên biên chế trên trang danh bạ chính thức ceas.iisc.ac.in/faculty/.",
+     "units": [
+      {
+       "name": "CEaS — Faculty",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý, địa hóa & cổ khí hậu",
+       "url": "https://ceas.iisc.ac.in/faculty/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Attreyee Ghosh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Binod Sreenivasan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Bramha Dutt Vishwakarma",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Pawan Bharadwaj",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Prosenjit Ghosh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Ramananda Chakrabarti",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Sajeev Krishnan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Sambuddha Misra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "Soumendu Sarkar",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "D Nagesh Kumar",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         },
+         {
+          "name": "James Connolly",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ceas.iisc.ac.in/faculty/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ceas.iisc.ac.in/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "city": "Mumbai",
+   "coordinates": [
+    72.88,
+    19.08
+   ],
+   "institutions": [
+    {
+     "name": "IIT Bombay — Department of Earth Sciences",
+     "type": "university",
+     "research": "Địa vật lý, địa chấn, địa chất kiến tạo, khoáng vật học và địa hóa học.",
+     "url": "https://www.geos.iitb.ac.in/people/current-faculty",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất, IIT Bombay.",
+     "structureUrl": "https://www.geos.iitb.ac.in/people/current-faculty",
+     "scopeNote": "Trích xuất từ geos.iitb.ac.in/people/current-faculty (tách biệt với tab thỉnh giảng, nghỉ hưu và hành chính).",
+     "units": [
+      {
+       "name": "Department of Earth Sciences — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Địa vật lý, địa chấn, kiến tạo và địa hóa.",
+       "url": "https://www.geos.iitb.ac.in/people/current-faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "George Mathew",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Prabhakar Naraga",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Anand Singh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Bharath Shekar",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Bivin Geo George",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Enamundram Chandrasekhar",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Gollapally Mohan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Hetu Sheth",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Jahnavi Punekar",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Kumar Hemant Singh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Malay Mukul",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Munukutla Radhakrishna",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Nibedita Rakshit",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Ramakrishnan Desikan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Rambabu Singh",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Sakthi Saravanan Chinnasamy",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Sameer Ranjan",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Santanu Banerjee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Satish Maurya",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Soumyajit Mukherjee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Srinivasa Rao Gangumalla",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Sudipta Dasgupta",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Suryendu Dutta",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Trilok Nath Singh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Vikram Vishal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Vivek Kumar",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Contact Information",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Quick Links",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         },
+         {
+          "name": "Useful Links",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.geos.iitb.ac.in/people/current-faculty"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geos.iitb.ac.in/people/current-faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "roorkee",
+   "city": "Roorkee",
+   "coordinates": [
+    77.89,
+    29.85
+   ],
+   "institutions": [
+    {
+     "name": "IIT Roorkee — Department of Earth Sciences",
+     "type": "university",
+     "research": "Địa chất học, địa vật lý ứng dụng, cổ sinh học và kiến tạo.",
+     "url": "https://iitr.ac.in/Departments/Earth%20Sciences%20Department/People/Faculty/index.html",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất, IIT Roorkee.",
+     "structureUrl": "https://iitr.ac.in/Departments/Earth%20Sciences%20Department/People/Faculty/index.html",
+     "scopeNote": "Trích xuất từ iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/index.html (loại Retired Faculty).",
+     "units": [
+      {
+       "name": "Department of Earth Sciences — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Địa chất, địa vật lý và cổ khí hậu.",
+       "url": "https://iitr.ac.in/Departments/Earth%20Sciences%20Department/People/Faculty/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sunil Bajpai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100301.html"
+         },
+         {
+          "name": "Sandeep Bhatt",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100886.html"
+         },
+         {
+          "name": "B. Bhattacharya",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100620.html"
+         },
+         {
+          "name": "G.J. Chakrapani",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100303.html"
+         },
+         {
+          "name": "Rajarshi Chakravarti",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100930.html"
+         },
+         {
+          "name": "Ashutosh Chamoli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100652.html"
+         },
+         {
+          "name": "Pallavi Chattopadhyay",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100711.html"
+         },
+         {
+          "name": "Ajanta Goswami",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100710.html"
+         },
+         {
+          "name": "Niptika Jana",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/101130.html"
+         },
+         {
+          "name": "Anand Joshi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100481.html"
+         },
+         {
+          "name": "R. Krishnamurti",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100382.html"
+         },
+         {
+          "name": "Abhayanand Singh Maurya",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100562.html"
+         },
+         {
+          "name": "Simanchal Padhy",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100924.html"
+         },
+         {
+          "name": "Champoungam Panmei",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100891.html"
+         },
+         {
+          "name": "Pitambar Pati",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100619.html"
+         },
+         {
+          "name": "Sarada Prasad Pradhan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100723.html"
+         },
+         {
+          "name": "Nachiketa Rai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100779.html"
+         },
+         {
+          "name": "Lopamudra Saha",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100621.html"
+         },
+         {
+          "name": "Ravi Sharma",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100747.html"
+         },
+         {
+          "name": "Vipul Silwal",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100840.html"
+         },
+         {
+          "name": "Dharmendra Pratap Singh",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100889.html"
+         },
+         {
+          "name": "Arun Singh",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/101086.html"
+         },
+         {
+          "name": "Pradeep Srivastava",
+          "role": "Giáo sư (Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100947.html"
+         },
+         {
+          "name": "Sudheer Kumar Tiwari",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/100890.html"
+         },
+         {
+          "name": "Giri Yellalacheruvu",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://iitr.ac.in/Departments/Earth Sciences Department/People/Faculty/101119.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iitr.ac.in/Departments/Earth%20Sciences%20Department/People/Faculty/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kanpur",
+   "city": "Kanpur",
+   "coordinates": [
+    80.33,
+    26.45
+   ],
+   "institutions": [
+    {
+     "name": "IIT Kanpur — Department of Earth Sciences",
+     "type": "university",
+     "research": "Địa chất cấu trúc, địa chấn, địa hóa, thủy văn và khoa học hành tinh.",
+     "url": "https://www.iitk.ac.in/es/index.php/faculty",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất, IIT Kanpur.",
+     "structureUrl": "https://www.iitk.ac.in/es/index.php/faculty",
+     "scopeNote": "Trích xuất từ iitk.ac.in/es/index.php/faculty (kèm liên kết hồ sơ cá nhân).",
+     "units": [
+      {
+       "name": "Department of Earth Sciences — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Địa chất, địa chấn, địa hóa và thủy văn.",
+       "url": "https://www.iitk.ac.in/es/index.php/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Debajyoti Paul",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-debajyoti-paul"
+         },
+         {
+          "name": "Javed N Malik",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-javed-n-malik"
+         },
+         {
+          "name": "Rajiv Sinha",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-rajiv-sinha"
+         },
+         {
+          "name": "Santanu Misra",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-santanu-misra"
+         },
+         {
+          "name": "Deepak Dhingra",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-deepak-dhingra"
+         },
+         {
+          "name": "Dibakar Ghosal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-dibakar-ghosal"
+         },
+         {
+          "name": "Animesh Mandal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-animesh-mandal"
+         },
+         {
+          "name": "Indra Sekhar Sen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-indra-sekhar-sen"
+         },
+         {
+          "name": "Ishwar Kumar C",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-ishwar-kumar"
+         },
+         {
+          "name": "Tajdarul Hassan Syed",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-tajdarul-hassan-syed"
+         },
+         {
+          "name": "Rabiul Haque Biswas",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-rabiul-haque-biswas"
+         },
+         {
+          "name": "Anupam Banerjee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-anupam-banerjee"
+         },
+         {
+          "name": "Boddepalli Govindarao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-boddepalli-govindarao"
+         },
+         {
+          "name": "Deepa Mele Veedu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-deepa-mele-veedu"
+         },
+         {
+          "name": "Hiranya Sahoo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-hiranya-sahoo"
+         },
+         {
+          "name": "Thupstan Angchuk",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-thupstan-angchuk"
+         },
+         {
+          "name": "Shyam Nandan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.iitk.ac.in/es/index.php/profile-shyam-nandan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iitk.ac.in/es/index.php/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IND",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

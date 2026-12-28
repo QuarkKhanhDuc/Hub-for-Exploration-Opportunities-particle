@@ -473,22 +473,9 @@
         "note": "",
         "checked": "2026-12-06"
        }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Paris Est — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
+      },
       {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
+       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
@@ -1141,37 +1128,7 @@
           "name": "Nicolas Taburet",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Géosciences Environnement Toulouse (GET)",
           "url": "https://theses.fr/160132673"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Toulouse 3 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Marielle Gosset",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Géosciences Environnement Toulouse (GET)",
@@ -2042,180 +1999,600 @@
     {
      "name": "UMR Espace-Dev — Observation spatiale, Modèles et Science impliquée (IRD, Université de Montpellier và các đại học hải ngoại)",
      "type": "institute",
-     "research": "Đơn vị nghiên cứu hỗn hợp tại Maison de la Télédétection (Montpellier) và các vùng hải ngoại (Guyane, Réunion, Nouvelle-Calédonie): quan sát không gian, thủy văn vũ trụ, rừng ngập mặn, rủi ro ven biển, khoa học dữ liệu.",
-     "url": "https://www.espace-dev.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://www.espace-dev.fr/en/directory/",
-     "scopeNote": "Theo danh bạ Espace-Dev (12/2026): thành viên nhóm STRONG (trừ các thành viên chuyên điện tử, kỹ thuật điện) và nghiên cứu sinh có đề tài viễn thám. Các nhóm khác chưa đưa vào.",
+     "research": "Quan sát Trái Đất từ vệ tinh, mô hình hóa không gian, môi trường nhiệt đới và biến đổi toàn cầu.",
+     "url": "https://www.espace-dev.fr/annuaire/",
+     "coverage": "full",
+     "structure": "Danh bạ nhân sự chính thức của UMR Espace-Dev (Montpellier, La Réunion, Guyane, Nouvelle-Calédonie, Perpignan).",
+     "structureUrl": "https://www.espace-dev.fr/annuaire/",
+     "scopeNote": "Nâng cấp từ partial (31) lên toàn bộ giáo sư, giám đốc nghiên cứu, giảng viên (MCF), nghiên cứu viên (CR), postdoc và nghiên cứu sinh từ danh bạ annuaire kèm liên kết hồ sơ cá nhân espace-dev.fr; loại bỏ giáo sư danh dự, hành chính, truyền thông, STAPS và kỹ sư/kỹ thuật viên thuần túy.",
      "units": [
       {
-       "name": "Nhóm STRONG và nghiên cứu sinh viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Espace-Dev",
-       "topics": "Quan sát không gian, thủy văn vũ trụ, viễn thám ven biển và rừng nhiệt đới.",
-       "url": "https://www.espace-dev.fr/",
+       "name": "UMR Espace-Dev — Quan sát không gian & mô hình hóa",
+       "kind": "Đơn vị nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & quan sát Trái Đất",
+       "url": "https://www.espace-dev.fr/annuaire/",
        "researchers": {
         "people": [
          {
-          "name": "Adrien André",
-          "role": "Kỹ sư địa tin học - phát triển (Géomaticien développeur); Guyane — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Salwa Aabid",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/salwa-aabid/"
+         },
+         {
+          "name": "Ahmed Abbas",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ahmed-abbas/"
+         },
+         {
+          "name": "Evelyne Adelin",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/evelyne-adelin/"
+         },
+         {
+          "name": "Nathan Almeida Da Silva",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/nathan-almeida-da-silva/"
+         },
+         {
+          "name": "Houdhem Assoudi",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/houdhem-assoudi/"
          },
          {
           "name": "Aline Aubry",
-          "role": "Giảng viên (Maître de conférences), nhà địa lý; Mayotte — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/aline-aubry/"
+         },
+         {
+          "name": "Seddick Bacha",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/seddick-bacha/"
+         },
+         {
+          "name": "Olivier Barriere",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/olivier-barriere/"
          },
          {
           "name": "Flavien Baudu",
-          "role": "Nghiên cứu sinh (Doctorant), đề tài dự báo lũ quy mô lớn — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/flavien-baudu/"
+         },
+         {
+          "name": "Léo Bauduffe",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/leo-bauduffe/"
+         },
+         {
+          "name": "Jessica Bechet",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/jessica-bechet/"
          },
          {
           "name": "Laure Berti-Equille",
-          "role": "Giám đốc nghiên cứu (Directrice de recherche), tin học — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/laure-berti-equille/"
          },
          {
-          "name": "Elodie Blanchard",
-          "role": "Kỹ sư nghiên cứu hợp đồng (Ingénieur de recherche CDD) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Simon Bettinger",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/simon-bettinger/"
+         },
+         {
+          "name": "Célia Blondin",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/celia-blondin/"
          },
          {
           "name": "Marie-Paule Bonnet",
-          "role": "Giám đốc nghiên cứu (Directrice de recherche), thủy văn — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/marie-paule-bonnet/"
          },
          {
-          "name": "Jean-Philippe Caminade",
-          "role": "Kỹ sư nghiên cứu (Ingénieur d’étude) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Coralie Borelva",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/coralie-boretia/"
          },
          {
-          "name": "Thibault Catry",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche), xử lý và phân tích thông tin không gian — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Théo Chamarande",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/theo-chamarande/"
          },
          {
-          "name": "Christophe Charron",
-          "role": "Kỹ sư nghiên cứu (Ingénieur d’étude); Guyane — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Kevin Chapuis",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/kevin-chapuis/"
          },
          {
-          "name": "Stéphane Debard",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche), khoa học dữ liệu và mô hình — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Nicolas Chebroux",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/nicolas-chebroux/"
          },
          {
-          "name": "Eric Delaître",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Pablo Corral-Broto",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/pablo-corral-broto/"
          },
          {
-          "name": "Laurent Demagistri",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche), viễn thám và hạ tầng dữ liệu không gian — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Victoire Cottereau",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/victoire-cottereau/"
          },
          {
-          "name": "Marc Despinoy",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche), địa tin học; Nouvelle-Calédonie — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Ivana Cvijanovic",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ivana-cvijanovic/"
+         },
+         {
+          "name": "Paul Damiba",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/paul-damiba/"
+         },
+         {
+          "name": "Henrique Dantas-Silva",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/henrique-dantas-silva/"
+         },
+         {
+          "name": "David Defour",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/david-defour/"
+         },
+         {
+          "name": "Rodolphe Devillers",
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/rodolphe-devillers/"
+         },
+         {
+          "name": "William Dimbour",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/william-dimbour/"
          },
          {
           "name": "Pascal Dumas",
-          "role": "Giảng viên (Maître de conférences), nhà địa lý; Nouvelle-Calédonie — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/pascal-dumas/"
          },
          {
-          "name": "Jean-François Faure",
-          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche), nhà địa lý - địa tin học — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Caroline Edouard",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/caroline-edouard/"
          },
          {
-          "name": "Joris Guérin",
-          "role": "Nhà nghiên cứu (Chargé de recherche), tin học - xử lý tín hiệu — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Samira El Yacoubi",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/samira-el-yacoubi/"
+         },
+         {
+          "name": "Abdellatif Elmouatamid",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/abdellatif-elmouatamid/"
+         },
+         {
+          "name": "Allyx Fontaine",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/allyx-fontaine/"
+         },
+         {
+          "name": "Audric Foucaud",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/audric-foucaud/"
+         },
+         {
+          "name": "Laurent Gavotte",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/laurent-gavotte/"
+         },
+         {
+          "name": "Jean-François Girres",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/jean-francois-girres/"
+         },
+         {
+          "name": "Joris Guerin",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/joris-guerin/"
+         },
+         {
+          "name": "Véronique Guglielmi",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/veronique-gugliemi/"
          },
          {
           "name": "Thomas Hallopeau",
-          "role": "Nghiên cứu sinh (Doctorant) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/thomas-hallopeau/"
+         },
+         {
+          "name": "Mahamadou Amadou Hamadou",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/mahamadou-amadou-hamadou/"
          },
          {
           "name": "Chhenglang Heng",
-          "role": "Nghiên cứu sinh (Doctorante), ảnh vệ tinh và học máy cho chất lượng nước và rủi ro lũ — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/chhenglang-heng/"
+         },
+         {
+          "name": "Vincent Herbreteau",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/vincent-herrbreteau/"
+         },
+         {
+          "name": "Lucie Hoareau",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/lucie-hoareau/"
          },
          {
           "name": "Renaud Hostache",
-          "role": "Giám đốc nghiên cứu (Directeur de recherche), thủy văn — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/renaud-hostache/"
+         },
+         {
+          "name": "Samson Jean Marie",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/samson-jean-marie-1/"
+         },
+         {
+          "name": "Maquisar Jean-Jacques",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/maquisar-jean-jacques/"
+         },
+         {
+          "name": "Matthieu Jeanson",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/matthieu-jeanson/"
+         },
+         {
+          "name": "Mouna Kamel-Lucrece",
+          "role": "Nghiên cứu viên (Chercheur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/mouna-kamel-lucrece/"
+         },
+         {
+          "name": "Erwann Lagabrielle",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/erwann-lagabrielle/"
+         },
+         {
+          "name": "Gilles Lajoie",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/gilles-lajoie/"
+         },
+         {
+          "name": "Matieyendou Lamboni",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/matieyendou-lamboni/"
+         },
+         {
+          "name": "Anne-Elisabeth Laques",
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/anne-elisabeth-laques/"
+         },
+         {
+          "name": "Matthieu Le Duff",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/matthieu-le-duff/"
+         },
+         {
+          "name": "Angélique Lesport",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/angelique-lesport/"
+         },
+         {
+          "name": "Etienne Lionnet",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/etienne-lionnet/"
+         },
+         {
+          "name": "Ons Loukil",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ons-loukil/"
+         },
+         {
+          "name": "Jérémie Macaire",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/jeremie-macaire/"
+         },
+         {
+          "name": "Artur Madal",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/artur-madal/"
+         },
+         {
+          "name": "Chabakata Mahamat",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/mahamat-chabakata/"
+         },
+         {
+          "name": "Isabelle Marie-Joseph",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/isabelle-marie-joseph/"
+         },
+         {
+          "name": "Hafsa Marouche",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/hafsa-marouche-1/"
          },
          {
           "name": "Quentin Marsal",
-          "role": "Nghiên cứu sinh (Doctorant), viễn thám rừng ngập mặn ở Guyane — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/quentin-marsal/"
+         },
+         {
+          "name": "Francisco Martins-Cortezzi",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/francisco-martins-cortezzi/"
+         },
+         {
+          "name": "Yoluène Massey",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/yoluene-massey/"
+         },
+         {
+          "name": "Adria Matoute",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/adria-matoute/"
          },
          {
           "name": "Benoit Mertens",
-          "role": "Nhà nghiên cứu (Chargé de recherche), nhà địa lý — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/benoit-mertens/"
          },
          {
-          "name": "Pascal Mouquet",
-          "role": "Kỹ sư nghiên cứu (Ingénieur d’étude); Réunion, SEAS OI — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Danielle Mitja",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/danielle-mitja/"
          },
          {
-          "name": "Gwenaëlle Pennober",
-          "role": "Giáo sư, phó giám đốc đơn vị (Directrice adjointe, PR) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Sarah Mobsite",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/sarah-mobsite/"
+         },
+         {
+          "name": "Morgane Molina",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/morgane-molina/"
+         },
+         {
+          "name": "Yvon Morizur",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/yvon-morizur/"
+         },
+         {
+          "name": "Amira Mouakher",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/amira-mouhakher/"
+         },
+         {
+          "name": "Isabelle Mougenot",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/isabelle-mougenot/"
+         },
+         {
+          "name": "Catherine Moulia",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/catherine-moulia/"
+         },
+         {
+          "name": "Ruth-Priscilla Moungueingui",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ruth-priscilla-moungueingui/"
+         },
+         {
+          "name": "Lency Muna",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/lency-muna/"
+         },
+         {
+          "name": "Neriane Nascimento Da Hora",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/neriane-nascimento-da-hora/"
+         },
+         {
+          "name": "Bruna Nigro",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/bruna-nigro/"
+         },
+         {
+          "name": "Georgette Nikiema",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/georgette-nikiema/"
+         },
+         {
+          "name": "Mael Ouedraogo",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/mael-ouedraogo/"
+         },
+         {
+          "name": "Armand Pierre",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/armand-pierre/"
+         },
+         {
+          "name": "Benjamin Pillot",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/benjamin-pillot/"
          },
          {
           "name": "Ana Carolina Pires",
-          "role": "Nghiên cứu sinh (Doctorante), theo dõi vệ tinh vùng hạ lưu Amazon — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ana-carolina-pires/"
+         },
+         {
+          "name": "Antoine Primerose",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/antoine-primerose/"
+         },
+         {
+          "name": "Rina Ramahandrisoa",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/rina-ramahandrisoa/"
          },
          {
           "name": "Manoa Ranaivoson",
-          "role": "Nghiên cứu sinh (Doctorant), viễn thám tác động của bão lên bờ biển; Réunion — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/manoa-ranaivoson/"
          },
          {
-          "name": "Christophe Révillion",
-          "role": "Kỹ sư nghiên cứu (Ingénieur d’étude) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Rivo Randriatsiferana",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/rivo-randriatsiferana/"
+         },
+         {
+          "name": "Chloé Reguerre",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/chloe-reguerre/"
+         },
+         {
+          "name": "Anne-Cécile Ribou",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/anne-cecile-ribou/"
+         },
+         {
+          "name": "Ioan Robin",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ioan-robin/"
+         },
+         {
+          "name": "Vivien Robinet",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/vivien-robinet/"
+         },
+         {
+          "name": "Emmanuel Roux",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/emmanuel-roux/"
          },
          {
           "name": "Maxence Rube",
-          "role": "Giảng viên (Maître de conférences) — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/maxence-rube/"
          },
          {
-          "name": "Frédéric Satgé",
-          "role": "Nhà nghiên cứu (Chargé de recherche), thủy văn vũ trụ — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "name": "Catherine Sabinot",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/catherine-sabinot/"
+         },
+         {
+          "name": "Idris Sadli",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/idris-sadli/"
+         },
+         {
+          "name": "Frédéric Satge",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/frederic-satge/"
+         },
+         {
+          "name": "Marieke Schultz",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/marieke-schultz/"
+         },
+         {
+          "name": "Martine Sebeloue",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/martine-sebeloue/"
          },
          {
           "name": "Raphaël Seguin",
-          "role": "Nghiên cứu sinh (Doctorant), ảnh vệ tinh và AI cho áp lực đánh bắt cá — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/raphael-seguin/"
+         },
+         {
+          "name": "Bassem Sellami",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/bassem-sellami/"
+         },
+         {
+          "name": "Benjamin Sultan",
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/benjamin-sultan/"
+         },
+         {
+          "name": "Jean-Emile Symphor",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/jean-emile-symphor/"
+         },
+         {
+          "name": "Lisa Taldir",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/lisa-taldir/"
          },
          {
           "name": "Ollivier Tamarin",
-          "role": "Giáo sư (Professeur), tin học; Guyane — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.espace-dev.fr/annuaire/name/ollivier-tamarin/"
+         },
+         {
+          "name": "Claire Teillet",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/claire-teillet/"
+         },
+         {
+          "name": "Lina Terranti",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/lina-terranti/"
+         },
+         {
+          "name": "Franck Touratier",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/franck-touratier/"
+         },
+         {
+          "name": "Alexandre Tourbah",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/alexandre-tourbah/"
+         },
+         {
+          "name": "Yves Tramblay",
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/yves-tramblay/"
          },
          {
           "name": "Basile Tschora",
-          "role": "Nghiên cứu sinh (Doctorant), viễn thám đảo nhiệt đô thị; Guyane — danh bạ Espace-Dev",
-          "url": "https://www.espace-dev.fr/en/directory/"
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/basile-tschora/"
+         },
+         {
+          "name": "Felipe Vargas Rojas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/felipe-vargas-rojas/"
+         },
+         {
+          "name": "Marcelo Viana Da Silva",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/marcelo-viana-da-silva/"
+         },
+         {
+          "name": "Raúl Villanueva",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/raul-villanueva/"
+         },
+         {
+          "name": "Bienvenu Wapu",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/bienvenu-wapu/"
+         },
+         {
+          "name": "David Williamson",
+          "role": "Giám đốc nghiên cứu (Directeur de recherche)",
+          "url": "https://www.espace-dev.fr/annuaire/name/david-williamson/"
+         },
+         {
+          "name": "Mohsen Zargarani",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.espace-dev.fr/annuaire/name/mohsen-zargarani/"
+         },
+         {
+          "name": "Sara Zermani",
+          "role": "Giảng viên đại học (Maître de conférences)",
+          "url": "https://www.espace-dev.fr/annuaire/name/sara-zermani/"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.espace-dev.fr/en/directory/"
+         "https://www.espace-dev.fr/annuaire/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -2401,6 +2778,16 @@
           "name": "Philippe Lagacherie",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025; phòng thí nghiệm: Laboratoire d'étude des interactions sols-agrosystèmes-hydrosystèmes",
           "url": "https://theses.fr/083547878"
+         },
+         {
+          "name": "Christophe Godin",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2014, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Amélioration Génétique et Adaptation des Plantes/UMR AGAP Montpellier",
+          "url": "https://theses.fr/100750958"
+         },
+         {
+          "name": "Thérèse Libourel",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2013, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: ESPACE-DEV",
+          "url": "https://theses.fr/050331590"
          }
         ],
         "external": [],
@@ -2418,10 +2805,10 @@
      "name": "Institut Agro — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://www.umr-lisah.fr/fr/annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://www.umr-lisah.fr/fr/annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -2429,7 +2816,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://www.umr-lisah.fr/fr/annuaire",
        "researchers": {
         "people": [
          {
@@ -2506,37 +2893,7 @@
           "name": "Ryad Bendoula",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2023; phòng thí nghiệm: ITAP Information et Technologie pour les Agro-Procédés (INRAE, SupAgro Montpellier)",
           "url": "https://theses.fr/098465252"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Montpellier, SupAgro — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Emile Faye",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Fonctionnement agroécologique et performances des systèmes de culture horticoles (HortSys)",
@@ -2550,7 +2907,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://www.umr-lisah.fr/fr/annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -2560,25 +2917,13 @@
      "networks": []
     },
     {
-     "name": "Montpellier — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [],
-     "networks": []
-    },
-    {
      "name": "Montpellier 3 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://lagam.xyz/membres/",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://lagam.xyz/membres/",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -2586,7 +2931,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://lagam.xyz/membres/",
        "researchers": {
         "people": [
          {
@@ -2597,57 +2942,17 @@
          {
           "name": "Philippe Le Grusse",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2024; phòng thí nghiệm: Laboratoire de géographie et d'aménagement de Montpellier (LAGAM)",
-          "url": "https://theses.fr/092140092"
+          "url": "https://lagam.xyz/2021/04/04/philippe-le-grusse/"
          },
          {
           "name": "Frédéric Léone",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2022; phòng thí nghiệm: Laboratoire de géographie et d'aménagement de Montpellier (LAGAM)",
-          "url": "https://theses.fr/035065753"
+          "url": "https://lagam.xyz/2021/04/19/1529/"
          }
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Montpellier 2 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Christophe Godin",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2014, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Amélioration Génétique et Adaptation des Plantes/UMR AGAP Montpellier",
-          "url": "https://theses.fr/100750958"
-         },
-         {
-          "name": "Thérèse Libourel",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2013, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: ESPACE-DEV",
-          "url": "https://theses.fr/050331590"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
+         "https://lagam.xyz/membres/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -2845,10 +3150,10 @@
      "name": "Toulon — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://www.lis-lab.fr/index.html%3Fp=34.html",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://www.lis-lab.fr/index.html%3Fp=34.html",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -2856,7 +3161,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://www.lis-lab.fr/index.html%3Fp=34.html",
        "researchers": {
         "people": [
          {
@@ -2887,7 +3192,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://www.lis-lab.fr/index.html%3Fp=34.html"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -2970,10 +3275,10 @@
      "name": "Avignon — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://umremmah.fr/umr-emmah2/annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://umremmah.fr/umr-emmah2/annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -2981,7 +3286,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://umremmah.fr/umr-emmah2/annuaire",
        "researchers": {
         "people": [
          {
@@ -3027,7 +3332,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://umremmah.fr/umr-emmah2/annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -3100,10 +3405,10 @@
      "name": "La Rochelle — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://lienss.univ-larochelle.fr/Annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://lienss.univ-larochelle.fr/Annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -3111,7 +3416,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://lienss.univ-larochelle.fr/Annuaire",
        "researchers": {
         "people": [
          {
@@ -3152,7 +3457,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://lienss.univ-larochelle.fr/Annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -3268,7 +3573,7 @@
    "city": "Le Mans",
    "coordinates": [
     0.2,
-    48.0
+    48
    ],
    "institutions": [
     {
@@ -3535,10 +3840,10 @@
      "name": "IMT Atlantique — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://labsticc.fr/fr/lab-sticc/annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://labsticc.fr/fr/lab-sticc/annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -3546,7 +3851,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://labsticc.fr/fr/lab-sticc/annuaire",
        "researchers": {
         "people": [
          {
@@ -3573,11 +3878,16 @@
           "name": "René Garello",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2020; phòng thí nghiệm: Lab-STICC (IMT Atlantique)",
           "url": "https://theses.fr/059215011"
+         },
+         {
+          "name": "Basel Solaiman",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Département lmage et Traitement Information",
+          "url": "https://theses.fr/069856532"
          }
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://labsticc.fr/fr/lab-sticc/annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -3587,7 +3897,7 @@
      "networks": []
     },
     {
-     "name": "Brest — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
+     "name": "Université de Brest — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
      "url": "https://theses.fr/",
@@ -3604,6 +3914,21 @@
        "url": "https://theses.fr/",
        "researchers": {
         "people": [
+         {
+          "name": "Pauline Letortu",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Littoral, environnement, télédétection, géomatique (LETG)",
+          "url": "https://theses.fr/129342238"
+         },
+         {
+          "name": "Christophe Delacourt",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 3 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Littoral, environnement, télédétection, géomatique (LETG)",
+          "url": "https://theses.fr/080257763"
+         },
+         {
+          "name": "Pierre Garreau",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Laboratoire d'Océanographie Physique et Spatiale (LOPS)",
+          "url": "https://theses.fr/237207591"
+         },
          {
           "name": "Bachar El Hassan",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2023; phòng thí nghiệm: Institut supérieur de l'électronique et du numérique (ISEN)",
@@ -3697,51 +4022,6 @@
      "networks": []
     },
     {
-     "name": "Université de Brest — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Pauline Letortu",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Littoral, environnement, télédétection, géomatique (LETG)",
-          "url": "https://theses.fr/129342238"
-         },
-         {
-          "name": "Christophe Delacourt",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 3 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Littoral, environnement, télédétection, géomatique (LETG)",
-          "url": "https://theses.fr/080257763"
-         },
-         {
-          "name": "Pierre Garreau",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Laboratoire d'Océanographie Physique et Spatiale (LOPS)",
-          "url": "https://theses.fr/237207591"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
      "name": "Brest, ENSTA Bretagne — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
@@ -3763,41 +4043,6 @@
           "name": "Arnaud Coatanhay",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire en sciences et techniques de l'information, de la communication et de la connaissance (Lab-STICC)",
           "url": "https://theses.fr/17490908X"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Ecole nationale supérieure Mines-Télécom Atlantique Bretagne Pays de la Loire — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Basel Solaiman",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Département lmage et Traitement Information",
-          "url": "https://theses.fr/069856532"
          }
         ],
         "external": [],
@@ -4245,10 +4490,10 @@
      "name": "Normandie — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://umr-idees.fr/annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://umr-idees.fr/annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -4256,7 +4501,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://umr-idees.fr/annuaire",
        "researchers": {
         "people": [
          {
@@ -4267,7 +4512,7 @@
          {
           "name": "Olivier Maquaire",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Identité et Différenciation des Espaces de l'Environnement et des Sociétés (IDEES)",
-          "url": "https://theses.fr/03137221X"
+          "url": "https://umr-idees.fr/annuaire/olivier-maquaire"
          },
          {
           "name": "Benoît Laignel",
@@ -4277,7 +4522,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://umr-idees.fr/annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -4488,37 +4733,7 @@
           "name": "Estelle Gauthier",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, đang có luận án chưa bảo vệ; phòng thí nghiệm: ARchéologie, TErre, HIstoire, Sociétés (ARTEHIS)",
           "url": "https://theses.fr/095282467"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Dijon — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Christelle Gée",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2015, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2026; phòng thí nghiệm: Agroécologie",
@@ -4838,37 +5053,7 @@
           "name": "Gerhard Krinner",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023; phòng thí nghiệm: Institut des géosciences de l'environnement",
           "url": "https://theses.fr/097675865"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Grenoble — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Sylvain Bigot",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2014, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025; phòng thí nghiệm: Laboratoire d'étude des transferts en hydrologie et environnement",
@@ -4912,7 +5097,7 @@
    ],
    "institutions": [
     {
-     "name": "université Paris-Saclay — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
+     "name": "Université Paris-Saclay — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
      "url": "https://theses.fr/",
@@ -4929,6 +5114,36 @@
        "url": "https://theses.fr/",
        "researchers": {
         "people": [
+         {
+          "name": "Jean-Christophe Pesquet",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Centre de vision numérique (CVN)",
+          "url": "https://theses.fr/122058577"
+         },
+         {
+          "name": "Emilie Chouzenoux",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Centre de vision numérique (CVN)",
+          "url": "https://theses.fr/192528572"
+         },
+         {
+          "name": "Danièle Hauser",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire Atmosphères, observations spatiales (LATMOS)",
+          "url": "https://theses.fr/08199009X"
+         },
+         {
+          "name": "Marjolaine Chiriaco",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2022; phòng thí nghiệm: Laboratoire Atmosphères, observations spatiales",
+          "url": "https://theses.fr/100512895"
+         },
+         {
+          "name": "Frédéric Pascal",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: SONDRA",
+          "url": "https://theses.fr/111704898"
+         },
+         {
+          "name": "Johan Rothman",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Laboratoire de météorologie dynamique",
+          "url": "https://theses.fr/179478486"
+         },
          {
           "name": "Isabelle Pison",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Laboratoire des sciences du climat et de l'environnement (LSCE)",
@@ -5490,66 +5705,6 @@
       }
      ],
      "networks": []
-    },
-    {
-     "name": "Université Paris-Saclay — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Jean-Christophe Pesquet",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Centre de vision numérique (CVN)",
-          "url": "https://theses.fr/122058577"
-         },
-         {
-          "name": "Emilie Chouzenoux",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Centre de vision numérique (CVN)",
-          "url": "https://theses.fr/192528572"
-         },
-         {
-          "name": "Danièle Hauser",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire Atmosphères, observations spatiales (LATMOS)",
-          "url": "https://theses.fr/08199009X"
-         },
-         {
-          "name": "Marjolaine Chiriaco",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2022; phòng thí nghiệm: Laboratoire Atmosphères, observations spatiales",
-          "url": "https://theses.fr/100512895"
-         },
-         {
-          "name": "Frédéric Pascal",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: SONDRA",
-          "url": "https://theses.fr/111704898"
-         },
-         {
-          "name": "Johan Rothman",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Laboratoire de météorologie dynamique",
-          "url": "https://theses.fr/179478486"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
     }
    ]
   },
@@ -5713,37 +5868,7 @@
           "name": "Gérard Brogniez",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2022; phòng thí nghiệm: Laboratoire d'Optique Atmosphérique",
           "url": "https://theses.fr/059876891"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Lille 1 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Frédéric Szczap",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2013, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: Laboratoire d'Optique Atmosphérique",
@@ -5900,10 +6025,10 @@
      "name": "Bordeaux — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://ispa.hub.inrae.fr/unite/annuaire",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://ispa.hub.inrae.fr/unite/annuaire",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -5911,7 +6036,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://ispa.hub.inrae.fr/unite/annuaire",
        "researchers": {
         "people": [
          {
@@ -5998,37 +6123,7 @@
           "name": "Jean-François Aujol",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire bordelais de recherche en informatique (LaBRI)",
           "url": "https://theses.fr/081164432"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Bordeaux 1 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "François Demontoux",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2010, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Laboratoire de l'intégration du matériau au système",
@@ -6037,7 +6132,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://ispa.hub.inrae.fr/unite/annuaire"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -6263,37 +6358,7 @@
           "name": "Kacem Chehdi",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 3 luận án, luận án gần nhất bảo vệ năm 2023; phòng thí nghiệm: Institut d'Électronique et des Technologies du numéRique (IETR)",
           "url": "https://theses.fr/03092586X"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Rennes 1 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Cendrine Mony",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2021; phòng thí nghiệm: Ecosystèmes, Biodiversité, Evolution (ECOBIO)",
@@ -6575,10 +6640,10 @@
      "name": "Reims — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://www.univ-reims.fr/gsma/trombinoscope-pages-personnelles/trombinoscope-et-pages-personnelles,9560,34262.html",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://www.univ-reims.fr/gsma/trombinoscope-pages-personnelles/trombinoscope-et-pages-personnelles,9560,34262.html",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -6586,7 +6651,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://www.univ-reims.fr/gsma/trombinoscope-pages-personnelles/trombinoscope-et-pages-personnelles,9560,34262.html",
        "researchers": {
         "people": [
          {
@@ -6642,7 +6707,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://www.univ-reims.fr/gsma/trombinoscope-pages-personnelles/trombinoscope-et-pages-personnelles,9560,34262.html"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -7030,10 +7095,10 @@
      "name": "Strasbourg — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://ites.unistra.fr/recherche/equipes/gip/gip-perso/",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://ites.unistra.fr/recherche/equipes/gip/gip-perso/",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -7041,7 +7106,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://ites.unistra.fr/recherche/equipes/gip/gip-perso/",
        "researchers": {
         "people": [
          {
@@ -7137,7 +7202,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://ites.unistra.fr/recherche/equipes/gip/gip-perso/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -7243,6 +7308,36 @@
           "name": "Gaëlle Dufour",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2023; phòng thí nghiệm: Laboratoire inter-universitaire des systèmes atmosphériques (LISA)",
           "url": "https://theses.fr/089306325"
+         },
+         {
+          "name": "Yann Klinger",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2011, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025",
+          "url": "https://theses.fr/126515069"
+         },
+         {
+          "name": "François Bétard",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2026; phòng thí nghiệm: Pôle de recherche pour l'organisation et la diffusion de l'information géographique",
+          "url": "https://theses.fr/122782402"
+         },
+         {
+          "name": "Cécile Ferrari",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Astrophysique Instrumentation Modélisation",
+          "url": "https://theses.fr/193598639"
+         },
+         {
+          "name": "Benjamin Sultan",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2015, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025",
+          "url": "https://theses.fr/070438439"
+         },
+         {
+          "name": "Christophe Vigny",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2013, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023",
+          "url": "https://theses.fr/159518210"
+         },
+         {
+          "name": "Anne Mangeney",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2010, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024",
+          "url": "https://theses.fr/162047991"
          }
         ],
         "external": [],
@@ -7352,13 +7447,13 @@
      "networks": []
     },
     {
-     "name": "Université Paris sciences et lettres — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
+     "name": "Université PSL (Paris Sciences et Lettres) — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://www.geosciences.ens.fr/les-personnes/chercheurs-et-enseignants-chercheurs",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://www.geosciences.ens.fr/les-personnes/chercheurs-et-enseignants-chercheurs",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -7366,7 +7461,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://www.geosciences.ens.fr/les-personnes/chercheurs-et-enseignants-chercheurs",
        "researchers": {
         "people": [
          {
@@ -7413,11 +7508,21 @@
           "name": "Sabrina Speich",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 2 luận án, đang có luận án chưa bảo vệ; phòng thí nghiệm: Laboratoire de Météorologie Dynamique (LMD)",
           "url": "https://theses.fr/139807144"
+         },
+         {
+          "name": "Pasquale Sellitto",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire de météorologie dynamique (LMD)",
+          "url": "https://theses.fr/249117010"
+         },
+         {
+          "name": "Pierre Briole",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire de géologie de l'École normale supérieure",
+          "url": "https://theses.fr/093146825"
          }
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://www.geosciences.ens.fr/les-personnes/chercheurs-et-enseignants-chercheurs"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -7427,7 +7532,7 @@
      "networks": []
     },
     {
-     "name": "Sorbonne université — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
+     "name": "Sorbonne Université — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
      "url": "https://theses.fr/",
@@ -7703,6 +7808,46 @@
           "name": "Yao Veng Té",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Laboratoire d’étude du rayonnement et de la matière en astrophysique et atmosphères",
           "url": "https://theses.fr/089425634"
+         },
+         {
+          "name": "Florence Habets",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Milieux environnementaux, transferts et interactions dans les hydrosystèmes et les sols",
+          "url": "https://theses.fr/101886101"
+         },
+         {
+          "name": "Agnès Ducharne",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2014, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: Unité mixte de recherche transfert sol-plante et cycle des éléments minéraux dans les écosystèmes cultivés",
+          "url": "https://theses.fr/115270604"
+         },
+         {
+          "name": "Kathy Law",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2011, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2022",
+          "url": "https://theses.fr/130855154"
+         },
+         {
+          "name": "Patricia De Rosnay",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2010, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024",
+          "url": "https://theses.fr/158358872"
+         },
+         {
+          "name": "Saïd Khabba",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: Milieux environnementaux, transferts et interactions dans les hydrosystèmes et les sols",
+          "url": "https://theses.fr/226971945"
+         },
+         {
+          "name": "Laurence Picon",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023; phòng thí nghiệm: Laboratoire de météorologie dynamique",
+          "url": "https://theses.fr/089018745"
+         },
+         {
+          "name": "Gilles Reverdin",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023; phòng thí nghiệm: Laboratoire d'océanographie et du climat : expérimentations et approches numériques",
+          "url": "https://theses.fr/061190381"
+         },
+         {
+          "name": "Micheline Hotyat",
+          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2012, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Laboratoire Espaces, nature et culture",
+          "url": "https://theses.fr/03512749X"
          }
         ],
         "external": [],
@@ -7743,46 +7888,6 @@
           "name": "Jérôme Verdun",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 3 luận án, luận án gần nhất bảo vệ năm 2025; phòng thí nghiệm: Laboratoire Géomatique et Foncier, Équipe de Géodésie et de Géomatique",
           "url": "https://theses.fr/066902606"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Paris Sciences et Lettres — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Pasquale Sellitto",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire de météorologie dynamique (LMD)",
-          "url": "https://theses.fr/249117010"
-         },
-         {
-          "name": "Pierre Briole",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2019; phòng thí nghiệm: Laboratoire de géologie de l'École normale supérieure",
-          "url": "https://theses.fr/093146825"
          }
         ],
         "external": [],
@@ -7858,226 +7963,6 @@
           "name": "Dominique Michelet",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2021; phòng thí nghiệm: ARCHAM Archéologie des Amériques",
           "url": "https://theses.fr/02859150X"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Paris 6 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Florence Habets",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Milieux environnementaux, transferts et interactions dans les hydrosystèmes et les sols",
-          "url": "https://theses.fr/101886101"
-         },
-         {
-          "name": "Agnès Ducharne",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2014, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: Unité mixte de recherche transfert sol-plante et cycle des éléments minéraux dans les écosystèmes cultivés",
-          "url": "https://theses.fr/115270604"
-         },
-         {
-          "name": "Kathy Law",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2011, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2022",
-          "url": "https://theses.fr/130855154"
-         },
-         {
-          "name": "Patricia De Rosnay",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2010, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024",
-          "url": "https://theses.fr/158358872"
-         },
-         {
-          "name": "Saïd Khabba",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024; phòng thí nghiệm: Milieux environnementaux, transferts et interactions dans les hydrosystèmes et les sols",
-          "url": "https://theses.fr/226971945"
-         },
-         {
-          "name": "Laurence Picon",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023; phòng thí nghiệm: Laboratoire de météorologie dynamique",
-          "url": "https://theses.fr/089018745"
-         },
-         {
-          "name": "Gilles Reverdin",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023; phòng thí nghiệm: Laboratoire d'océanographie et du climat : expérimentations et approches numériques",
-          "url": "https://theses.fr/061190381"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Sorbonne Paris Cité — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "François Bétard",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2018, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2026; phòng thí nghiệm: Pôle de recherche pour l'organisation et la diffusion de l'information géographique",
-          "url": "https://theses.fr/122782402"
-         },
-         {
-          "name": "Cécile Ferrari",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2017, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Astrophysique Instrumentation Modélisation",
-          "url": "https://theses.fr/193598639"
-         },
-         {
-          "name": "Benjamin Sultan",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2015, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025",
-          "url": "https://theses.fr/070438439"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Paris 7 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Yann Klinger",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2011, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025",
-          "url": "https://theses.fr/126515069"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Institut de physique du globe — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Christophe Vigny",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2013, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2023",
-          "url": "https://theses.fr/159518210"
-         },
-         {
-          "name": "Anne Mangeney",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2010, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2024",
-          "url": "https://theses.fr/162047991"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Paris 4 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Micheline Hotyat",
-          "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2012, theo theses.fr; vẫn có luận án đang hướng dẫn; phòng thí nghiệm: Laboratoire Espaces, nature et culture",
-          "url": "https://theses.fr/03512749X"
          }
         ],
         "external": [],
@@ -8215,10 +8100,10 @@
      "name": "Nantes Université — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://lpg-umr6112.fr/annuaire/",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://lpg-umr6112.fr/annuaire/",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -8226,7 +8111,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://lpg-umr6112.fr/annuaire/",
        "researchers": {
         "people": [
          {
@@ -8267,7 +8152,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://lpg-umr6112.fr/annuaire/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -8277,15 +8162,762 @@
      "networks": []
     },
     {
-     "name": "Nantes — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [],
+     "name": "LETG — Littoral, Environnement, Télédétection, Géomatique (UMR 6554 CNRS)",
+     "type": "institute",
+     "research": "Viễn thám bờ biển và môi trường, địa tin học (géomatique), quan sát Trái Đất, động lực cảnh quan và khí hậu.",
+     "url": "https://letg.cnrs.fr/gouvernance/membres/",
+     "coverage": "full",
+     "structure": "Đơn vị hỗn hợp CNRS UMR 6554 (Nantes, Brest, Rennes, Caen) gồm 3 nhóm nhân sự khoa học chính.",
+     "structureUrl": "https://letg.cnrs.fr/gouvernance/membres/",
+     "scopeNote": "Toàn bộ giảng viên–nghiên cứu viên (Enseignants chercheurs et chercheurs), nghiên cứu sinh (Doctorants) và nhân sự khoa học hợp đồng (Personnels contractuels) kèm liên kết hồ sơ cá nhân letg.cnrs.fr; loại trừ giáo sư danh dự (Emérite), kỹ sư–kỹ thuật viên (Ingénieurs et technicien) và thành viên liên kết ngoài đơn vị (Associés).",
+     "units": [
+      {
+       "name": "LETG — Giảng viên & nghiên cứu viên (Chercheurs)",
+       "kind": "Đơn vị nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & địa tin học",
+       "url": "https://letg.cnrs.fr/gouvernance/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Damien Arvor",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/damien-arvor/"
+         },
+         {
+          "name": "Frédéric Audard",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/frederic-audard/"
+         },
+         {
+          "name": "Agnes Baltzer",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/agnes-baltzer/"
+         },
+         {
+          "name": "Valérie Bonnardot",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/valerie-bonnardot/"
+         },
+         {
+          "name": "Louis Brigand",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/louis-brigand/"
+         },
+         {
+          "name": "Céline Chadenas",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/celine-chadenas/"
+         },
+         {
+          "name": "Bruno Comentale",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/bruno-comentale/"
+         },
+         {
+          "name": "Adeline Cotonnec",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/adeline-cotonnec/"
+         },
+         {
+          "name": "Axel Creach",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/axel-creach/"
+         },
+         {
+          "name": "Solene Croci",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/solene-croci/"
+         },
+         {
+          "name": "Françoise Debaine",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/francoise-debaine/"
+         },
+         {
+          "name": "Armelle Decaulne",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/armelle-decaulne/"
+         },
+         {
+          "name": "Michel Desse",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/michel-desse/"
+         },
+         {
+          "name": "Vincent Dubreuil",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/vincent-dubreuil/"
+         },
+         {
+          "name": "Simon Dufour",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/simon-dufour/"
+         },
+         {
+          "name": "Paul Fattal",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/paul-fattal/"
+         },
+         {
+          "name": "Éric Foulquier",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/eric-foulquier/"
+         },
+         {
+          "name": "Timothée Fouqueray",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/timothee-fouqueray/"
+         },
+         {
+          "name": "Beatriz Funatsu",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/beatriz-funatsu/"
+         },
+         {
+          "name": "Laurent Godet",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/laurent-godet/"
+         },
+         {
+          "name": "Françoise Gourmelon",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/francoise-gourmelon/"
+         },
+         {
+          "name": "Christophe Grenier",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/christophe-grenier/"
+         },
+         {
+          "name": "Thierry Guineberteau",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/thierry-guineberteau/"
+         },
+         {
+          "name": "Marie Guingot",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/marie-guingot/"
+         },
+         {
+          "name": "Thomas Houet",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/thomas-houet/"
+         },
+         {
+          "name": "Laurence Hubert-Moy",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/laurence-hubert/"
+         },
+         {
+          "name": "Alain Hénaff",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/alain-henaff/"
+         },
+         {
+          "name": "Iwan Le Berre",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/iwan-leberre/"
+         },
+         {
+          "name": "Nicolas Le Corre",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/nicolas-lecorre/"
+         },
+         {
+          "name": "Pauline Letortu",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/pauline-letortu/"
+         },
+         {
+          "name": "Mohamed Maanan",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/mohamed-maanan/"
+         },
+         {
+          "name": "Baptiste Marteau",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/baptiste-marteau/"
+         },
+         {
+          "name": "Catherine Meur-Ferec",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/catherine-meurferec/"
+         },
+         {
+          "name": "Vincent Nedelec",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/vincent-nedelec/"
+         },
+         {
+          "name": "Simona Niculescu",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/simona-niculescu/"
+         },
+         {
+          "name": "Marylise Onfray",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/marylise-onfray/"
+         },
+         {
+          "name": "Johan Oszwald",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/johan-oszwald/"
+         },
+         {
+          "name": "Yvan Pailler",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/yvan-pailler/"
+         },
+         {
+          "name": "Léa Paly",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/lea-paly/"
+         },
+         {
+          "name": "Ingrid Peuziat",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/ingrid-peuziat/"
+         },
+         {
+          "name": "Isabelle Poccard-Leclercq",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/isabelle-poccard-leclercq/"
+         },
+         {
+          "name": "Patrick Pottier",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/patrick-pottier/"
+         },
+         {
+          "name": "Élodie Robert",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/elodie-robert/"
+         },
+         {
+          "name": "Marc Robin",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/marc-robin/"
+         },
+         {
+          "name": "Anne-Julia Rollet",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/anne-julia-rollet/"
+         },
+         {
+          "name": "Nicolas Rollo",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/nicolas-rollo/"
+         },
+         {
+          "name": "Caroline Rufin Soler",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/caroline-rufin-soler/"
+         },
+         {
+          "name": "Dominique Sellier",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/dominique-sellier/"
+         },
+         {
+          "name": "Pierre Stéphan",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/pierre-stephan/"
+         },
+         {
+          "name": "Serge Suanez",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/serge-suanez/"
+         },
+         {
+          "name": "Cyril Tissot",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/cyril-tissot/"
+         },
+         {
+          "name": "Brice Trouillet",
+          "role": "Nghiên cứu viên / giảng viên (Chercheur / Enseignant-chercheur)",
+          "url": "https://letg.cnrs.fr/author/brice-trouillet/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://letg.cnrs.fr/gouvernance/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "LETG — Nghiên cứu sinh (Doctorants)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & địa tin học",
+       "url": "https://letg.cnrs.fr/gouvernance/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Baptiste Ainesi",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/baptiste-ainesi/"
+         },
+         {
+          "name": "Tasnime Amchi",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/tasnime-amchi/"
+         },
+         {
+          "name": "Johanna Barros",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/johanna-barros/"
+         },
+         {
+          "name": "Malo Bars",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/malo-bars/"
+         },
+         {
+          "name": "Lou-Ann Beaupuis",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/lou-ann-beaupuis/"
+         },
+         {
+          "name": "Dominique Cemina Biloghe Ella",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/dominique-cemina-biloghe-ella/"
+         },
+         {
+          "name": "Volcy Boilevin",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/volcy-boilevin/"
+         },
+         {
+          "name": "Jean Baptiste Boissonnat",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/jean-baptiste-boissonnat/"
+         },
+         {
+          "name": "Hasna Bouazzati",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/hasna-bouazzati/"
+         },
+         {
+          "name": "Valisoa Bujard",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/valisoa-bujard/"
+         },
+         {
+          "name": "Clémentine Charmont",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/clementine-charmont/"
+         },
+         {
+          "name": "Baptiste Chocteau",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/baptiste-chocteau/"
+         },
+         {
+          "name": "Kimberley Cloirec",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/kimberley-cloirec/"
+         },
+         {
+          "name": "Ines Creti",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/creti-ines/"
+         },
+         {
+          "name": "Augustin De La Brosse",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/augustin-de-la-brosse/"
+         },
+         {
+          "name": "Joao Vitor De Oliveira",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/joao-vitor-de-oliveira/"
+         },
+         {
+          "name": "Harmony Delhalle",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/harmony-delhalle/"
+         },
+         {
+          "name": "Clémentin Deniau",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/clementin-deniau/"
+         },
+         {
+          "name": "Matthieu Doucerain",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/matthieu-doucerain/"
+         },
+         {
+          "name": "Gilvenick Ebola",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/gilvenick-ebola/"
+         },
+         {
+          "name": "Hugo Emenegger",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/hugo-emenegger/"
+         },
+         {
+          "name": "Sidy Fall",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/sidy-fall/"
+         },
+         {
+          "name": "Paul Fenech",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/paul-fenech/"
+         },
+         {
+          "name": "Bruna Ferreira Ramim",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/bruna-ferreira-ramim/"
+         },
+         {
+          "name": "Moussa Balla Fofana",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/moussa-balla-fofana/"
+         },
+         {
+          "name": "Tiecouta Fofana",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/tiecouta-fofana/"
+         },
+         {
+          "name": "Kevin Giraud-Arzul",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/kevin-giraud-arzul/"
+         },
+         {
+          "name": "Fabien Hanocq",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/fabien-hanocq/"
+         },
+         {
+          "name": "Léo Jouanno",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/leo-jouanno/"
+         },
+         {
+          "name": "Imane Lahri",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/imane-lahri/"
+         },
+         {
+          "name": "Antoine Le Doeuff",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/antoine-le-doeuff/"
+         },
+         {
+          "name": "Lurcia Lebwengue",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/lurcia-lebwengue/"
+         },
+         {
+          "name": "Thomas Lemoigne",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/thomas-lemoigne/"
+         },
+         {
+          "name": "Marie Lesniak",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/marie-lesniak/"
+         },
+         {
+          "name": "Tiphaine Lodier",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/tiphaine-lodier/"
+         },
+         {
+          "name": "Liam Loizeau Woollgar",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/liam-loizeau-woollgar/"
+         },
+         {
+          "name": "Claire Louges",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/claire-louges/"
+         },
+         {
+          "name": "Hei Taina Marais",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/hei-taina-marais/"
+         },
+         {
+          "name": "Laura Masson",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/laura-masson/"
+         },
+         {
+          "name": "Pierrick Matelot",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/pierrick-matelot/"
+         },
+         {
+          "name": "Judith Nabec",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/judith-nabec/"
+         },
+         {
+          "name": "Azza Ouni",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/azza-ouni/"
+         },
+         {
+          "name": "Gaella Perron",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/gaella-perron/"
+         },
+         {
+          "name": "Léa Pouyez",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/lea-pouyez/"
+         },
+         {
+          "name": "Fabien Prezeau",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/fabien-prezeau/"
+         },
+         {
+          "name": "Uelison Ribeiro",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/uelison-ribeiro/"
+         },
+         {
+          "name": "Ambre Rioux",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/ambre-rioux/"
+         },
+         {
+          "name": "Émilie Schmitter",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/emilie-schmitter/"
+         },
+         {
+          "name": "Mohamed Rabii Simou",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/mohamed-rabii-simou/"
+         },
+         {
+          "name": "Maxence Vandewynckele",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/maxence-vandewynckele/"
+         },
+         {
+          "name": "Hakima Zair",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://letg.cnrs.fr/author/hakima-zair/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://letg.cnrs.fr/gouvernance/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "LETG — Nhân sự hợp đồng (Contractuels)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Viễn thám & địa tin học",
+       "url": "https://letg.cnrs.fr/gouvernance/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simon Berville",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/simon-berville/"
+         },
+         {
+          "name": "Amaury Blotin",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/amaury-blotin/"
+         },
+         {
+          "name": "Leyli Borner",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/leyli-borner/"
+         },
+         {
+          "name": "Mourad Boutouchent",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/mourad-boutouchent/"
+         },
+         {
+          "name": "Charlotte Brabant",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/charlotte-brabant/"
+         },
+         {
+          "name": "Lola Bricout",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/lola-bricout/"
+         },
+         {
+          "name": "Manon Chotard",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/manon-chotard/"
+         },
+         {
+          "name": "Jean-François Cudennec",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/jean-francois-cudennec/"
+         },
+         {
+          "name": "Raphael Delair",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/raphael-delair/"
+         },
+         {
+          "name": "Martin Faucher",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/martin-faucher/"
+         },
+         {
+          "name": "Theo Figueres Caumont",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/theo-figueres-caumont/"
+         },
+         {
+          "name": "Mathilda Fuchet-Cajani",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/mathilda-fuchet-cajani/"
+         },
+         {
+          "name": "Aneta Gorczynska",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/aneta-gorczynska/"
+         },
+         {
+          "name": "Yves Gueguen",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/yves-gueguen/"
+         },
+         {
+          "name": "Florent Guiotte",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/florent-guiotte/"
+         },
+         {
+          "name": "Benjamin Hervy",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/benjamin-hervy/"
+         },
+         {
+          "name": "Marie Jabbar",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/marie-jabbar/"
+         },
+         {
+          "name": "Julien Jacquet",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/julien-jacquet/"
+         },
+         {
+          "name": "Martin Juigner",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/martin-juigner/"
+         },
+         {
+          "name": "Olivier Kassous",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/olivier-kassous/"
+         },
+         {
+          "name": "Riwan Kerguillec",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/riwan-kerguillec/"
+         },
+         {
+          "name": "Adrien Le Guillou",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/adrien-leguillou/"
+         },
+         {
+          "name": "Olivier Le Reste",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/olivier-le-reste/"
+         },
+         {
+          "name": "Theo Le Saint",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/theo-le-saint/"
+         },
+         {
+          "name": "Maxime Lecrivain",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/maxime-lecrivain/"
+         },
+         {
+          "name": "Marc-Antoine Mant",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/marc-antoine-mant/"
+         },
+         {
+          "name": "Alex Marcel",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/alex-marcel/"
+         },
+         {
+          "name": "Lola Montjarret",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/lola-montjarret/"
+         },
+         {
+          "name": "Marie Mousset",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/marie-mousset/"
+         },
+         {
+          "name": "Enzo Murias",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/enzo-murias/"
+         },
+         {
+          "name": "Elsa Nedelec",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/elsa-nedelec/"
+         },
+         {
+          "name": "Alexia Pigeault",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/alexia-pigeault/"
+         },
+         {
+          "name": "Alan Saudino",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/alan-saudino/"
+         },
+         {
+          "name": "Isabel Tardieu",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/isabel-tardieu/"
+         },
+         {
+          "name": "Valentine Vanleene",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/valentine-vanleene/"
+         },
+         {
+          "name": "Josselin Wilmotte",
+          "role": "Nghiên cứu viên hợp đồng (Personnel contractuel)",
+          "url": "https://letg.cnrs.fr/author/josselin-wilmotte/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://letg.cnrs.fr/gouvernance/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -8385,37 +9017,7 @@
           "name": "Cédric Richard",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2016, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025; phòng thí nghiệm: Laboratoire Joseph-Louis Lagrange",
           "url": "https://theses.fr/082575193"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Nice — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Thomas Lebourg",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2015, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025; phòng thí nghiệm: Laboratoire Géoazur",
@@ -8447,10 +9049,10 @@
      "name": "Université Clermont Auvergne — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://lamp.uca.fr/le-laboratoire/membres",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://lamp.uca.fr/le-laboratoire/membres",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -8458,7 +9060,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://lamp.uca.fr/le-laboratoire/membres",
        "researchers": {
         "people": [
          {
@@ -8509,43 +9111,13 @@
          {
           "name": "Nathalie Brun-Huret",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2021; phòng thí nghiệm: Laboratoire de météorologie physique (LaMP)",
-          "url": "https://theses.fr/034239677"
+          "url": "https://lamp.uca.fr/le-laboratoire/membres/mme-nathalie-huret"
          },
          {
           "name": "Valérie Cayol",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, luận án gần nhất bảo vệ năm 2022; phòng thí nghiệm: Laboratoire Magmas et Volcans (LMV)",
           "url": "https://theses.fr/13970745X"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Clermont-Ferrand 2 — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Benjamin Van Wyk de Vries",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2012, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2025",
@@ -8554,7 +9126,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://lamp.uca.fr/le-laboratoire/membres"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -8577,10 +9149,10 @@
      "name": "Orléans — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
      "type": "university",
      "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, ảnh vệ tinh, quan sát Trái Đất, radar SAR, siêu phổ hoặc lidar, theo cơ sở dữ liệu luận án quốc gia theses.fr.",
-     "url": "https://theses.fr/",
+     "url": "https://www.isto-orleans.fr/annuaire/",
      "coverage": "partial",
      "structure": "",
-     "structureUrl": "https://theses.fr/",
+     "structureUrl": "https://www.isto-orleans.fr/annuaire/",
      "scopeNote": "Gồm người hướng dẫn chính hoặc đồng hướng dẫn luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám; nhóm theo cơ sở cấp bằng. Đã bỏ phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot xe tự hành, thiên văn, viễn thông; bỏ người làm việc ở nước ngoài và lãnh thổ hải ngoại.",
      "units": [
       {
@@ -8588,7 +9160,7 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "",
        "topics": "Viễn thám",
-       "url": "https://theses.fr/",
+       "url": "https://www.isto-orleans.fr/annuaire/",
        "researchers": {
         "people": [
          {
@@ -8649,7 +9221,7 @@
         ],
         "external": [],
         "sources": [
-         "https://theses.fr/"
+         "https://www.isto-orleans.fr/annuaire/"
         ],
         "note": "",
         "checked": "2026-12-06"
@@ -8690,37 +9262,7 @@
           "name": "Émilie Gauthier",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám từ 2019, theo theses.fr; 1 luận án, đang có luận án chưa bảo vệ; phòng thí nghiệm: Chrono-Environnement",
           "url": "https://theses.fr/060762160"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://theses.fr/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "Besançon — người hướng dẫn luận án tiến sĩ về viễn thám (theses.fr)",
-     "type": "university",
-     "research": "Người hướng dẫn luận án tiến sĩ có đề tài viễn thám, theo theses.fr.",
-     "url": "https://theses.fr/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://theses.fr/",
-     "scopeNote": "Người hướng dẫn luận án có đề tài viễn thám, theo theses.fr.",
-     "units": [
-      {
-       "name": "Người hướng dẫn luận án tiến sĩ về viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám",
-       "url": "https://theses.fr/",
-       "researchers": {
-        "people": [
+         },
          {
           "name": "Daniel Joly",
           "role": "Người hướng dẫn luận án tiến sĩ (directeur de thèse) có đề tài viễn thám bảo vệ năm 2012, theo theses.fr; vẫn tham gia hội đồng hoặc hướng dẫn luận án năm 2021; phòng thí nghiệm: Laboratoire chrono-environnement",

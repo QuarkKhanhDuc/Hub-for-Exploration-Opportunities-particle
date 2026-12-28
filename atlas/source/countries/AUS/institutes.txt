@@ -1,0 +1,568 @@
+@city canberra | Canberra | 149.13, -35.28
+@city perth | Perth | 115.86, -31.95
+
+@inst ANU — Research School of Astronomy and Astrophysics (RSAA)
+city: canberra
+type: university
+url: https://rsaa.anu.edu.au/
+research: Thiên văn học quan sát và lý thuyết, vũ trụ học, hình thành sao và thiên hà, ngoại hành tinh và thiết bị thiên văn (Mount Stromlo).
+coverage: full
+structure: Trường Nghiên cứu Thiên văn và Vật lý Thiên văn (RSAA), Đại học Quốc gia Úc (ANU).
+structureUrl: https://rsaa.anu.edu.au/people/academics
+scope: Hợp nhất từ hai danh bạ chính thức academics và students (bỏ emeritus, honorary, visiting, adjunct); mỗi người đều có link hồ sơ cá nhân tại rsaa.anu.edu.au.
+
+#unit RSAA — Academic & Research Staff
+kind: Nhóm nghiên cứu
+topics: Giảng viên, fellows và nghiên cứu viên thiên văn học.
+url: https://rsaa.anu.edu.au/people/academics
+src: https://rsaa.anu.edu.au/people/academics
+p: Craig Anderson | Nghiên cứu sau tiến sĩ (Stromlo Fellow for Radio Astronomy) | https://rsaa.anu.edu.au/people/dr-craig-anderson
+p: Andrew Battisti | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-andrew-battisti
+p: Francis Bennet | Nghiên cứu viên (Optical Physicist) | https://rsaa.anu.edu.au/people/professor-francis-bennet
+p: Sven Buder | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-sven-buder
+p: Associate Professor Luca Casagrande | Nghiên cứu viên (Associate Director IDEA) | https://rsaa.anu.edu.au/people/associate-professor-luca-casagrande
+p: Giada Casali | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://rsaa.anu.edu.au/people/dr-giada-casali
+p: Matthew Colless | Giáo sư (Distinguished Professor) | https://rsaa.anu.edu.au/people/professor-matthew-colless
+p: Michael Copeland | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-michael-copeland
+p: Giacomo Cordoni | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://rsaa.anu.edu.au/people/dr-giacomo-cordoni
+p: Jesse Cranney | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-jesse-cranney
+p: Roland Crocker | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/dr-roland-crocker
+p: Christoph Federrath | Nghiên cứu sau tiến sĩ (Former ARC Future and Stromlo Fellow) | https://rsaa.anu.edu.au/people/professor-christoph-federrath
+p: Paul Francis | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/professor-paul-francis
+p: Kathryn Grasha | Nghiên cứu sau tiến sĩ (ARC DECRA Fellow) | https://rsaa.anu.edu.au/people/dr-kathryn-grasha
+p: Doris Grosse | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-doris-grosse
+p: ChongChong He | Nghiên cứu viên | https://rsaa.anu.edu.au/people/dr-chongchong-he
+p: Joschua Hellemeier | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-joschua-hellemeier
+p: Michael Ireland | Nghiên cứu viên (School Interim Director) | https://rsaa.anu.edu.au/people/professor-michael-ireland
+p: Elisa Jager | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-elisa-jager
+p: Helmut Jerjen | Nghiên cứu viên (Associate Director Science Education) | https://rsaa.anu.edu.au/people/professor-helmut-jerjen
+p: Melanie Kaasinen | Giảng viên cao cấp (DECRA Fellow and Senior Lecturer) | https://rsaa.anu.edu.au/people/dr-melanie-kaasinen
+p: Mark Krumholz | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/professor-mark-krumholz
+p: Rajika Kuruwita | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-rajika-kuruwita
+p: Associate Professor Chris Lidman | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/associate-professor-chris-lidman
+p: Noelia Martinez Rey | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-noelia-martinez-rey
+p: Joice Mathew | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-joice-mathew
+p: Naomi McClure-Griffiths | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/professor-naomi-mcclure-griffiths
+p: Trevor Mendel | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/dr-trevor-mendel
+p: Anna Moore | Nghiên cứu viên (Director ANU Institute for Space) | https://rsaa.anu.edu.au/people/professor-anna-moore
+p: Satyapan Munshi | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://rsaa.anu.edu.au/people/satyapan-munshi
+p: Melissa Ness | Nghiên cứu viên (Associate Director Higher Degree Research) | https://rsaa.anu.edu.au/people/professor-melissa-ness
+p: Hiep Nguyen | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://rsaa.anu.edu.au/people/dr-hiep-nguyen
+p: Hajime Ogane | Nghiên cứu viên (Instrumentation Scientist) | https://rsaa.anu.edu.au/people/dr-hajime-ogane
+p: Christopher Onken | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-christopher-onken
+p: Nickolas Pingel | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/dr-nickolas-pingel
+p: Yuxiang Qin | Nghiên cứu sau tiến sĩ (ARC DECRA Fellow) | https://rsaa.anu.edu.au/people/dr-yuxiang-qin
+p: Liana Rauf | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://rsaa.anu.edu.au/people/liana-rauf
+p: Claudia Reyes | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://rsaa.anu.edu.au/people/dr-claudia-reyes
+p: François Rigaut | Nghiên cứu viên (Adaptive Optics Principal Scientist) | https://rsaa.anu.edu.au/people/professor-francois-rigaut
+p: Tomasz Rozanski | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://rsaa.anu.edu.au/people/dr-tomasz-rozanski
+p: Brian Schmidt | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/professor-brian-schmidt
+p: Amit Seta | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://rsaa.anu.edu.au/people/dr-amit-seta
+p: Robert Sharp | Nghiên cứu viên (Director, Academic Program) | https://rsaa.anu.edu.au/people/professor-robert-sharp
+p: Ralph Sutherland | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/professor-ralph-sutherland
+p: Associate Professor Tony Travouillon | Nghiên cứu viên (Instrumentation scientist) | https://rsaa.anu.edu.au/people/associate-professor-tony-travouillon
+p: Associate Professor Eduardo Trifoni | Nghiên cứu viên (Head, National Space Test Facility) | https://rsaa.anu.edu.au/people/associate-professor-eduardo-trifoni
+p: Associate Professor Bradley Tucker | Nghiên cứu viên (Astrophysicist and Cosmologist) | https://rsaa.anu.edu.au/people/associate-professor-bradley-tucker
+p: Lucas Valenzuela | Nghiên cứu sau tiến sĩ (Stromlo Fellow) | https://rsaa.anu.edu.au/people/dr-lucas-valenzuela
+p: Cameron Van Eck | Nghiên cứu sau tiến sĩ (Research Fellow) | https://rsaa.anu.edu.au/people/dr-cameron-van-eck
+p: Israel Vaughn | Nghiên cứu viên (Instrument Scientist) | https://rsaa.anu.edu.au/people/dr-israel-vaughn
+p: Aditi Vijayan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://rsaa.anu.edu.au/people/dr-aditi-vijayan
+p: Associate Professor Emily Wisnioski | Nghiên cứu viên (Astronomer) | https://rsaa.anu.edu.au/people/associate-professor-emily-wisnioski
+p: Christian Wolf | Nghiên cứu viên (Research School of Astronomy and Astrophysics) | https://rsaa.anu.edu.au/people/professor-christian-wolf
+p: Jie Yu | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://rsaa.anu.edu.au/people/dr-jie-yu
+
+#unit RSAA — Graduate Students
+kind: Nhóm nghiên cứu
+topics: Nghiên cứu sinh tiến sĩ và học viên cao học.
+url: https://rsaa.anu.edu.au/people/students
+src: https://rsaa.anu.edu.au/people/students
+p: Shubhi Aggarwal | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/shubhi-aggarwal
+p: Keerthana Ajith Kumar | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/keerthana-ajith-kumar
+p: Neelesh Amrutha | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/neelesh-amrutha
+p: Sarah Aquilina | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/sarah-aquilina
+p: Patrick Armstrong | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/patrick-armstrong
+p: Arunima Arunima | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/arunima-arunima
+p: Grace Blomfield | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/grace-blomfield
+p: Sarah Bradbury | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/sarah-bradbury
+p: Benjamin Burgess | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/benjamin-burgess
+p: Melissa Campbell | Học viên cao học (Honours Student) | https://rsaa.anu.edu.au/people/melissa-campbell
+p: Alan Chan | Học viên cao học (Undergraduate Student) | https://rsaa.anu.edu.au/people/alan-chan
+p: Anika Chan | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/anika-chan
+p: Hayden Chapman | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/hayden-chapman
+p: Shaurya Deepak Chaturvedi | Học viên cao học (Masters Student) | https://rsaa.anu.edu.au/people/shaurya-deepak-chaturvedi
+p: Qianhui Chen | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/qianhui-chen
+p: Shaoyang Cheng | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/shaoyang-cheng
+p: Radhika Chirakkara | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/radhika-chirakkara
+p: Nathan Coleman | Học viên cao học (Masters Student) | https://rsaa.anu.edu.au/people/nathan-coleman
+p: Anell Cornejo Cardenas | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/anell-cornejo-cardenas
+p: Benjamin Courtney-Barrer | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/benjamin-courtney-barrer
+p: Ethan Crosby | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/ethan-crosby
+p: Daniela Montes Doria | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/daniela-montes-doria
+p: James Dempsey | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/james-dempsey
+p: Koko Dove | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/koko-dove
+p: Ace Gao | Học viên cao học (Honours Student) | https://rsaa.anu.edu.au/people/ace-gao
+p: Tianmu Gao | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/tianmu-gao
+p: Maria Valentina Garcia Alvarado | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/maria-valentina-garcia-alvarado
+p: Isabella Gerrard | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/isabella-gerrard
+p: Kritika Halder | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/kritika-halder
+p: Simon Ho | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/simon-ho
+p: Erin Holdorf | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/erin-holdorf
+p: Taaseen Islam | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/taaseen-islam
+p: Maja Jablonska | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/maja-jablonska
+p: Lauren Joy Jeffers | Học viên cao học (Masters Student) | https://rsaa.anu.edu.au/people/lauren-joy-jeffers
+p: Cameron Jones | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/cameron-jones
+p: Isaac Kanowski | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/isaac-kanowski
+p: Nicholas Killerby-Smith | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/nicholas-killerby-smith
+p: Shin-Jeong Kim | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/shin-jeong-kim
+p: Yani Lach | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/yani-lach
+p: Songlin Li | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/songlin-li
+p: Benjamin Lowe | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/benjamin-lowe
+p: Callum Lynn | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/callum-lynn
+p: Bailey Martin | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/bailey-martin
+p: James (Jamie) McGregor | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/james-jamie-mcgregor
+p: Luka Mijnarends | Học viên cao học (Honours Student) | https://rsaa.anu.edu.au/people/luka-mijnarends
+p: Lewis Miller | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/lewis-miller
+p: Jessica Mills | Học viên cao học (Masters Student) | https://rsaa.anu.edu.au/people/jessica-mills
+p: Eric Muller | Học viên cao học (Honours Student) | https://rsaa.anu.edu.au/people/eric-muller
+p: Jae Yeon Mun | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/jae-yeon-mun
+p: Rishika Nair Prabhakaran | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/rishika-nair-prabhakaran
+p: Karlie Alinta Noon | Nghiên cứu sinh (PhD Candidate / Indigenous Research Associate) | https://rsaa.anu.edu.au/people/karlie-alinta-noon
+p: Lindsey Oberhelman | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/lindsey-oberhelman
+p: Patrick O'Connor | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/patrick-oconnor
+p: Hye-Jin Park | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/hye-jin-park
+p: Kartavyakumar Sanjaykumar Patel | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/kartavyakumar-sanjaykumar-patel
+p: Jason Price | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/jason-price
+p: Axelle Raffin | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/axelle-raffin
+p: Jessica Ross | Học viên cao học (Honours Student) | https://rsaa.anu.edu.au/people/jessica-ross-0
+p: Ishfahani Rusyda | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/ishfahani-rusyda
+p: Jackie Scholes | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/jackie-scholes
+p: Fatma Shaban | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/fatma-shaban
+p: Hilay Shah | Nghiên cứu sinh (PhD student) | https://rsaa.anu.edu.au/people/hilay-shah
+p: Yanjun Sheng | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/yanjun-sheng
+p: Catherine Smith | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/catherine-smith
+p: LJ Spriggs | Học viên cao học (Student) | https://rsaa.anu.edu.au/people/lj-spriggs
+p: Zachary Steyn | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/zachary-steyn
+p: Peter Swanton | Nghiên cứu viên (Indigenous Research Associate) | https://rsaa.anu.edu.au/people/peter-swanton
+p: Ashley Hai Tung Tan | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/ashley-hai-tung-tan
+p: Janet Tang | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/janet-tang
+p: Jianling Tang | Nghiên cứu sinh (PhD student) | https://rsaa.anu.edu.au/people/jianling-tang
+p: Wei Yun Tham | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/wei-yun-tham
+p: Hariss Thinesh Kumar | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/hariss-thinesh-kumar
+p: Thimo Timmermans | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/thimo-timmermans
+p: Purvi Udhwani | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/purvi-udhwani
+p: Diego Ulloa Solis | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/diego-ulloa-solis
+p: Thomas Venville | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/thomas-venville
+p: James Watt | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/james-watt
+p: Shanti Jayde Woodend | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/shanti-jayde-woodend
+p: Cyrus Worley | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/cyrus-worley
+p: Anne Xie | Nghiên cứu viên (Vac Scholar 2021) | https://rsaa.anu.edu.au/people/anne-xie
+p: Heran Xiong | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/heran-xiong
+p: Yashowardhani | Nghiên cứu sinh (PhD Student) | https://rsaa.anu.edu.au/people/yashowardhani
+p: Nadir Anggrawardhana Yudoputra | Học viên cao học (Masters student) | https://rsaa.anu.edu.au/people/nadir-anggrawardhana-yudoputra
+p: Li Yusen | Học viên cao học (Masters Student) | https://rsaa.anu.edu.au/people/li-yusen
+p: Zixun Zhao | Học viên cao học (Honours student) | https://rsaa.anu.edu.au/people/zixun-zhao
+
+@inst ICRAR — International Centre for Radio Astronomy Research (UWA & Curtin)
+city: perth
+type: institute
+url: https://www.icrar.org/about/our-people/researchers/
+research: Thiên văn vô tuyến, SKA, thiên hà, vũ trụ học, vật lý thiên văn tính toán và khoa học dữ liệu thiên văn.
+coverage: full
+structure: Trung tâm Quốc tế về Nghiên cứu Thiên văn Vô tuyến (ICRAR — liên kết giữa UWA và Curtin University, Perth).
+structureUrl: https://www.icrar.org/about/our-people/researchers/
+scope: Toàn bộ nhà nghiên cứu và nghiên cứu sinh từ 2 danh bạ chính thức icrar.org kèm liên kết hồ sơ cá nhân; loại bỏ giáo sư danh dự, thỉnh giảng và nhân sự hành chính.
+
+#unit ICRAR — Researchers
+kind: Trung tâm nghiên cứu
+topics: Nhánh: Thiên văn vô tuyến & vũ trụ học
+url: https://www.icrar.org/about/our-people/researchers/
+src: https://www.icrar.org/about/our-people/researchers/
+p: Omar Anwar | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/oanwar
+p: Arash Bahramian | Giảng viên (Lecturer) | https://www.icrar.org/people/abahramian
+p: Andrew Battisti | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/abattisti
+p: Kenji Bekki | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/kbekki
+p: Sabine Bellstedt | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/sbellstedt
+p: Ramesh Bhat | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/rbhat
+p: Martin Blake | Giảng viên (Lecturer) | https://www.icrar.org/people/mblake
+p: Connor Bottrell | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/cbottrell
+p: Barbara Catinella | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/bcatinella
+p: Ms Fuling Chen | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/fchen
+p: Jordan Collier | Nghiên cứu viên (Research Scientist) | https://www.icrar.org/people/jordan-collier
+p: Elisabete da Cunha | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/edacunha
+p: Kristen Dage | Giảng viên (Lecturer) | https://www.icrar.org/people/kdage
+p: Luke Davies | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/ldavies
+p: Hadrien Devillepoix | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/hdevillepoix
+p: Ben Dix-Matthews | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/bdixmatthews
+p: Richard Dodson | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/rdodson
+p: Simon Driver | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/sdriver
+p: Arthur Filoche | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/afiloche
+p: Mr Alex Frost | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/afrost
+p: Miss Amrita Gill | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/agill
+p: Edward Gluszak | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/egluszak
+p: Adelle Goodwin | Giảng viên (Lecturer) | https://www.icrar.org/people/agoodwin
+p: David Gozzard | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/dgozzard
+p: Dylan Grigg | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/dgrigg
+p: Jennifer Hardwick | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/jhardwick
+p: Ms ehartman | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/ehartman
+p: Natasha Hurley-Walker | Phó giáo sư (Associate Professor) | https://www.icrar.org/people/nhw
+p: Clancy James | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/cjames
+p: Maria Kovaleva | Giảng viên (Lecturer) | https://www.icrar.org/people/mkovaleva
+p: Mike Kriele | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/mkriele
+p: Claudia Lagos | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/clagos
+p: Trystan Lambert | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/tlambert
+p: Andrew Lance | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/alance
+p: Karen Lee-Waddell | Giáo sư (Professor) | https://www.icrar.org/people/klw
+p: Aaron Ludlow | Phó giáo sư (Associate Professor) | https://www.icrar.org/people/aludlow
+p: Nicolas Maron | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/nmaron
+p: Adam Marshall | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/amarshall
+p: Barbara Mazzilli Ciraulo | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/bmazzilliciraulo
+p: Mr Ayden McCann | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/amccann
+p: Martin Meyer | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/mmeyer
+p: Bradley Meyers | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/bmeyers
+p: Tyrone O'Doherty | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/todoherty
+p: Danail Obreschkow | Giáo sư (Professor) | https://www.icrar.org/people/dobreschkow
+p: Chris Power | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/cpower
+p: Peter Quinn | Giáo sư (Professor) | https://www.icrar.org/people/pquinn
+p: Maria Rioja | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/mrioja
+p: Aaron Robotham | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/arobotham
+p: Kathryn Ross | Giảng viên (Lecturer) | https://www.icrar.org/people/kross
+p: Eleanor Sansom | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/esansom
+p: Sascha Schediwy | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/sschediwy
+p: Nick Seymour | Giảng viên (Lecturer) | https://www.icrar.org/people/nseymour
+p: Sabrina Slimani | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/sslimani
+p: Lister Staveley-Smith | Giáo sư (Professor) | https://www.icrar.org/people/lss
+p: Adrian Sutinjo | Giảng viên (Lecturer) | https://www.icrar.org/people/asutinjo
+p: Chia Min Tan | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/cmtan
+p: Nicole Thomas | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/nthomas
+p: Cathryn Trott | Nghiên cứu viên (Research Scientist) | https://www.icrar.org/people/ctrott
+p: Mr Kevin Vinsen | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/kvinsen
+p: Lyra Walsh | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/lwalsh
+p: Ziteng Wang | Giảng viên (Lecturer) | https://www.icrar.org/people/ziteng-wangicrar-org
+p: Tobias Westmeier | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.icrar.org/people/twestmeier
+p: Andrew Williams | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/awilliams
+p: Ruby Wright | Nghiên cứu sau tiến sĩ (Research Fellow) | https://www.icrar.org/people/rwright
+p: Matthew Young | Nghiên cứu viên (Researcher) | https://www.icrar.org/people/myoung
+
+#unit ICRAR — Research Students (PhD)
+kind: Trung tâm nghiên cứu
+topics: Nhánh: Thiên văn vô tuyến & vũ trụ học
+url: https://www.icrar.org/about/our-people/research-students/
+src: https://www.icrar.org/about/our-people/research-students/
+p: Mr Kenil Ajudiya | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/kajudiya
+p: Ms Amy Attwater | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/amy-attwater
+p: Mr Joel Balzan | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jbalzan
+p: Ms Rebecca Barrett | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/rbarrett
+p: Mr Tavis Bennett | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/tbennett
+p: Ms Alex Bennett | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/alex-bennett
+p: Mr Joseph Bonavita | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jbonavita
+p: Mr Anthony Bulich | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/abulich
+p: Mr Matthew Burn | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/mburn
+p: Mr Ben Burridge | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/bburridge
+p: Mx Rebeca Canales | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/rcanales
+p: Mr Angel Chandro Gomez | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/angel-chandrogomez
+p: Mr Jagdish Chawla | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jchawla
+p: Mx Joshua Collier | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jcollier
+p: Mr Ryan Craft | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/rcraft
+p: Mr Thomas Crowther | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/tcrowther
+p: Mr Jordan D’Silva | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jdsilva
+p: Christopher Danner | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/cdanner
+p: Mr Sebastian Darr | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/sdarr
+p: Mr Ajay Dev | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/adev
+p: Mr Cristian di Pietrantonio | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/cdipietrantonio
+p: Mr Shih Ching Fu | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/sfu
+p: Ms Melissa Fuentealba Fuentes | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/mfuentealba
+p: Ms Lucia Garate Nunez | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/lgaratenunez
+p: Ms Srijita Hazra | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/srijitahazra
+p: Millicent Heber | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/mheber
+p: Mr Alexander Hedge | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ajhedge
+p: Ms Astrid Henderson | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ahenderson
+p: Mr Jordan Hoffmann | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jhoffmann
+p: Mr Csanad Horvath | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/chorvath
+p: Mr Rongjun Huang | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/rhuang
+p: Mr Param Joshi | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/pjoshi
+p: Shinna Kim | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/skim
+p: Mr Luke Kirkby | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/luke-kirkby
+p: Mr Sooryajith kizhakkeparambil Santhosh | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/sks
+p: Mr Kavin Kumar | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/kkumar
+p: Ms Natalie Langford | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/nlangford
+p: Ms Seona Lee | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/seona-lee
+p: Mr Christoper Lee | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/clee
+p: Mr Juno Li | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jli
+p: Mr Ben Linsten | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ben-linsten
+p: Mr Chris Macpherson | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/cmacpherson
+p: Ms Angiraben Darshansinh Mahida | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/amahida
+p: Mr Nikolaos maragkakis | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/nikolaos-maragkakis
+p: Mr Fergus McFarlane | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/fmcfarlane
+p: Mr Jamie McGregor | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/james-mcgregor
+p: Mr Alistair McLeod | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/amcleod
+p: Ms Eloise Moore | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/emoore
+p: Ms Claire Morley | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/cmorley
+p: Essam Morsy | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/emorsy
+p: Mr Sharath Parasuraman Sowmiya | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/sharathps
+p: Mr Sean Paterson | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/spaterson
+p: Mr Nicholas Pritchard | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/npritchard
+p: Mr Dan Ralph | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/dan-ralph
+p: Mr Ahmad Raza | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/araza
+p: Mr Hugh Roxburgh | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/hroxburgh
+p: Mr Sriram Sankar | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ssankar
+p: Ms Laura Serrano Rodriguez | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/lserranorodriguez
+p: Mr Venkatesh Sreramasubramanian Krishnapriya | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/venkateshsk
+p: Mr Andrew Sullivan | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/asullivan
+p: Mr Truman Tapia Mora | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ttapiamora
+p: Mr Scott Tompkins | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/stompkins
+p: Mr Calvin Tran | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ctran
+p: Mr Aakash Varier | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/aakash-varier
+p: Mr Brandon Vuong | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/bvuong
+p: Ms Sai Wagh | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/swagh
+p: Mr Kris Walker | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/kwalker
+p: Ms Olivia Walters | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/owalters
+p: Jordan Winstanley | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jwinstanley
+p: Mr Jiiaqi Yang | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/jyang
+p: Ms Emma Zandi | Nghiên cứu sinh (PhD Student) | https://www.icrar.org/people/ezandi
+
+@city sydney | Sydney | 151.21, -33.87
+
+@inst University of Sydney — Sydney Institute for Astronomy (SIfA)
+city: sydney
+type: university
+url: https://sifa.sydney.edu.au/people/
+research: Thiên văn vô tuyến và quang học, khảo sát thiên hà, tinh vân, tiến hóa sao, exoplanet, thiết bị thiên văn và vũ trụ học.
+coverage: full
+structure: Viện Thiên văn Sydney (SIfA), Trường Vật lý, Đại học Sydney.
+structureUrl: https://sifa.sydney.edu.au/people/
+scope: Toàn bộ giảng viên hiện tại (bỏ Emeritus Professor), nghiên cứu viên sau tiến sĩ và nghiên cứu sinh PhD từ sifa.sydney.edu.au/people/. Không tính Astralis & Engineering Staff và khách mời.
+
+#unit SIfA — Academic Staff
+kind: Viện nghiên cứu
+topics: Nhánh: Thiên văn học & Vật lý thiên văn
+url: https://sifa.sydney.edu.au/people/
+src: https://sifa.sydney.edu.au/people/
+p: Tim Bedding | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/tim-bedding.html
+p: Joss Bland-Hawthorn | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/jonathan-bland-hawthorn.html
+p: Céline Boehm | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/celine-boehm.html
+p: Julia Bryant | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/julia-bryant.html
+p: Manisha Caleb | Giảng viên cao cấp (Senior Lecturer) | https://www.sydney.edu.au/science/about/our-people/academic-staff/manisha-caleb.html#collapseprofileresearchinterest https://www.sydney.edu.au/science/about/our-people/academic-staff/manisha-caleb.html
+p: Scott Croom | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/scott-croom.html
+p: Anita Hafner | Giảng viên (Lecturer) | https://sifa.sydney.edu.au/people/
+p: Helen Johnston | Phó giáo sư (Associate Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/h-johnston.html
+p: Sergio Leon-Saval | Phó giáo sư (Associate Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/sergio-leon-saval.html
+p: Geraint Lewis | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/geraint-lewis.html
+p: Tara Murphy | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/tara-murphy.html
+p: John O’Byrne | Phó giáo sư (Associate Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/john-obyrne.html
+p: Elaine Sadler | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/elaine-sadler.html
+p: Peter Tuthill | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/peter-tuthill.html
+p: Mike Wheatland | Giáo sư (Professor) | https://www.sydney.edu.au/science/about/our-people/academic-staff/michael-wheatland.html
+p: Themiya Nanayakkara | Giảng viên cao cấp (Senior Lecturer) | https://sifa.sydney.edu.au/people/
+
+#unit SIfA — Postdoctoral Researcher Staff
+kind: Viện nghiên cứu
+topics: Nhánh: Thiên văn học & Vật lý thiên văn
+url: https://sifa.sydney.edu.au/people/
+src: https://sifa.sydney.edu.au/people/
+p: Dan Ballard | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Stefania Barsanti | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Christopher Betters | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://www.sydney.edu.au/science/about/our-people/academic-staff/christopher-betters.html
+p: Courtney Crawford | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Dougal Dobie | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Laura Driessen | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Nastaran Farhang | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: May Gade Pedersen | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Nathan Long | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Daniel Dahl | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Prasad Mani | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Barnaby Norris | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Joel Ong | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Iris de Ruiter | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: David Sweeney | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Kyriakos Tapinou | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+p: Thorsten Tepper García | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://www.sydney.edu.au/science/about/our-people/academic-staff/thorsten-teppergarcia.html
+p: Angharad Weeks | Nghiên cứu viên sau tiến sĩ (Postdoc) | https://sifa.sydney.edu.au/people/
+
+#unit SIfA — PhD Students
+kind: Viện nghiên cứu
+topics: Nhánh: Thiên văn học & Vật lý thiên văn
+url: https://sifa.sydney.edu.au/people/
+src: https://sifa.sydney.edu.au/people/
+p: Tim Adams | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Redyan Ahmed | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Smrithi Gireesh Babu | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Mara Bernizzoni | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Gurashish Bhatia | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Surabhi Chandra | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Max Charles | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Filip Chatys | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Arnab Chowhan | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Samuel Colliver | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Matteo Colombo | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Viraj Ekanayaka | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Abhinav Iyer | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Robin Joshi | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Qichen Huang | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Mali Land-Strykowski | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Alexia Landry | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Connor Langford | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Joshua Lee | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Teodor Malendevych | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Saad Mehmood | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Vasudev Mittal | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Oliver Oayda | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Grace Piroscia | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Huimin Qu | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Kovi Rose | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Stephanie Rossini-Bryson | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Nada Salama | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Lea Schimak | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Kavya Shaji | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Lachlan Stuart | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Dylan Theron | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Justin Vella | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Fiona Wei | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Jordan Winstanley | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Pavadol Yamsiri | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Cameron Davidson | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Milo Langker | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Thomas Dunn | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Mitchell Spanner | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Paris Gordon-Hall | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Matthew Murphy | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Dorsa Majidi | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Johan Villa-Alatorre | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+p: Samhita Sodhi | Nghiên cứu sinh (PhD Student) | https://sifa.sydney.edu.au/people/
+
+@city melbourne | Melbourne | 144.96, -37.81
+
+@inst Swinburne University of Technology — Centre for Astrophysics and Supercomputing (CAS)
+city: melbourne
+type: institute
+url: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+research: Vật lý thiên văn tính toán, sao xung, sóng hấp dẫn, tiến hóa thiên hà và siêu máy tính thiên văn.
+coverage: full
+structure: Trung tâm Vật lý Thiên văn và Siêu máy tính (CAS), Đại học Swinburne.
+structureUrl: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+scope: Trích xuất từ swinburne.edu.au/.../our-people/ (giữ Leadership, Academic staff, Postdocs và Postgraduate students; loại Adjuncts và Support/Technical staff).
+
+#unit CAS Leadership & Academic Staff
+kind: Trung tâm nghiên cứu
+topics: Vật lý thiên văn, thiên hà và siêu máy tính.
+url: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+src: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Jean Brodie | Giáo sư xuất sắc (Distinguished Professor) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Michelle Cluver | Phó giáo sư (Associate Professor) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Rebecca Allen | Giáo sư (Professor) | http://experts.swinburne.edu.au/1677-Rebecca-Allen
+p: Matthew Bailes | Giáo sư (Professor) | http://experts.swinburne.edu.au/231-Matthew-Bailes
+p: Chris Blake | Nghiên cứu viên (Research Scientist) | http://experts.swinburne.edu.au/811-Chris-Blake
+p: Jeff Cooke | Giáo sư (Professor) | http://experts.swinburne.edu.au/1354-Jeff-Cooke
+p: Warrick Couch | Giáo sư xuất sắc (Distinguished Professor) | http://experts.swinburne.edu.au/794-Warrick-Couch
+p: Darren Croton | Giáo sư nghiên cứu (Research Professor) | http://experts.swinburne.edu.au/1036-Darren-Croton
+p: Adam Deller | Nghiên cứu viên (Research Scientist) | http://experts.swinburne.edu.au/407-Adam-Deller
+p: Alan Duffy | Giảng viên (Faculty) | http://experts.swinburne.edu.au/2068-Alan-Duffy
+p: Deanne Fisher | Phó giáo sư (Associate Professor) | http://experts.swinburne.edu.au/1916-Deanne-Fisher
+p: Christopher Fluke | Giáo sư (Professor) | http://experts.swinburne.edu.au/271-Christopher-Fluke
+p: Duncan Forbes | Giáo sư (Professor) | http://experts.swinburne.edu.au/403-Duncan-Forbes
+p: Karl Glazebrook | Giáo sư xuất sắc (Distinguished Professor) | http://experts.swinburne.edu.au/812-Karl-Glazebrook
+p: Glenn Kacprzak | Phó giáo sư (Associate Professor) | http://experts.swinburne.edu.au/1035-Glenn-Kacprzak
+p: Virginia Kilborn | Nghiên cứu viên (Research Scientist) | http://experts.swinburne.edu.au/585-Virginia-Kilborn
+p: Anais Möller | Giảng viên cao cấp (Senior Lecturer) | https://experts.swinburne.edu.au/8064-anais-moller
+p: Jeremy Mould | Giảng viên (Faculty) | http://experts.swinburne.edu.au/1416-Jeremy-Mould
+p: Michael Murphy | Giảng viên (Faculty) | http://experts.swinburne.edu.au/473-Michael-Murphy
+p: Jade Powell | Nghiên cứu viên (Research Scientist) | https://experts.swinburne.edu.au/3578-jade-powell
+p: Emma Ryan-Weber | Giáo sư (Professor) | http://experts.swinburne.edu.au/1057-Emma-RyanWeber
+p: Ryan Shannon | Giáo sư (Professor) | http://experts.swinburne.edu.au/3635-Ryan-Shannon
+p: Edward (ned) Taylor | Giáo sư (Professor) | http://experts.swinburne.edu.au/2573-Edward-Taylor
+p: Sara Webb | Giáo sư (Professor) | https://experts.swinburne.edu.au/2535-sara-webb
+
+#unit CAS Postdoctoral Fellows
+kind: Nghiên cứu sau tiến sĩ
+topics: Nghiên cứu sau tiến sĩ về vật lý thiên văn tại CAS.
+url: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+src: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tania Barone | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/7816-tania-barone
+p: Emma Carli | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/12164-emma-carli
+p: Harry Chittenden | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/10178-harry-chittenden
+p: Daniel Vaz | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/13979-daniel-vaz
+p: Chris Flynn | Giảng viên (Faculty) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Leonardo Giani | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/14021-leonardo-giani
+p: Joscha Jahns-Schindler | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/10690-joscha-jahnsschindler
+p: Lalitwadee Kawinwanichakij | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/10489-lalitwadee-kawinwanichakij
+p: Renee Key | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/7142-renee-key
+p: Marcus Lower | Nghiên cứu viên (Research Scientist) | https://experts.swinburne.edu.au/4052-marcus-lower
+p: Ben McAllister | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/8124-ben-mcallister
+p: Toby Mitchell | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/12046-toby-mitchell
+p: Robert Mostoghiu | Nghiên cứu viên (Research Scientist) | http://experts.swinburne.edu.au/8378-Robert-Mostoghiu-Paun
+p: Daniel Reardon | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | http://experts.swinburne.edu.au/3932-Daniel-Reardon
+p: Andrei Ristea | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/13065-andrei-ristea
+p: Federico Scutti | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/8182-federico-scutti
+p: Agne Semenaite | Nghiên cứu viên (Research Scientist) | https://experts.swinburne.edu.au/10655-agne-semenaite
+p: Ashley Stock | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/13252-ashley-stock
+p: Yuanming Wang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://experts.swinburne.edu.au/10203-yuanming-wang
+
+#unit CAS Postgraduate Students
+kind: Nghiên cứu sinh
+topics: Học viên cao học và nghiên cứu sinh tại CAS.
+url: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+src: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Asha Abd | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Jasmine Anderson-Baldwin | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Patricia Arens | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Amrita Banerjee | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Aryan Bansal | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Adarsh Bathula | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Michael Bradley | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Brian Brady | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Stephen Brown | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Hendrik Combrinck | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Sarbeswar Das | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Lewis de Zoete Grundy | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tyson Dial | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Rory Elliott | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Nimas Emas | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Fahmi Muhammad Al Farisy | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Antonia Fernandez Figueroa | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Pratyasha Gitika | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Kaustubh Rajesh Gupta | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Lydia Haacke | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Magdalena Hamel Bravo | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Qiaoyu Han | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tahlia Hill | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Ray Hilton | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tzu-Yin Hsu | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Akhil Jaini | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Vanshika Kansal | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Atharva Kulkarni | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Brayden Leicester | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Arsen Levitskiy | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Daniel Lyon | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Ankita Mondal | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Aditi Manchanda | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Viren Mandaogane | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Saurav Mishra | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Marco Monaci | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Aaron Myszka | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Ashwathi Nair | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Andrew Nguyen | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tamsyn O'Beirne | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tony Pilkington | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Lena Pless | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Sparrow Roch | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Stephanie Rowlands | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Neal Salan | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Jade Salisbury | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Edoardo Santo | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Ben Scott | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Alma Sebastian | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Matthew Shackleton | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Megha Sharma | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Raj Aryan Singh | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Jay Smallwood | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Daniel Smith | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Lukas Steinwender | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Mark Suhr | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Paige Taylor | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Pavan Uttarkar | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Natasha Van Bemmel | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Wesley Van Kempen | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Olivia Vidal Velazquez | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Hugo Walsh | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Tallulah Waterson | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Jayde Willingham | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/
+p: Bailee Wolfe | Nghiên cứu sinh (PhD Student) | https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/

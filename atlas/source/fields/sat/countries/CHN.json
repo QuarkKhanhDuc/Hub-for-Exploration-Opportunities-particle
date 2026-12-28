@@ -1,0 +1,460 @@
+{
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "Beijing",
+   "coordinates": [
+    116.41,
+    39.9
+   ],
+   "institutions": [
+    {
+     "name": "Beihang University — School of Astronautics",
+     "type": "university",
+     "research": "Thiết kế tàu vũ trụ, hệ thống vệ tinh, dẫn đường, lực đẩy và kỹ thuật du hành vũ trụ.",
+     "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm",
+     "coverage": "full",
+     "structure": "Trường Du hành Vũ trụ (School of Astronautics), Đại học Bắc Hàng (Beihang).",
+     "structureUrl": "https://is.buaa.edu.cn/en/info/1578/3351.htm",
+     "scopeNote": "Trích xuất từ bảng hồ sơ giảng viên chính thức trên is.buaa.edu.cn/en/info/1578/3351.htm.",
+     "units": [
+      {
+       "name": "School of Astronautics — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Thiết kế tàu vũ trụ, vệ tinh, GNC và lực đẩy.",
+       "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wanchun Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Changhong Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhongmin Deng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Guowei Zhao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Kunyan Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xinsheng Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Hao Zhou",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Dajun Xu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Pei Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Weipeng Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xiaohui Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Peng Shi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Ming Xu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xiaotian Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Rui Zhong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Liang Sun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Liang Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yue Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Fengrui Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xiucong Sun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Haichao Gui",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Wenbin Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Ruizhi Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xudong Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Hao Cheng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Linjuan Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Shengping Gong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yuying Liang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhaoyue Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Chen Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Di Wu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xiaoyi Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Guozhu Liang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xu Xu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Haixing Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Bing Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Hongjie Guo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Jianwei Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Wenjiang Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Qingfei Fu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Jingxuan Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Weizong Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Qingchun Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Wenjun Kong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Surong Sun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Ruoyu Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Wang Han",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yue Jiang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yihao Tang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Tianhan Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Chiyu Xie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Bingqiang Ji",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Guilong Ling",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xinlong Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Haiyong Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yinghong Jia",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Lei Jin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhaoying Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Ran Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Lin Cheng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhengxia Zou",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Hongjue Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Kun Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhenhua Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yukai Zhu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Fengying Xie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Cai Meng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Bindang Xue",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Danpei Zhao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Jihao Yin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Zhenwei Shi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Ding Yuan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Xiaoyan Luo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Linyan Cui",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Haopeng Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Bo Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Jinshen Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yue Deng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Jiajun Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Lu Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yu Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         },
+         {
+          "name": "Yifan Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://is.buaa.edu.cn/en/info/1578/3351.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CHN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

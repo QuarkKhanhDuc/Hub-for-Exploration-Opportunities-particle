@@ -1,0 +1,800 @@
+{
+ "cities": [
+  {
+   "id": "taipei",
+   "city": "Taipei",
+   "coordinates": [
+    121.56,
+    25.03
+   ],
+   "institutions": [
+    {
+     "name": "Academia Sinica — Institute of Earth Sciences (IES)",
+     "type": "institute",
+     "research": "Địa chấn học, địa vật lý, địa động lực học mảng, địa chất kiến tạo và địa hóa học.",
+     "url": "https://www.earth.sinica.edu.tw/en/member/list/2",
+     "coverage": "full",
+     "structure": "Viện Khoa học Trái Đất (IES), Viện Nghiên cứu Trung ương Đài Loan (Academia Sinica), Đài Bắc.",
+     "structureUrl": "https://www.earth.sinica.edu.tw/en/member/list/2",
+     "scopeNote": "Toàn bộ nghiên cứu viên (Research Fellows), nhà khoa học nghiên cứu/dự án và postdoc từ danh bạ chính thức earth.sinica.edu.tw kèm liên kết hồ sơ chi tiết; loại trừ danh dự, hành chính và khách mời.",
+     "units": [
+      {
+       "name": "IES — Nghiên cứu viên & postdoc",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chấn, địa vật lý & địa hóa",
+       "url": "https://www.earth.sinica.edu.tw/en/member/list/2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kuo-Fong Ma",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/205"
+         },
+         {
+          "name": "Sun-Lin Chung",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/20"
+         },
+         {
+          "name": "Bor-Shouh Huang",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/24"
+         },
+         {
+          "name": "Cheng-Horng Lin",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/26"
+         },
+         {
+          "name": "Wen-Pin Hsieh",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/39"
+         },
+         {
+          "name": "Ban-Yuan Kuo",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/28"
+         },
+         {
+          "name": "Jian-Cheng Lee",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/29"
+         },
+         {
+          "name": "Ya-Ju Hsu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/61"
+         },
+         {
+          "name": "Yu-Chang Chan",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/27"
+         },
+         {
+          "name": "Shiann-Jong Lee",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/30"
+         },
+         {
+          "name": "Fr Deschamps",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/31"
+         },
+         {
+          "name": "Mao-Chang Liang",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/37"
+         },
+         {
+          "name": "Wu-Cheng Chi",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/35"
+         },
+         {
+          "name": "Der-Chuen Lee",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/33"
+         },
+         {
+          "name": "Kuo-Lung Wang",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/36"
+         },
+         {
+          "name": "Wen-che Yu",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/38"
+         },
+         {
+          "name": "Eh Tan",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/40"
+         },
+         {
+          "name": "Kwan-Nang Pang",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/42"
+         },
+         {
+          "name": "Hsin-Hua Huang",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/43"
+         },
+         {
+          "name": "Kuo-Fang Huang",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/41"
+         },
+         {
+          "name": "Yunung Nina Lin",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/44"
+         },
+         {
+          "name": "Alexandre Canitano",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/45"
+         },
+         {
+          "name": "Ching-Chou Fu",
+          "role": "Trợ lý giáo sư / nghiên cứu viên (Assistant Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/47"
+         },
+         {
+          "name": "Yi-Wei Liu",
+          "role": "Trợ lý giáo sư / nghiên cứu viên (Assistant Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/210"
+         },
+         {
+          "name": "Wen-Tzong Senior Liang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/48"
+         },
+         {
+          "name": "Yoshiyuki Senior Iizuka",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/22"
+         },
+         {
+          "name": "Ching-Ren Senior Lin",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/23"
+         },
+         {
+          "name": "Hao-Yang Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/52"
+         },
+         {
+          "name": "Chin-Jen Lin",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/51"
+         },
+         {
+          "name": "Chin-Shang Ku",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/249"
+         },
+         {
+          "name": "Hsin Tung",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/600"
+         },
+         {
+          "name": "Sebastian von Specht",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/624"
+         },
+         {
+          "name": "Yu-Hsuan R Liang",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/625"
+         },
+         {
+          "name": "Ching-Lin Tsai",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/630"
+         },
+         {
+          "name": "Jui Lin",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/626"
+         },
+         {
+          "name": "Chia Lin",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/627"
+         },
+         {
+          "name": "Kuo Chen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/629"
+         },
+         {
+          "name": "Shu Huang",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/632"
+         },
+         {
+          "name": "Tsai Yi-Chun",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/633"
+         },
+         {
+          "name": "Yung-Hsin Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/290"
+         },
+         {
+          "name": "Yu-Hsuan Liang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/294"
+         },
+         {
+          "name": "Truong Tai Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/316"
+         },
+         {
+          "name": "Tao-Lin Tu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/317"
+         },
+         {
+          "name": "Cheng-Chien Peng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/425"
+         },
+         {
+          "name": "Joshua Guerrero",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/439"
+         },
+         {
+          "name": "Chung-Hsiang Mu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/462"
+         },
+         {
+          "name": "Po-Li Su",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/471"
+         },
+         {
+          "name": "Hai-Po Chan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/478"
+         },
+         {
+          "name": "Yu-Chin Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/430"
+         },
+         {
+          "name": "Tsung-Chih Chi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/346"
+         },
+         {
+          "name": "Thi Duyen Tran",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/511"
+         },
+         {
+          "name": "Cong Nghia Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/512"
+         },
+         {
+          "name": "Debaditya Bandyopadhyay",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/513"
+         },
+         {
+          "name": "Kar Wai Cheng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/531"
+         },
+         {
+          "name": "Wan-Lin Hu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/532"
+         },
+         {
+          "name": "Rajkumar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/535"
+         },
+         {
+          "name": "Juiyen Hsia",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/547"
+         },
+         {
+          "name": "Veran Weerathunga",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/548"
+         },
+         {
+          "name": "Sheng-An Shih",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/549"
+         },
+         {
+          "name": "Chien-Cheng Hung",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/566"
+         },
+         {
+          "name": "Renaldi Suhendra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/570"
+         },
+         {
+          "name": "Ajay Saraswat",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/571"
+         },
+         {
+          "name": "Cheng-Hung Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/575"
+         },
+         {
+          "name": "Joyjeet Sen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/594"
+         },
+         {
+          "name": "Mikha Zefanya Silitonga",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/595"
+         },
+         {
+          "name": "Wen-Han Lo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/607"
+         },
+         {
+          "name": "Priyanka Muthu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/609"
+         },
+         {
+          "name": "Gopal Kumar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/611"
+         },
+         {
+          "name": "Wu-Yu Liao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/615"
+         },
+         {
+          "name": "Chia-Ping Liao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/621"
+         },
+         {
+          "name": "Ho-Kwang Mao",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/318"
+         },
+         {
+          "name": "Ross Advisory Committee Member Stein",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/422"
+         },
+         {
+          "name": "Advisory Committee Member",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/497"
+         },
+         {
+          "name": "Cin-Ty Advisory Committee Member Lee",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/324"
+         },
+         {
+          "name": "Shijie Advisory Committee Member Zhong",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/331"
+         },
+         {
+          "name": "Shu-Kun Hsu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/448"
+         },
+         {
+          "name": "Wen-Yen Chang",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/449"
+         },
+         {
+          "name": "Chien-Chih Chen",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/498"
+         },
+         {
+          "name": "Li-Wei Kuo",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/544"
+         },
+         {
+          "name": "Kate Hui-Hsuan Chen",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/579"
+         },
+         {
+          "name": "Yi-Ching Yeh",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/538"
+         },
+         {
+          "name": "En-Chao Yeh",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/613"
+         },
+         {
+          "name": "Yi-Chia Lu",
+          "role": "Trợ lý giáo sư / nghiên cứu viên (Assistant Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/614"
+         },
+         {
+          "name": "Francis T. Wu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/342"
+         },
+         {
+          "name": "Ratna Mani TIGP-ESS Gupta",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/442"
+         },
+         {
+          "name": "Felicite TIGP-ESS Ayaba",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/456"
+         },
+         {
+          "name": "Jia-Hsun TIGP-ESS Lin",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/483"
+         },
+         {
+          "name": "Hung-Yu TIGP-ESS Yen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/517"
+         },
+         {
+          "name": "Dwi Ayu TIGP-ESS Karlina",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/518"
+         },
+         {
+          "name": "Puji TIGP-ESS Ariyanto",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/543"
+         },
+         {
+          "name": "Teklay Gidey TIGP-ESS Tekia",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/576"
+         },
+         {
+          "name": "Samsul Hadi TIGP-ESS Wiyono",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/577"
+         },
+         {
+          "name": "Yi-Ning TIGP-ESS Chen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/618"
+         },
+         {
+          "name": "Wanwaritsara TIGP-ESS Piyapakdeeputtinart",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/619"
+         },
+         {
+          "name": "Jun-Yan TIGP-ESS Chen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/620"
+         },
+         {
+          "name": "Horng-Yue Senior Chen",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/49"
+         },
+         {
+          "name": "Yun-Yuan Chang",
+          "role": "Trợ lý giáo sư / nghiên cứu viên (Assistant Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/46"
+         },
+         {
+          "name": "Kou-Cheng Chen",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/453"
+         },
+         {
+          "name": "Win-Gee Huang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/452"
+         },
+         {
+          "name": "Benjamin Fong Chao",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/447"
+         },
+         {
+          "name": "Chorng-Shern Horng",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/428"
+         },
+         {
+          "name": "Jeen-Hwa Wang",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/413"
+         },
+         {
+          "name": "Typhoon Lee",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/361"
+         },
+         {
+          "name": "Lou-Chuang Lee",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/362"
+         },
+         {
+          "name": "Chun-Chi Senior Liu",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/363"
+         },
+         {
+          "name": "Chung-Ho Wang",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/364"
+         },
+         {
+          "name": "Chung-Cherng Lin",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/365"
+         },
+         {
+          "name": "Hung-Chie Chiu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/366"
+         },
+         {
+          "name": "Teh-Quei Lee",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/367"
+         },
+         {
+          "name": "Long-Chen Kuo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/368"
+         },
+         {
+          "name": "Yih-Hsiung Yeh",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/369"
+         },
+         {
+          "name": "Shui-Beih Yu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/371"
+         },
+         {
+          "name": "Ching-Ying Lan",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/372"
+         },
+         {
+          "name": "Chi-Ching Liu",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/374"
+         },
+         {
+          "name": "Lin-gun Liu",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/375"
+         },
+         {
+          "name": "Hsueh-Wen Yeh",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/376"
+         },
+         {
+          "name": "Yeong-Tein Yeh",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/377"
+         },
+         {
+          "name": "Bor-ming Jahn",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/378"
+         },
+         {
+          "name": "Chih-An Huh",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/379"
+         },
+         {
+          "name": "Chang-Hwa Chen",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/380"
+         },
+         {
+          "name": "Chu-Chuan Tsai",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/381"
+         },
+         {
+          "name": "Li Zhao",
+          "role": "Nghiên cứu viên cao cấp (Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/382"
+         },
+         {
+          "name": "Chun-Yen Chen",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/383"
+         },
+         {
+          "name": "Georg Zellmer",
+          "role": "Phó giáo sư / nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/384"
+         },
+         {
+          "name": "Tze-Chien Chiu",
+          "role": "Trợ lý giáo sư / nghiên cứu viên (Assistant Research Fellow)",
+          "url": "https://www.earth.sinica.edu.tw/en/member/detail/385"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.earth.sinica.edu.tw/en/member/list/2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Taiwan University — NTU Ocean Center",
+     "type": "institute",
+     "research": "Hải dương học vật lý, hóa học biển, mô hình tương tác khí quyển – đại dương và trầm tích biển.",
+     "url": "https://occ.ntu.edu.tw/eng/pages/member.html",
+     "coverage": "full",
+     "structure": "Trung tâm Đại dương học, Đại học Quốc lập Đài Loan (NTU).",
+     "structureUrl": "https://occ.ntu.edu.tw/eng/pages/member.html",
+     "scopeNote": "Trích xuất từ occ.ntu.edu.tw/eng/pages/member.html (loại Visiting và Emeritus).",
+     "units": [
+      {
+       "name": "NTU Ocean Center — Members",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Hải dương học vật lý, hóa học biển và khí hậu.",
+       "url": "https://occ.ntu.edu.tw/eng/pages/member.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yu-Heng Tseng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Yiing-Jang Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Pei-Jie Meng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Chih-Chieh Su",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Ming-Huei Chang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Yi-Ju Chou",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Chi-Ting Tsai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Joe Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Su-Cheng Pai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Keh-Ming Shyue",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Chen-Fen Huang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Wei-Jen Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Chia-Ying Ko",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Sen Jan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Vianney Denis",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Ho-Han Hsu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Yang-Yao Niu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Wen-Wei Liao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         },
+         {
+          "name": "Chiung-Wen Chang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://occ.ntu.edu.tw/eng/pages/member.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://occ.ntu.edu.tw/eng/pages/member.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TWN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,90 @@
+{
+ "cities": [
+  {
+   "id": "canberra",
+   "city": "Canberra",
+   "coordinates": [
+    149.13,
+    -35.28
+   ],
+   "institutions": [
+    {
+     "name": "UNSW Canberra — UNSW Canberra Space",
+     "type": "institute",
+     "research": "Hệ thống vệ tinh nhỏ (CubeSat/M1/M2), điều khiển bay, vận hành vũ trụ và viễn thám.",
+     "url": "https://www.unsw.edu.au/canberra/our-research/research-centres-institutes/unsw-canberra-space/our-people",
+     "coverage": "full",
+     "structure": "Trung tâm Vũ trụ UNSW Canberra.",
+     "structureUrl": "https://www.unsw.edu.au/canberra/our-research/research-centres-institutes/unsw-canberra-space/our-people",
+     "scopeNote": "Trích xuất từ unsw.edu.au/canberra/.../unsw-canberra-space/our-people (loại Adjunct, Strategic Operations, Casual Academic).",
+     "units": [
+      {
+       "name": "UNSW Canberra Space — Academic & Research Staff",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Vệ tinh nhỏ, vận hành vũ trụ và kỹ thuật không gian.",
+       "url": "https://www.unsw.edu.au/canberra/our-research/research-centres-institutes/unsw-canberra-space/our-people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Melrose Brown",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/melrose-brown"
+         },
+         {
+          "name": "Andrey Alenin",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/andrey-alenin"
+         },
+         {
+          "name": "Duncan Blake",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/duncan-blake"
+         },
+         {
+          "name": "George Bowden",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/george-bowden"
+         },
+         {
+          "name": "Xiuping Jia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unsw.edu.au/staff/xiuping-jia"
+         },
+         {
+          "name": "Trevor Lafleur",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/trevor-lafleur"
+         },
+         {
+          "name": "Edwin Peters",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/edwin-peters"
+         },
+         {
+          "name": "Lily Qiao",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/lily--li--qiao"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unsw.edu.au/canberra/our-research/research-centres-institutes/unsw-canberra-space/our-people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUS",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

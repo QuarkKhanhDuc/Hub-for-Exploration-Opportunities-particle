@@ -1759,6 +1759,1804 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "roma",
+   "city": "Roma",
+   "coordinates": [
+    12.5,
+    41.9
+   ],
+   "institutions": [
+    {
+     "name": "Sapienza Università di Roma — Dipartimento di Scienze della Terra (DST)",
+     "type": "university",
+     "research": "Địa chất học, khoáng vật học, thạch luận, địa vật lý, địa chất ứng dụng, cổ sinh và địa hóa học.",
+     "url": "https://dst.web.uniroma1.it/it/elenco-docenti",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất (DST), Sapienza Università di Roma, kèm nhân sự IGAG-CNR đặt tại khoa.",
+     "structureUrl": "https://dst.web.uniroma1.it/it/persone",
+     "scopeNote": "Toàn bộ giảng viên–nghiên cứu viên biên chế (docenti), nghiên cứu sinh/assegnisti (collaboratori di ricerca) và nhân sự IGAG-CNR; bỏ nhân sự kỹ thuật–hành chính (TAB) và giáo sư nghỉ hưu/danh dự.",
+     "units": [
+      {
+       "name": "DST — Giảng viên & nghiên cứu viên",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học & địa vật lý",
+       "url": "https://dst.web.uniroma1.it/it/elenco-docenti",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luca Aldega",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/4ef4cc32170c1f8061928749705c52f729b79def59af2186d81bdc24"
+         },
+         {
+          "name": "Giovanni Battista Andreozzi",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/fcbc86dc9545a0452a4df8cf7fd35d37e5ece40b88be1df3af0e7475"
+         },
+         {
+          "name": "Paolo Ballirano",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/2245f0370e04684d712fad5f6d06d51ac504573fcc7a5c197bee162d"
+         },
+         {
+          "name": "Maurizio Battaglia",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/e895af817a396a098875890a8775b58efb85b95b5a0527c656c50120"
+         },
+         {
+          "name": "Stanley Eugene Beaubien",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/02419a0f8299094445804e0028a0b31ec3a6b30167ddaf3e7a06f734"
+         },
+         {
+          "name": "Sabina Bigi",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ec14f8a5636949a3dd12770eebe4d730b4809b9a9ebc2071bd25725d"
+         },
+         {
+          "name": "Ferdinando Bosi",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/97b8120b6a970b0be3021de2d3647c3d5745c7d4d68bf9b5b2126242"
+         },
+         {
+          "name": "Francesca Bozzano",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/51fc1b25c9f745d3c3ee44b521c6e9fae8ef042f35bfc2251d8823d9"
+         },
+         {
+          "name": "Marco Brandano",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/0ec55f7302d474a9965ee95cf3836aad05884af1e5a73808388b9df5"
+         },
+         {
+          "name": "Eugenio Ambrogio Maria Carminati",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/dd75350da4a9f593c14016d7549faf65c4e67251e369ebf5a182e54d"
+         },
+         {
+          "name": "Daniele Casalbore",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/4a46e16f54f8a2967e8ca67d3c0a893eb974de18cdf1b7b84b12df97"
+         },
+         {
+          "name": "Francesca Castorina",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ab1baa9895377116a8a5fb18970b0e07302fb736896d18a9c587bd70"
+         },
+         {
+          "name": "Francesco Latino Chiocci",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/8ec9dcc37d5356e0a8da1c79d3cc357470da188edfb1be375cb716bf"
+         },
+         {
+          "name": "Paolo Ciampi",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/45dce4603fd4fd61eadb6f4acee80882164301e3c72b4ba53f4cf9c0"
+         },
+         {
+          "name": "Cristiano Collettini",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/cfa61304be4efa7aebc43536d1d3efb725d035b1d9e72caa466441d2"
+         },
+         {
+          "name": "Giorgia Confalonieri",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/097754b29fb8243bd2cb1126f9be8e5201fd8a6cb00ae6ae25690e25"
+         },
+         {
+          "name": "Manuel Curzi",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/04ef4597b38c08f934586593a59886e3eb71ff260185ecf44808023a"
+         },
+         {
+          "name": "Luigi Dallai",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/a90007f1313664b65037810a822cf882c72d24dfbb9e05f95e84d447"
+         },
+         {
+          "name": "Caterina De Vito",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/b59f651746167c80afe94487313a0ec85008f0020c526dd7063f0e40"
+         },
+         {
+          "name": "Maurizio Del Monte",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/a836c24c44ca3779083c345cd734b58a95d20598abe086cd5ebfafaa"
+         },
+         {
+          "name": "Marta Della Seta",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/7eb3505f317ef69d6c27a7c989cae87e45fc941b1574e510cb418609"
+         },
+         {
+          "name": "Letizia Di Bella",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/439abf94683383b3f6d3f80b0f359d75c1f95a94653ca18e57048fa4"
+         },
+         {
+          "name": "Carlo Doglioni",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/21bdb24fdcccbc09f8c31d65db1e9cb4e21f4e4795c728ab56a03240"
+         },
+         {
+          "name": "Carlo Esposito",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ad1031065cc9b51dddca3d0fd42d2e735d10951414ba48c9cd36301d"
+         },
+         {
+          "name": "Simone Fabbi",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ac8502ef8083844700a5a8155b719325ec5222c7d697aa4ffb29dc63"
+         },
+         {
+          "name": "Mario Gaeta",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/7f3fcb3b2022c0ff27a0a56d12a5b475a7939f83a948c8380bc45856"
+         },
+         {
+          "name": "Claudio Garbelli",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/a3da3d56284ecd19d32b14777d788c823092e0e2be9182dde834b5bf"
+         },
+         {
+          "name": "Ebrahim Ghaderpour",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/50f09bea13ee8cd599bedb2a3297f8e89b397e9275c3332540306207"
+         },
+         {
+          "name": "Fabrizio Lirer",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/0867205f7ed1812bf87bf08b1df67b7750b76e6113a9898b69b7e426"
+         },
+         {
+          "name": "Michele Lustrino",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/c56414be6c0bba385fc7c56a02b9addbe553dee2202a8e75b7e17a69"
+         },
+         {
+          "name": "Massimo Marchesi",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/17e753565caf120b6eeb1b892caee0ddd4862e24178d1d31e0dcb554"
+         },
+         {
+          "name": "Gian Marco Marmoni",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/8cd34f81bf34387e1cc996078be7dd6d9ad5ad215f1c8301c4b7967b"
+         },
+         {
+          "name": "Chris James Marone",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/d6357119ce429d23e0a34e915048baa76415024f3f5343c433c693c3"
+         },
+         {
+          "name": "Salvatore Martino",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/690799028e0b44c39cab9ac8b9ad2247a68d982fc45225beb4a5ff74"
+         },
+         {
+          "name": "Paolo Mazzanti",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/6d364a9366ef89d82e963a61ea48e98ad5272ec148c07e5439ffc528"
+         },
+         {
+          "name": "Laura Medeghini",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ff4d2f0d44f80d70b89ed974f6f4503993d102d0102e68255c144787"
+         },
+         {
+          "name": "Giacomo Medici",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/625d49de3534daada8701bc6d5d210e79ae6098b1bfa041a86f876b3"
+         },
+         {
+          "name": "Silvano Mignardi",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/d10e445e6e176395044db510c258d97186b42dc503a5473a3d18e077"
+         },
+         {
+          "name": "Salvatore Milli",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/afa1ba4a8d1086aee8c300c0fa301ba2bb854e019b9acc41bbf02cbd"
+         },
+         {
+          "name": "Silvio Mollo",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/d32cac263562e9848ebcc6650274b4b9d40778e1820d6f3e98c33516"
+         },
+         {
+          "name": "Alessandro Pacella",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/eb3442dc0909c46db1d4f08ae9ad4e637825bc98059d93745b3a5677"
+         },
+         {
+          "name": "Danilo Mauro Palladino",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/358195f997cd8179d656644e44a3915ccfaa468b774254e97a82cbc9"
+         },
+         {
+          "name": "Marco Petitta",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/69f80b2392199d8d8201cfb9603f8b3a3e7ad41f74316d3151e72d2f"
+         },
+         {
+          "name": "Daniela Piacentini",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/f61af8574157ef03bfaa7d5585221dba61e5eaedc09a48f5c8e8c457"
+         },
+         {
+          "name": "Johannes Pignatti",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/b7199e0375e70b18a3f33ab3ff984acfa368ddfaebdb68fd5a1e97ac"
+         },
+         {
+          "name": "Marco Romano",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/7a3966597dda114b431f35759f423ede03e5d70cb62d645ecdbfd0bc"
+         },
+         {
+          "name": "Sara Ronca",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/84505f56cf3a43b55379d0c7ff44d17c6cd89c2d7e3c8fbea6d5571e"
+         },
+         {
+          "name": "Sathish Sadhasivam",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/5db85628c5bb2026417ee9e4945eb9d170d3bc2e5041e88a1568c5ac"
+         },
+         {
+          "name": "Raffaele Sardella",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/e1752bf8f82539f1467b7c4338849c754a8a3608a667ee211e1eac6f"
+         },
+         {
+          "name": "Gabriele Scarascia Mugnozza",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/93a380819382ca0ca25ce1363360f6533fc6f7e1f8f82e72bcde80ca"
+         },
+         {
+          "name": "Marco Maria Scuderi",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/f7a3cedb4bd4cacd9b056054977346ef4920f089f20348574313f401"
+         },
+         {
+          "name": "Gianluca Sottili",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ecf29e75a49288c2358e5da38e5822cb366ba8a4fb9db2428863eb10"
+         },
+         {
+          "name": "Daniele Spatola",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/24465556914ec967e3533bbff8161e642164f57051a1e85e7862ff0b"
+         },
+         {
+          "name": "Vincenzo Stagno",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ba61f738b9a82f18332fdf48004cb167bebd6f66909a41edf56f6a3e"
+         },
+         {
+          "name": "Ivan Sunye' Puchol",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/8f594786fcdbba66d76e91b59652362a0c8dc7fe16532df9524b2a07"
+         },
+         {
+          "name": "Elisa Tinti",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/689dabfffdf47c503d67a358191f1265b4ade3a0236fc480449da27d"
+         },
+         {
+          "name": "Fabio Trippetta",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/bea18b400b9f1d5f2e4cd817fdb5998223b0133d1412faea24e278c7"
+         },
+         {
+          "name": "Francesco Troiani",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/71062ded62648b1fedd5ecd9f2c2543b5ac2c97eafe4364d6934ab2e"
+         },
+         {
+          "name": "Francesca Vergari",
+          "role": "Phó giáo sư (Professore Associato)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/2b53377d6b020a38220aa46fa3d2ce5c45195d5b097b51fe99b9e4fc"
+         },
+         {
+          "name": "Enrico Zambianchi",
+          "role": "Giáo sư (Professore Ordinario)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/53f25b198434ee95322ed298203e7b4d7ab861cdeda779bf4f358065"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dst.web.uniroma1.it/it/elenco-docenti"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DST — Nghiên cứu sinh & postdoc (collaboratori)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học & địa vật lý",
+       "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leonardo Barbini",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Daniel Buggiani",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Sara Capriotti",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Eleonora Cerafogli",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Andrea Cisternino",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Luca Coppola",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Adriana Damato",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Ermanno Danese",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Michele De Solda",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Fabio Fabrizi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giammarco Fagioli",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Emanuele Gaudenzi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Francesca Gori",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Guglielmo Grechi",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Veronica Gregori",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giorgia Guarnieri",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giovanni Guglielmi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Naief Husein Mahmoud Khalaf",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Ramaz Koberidze",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Mariem Laouissi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Riccardo Luppi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Simona Marano",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Barbara Marchesini",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Alice Marconato",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giacomo Mastella",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Edoardo Matani",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Michele Mauro",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Marco Mercuri",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Susanna Milana",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Antonio Molinari",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Linda Morgissi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Francesco Mosconi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Rossana Napolitano",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Gabriele Paoletti",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Raffaela Pavese",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Greta Peruzzi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giulio Poggiali",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Carla Rea",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Francesca Rossi",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Annalisa Sannino",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Ginevra Sbardella",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giulia Schirripa Spagnolo",
+          "role": "Nghiên cứu sau tiến sĩ (Assegnista di ricerca)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Giorgia Sfodera",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         },
+         {
+          "name": "Riccardo Tomasini",
+          "role": "Nghiên cứu sinh (Dottorando)",
+          "url": "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dst.web.uniroma1.it/it/collaboratori-ricerca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IGAG-CNR tại Sapienza DST",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học & địa hóa",
+       "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesca Argiolas",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Andrea Billi",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Alessia Conti",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Fabio Corbi",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Irene Cornacchia",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Marco Cuffaro",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Martina De Angelis",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Di Genova",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Eleonora Ficini",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Michela Ingrassia",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Michele Livani",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Eleonora Martorelli",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Marco Mola",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Massimiliano Moscatelli",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Matteo Paciucci",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Lorenzo Petracchini",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Martina Pierdomenico",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Domenico Ridente",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "SCARAPANI",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Luca Schiliro'",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Davide Scrocca",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         },
+         {
+          "name": "Luca Smeraglia",
+          "role": "Nghiên cứu viên (IGAG-CNR)",
+          "url": "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dst.web.uniroma1.it/it/personale-igag-cnr"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bologna",
+   "city": "Bologna",
+   "coordinates": [
+    11.34,
+    44.49
+   ],
+   "institutions": [
+    {
+     "name": "Università di Bologna — Dipartimento di Scienze Biologiche, Geologiche e Ambientali (BiGeA)",
+     "type": "university",
+     "research": "Địa chất học, địa vật lý, địa hóa, cổ sinh, khoa học môi trường, sinh học và hải dương học.",
+     "url": "https://bigea.unibo.it/en/department/organisation-and-people",
+     "coverage": "full",
+     "structure": "Khoa liên ngành Sinh học, Địa chất và Môi trường (BiGeA), Đại học Bologna.",
+     "structureUrl": "https://bigea.unibo.it/en/department/organisation-and-people",
+     "scopeNote": "Toàn bộ giảng viên, nghiên cứu viên (research fellows) và nghiên cứu sinh từ 3 danh bạ chính thức BiGeA kèm liên kết unibo.it/sitoweb; bỏ nhân sự kỹ thuật–hành chính và giáo sư thỉnh giảng. Lưu ý: BiGeA là khoa liên ngành gồm cả nhóm Sinh học và Môi trường bên cạnh Địa chất.",
+     "units": [
+      {
+       "name": "BiGeA — Giảng viên (Faculty)",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Địa chất, môi trường & sinh học",
+       "url": "https://bigea.unibo.it/en/department/organisation-and-people/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Iris Aloisi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/iris.aloisi2/en"
+         },
+         {
+          "name": "Alessandro Amorosi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.amorosi/en"
+         },
+         {
+          "name": "Marco Antonellini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/m.antonellini/en"
+         },
+         {
+          "name": "Clara Armaroli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/clara.armaroli2/en"
+         },
+         {
+          "name": "Maria Giovanna Belcastro",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/mariagiovanna.belcastro/en"
+         },
+         {
+          "name": "Matteo Berti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/matteo.berti/en"
+         },
+         {
+          "name": "Alessio Boattini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessio.boattini2/en"
+         },
+         {
+          "name": "Antonio Bonfitto",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/antonio.bonfitto/en"
+         },
+         {
+          "name": "Roberto Braga",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/r.braga/en"
+         },
+         {
+          "name": "Francesco Brardinoni",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesco.brardinoni/en"
+         },
+         {
+          "name": "Alessandro Buscaroli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.buscaroli/en"
+         },
+         {
+          "name": "Pietro Cacialli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/pietro.cacialli/en"
+         },
+         {
+          "name": "Sara Callegaro",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/s.callegaro/en"
+         },
+         {
+          "name": "Bruno Campo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/bruno.campo/en"
+         },
+         {
+          "name": "Alberto Canarini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alberto.canarini2/en"
+         },
+         {
+          "name": "Luigi Cantelli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/luigi.cantelli/en"
+         },
+         {
+          "name": "Marco Cantonati",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.cantonati/en"
+         },
+         {
+          "name": "Rossella Capozzi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/rossella.capozzi/en"
+         },
+         {
+          "name": "Alessia Cariani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessia.cariani/en"
+         },
+         {
+          "name": "Erik Caroselli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/erik.caroselli/en"
+         },
+         {
+          "name": "Michele Casini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/m.casini/en"
+         },
+         {
+          "name": "Barbara Cavalazzi",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/barbara.cavalazzi/en"
+         },
+         {
+          "name": "Roberto Cazzolla Gatti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/roberto.cazzollagatti/en"
+         },
+         {
+          "name": "Domenico Chiarella",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/domenico.chiarella2/en"
+         },
+         {
+          "name": "Alessandro Chiarucci",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.chiarucci/en"
+         },
+         {
+          "name": "Marina Antonia Colangelo",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/marina.colangelo/en"
+         },
+         {
+          "name": "Federica Costantini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/federica.costantini/en"
+         },
+         {
+          "name": "Sandra Cristino",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/sandra.cristino/en"
+         },
+         {
+          "name": "Stefano Del Duca",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/stefano.delduca/en"
+         },
+         {
+          "name": "Silvia Del Vecchio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/silvia.delvecchio/en"
+         },
+         {
+          "name": "Jo Hilaire Agnes De Waele",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/jo.dewaele/en"
+         },
+         {
+          "name": "Enrico Dinelli",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/enrico.dinelli/en"
+         },
+         {
+          "name": "Elena Fabbri",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/elena.fabbri/en"
+         },
+         {
+          "name": "Federico Fanti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/federico.fanti/en"
+         },
+         {
+          "name": "Maura Ferri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/maura.ferri/en"
+         },
+         {
+          "name": "Roberto Feuda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/roberto.feuda/en"
+         },
+         {
+          "name": "Maria Filippini",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/maria.filippini3/en"
+         },
+         {
+          "name": "Silvia Franzellitti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/silvia.franzellitti/en"
+         },
+         {
+          "name": "Marta Galloni",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marta.galloni/en"
+         },
+         {
+          "name": "Alessandro Gargini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.gargini/en"
+         },
+         {
+          "name": "Paolo Garofalo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/paolo.garofalo/en"
+         },
+         {
+          "name": "Giorgio Gasparotto",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.gasparotto/en"
+         },
+         {
+          "name": "Lorenzo Gemignani",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.gemignani/en"
+         },
+         {
+          "name": "Fabrizio Ghiselli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/fabrizio.ghiselli/en"
+         },
+         {
+          "name": "Beatrice Maria Sole Giambastiani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/beatrice.giambastiani/en"
+         },
+         {
+          "name": "Cristina Giuliani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/cristina.giuliani2/en"
+         },
+         {
+          "name": "Francesco Giuntoli",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/francesco.giuntoli/en"
+         },
+         {
+          "name": "Stefano Goffredo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/s.goffredo/en"
+         },
+         {
+          "name": "Nicolas Greggio",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/nicolas.greggio/en"
+         },
+         {
+          "name": "Tiziana Guarnieri",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/tiziana.guarnieri/en"
+         },
+         {
+          "name": "Giovanni Liguori",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/g.liguori/en"
+         },
+         {
+          "name": "Federico Lucchi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/federico.lucchi/en"
+         },
+         {
+          "name": "Andrea Luchetti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/andrea.luchetti/en"
+         },
+         {
+          "name": "Pietro Milanesi",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/pietro.milanesi/en"
+         },
+         {
+          "name": "Liliana Milani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/liliana.milani/en"
+         },
+         {
+          "name": "Marco Musiani",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.musiani/en"
+         },
+         {
+          "name": "Juri Nascimbene",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/juri.nascimbene/en"
+         },
+         {
+          "name": "Luigi Parrotta",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/luigi.parrotta/en"
+         },
+         {
+          "name": "Marco Passamonti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.passamonti/en"
+         },
+         {
+          "name": "Andrea Pasteris",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/andrea.pasteris/en"
+         },
+         {
+          "name": "Giovanna Pezzi",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/giovanna.pezzi/en"
+         },
+         {
+          "name": "Laura Pezzolesi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/laura.pezzolesi/en"
+         },
+         {
+          "name": "Federico Plazzi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/federico.plazzi/en"
+         },
+         {
+          "name": "Massimo Ponti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/massimo.ponti/en"
+         },
+         {
+          "name": "Duccio Rocchini",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/duccio.rocchini/en"
+         },
+         {
+          "name": "Claudia Romagnoli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/claudia.romagnoli/en"
+         },
+         {
+          "name": "Veronica Rossi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/veronica.rossi4/en"
+         },
+         {
+          "name": "Matteo Roverato",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/matteo.roverato/en"
+         },
+         {
+          "name": "Miriam Ruocco",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/miriam.ruocco2/en"
+         },
+         {
+          "name": "Francesco Maria Sabatini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/francescomaria.sabatini/en"
+         },
+         {
+          "name": "Stefania Sarno",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/stefania.sarno2/en"
+         },
+         {
+          "name": "Marco Sazzini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/marco.sazzini2/en"
+         },
+         {
+          "name": "Daniele Scarponi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/daniele.scarponi/en"
+         },
+         {
+          "name": "Sonia Silvestri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/sonia.silvestri5/en"
+         },
+         {
+          "name": "Alessandro Simoni",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.simoni/en"
+         },
+         {
+          "name": "Enzo Spisni",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/enzo.spisni/en"
+         },
+         {
+          "name": "Annalisa Tassoni",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/annalisa.tassoni2/en"
+         },
+         {
+          "name": "Fausto Tinti",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/fausto.tinti/en"
+         },
+         {
+          "name": "Enrico Tordoni",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/enrico.tordoni/en"
+         },
+         {
+          "name": "Claudio Antonio Tranne",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/claudio.tranne/en"
+         },
+         {
+          "name": "Eva Turicchia",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/eva.turicchia2/en"
+         },
+         {
+          "name": "Gianfranco Ulian",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/gianfranco.ulian2/en"
+         },
+         {
+          "name": "Stefano Claudio Vaiani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/stefano.vaiani/en"
+         },
+         {
+          "name": "Paola Valbonesi",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/paola.valbonesi/en"
+         },
+         {
+          "name": "Giovanni Valdrè",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/giovanni.valdre/en"
+         },
+         {
+          "name": "Maria Chiara Valerii",
+          "role": "Nghiên cứu viên / trợ lý giáo sư (Researcher / Assistant Professor)",
+          "url": "https://www.unibo.it/sitoweb/mariachiara.valerii2/en"
+         },
+         {
+          "name": "Elisabetta Verderio",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/elisabetta.verderio/en"
+         },
+         {
+          "name": "Gianluca Vignaroli",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unibo.it/sitoweb/gianluca.vignaroli/en"
+         },
+         {
+          "name": "Giulio Viola",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/giulio.viola3/en"
+         },
+         {
+          "name": "Alberto Vitale Brovarone",
+          "role": "Giáo sư (Full Professor)",
+          "url": "https://www.unibo.it/sitoweb/alberto.vitaleb/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bigea.unibo.it/en/department/organisation-and-people/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "BiGeA — Nghiên cứu viên sau tiến sĩ (Research fellows)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất, môi trường & sinh học",
+       "url": "https://bigea.unibo.it/en/department/organisation-and-people/research-fellows",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marta Barberis",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/marta.barberis2/en"
+         },
+         {
+          "name": "Manuele Bazzichetto",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/manuele.bazzichetto/en"
+         },
+         {
+          "name": "Tommaso Casati",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/tommaso.casati2/en"
+         },
+         {
+          "name": "Matteo Conti",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/matteo.conti26/en"
+         },
+         {
+          "name": "Valentina Crobe",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/valentina.crobe2/en"
+         },
+         {
+          "name": "Carlo Derelitto",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/carlo.derelitto/en"
+         },
+         {
+          "name": "Arun Kumar Devarajan",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/arunkumar.devarajan/en"
+         },
+         {
+          "name": "Thomas Yves Maurice Echelard",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/echelard.thomas/en"
+         },
+         {
+          "name": "Arianna Ferrara",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/arianna.ferrara4/en"
+         },
+         {
+          "name": "Giobbe Forni",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/giobbe.forni2/en"
+         },
+         {
+          "name": "Luana Francesconi",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/luana.francesconi3/en"
+         },
+         {
+          "name": "Luna Girolamini",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/luna.girolamini2/en"
+         },
+         {
+          "name": "Michele Lussu",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/michele.lussu/en"
+         },
+         {
+          "name": "Giangabriele Maffei",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/giangabriele.maffei2/en"
+         },
+         {
+          "name": "Andrea Magli",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/andrea.magli/en"
+         },
+         {
+          "name": "Claudia Pensa",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/claudia.pensa2/en"
+         },
+         {
+          "name": "Ivonne Paola Rojas Martinez",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/ivonne.rojasmartine2/en"
+         },
+         {
+          "name": "Mara Simonazzi",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/mara.simonazzi2/en"
+         },
+         {
+          "name": "Lukrecia Stulic",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/lukrecia.stulic/en"
+         },
+         {
+          "name": "Costantino Zuccari",
+          "role": "Nghiên cứu sau tiến sĩ (Research fellow)",
+          "url": "https://www.unibo.it/sitoweb/costantino.zuccari2/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bigea.unibo.it/en/department/organisation-and-people/research-fellows"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "BiGeA — Nghiên cứu sinh (PhD students)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất, môi trường & sinh học",
+       "url": "https://bigea.unibo.it/en/department/organisation-and-people/phd-students",
+       "researchers": {
+        "people": [
+         {
+          "name": "Linda Albonetti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/linda.albonetti2/en"
+         },
+         {
+          "name": "Gaspare Avanzato",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/gaspare.avanzato2/en"
+         },
+         {
+          "name": "Valeria Avetta",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/valeria.avetta2/en"
+         },
+         {
+          "name": "Soulaima Azizi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/soulaima.azizi/en"
+         },
+         {
+          "name": "Francesca Giovanna Bardone",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.bardone/en"
+         },
+         {
+          "name": "Mattia Baricordi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mattia.baricordi2/en"
+         },
+         {
+          "name": "Adele Basho",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/adele.basho2/en"
+         },
+         {
+          "name": "Erika Bellini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/erika.bellini2/en"
+         },
+         {
+          "name": "Giorgia Benati",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giorgia.benati2/en"
+         },
+         {
+          "name": "Maria Benuzzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/maria.benuzzi2/en"
+         },
+         {
+          "name": "Alberto Bernacchi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alberto.bernacchi2/en"
+         },
+         {
+          "name": "Claudia Butera",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/claudia.butera/en"
+         },
+         {
+          "name": "Laura Caligaris",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/laura.caligaris2/en"
+         },
+         {
+          "name": "Sara Cambule",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sara.cambule2/en"
+         },
+         {
+          "name": "Francesco Caraffini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesco.caraffini2/en"
+         },
+         {
+          "name": "Luciano Casoli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/luciano.casoli2/en"
+         },
+         {
+          "name": "Elettra Cavana",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/elettra.cavana2/en"
+         },
+         {
+          "name": "Enrico Cecapolli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/enrico.cecapolli2/en"
+         },
+         {
+          "name": "Rocio Beatriz Cortes Lobos",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/rocio.corteslobos2/en"
+         },
+         {
+          "name": "Antonella D'Amore",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/antonella.damore2/en"
+         },
+         {
+          "name": "Deborah D'Angelo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/deborah.dangelo2/en"
+         },
+         {
+          "name": "Sara Degl'Innocenti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sara.deglinnocenti4/en"
+         },
+         {
+          "name": "Francesca De Witt",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.dewitt2/en"
+         },
+         {
+          "name": "Greta Di Martino",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/greta.dimartino5/en"
+         },
+         {
+          "name": "Hanh Tu Ella Do",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hanhtuella.do2/en"
+         },
+         {
+          "name": "Martina Ettorre",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/martina.ettorre3/en"
+         },
+         {
+          "name": "Regine Anne Faelga",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/regineanne.faelga2/en"
+         },
+         {
+          "name": "Hui Feng",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hui.feng2/en"
+         },
+         {
+          "name": "Lorenzo Frisone",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.frisone2/en"
+         },
+         {
+          "name": "Alice Generi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alice.generi2/en"
+         },
+         {
+          "name": "Erica Genoni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/erica.genoni2/en"
+         },
+         {
+          "name": "Vincent Georges",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/vincent.georges2/en"
+         },
+         {
+          "name": "Alessandra Golini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessandra.golini2/en"
+         },
+         {
+          "name": "Sara Graziosi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sara.graziosi7/en"
+         },
+         {
+          "name": "Victor Hugo Guerrero Palomino",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/victorhugo.guerrero2/en"
+         },
+         {
+          "name": "Georg Johannes Albert Hahn",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/georgjohannes.hahn/en"
+         },
+         {
+          "name": "Maria Vittoria Iacovelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/maria.iacovelli2/en"
+         },
+         {
+          "name": "Olumide Temitope Julius",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/olumide.julius3/en"
+         },
+         {
+          "name": "Nicolò Landi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/nicolo.landi/en"
+         },
+         {
+          "name": "Alice Lani",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alice.lani2/en"
+         },
+         {
+          "name": "Giulia Lisi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giulia.lisi2/en"
+         },
+         {
+          "name": "Maria Luce Loche",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marialuce.loche2/en"
+         },
+         {
+          "name": "Cristina Luccarini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/cristina.luccarini2/en"
+         },
+         {
+          "name": "Alessia Lunetta",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessia.lunetta3/en"
+         },
+         {
+          "name": "Francesca Luzi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.luzi6/en"
+         },
+         {
+          "name": "Davide Mameli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/davide.mameli3/en"
+         },
+         {
+          "name": "Rebecca Martellotti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/rebecca.martellotti2/en"
+         },
+         {
+          "name": "Mirko Martini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mirko.martini3/en"
+         },
+         {
+          "name": "Andrea Masini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.masini10/en"
+         },
+         {
+          "name": "Mirabello Mattera",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/mirabello.mattera2/en"
+         },
+         {
+          "name": "Ilaria Melato",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ilaria.melato2/en"
+         },
+         {
+          "name": "Paola Merelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/paola.merelli2/en"
+         },
+         {
+          "name": "Wout Yi Moe Oo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/woutyi.moeoo2/en"
+         },
+         {
+          "name": "Benedetta Montanarini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/benedett.montanarin2/en"
+         },
+         {
+          "name": "Marco Muscioni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marco.muscioni2/en"
+         },
+         {
+          "name": "Simone Muzzioli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/simone.muzzioli4/en"
+         },
+         {
+          "name": "Sylwia Olewinski",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/sylwia.olewinski2/en"
+         },
+         {
+          "name": "Giulia Panelli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giulia.panelli2/en"
+         },
+         {
+          "name": "Anna Paniccià",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/anna.paniccia2/en"
+         },
+         {
+          "name": "Andrea Pardini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/andrea.pardini5/en"
+         },
+         {
+          "name": "Ilaria Pettazzoni",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ilaria.pettazzoni2/en"
+         },
+         {
+          "name": "Lucia Piana",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lucia.piana3/en"
+         },
+         {
+          "name": "Alessandro Piazza",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alessandro.piazza7/en"
+         },
+         {
+          "name": "Chiara Piroli",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/chiara.piroli2/en"
+         },
+         {
+          "name": "Chiara Pistocchi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/chiara.pistocchi2/en"
+         },
+         {
+          "name": "Lucas Afonso Procopio Victor",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lucas.procopiovicto2/en"
+         },
+         {
+          "name": "Federico Purri",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/federico.purri2/en"
+         },
+         {
+          "name": "Francesca Ranellucci",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.ranellucci/en"
+         },
+         {
+          "name": "Daniele Roccazzello",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/daniele.roccazzello/en"
+         },
+         {
+          "name": "Marta Rodaro",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marta.rodaro2/en"
+         },
+         {
+          "name": "Ivonne Paola Rojas Martinez",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/ivonne.rojasmartine2/en"
+         },
+         {
+          "name": "Flavia Ruggirello",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/flavia.ruggirello2/en"
+         },
+         {
+          "name": "Elnaz Saadatmand",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/elnaz.saadatmand2/en"
+         },
+         {
+          "name": "Claudia Sacchetti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/claudia.sacchetti5/en"
+         },
+         {
+          "name": "Serena Scala",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/serena.scala2/en"
+         },
+         {
+          "name": "Alice Scartezzini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alice.scartezzini2/en"
+         },
+         {
+          "name": "Lukas Michael Schweigl",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lukas.schweigl/en"
+         },
+         {
+          "name": "Giorgio Simone",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.simone2/en"
+         },
+         {
+          "name": "Marco Spoto",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/marco.spoto3/en"
+         },
+         {
+          "name": "Jiarui Sun",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/jiarui.sun2/en"
+         },
+         {
+          "name": "Erica Tamagnini",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/erica.tamagnini3/en"
+         },
+         {
+          "name": "Alice Turatto",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/alice.turatto2/en"
+         },
+         {
+          "name": "Umberto Valdrè",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/umberto.valdre2/en"
+         },
+         {
+          "name": "Amanda Vecchi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/amanda.vecchi3/en"
+         },
+         {
+          "name": "Francesca Maria Veneziano",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/francesca.veneziano2/en"
+         },
+         {
+          "name": "Emma Ventura",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/emma.ventura2/en"
+         },
+         {
+          "name": "Giorgio Vianson",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/giorgio.vianson2/en"
+         },
+         {
+          "name": "Oscar Wallnoefer",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/oscar.wallnoefer2/en"
+         },
+         {
+          "name": "Qidi Wang",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/qidi.wang2/en"
+         },
+         {
+          "name": "Hui Xia",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/hui.xia3/en"
+         },
+         {
+          "name": "Lorenzo Zacchetti",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/lorenzo.zacchetti2/en"
+         },
+         {
+          "name": "Shenghao Zhang",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/shenghao.zhang2/en"
+         },
+         {
+          "name": "Jiaming Zhou",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/jiaming.zhou2/en"
+         },
+         {
+          "name": "Yaqiang Zuo",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.unibo.it/sitoweb/yaqiang.zuo2/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bigea.unibo.it/en/department/organisation-and-people/phd-students"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

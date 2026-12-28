@@ -147,3 +147,24 @@ Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPG
 | NLD | Wageningen — Soil Geography and Landscape | 41 | bỏ khách mời, kỹ thuật viên, hỗ trợ; 1 "Chưa rõ" |
 
 Nguồn thử nhưng không dùng: Trinity College Dublin Geology (trang tổng chỉ có tên NCS, không chức danh), UCLouvain ELIE (chỉ tên + chủ đề, không chức danh), KU Leuven Geology (researchportal chỉ ghi "Member").
+
+## Đợt 13 (28/12/2026) — Mở rộng 8 nước châu Âu (BEL, POL, CZE, IRL, PRT, ISL, GRC, HUN; +567 người, 0% root URL)
+
+Mở rộng bản đồ Khoa học Trái Đất châu Âu từ `12 → 20` nước, toàn bộ trích xuất tự động từ HTML chính thức đã tải trực tiếp (HTTP 200), không dùng link gốc (`0%` bare root URL):
+
+| Nước | Đơn vị | Người | Nguồn / ghi chú |
+|---|---|---:|---|
+| BEL | KU Leuven — Department of EES (Geology) | 59 | `ees.kuleuven.be/en/geology/staff`; lọc đúng phân ban Geology (bỏ Soil & Water, Bioecon, Forest, Geography, danh dự, thỉnh giảng, hành chính–kỹ thuật); link hồ sơ trỏ `kuleuven.be/wieiswie/en/person/uXXXX` |
+| POL | ING PAN (Warszawa 37, Kraków 37, Wrocław 5) | 79 | `ing.pan.pl/en/staff`; gộp cả dòng `<th>` lẫn `<td>`; bỏ emeritus, visiting, hành chính, IT, thư viện, thợ mài (`Grinder`) |
+| CZE | IG CAS (88) + GLI CAS (68), Praha | 156 | `ig.cas.cz/en/contact/staff/` & `gli.cas.cz/en/employees`; bỏ Administration/IT/Library/HR/PR/bảo trì; bảng nguồn không ghi học hàm chi tiết nên xếp nhóm `researcher` |
+| IRL | UCD — School of Earth Sciences | 40 | `ucd.ie/earthsciences/about/ourpeople-faculty/` & `ourpeople-researchers/` (schema.org JSON-LD); bỏ emeritus, visiting, adjunct, kỹ thuật–hành chính |
+| PRT | IDL — Climate Change Group, ULisboa | 31 | `idlcc.fc.ul.pt/people.php` (chuyển mã từ `ISO-8859-1` sang `UTF-8`); giữ Senior Researchers, Postdoc, PhD, Predoctoral; bỏ Former Collaborators |
+| ISL | Icelandic Meteorological Office (IMO / Veðurstofa) | 87 | `en.vedur.is/about-imo/employees/`; lọc nhân sự khoa học/chuyên môn (khí tượng, khí hậu, núi lửa, địa chấn, biến dạng, thủy văn, tuyết lở); bỏ kế toán, IT, lễ tân, quan trắc viên hiện trường thuần túy |
+| GRC | NOA GEIN (13, Athens) + AUTH Geology (44, Thessaloniki) | 57 | `gein.noa.gr/en/staff/researchers/` & 3 bộ môn `geo.auth.gr/en/departments-and-staff/...`; bỏ Technical Laboratory Staff và danh dự |
+| HUN | HUN-REN EPSS (57, Sopron) + Seismological Obs (1 mới, Budapest) | 58 | `epss.hun-ren.hu/munkatarsaink/kutatok/` & `seismology.hu/az-obszervatorium-munkatarsai/`; khử trùng giữa 2 nguồn, bỏ emeritus và sinh viên MSc |
+
+Nguồn thử nhưng không dùng / bị chặn:
+- `universityofgalway.ie/eos/` — HTTP 403.
+- `dias.ie/cp/geophysics/` — trả trang khung 1.1 KB không có danh sách nhân sự.
+- `geofizika.elte.hu` — lỗi DNS (`ENOTFOUND`).
+- `ugent.be`, `iopan.pl`, `ufa.cas.cz`, `earthice.hi.is/en/staff` — 404/timeout khi dò trực tiếp.

@@ -1,0 +1,644 @@
+{
+ "cities": [
+  {
+   "id": "canberra",
+   "city": "Canberra",
+   "coordinates": [
+    149.13,
+    -35.28
+   ],
+   "institutions": [
+    {
+     "name": "ANU — Research School of Earth Sciences (RSES)",
+     "type": "university",
+     "research": "Địa chất cấu trúc, địa vật lý, địa hóa học, khí hậu học cổ đại, hải dương học và động lực học Trái Đất.",
+     "url": "https://earthsciences.anu.edu.au/",
+     "coverage": "full",
+     "structure": "Trường Nghiên cứu Khoa học Trái Đất (RSES), Đại học Quốc gia Úc (ANU).",
+     "structureUrl": "https://earthsciences.anu.edu.au/people/academics",
+     "scopeNote": "Hợp nhất từ hai danh bạ chính thức faculty và academics (bỏ emeritus, honorary, visiting, adjunct); mỗi người đều có link hồ sơ cá nhân tại earthsciences.anu.edu.au.",
+     "units": [
+      {
+       "name": "ANU RSES — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://earthsciences.anu.edu.au/people/academics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olivier Alard",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-olivier-alard"
+         },
+         {
+          "name": "Michael Anenburg",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-michael-anenburg"
+         },
+         {
+          "name": "Andrew Berry",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-andrew-berry"
+         },
+         {
+          "name": "Jochen J. Brocks FAA",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-jochen-j-brocks-faa"
+         },
+         {
+          "name": "Rhodri Davies",
+          "role": "Nghiên cứu viên (Director)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-rhodri-davies"
+         },
+         {
+          "name": "Caroline M. Eakin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-caroline-m-eakin"
+         },
+         {
+          "name": "Michael Ellwood",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-michael-ellwood"
+         },
+         {
+          "name": "Associate Professor David Heslop",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/associate-professor-david-heslop"
+         },
+         {
+          "name": "Dorrit Jacob",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-dorrit-jacob"
+         },
+         {
+          "name": "John Mavrogenes",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-john-mavrogenes"
+         },
+         {
+          "name": "Meghan S. Miller",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-meghan-s-miller"
+         },
+         {
+          "name": "Adele Morrison",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-adele-morrison"
+         },
+         {
+          "name": "Callum Shakespeare",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-callum-shakespeare"
+         },
+         {
+          "name": "Kial Stewart",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-kial-stewart"
+         },
+         {
+          "name": "Hrvoje Tkalčić",
+          "role": "Giáo sư (Laureate Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-hrvoje-tkalcic"
+         },
+         {
+          "name": "Paul Tregoning",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-paul-tregoning"
+         },
+         {
+          "name": "Greg Yaxley",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-greg-yaxley"
+         },
+         {
+          "name": "Jimin Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-jimin-yu"
+         },
+         {
+          "name": "Wilton Aguiar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-wilton-aguiar"
+         },
+         {
+          "name": "Hamish Brown",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-hamish-brown"
+         },
+         {
+          "name": "Ross Chandler",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/ross-chandler"
+         },
+         {
+          "name": "Joëlle D'Andres",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-joelle-dandres"
+         },
+         {
+          "name": "Kat Dapré",
+          "role": "Nghiên cứu sau tiến sĩ (Laureate Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-kat-dapre"
+         },
+         {
+          "name": "Thomas Duvernay",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-thomas-duvernay"
+         },
+         {
+          "name": "Sam Eggins",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/sam-eggins"
+         },
+         {
+          "name": "Elizabeth Ellison",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-elizabeth-ellison"
+         },
+         {
+          "name": "Miriam Gauntlett",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-miriam-gauntlett"
+         },
+         {
+          "name": "Ron Hackney",
+          "role": "Nghiên cứu viên (ANZIC Director)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-ron-hackney"
+         },
+         {
+          "name": "Andy Hogg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-andy-hogg"
+         },
+         {
+          "name": "Jinyin Hu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/jinyin-hu"
+         },
+         {
+          "name": "Chris Ingles",
+          "role": "Nghiên cứu viên (Experimental Petrologist)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-chris-ingles"
+         },
+         {
+          "name": "Chengxin Jiang",
+          "role": "Nghiên cứu sau tiến sĩ (ARC DECRA Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-chengxin-jiang"
+         },
+         {
+          "name": "Andrew Kiss",
+          "role": "Nghiên cứu sau tiến sĩ (Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-andrew-kiss"
+         },
+         {
+          "name": "Sara Klaasen",
+          "role": "Nghiên cứu viên",
+          "url": "https://earthsciences.anu.edu.au/people/dr-sara-klaasen"
+         },
+         {
+          "name": "Neng Lu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/neng-lu"
+         },
+         {
+          "name": "Carl Martin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-carl-martin"
+         },
+         {
+          "name": "Rebecca McGirr",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-rebecca-mcgirr"
+         },
+         {
+          "name": "Konstantinos Michailos",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-konstantinos-michailos"
+         },
+         {
+          "name": "Laura Miller",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-laura-miller"
+         },
+         {
+          "name": "Liam Morrow",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-liam-morrow"
+         },
+         {
+          "name": "Robert Pickle",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-robert-pickle"
+         },
+         {
+          "name": "William Scott",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/william-scott"
+         },
+         {
+          "name": "Marvin Xiang Ce Seow",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-marvin-xiang-ce-seow"
+         },
+         {
+          "name": "Grace Shephard",
+          "role": "Nghiên cứu sau tiến sĩ (ARC Future Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-grace-shephard"
+         },
+         {
+          "name": "Tianwei Sun",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-tianwei-sun"
+         },
+         {
+          "name": "Quán Zhāng",
+          "role": "Nghiên cứu sau tiến sĩ (Laureate Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/quan-zhang"
+         },
+         {
+          "name": "Ziqi Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Laureate Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/ziqi-zhang"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://earthsciences.anu.edu.au/people/academics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ANU RSES — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://earthsciences.anu.edu.au/people/academics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stewart Fallon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-stewart-fallon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://earthsciences.anu.edu.au/people/academics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ANU RSES — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://earthsciences.anu.edu.au/people/academics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sia Ghelichkhan",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-sia-ghelichkhan"
+         },
+         {
+          "name": "Mark Hoggard",
+          "role": "Nghiên cứu sau tiến sĩ (ARC DECRA Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-mark-hoggard"
+         },
+         {
+          "name": "Penelope King",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-penelope-king"
+         },
+         {
+          "name": "Louis Moresi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://earthsciences.anu.edu.au/people/professor-louis-moresi"
+         },
+         {
+          "name": "Laura Crisp",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-laura-crisp"
+         },
+         {
+          "name": "Yuhao Dai",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-yuhao-dai"
+         },
+         {
+          "name": "Deepashree Dutta",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-deepashree-dutta"
+         },
+         {
+          "name": "Ehsan Farahbakhsh",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-ehsan-farahbakhsh"
+         },
+         {
+          "name": "Chris Gouramanis",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-chris-gouramanis"
+         },
+         {
+          "name": "Chiara Holgate",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-chiara-holgate"
+         },
+         {
+          "name": "Wilma Huneke",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-wilma-huneke"
+         },
+         {
+          "name": "Michael Koch",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/michael-koch"
+         },
+         {
+          "name": "Fabrizio Magrini",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-fabrizio-magrini"
+         },
+         {
+          "name": "Nicola Maher",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-nicola-maher"
+         },
+         {
+          "name": "Julia Neme",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-julia-neme"
+         },
+         {
+          "name": "Thanh-Son Pham",
+          "role": "Nghiên cứu sau tiến sĩ (ARC DECRA Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-thanh-son-pham"
+         },
+         {
+          "name": "Zachary John Sudholz",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-zachary-john-sudholz"
+         },
+         {
+          "name": "Thao Linh Tran",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-thao-linh-tran"
+         },
+         {
+          "name": "Zhi Wei",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-zhi-wei"
+         },
+         {
+          "name": "Ping Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-ping-zhang"
+         },
+         {
+          "name": "Qing Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-qing-zhang"
+         },
+         {
+          "name": "Siyuan Zhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://earthsciences.anu.edu.au/people/dr-siyuan-zhao"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://earthsciences.anu.edu.au/people/academics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sydney",
+   "city": "Sydney",
+   "coordinates": [
+    151.21,
+    -33.87
+   ],
+   "institutions": [
+    {
+     "name": "UNSW Sydney — Climate Change Research Centre (CCRC)",
+     "type": "institute",
+     "research": "Khoa học khí hậu, mô hình khí quyển – đại dương, cực đoan thời tiết và biến đổi khí hậu.",
+     "url": "https://www.unsw.edu.au/research/ccrc/about-us/our-people",
+     "coverage": "full",
+     "structure": "Trung tâm Nghiên cứu Biến đổi Khí hậu (CCRC), UNSW Sydney.",
+     "structureUrl": "https://www.unsw.edu.au/research/ccrc/about-us/our-people",
+     "scopeNote": "Trích xuất từ unsw.edu.au/research/ccrc/about-us/our-people (loại hành chính/kỹ thuật và emeritus).",
+     "units": [
+      {
+       "name": "CCRC Academic, Research & HDR",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Khí hậu học, khí quyển, đại dương và biến đổi khí hậu.",
+       "url": "https://www.unsw.edu.au/research/ccrc/about-us/our-people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katrin Meissner",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/katrin-meissner"
+         },
+         {
+          "name": "Gab Abramowitz",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/gab-abramowitz"
+         },
+         {
+          "name": "Lisa Alexander",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/lisa-alexander"
+         },
+         {
+          "name": "Jason Evans",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/jason-evans"
+         },
+         {
+          "name": "Connor Henderson",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/connor-henderson"
+         },
+         {
+          "name": "Martin Jucker",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/martin-jucker"
+         },
+         {
+          "name": "Laurie Menviel",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/laurie-menviel"
+         },
+         {
+          "name": "Benoit Pasquier",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/benoit-pasquier"
+         },
+         {
+          "name": "Andy Pitman",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/andy-pitman"
+         },
+         {
+          "name": "Tim Raupach",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.unsw.edu.au/staff/tim-raupach"
+         },
+         {
+          "name": "Alex Sen Gupta",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/alex-sen-gupta"
+         },
+         {
+          "name": "Steven Sherwood",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/steven-sherwood"
+         },
+         {
+          "name": "Andrea Taschetto",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unsw.edu.au/staff/andrea-taschetto"
+         },
+         {
+          "name": "Anna Ukkola",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/anna-ukkola"
+         },
+         {
+          "name": "Abhirup Dikshit",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.unsw.edu.au/staff/abhirup-dikshit"
+         },
+         {
+          "name": "David Hutchinson",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.unsw.edu.au/staff/david-hutchinson"
+         },
+         {
+          "name": "Elyas Asadi Shamsabadi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/elyas-asadi-shamsabadi"
+         },
+         {
+          "name": "Lluis Clemente Bravo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/clemente-lopez-bravo"
+         },
+         {
+          "name": "Xanxuan Du",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/yanxuan-du"
+         },
+         {
+          "name": "Sanaa Hobeichi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/sanaa-hobeichi"
+         },
+         {
+          "name": "Qin Jiang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/qin-jiang"
+         },
+         {
+          "name": "Leena Sanjay Khadke",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/leena-sanjay-khadke"
+         },
+         {
+          "name": "Huazhen Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/huazhen-li"
+         },
+         {
+          "name": "Neil Malan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/neil-malan"
+         },
+         {
+          "name": "Marzie Naserikia",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/marzie-naserikia"
+         },
+         {
+          "name": "Abhnil Prasad",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/abhnil-prasad"
+         },
+         {
+          "name": "Doug Richardson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/doug-richardson"
+         },
+         {
+          "name": "Linyuan Sun",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.unsw.edu.au/staff/linyuan-sun"
+         },
+         {
+          "name": "Fiona Johnson",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.unsw.edu.au/staff/fiona-johnson"
+         },
+         {
+          "name": "John Kaldor",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/john-kaldor"
+         },
+         {
+          "name": "Ben Newell",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.unsw.edu.au/staff/ben-newell"
+         },
+         {
+          "name": "Andy Baker",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.unsw.edu.au/staff/andy-baker"
+         },
+         {
+          "name": "Scott Sisson",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.unsw.edu.au/staff/scott-sisson"
+         },
+         {
+          "name": "Margot Bador",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.unsw.edu.au/staff/margot-bador"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unsw.edu.au/research/ccrc/about-us/our-people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUS",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

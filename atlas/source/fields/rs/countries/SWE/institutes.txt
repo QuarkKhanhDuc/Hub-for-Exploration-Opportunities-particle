@@ -179,6 +179,13 @@ p: Takeshi Shirabe | Giáo sư | https://www.kth.se/profile/shirabe
 p: Yuzhu Wang | Nghiên cứu sinh | https://www.kth.se/profile/yuzhuw
 p: Jinghan Xu | Nghiên cứu sinh | https://www.kth.se/profile/jinghanx
 
+#unit Người hướng dẫn luận án tiến sĩ về viễn thám và định vị vệ tinh (DiVA)
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.diva-portal.org/
+src: https://www.diva-portal.org/
+p: Milan Horemuz | Người hướng dẫn luận án tiến sĩ (supervisor) có đề tài viễn thám bảo vệ trong 2019–2026, theo DiVA; chức danh trong DiVA: Docent; Geodesi och satellitpositionering | https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1390435
+
 @inst Stockholms universitet — người hướng dẫn luận án tiến sĩ về viễn thám (DiVA)
 city: stockholm
 type: university
@@ -221,23 +228,6 @@ topics: Viễn thám
 url: https://www.diva-portal.org/
 src: https://www.diva-portal.org/
 p: Faramarz Nilfouroushan | Người hướng dẫn luận án tiến sĩ (supervisor) có đề tài viễn thám bảo vệ trong 2019–2026, theo DiVA; chức danh trong DiVA: Associate Professor; Samhällsbyggnad | https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2092235
-
-@inst KTH — người hướng dẫn luận án tiến sĩ về viễn thám và định vị vệ tinh (DiVA)
-city: stockholm
-type: university
-url: https://www.diva-portal.org/
-research: Sai số phần cứng GNSS, trắc địa vệ tinh.
-coverage: limited
-structure: 
-structureUrl: https://www.diva-portal.org/
-scope: Chỉ gồm người đứng tên hướng dẫn luận án tiến sĩ có đề tài viễn thám, bảo vệ 2019–2026, theo cơ sở dữ liệu luận án DiVA.
-
-#unit Người hướng dẫn luận án (DiVA)
-kind: Nhóm nghiên cứu
-topics: Viễn thám
-url: https://www.diva-portal.org/
-src: https://www.diva-portal.org/
-p: Milan Horemuz | Người hướng dẫn luận án tiến sĩ (supervisor) có đề tài viễn thám bảo vệ trong 2019–2026, theo DiVA; chức danh trong DiVA: Docent; Geodesi och satellitpositionering | https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1390435
 
 @inst Luleå tekniska universitet — người hướng dẫn luận án tiến sĩ về viễn thám (DiVA)
 city: lulea

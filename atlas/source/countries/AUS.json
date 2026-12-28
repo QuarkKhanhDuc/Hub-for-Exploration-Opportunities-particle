@@ -1,0 +1,2582 @@
+{
+ "cities": [
+  {
+   "id": "canberra",
+   "city": "Canberra",
+   "coordinates": [
+    149.13,
+    -35.28
+   ],
+   "institutions": [
+    {
+     "name": "ANU — Research School of Astronomy and Astrophysics (RSAA)",
+     "type": "university",
+     "research": "Thiên văn học quan sát và lý thuyết, vũ trụ học, hình thành sao và thiên hà, ngoại hành tinh và thiết bị thiên văn (Mount Stromlo).",
+     "url": "https://rsaa.anu.edu.au/",
+     "coverage": "full",
+     "structure": "Trường Nghiên cứu Thiên văn và Vật lý Thiên văn (RSAA), Đại học Quốc gia Úc (ANU).",
+     "structureUrl": "https://rsaa.anu.edu.au/people/academics",
+     "scopeNote": "Hợp nhất từ hai danh bạ chính thức academics và students (bỏ emeritus, honorary, visiting, adjunct); mỗi người đều có link hồ sơ cá nhân tại rsaa.anu.edu.au.",
+     "units": [
+      {
+       "name": "RSAA — Academic & Research Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giảng viên, fellows và nghiên cứu viên thiên văn học.",
+       "url": "https://rsaa.anu.edu.au/people/academics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Craig Anderson",
+          "role": "Nghiên cứu sau tiến sĩ (Stromlo Fellow for Radio Astronomy)",
+          "url": "https://rsaa.anu.edu.au/people/dr-craig-anderson"
+         },
+         {
+          "name": "Andrew Battisti",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-andrew-battisti"
+         },
+         {
+          "name": "Francis Bennet",
+          "role": "Nghiên cứu viên (Optical Physicist)",
+          "url": "https://rsaa.anu.edu.au/people/professor-francis-bennet"
+         },
+         {
+          "name": "Sven Buder",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-sven-buder"
+         },
+         {
+          "name": "Associate Professor Luca Casagrande",
+          "role": "Nghiên cứu viên (Associate Director IDEA)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-luca-casagrande"
+         },
+         {
+          "name": "Giada Casali",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://rsaa.anu.edu.au/people/dr-giada-casali"
+         },
+         {
+          "name": "Matthew Colless",
+          "role": "Giáo sư (Distinguished Professor)",
+          "url": "https://rsaa.anu.edu.au/people/professor-matthew-colless"
+         },
+         {
+          "name": "Michael Copeland",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-michael-copeland"
+         },
+         {
+          "name": "Giacomo Cordoni",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://rsaa.anu.edu.au/people/dr-giacomo-cordoni"
+         },
+         {
+          "name": "Jesse Cranney",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-jesse-cranney"
+         },
+         {
+          "name": "Roland Crocker",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/dr-roland-crocker"
+         },
+         {
+          "name": "Christoph Federrath",
+          "role": "Nghiên cứu sau tiến sĩ (Former ARC Future and Stromlo Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/professor-christoph-federrath"
+         },
+         {
+          "name": "Paul Francis",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/professor-paul-francis"
+         },
+         {
+          "name": "Kathryn Grasha",
+          "role": "Nghiên cứu sau tiến sĩ (ARC DECRA Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-kathryn-grasha"
+         },
+         {
+          "name": "Doris Grosse",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-doris-grosse"
+         },
+         {
+          "name": "ChongChong He",
+          "role": "Nghiên cứu viên",
+          "url": "https://rsaa.anu.edu.au/people/dr-chongchong-he"
+         },
+         {
+          "name": "Joschua Hellemeier",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-joschua-hellemeier"
+         },
+         {
+          "name": "Michael Ireland",
+          "role": "Nghiên cứu viên (School Interim Director)",
+          "url": "https://rsaa.anu.edu.au/people/professor-michael-ireland"
+         },
+         {
+          "name": "Elisa Jager",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-elisa-jager"
+         },
+         {
+          "name": "Helmut Jerjen",
+          "role": "Nghiên cứu viên (Associate Director Science Education)",
+          "url": "https://rsaa.anu.edu.au/people/professor-helmut-jerjen"
+         },
+         {
+          "name": "Melanie Kaasinen",
+          "role": "Giảng viên cao cấp (DECRA Fellow and Senior Lecturer)",
+          "url": "https://rsaa.anu.edu.au/people/dr-melanie-kaasinen"
+         },
+         {
+          "name": "Mark Krumholz",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/professor-mark-krumholz"
+         },
+         {
+          "name": "Rajika Kuruwita",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-rajika-kuruwita"
+         },
+         {
+          "name": "Associate Professor Chris Lidman",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-chris-lidman"
+         },
+         {
+          "name": "Noelia Martinez Rey",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-noelia-martinez-rey"
+         },
+         {
+          "name": "Joice Mathew",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-joice-mathew"
+         },
+         {
+          "name": "Naomi McClure-Griffiths",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/professor-naomi-mcclure-griffiths"
+         },
+         {
+          "name": "Trevor Mendel",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/dr-trevor-mendel"
+         },
+         {
+          "name": "Anna Moore",
+          "role": "Nghiên cứu viên (Director ANU Institute for Space)",
+          "url": "https://rsaa.anu.edu.au/people/professor-anna-moore"
+         },
+         {
+          "name": "Satyapan Munshi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/satyapan-munshi"
+         },
+         {
+          "name": "Melissa Ness",
+          "role": "Nghiên cứu viên (Associate Director Higher Degree Research)",
+          "url": "https://rsaa.anu.edu.au/people/professor-melissa-ness"
+         },
+         {
+          "name": "Hiep Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-hiep-nguyen"
+         },
+         {
+          "name": "Hajime Ogane",
+          "role": "Nghiên cứu viên (Instrumentation Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-hajime-ogane"
+         },
+         {
+          "name": "Christopher Onken",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-christopher-onken"
+         },
+         {
+          "name": "Nickolas Pingel",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/dr-nickolas-pingel"
+         },
+         {
+          "name": "Yuxiang Qin",
+          "role": "Nghiên cứu sau tiến sĩ (ARC DECRA Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-yuxiang-qin"
+         },
+         {
+          "name": "Liana Rauf",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://rsaa.anu.edu.au/people/liana-rauf"
+         },
+         {
+          "name": "Claudia Reyes",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-claudia-reyes"
+         },
+         {
+          "name": "François Rigaut",
+          "role": "Nghiên cứu viên (Adaptive Optics Principal Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/professor-francois-rigaut"
+         },
+         {
+          "name": "Tomasz Rozanski",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://rsaa.anu.edu.au/people/dr-tomasz-rozanski"
+         },
+         {
+          "name": "Brian Schmidt",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/professor-brian-schmidt"
+         },
+         {
+          "name": "Amit Seta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-amit-seta"
+         },
+         {
+          "name": "Robert Sharp",
+          "role": "Nghiên cứu viên (Director, Academic Program)",
+          "url": "https://rsaa.anu.edu.au/people/professor-robert-sharp"
+         },
+         {
+          "name": "Ralph Sutherland",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/professor-ralph-sutherland"
+         },
+         {
+          "name": "Associate Professor Tony Travouillon",
+          "role": "Nghiên cứu viên (Instrumentation scientist)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-tony-travouillon"
+         },
+         {
+          "name": "Associate Professor Eduardo Trifoni",
+          "role": "Nghiên cứu viên (Head, National Space Test Facility)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-eduardo-trifoni"
+         },
+         {
+          "name": "Associate Professor Bradley Tucker",
+          "role": "Nghiên cứu viên (Astrophysicist and Cosmologist)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-bradley-tucker"
+         },
+         {
+          "name": "Lucas Valenzuela",
+          "role": "Nghiên cứu sau tiến sĩ (Stromlo Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-lucas-valenzuela"
+         },
+         {
+          "name": "Cameron Van Eck",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-cameron-van-eck"
+         },
+         {
+          "name": "Israel Vaughn",
+          "role": "Nghiên cứu viên (Instrument Scientist)",
+          "url": "https://rsaa.anu.edu.au/people/dr-israel-vaughn"
+         },
+         {
+          "name": "Aditi Vijayan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://rsaa.anu.edu.au/people/dr-aditi-vijayan"
+         },
+         {
+          "name": "Associate Professor Emily Wisnioski",
+          "role": "Nghiên cứu viên (Astronomer)",
+          "url": "https://rsaa.anu.edu.au/people/associate-professor-emily-wisnioski"
+         },
+         {
+          "name": "Christian Wolf",
+          "role": "Nghiên cứu viên (Research School of Astronomy and Astrophysics)",
+          "url": "https://rsaa.anu.edu.au/people/professor-christian-wolf"
+         },
+         {
+          "name": "Jie Yu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://rsaa.anu.edu.au/people/dr-jie-yu"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsaa.anu.edu.au/people/academics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "RSAA — Graduate Students",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu sinh tiến sĩ và học viên cao học.",
+       "url": "https://rsaa.anu.edu.au/people/students",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shubhi Aggarwal",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/shubhi-aggarwal"
+         },
+         {
+          "name": "Keerthana Ajith Kumar",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/keerthana-ajith-kumar"
+         },
+         {
+          "name": "Neelesh Amrutha",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/neelesh-amrutha"
+         },
+         {
+          "name": "Sarah Aquilina",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/sarah-aquilina"
+         },
+         {
+          "name": "Patrick Armstrong",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/patrick-armstrong"
+         },
+         {
+          "name": "Arunima Arunima",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/arunima-arunima"
+         },
+         {
+          "name": "Grace Blomfield",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/grace-blomfield"
+         },
+         {
+          "name": "Sarah Bradbury",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/sarah-bradbury"
+         },
+         {
+          "name": "Benjamin Burgess",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/benjamin-burgess"
+         },
+         {
+          "name": "Melissa Campbell",
+          "role": "Học viên cao học (Honours Student)",
+          "url": "https://rsaa.anu.edu.au/people/melissa-campbell"
+         },
+         {
+          "name": "Alan Chan",
+          "role": "Học viên cao học (Undergraduate Student)",
+          "url": "https://rsaa.anu.edu.au/people/alan-chan"
+         },
+         {
+          "name": "Anika Chan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/anika-chan"
+         },
+         {
+          "name": "Hayden Chapman",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/hayden-chapman"
+         },
+         {
+          "name": "Shaurya Deepak Chaturvedi",
+          "role": "Học viên cao học (Masters Student)",
+          "url": "https://rsaa.anu.edu.au/people/shaurya-deepak-chaturvedi"
+         },
+         {
+          "name": "Qianhui Chen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/qianhui-chen"
+         },
+         {
+          "name": "Shaoyang Cheng",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/shaoyang-cheng"
+         },
+         {
+          "name": "Radhika Chirakkara",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/radhika-chirakkara"
+         },
+         {
+          "name": "Nathan Coleman",
+          "role": "Học viên cao học (Masters Student)",
+          "url": "https://rsaa.anu.edu.au/people/nathan-coleman"
+         },
+         {
+          "name": "Anell Cornejo Cardenas",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/anell-cornejo-cardenas"
+         },
+         {
+          "name": "Benjamin Courtney-Barrer",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/benjamin-courtney-barrer"
+         },
+         {
+          "name": "Ethan Crosby",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/ethan-crosby"
+         },
+         {
+          "name": "Daniela Montes Doria",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/daniela-montes-doria"
+         },
+         {
+          "name": "James Dempsey",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/james-dempsey"
+         },
+         {
+          "name": "Koko Dove",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/koko-dove"
+         },
+         {
+          "name": "Ace Gao",
+          "role": "Học viên cao học (Honours Student)",
+          "url": "https://rsaa.anu.edu.au/people/ace-gao"
+         },
+         {
+          "name": "Tianmu Gao",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/tianmu-gao"
+         },
+         {
+          "name": "Maria Valentina Garcia Alvarado",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/maria-valentina-garcia-alvarado"
+         },
+         {
+          "name": "Isabella Gerrard",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/isabella-gerrard"
+         },
+         {
+          "name": "Kritika Halder",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/kritika-halder"
+         },
+         {
+          "name": "Simon Ho",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/simon-ho"
+         },
+         {
+          "name": "Erin Holdorf",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/erin-holdorf"
+         },
+         {
+          "name": "Taaseen Islam",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/taaseen-islam"
+         },
+         {
+          "name": "Maja Jablonska",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/maja-jablonska"
+         },
+         {
+          "name": "Lauren Joy Jeffers",
+          "role": "Học viên cao học (Masters Student)",
+          "url": "https://rsaa.anu.edu.au/people/lauren-joy-jeffers"
+         },
+         {
+          "name": "Cameron Jones",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/cameron-jones"
+         },
+         {
+          "name": "Isaac Kanowski",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/isaac-kanowski"
+         },
+         {
+          "name": "Nicholas Killerby-Smith",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/nicholas-killerby-smith"
+         },
+         {
+          "name": "Shin-Jeong Kim",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/shin-jeong-kim"
+         },
+         {
+          "name": "Yani Lach",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/yani-lach"
+         },
+         {
+          "name": "Songlin Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/songlin-li"
+         },
+         {
+          "name": "Benjamin Lowe",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/benjamin-lowe"
+         },
+         {
+          "name": "Callum Lynn",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/callum-lynn"
+         },
+         {
+          "name": "Bailey Martin",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/bailey-martin"
+         },
+         {
+          "name": "James (Jamie) McGregor",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/james-jamie-mcgregor"
+         },
+         {
+          "name": "Luka Mijnarends",
+          "role": "Học viên cao học (Honours Student)",
+          "url": "https://rsaa.anu.edu.au/people/luka-mijnarends"
+         },
+         {
+          "name": "Lewis Miller",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/lewis-miller"
+         },
+         {
+          "name": "Jessica Mills",
+          "role": "Học viên cao học (Masters Student)",
+          "url": "https://rsaa.anu.edu.au/people/jessica-mills"
+         },
+         {
+          "name": "Eric Muller",
+          "role": "Học viên cao học (Honours Student)",
+          "url": "https://rsaa.anu.edu.au/people/eric-muller"
+         },
+         {
+          "name": "Jae Yeon Mun",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/jae-yeon-mun"
+         },
+         {
+          "name": "Rishika Nair Prabhakaran",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/rishika-nair-prabhakaran"
+         },
+         {
+          "name": "Karlie Alinta Noon",
+          "role": "Nghiên cứu sinh (PhD Candidate / Indigenous Research Associate)",
+          "url": "https://rsaa.anu.edu.au/people/karlie-alinta-noon"
+         },
+         {
+          "name": "Lindsey Oberhelman",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/lindsey-oberhelman"
+         },
+         {
+          "name": "Patrick O'Connor",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/patrick-oconnor"
+         },
+         {
+          "name": "Hye-Jin Park",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/hye-jin-park"
+         },
+         {
+          "name": "Kartavyakumar Sanjaykumar Patel",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/kartavyakumar-sanjaykumar-patel"
+         },
+         {
+          "name": "Jason Price",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/jason-price"
+         },
+         {
+          "name": "Axelle Raffin",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/axelle-raffin"
+         },
+         {
+          "name": "Jessica Ross",
+          "role": "Học viên cao học (Honours Student)",
+          "url": "https://rsaa.anu.edu.au/people/jessica-ross-0"
+         },
+         {
+          "name": "Ishfahani Rusyda",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/ishfahani-rusyda"
+         },
+         {
+          "name": "Jackie Scholes",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/jackie-scholes"
+         },
+         {
+          "name": "Fatma Shaban",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/fatma-shaban"
+         },
+         {
+          "name": "Hilay Shah",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://rsaa.anu.edu.au/people/hilay-shah"
+         },
+         {
+          "name": "Yanjun Sheng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/yanjun-sheng"
+         },
+         {
+          "name": "Catherine Smith",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/catherine-smith"
+         },
+         {
+          "name": "LJ Spriggs",
+          "role": "Học viên cao học (Student)",
+          "url": "https://rsaa.anu.edu.au/people/lj-spriggs"
+         },
+         {
+          "name": "Zachary Steyn",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/zachary-steyn"
+         },
+         {
+          "name": "Peter Swanton",
+          "role": "Nghiên cứu viên (Indigenous Research Associate)",
+          "url": "https://rsaa.anu.edu.au/people/peter-swanton"
+         },
+         {
+          "name": "Ashley Hai Tung Tan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/ashley-hai-tung-tan"
+         },
+         {
+          "name": "Janet Tang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/janet-tang"
+         },
+         {
+          "name": "Jianling Tang",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://rsaa.anu.edu.au/people/jianling-tang"
+         },
+         {
+          "name": "Wei Yun Tham",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/wei-yun-tham"
+         },
+         {
+          "name": "Hariss Thinesh Kumar",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/hariss-thinesh-kumar"
+         },
+         {
+          "name": "Thimo Timmermans",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/thimo-timmermans"
+         },
+         {
+          "name": "Purvi Udhwani",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/purvi-udhwani"
+         },
+         {
+          "name": "Diego Ulloa Solis",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/diego-ulloa-solis"
+         },
+         {
+          "name": "Thomas Venville",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/thomas-venville"
+         },
+         {
+          "name": "James Watt",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/james-watt"
+         },
+         {
+          "name": "Shanti Jayde Woodend",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/shanti-jayde-woodend"
+         },
+         {
+          "name": "Cyrus Worley",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/cyrus-worley"
+         },
+         {
+          "name": "Anne Xie",
+          "role": "Nghiên cứu viên (Vac Scholar 2021)",
+          "url": "https://rsaa.anu.edu.au/people/anne-xie"
+         },
+         {
+          "name": "Heran Xiong",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/heran-xiong"
+         },
+         {
+          "name": "Yashowardhani",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://rsaa.anu.edu.au/people/yashowardhani"
+         },
+         {
+          "name": "Nadir Anggrawardhana Yudoputra",
+          "role": "Học viên cao học (Masters student)",
+          "url": "https://rsaa.anu.edu.au/people/nadir-anggrawardhana-yudoputra"
+         },
+         {
+          "name": "Li Yusen",
+          "role": "Học viên cao học (Masters Student)",
+          "url": "https://rsaa.anu.edu.au/people/li-yusen"
+         },
+         {
+          "name": "Zixun Zhao",
+          "role": "Học viên cao học (Honours student)",
+          "url": "https://rsaa.anu.edu.au/people/zixun-zhao"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rsaa.anu.edu.au/people/students"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "perth",
+   "city": "Perth",
+   "coordinates": [
+    115.86,
+    -31.95
+   ],
+   "institutions": [
+    {
+     "name": "ICRAR — International Centre for Radio Astronomy Research (UWA & Curtin)",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến, SKA, thiên hà, vũ trụ học, vật lý thiên văn tính toán và khoa học dữ liệu thiên văn.",
+     "url": "https://www.icrar.org/about/our-people/researchers/",
+     "coverage": "full",
+     "structure": "Trung tâm Quốc tế về Nghiên cứu Thiên văn Vô tuyến (ICRAR — liên kết giữa UWA và Curtin University, Perth).",
+     "structureUrl": "https://www.icrar.org/about/our-people/researchers/",
+     "scopeNote": "Toàn bộ nhà nghiên cứu và nghiên cứu sinh từ 2 danh bạ chính thức icrar.org kèm liên kết hồ sơ cá nhân; loại bỏ giáo sư danh dự, thỉnh giảng và nhân sự hành chính.",
+     "units": [
+      {
+       "name": "ICRAR — Researchers",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn vô tuyến & vũ trụ học",
+       "url": "https://www.icrar.org/about/our-people/researchers/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Omar Anwar",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/oanwar"
+         },
+         {
+          "name": "Arash Bahramian",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/abahramian"
+         },
+         {
+          "name": "Andrew Battisti",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/abattisti"
+         },
+         {
+          "name": "Kenji Bekki",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/kbekki"
+         },
+         {
+          "name": "Sabine Bellstedt",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/sbellstedt"
+         },
+         {
+          "name": "Ramesh Bhat",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/rbhat"
+         },
+         {
+          "name": "Martin Blake",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/mblake"
+         },
+         {
+          "name": "Connor Bottrell",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/cbottrell"
+         },
+         {
+          "name": "Barbara Catinella",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/bcatinella"
+         },
+         {
+          "name": "Ms Fuling Chen",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/fchen"
+         },
+         {
+          "name": "Jordan Collier",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.icrar.org/people/jordan-collier"
+         },
+         {
+          "name": "Elisabete da Cunha",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/edacunha"
+         },
+         {
+          "name": "Kristen Dage",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/kdage"
+         },
+         {
+          "name": "Luke Davies",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/ldavies"
+         },
+         {
+          "name": "Hadrien Devillepoix",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/hdevillepoix"
+         },
+         {
+          "name": "Ben Dix-Matthews",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/bdixmatthews"
+         },
+         {
+          "name": "Richard Dodson",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/rdodson"
+         },
+         {
+          "name": "Simon Driver",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/sdriver"
+         },
+         {
+          "name": "Arthur Filoche",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/afiloche"
+         },
+         {
+          "name": "Mr Alex Frost",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/afrost"
+         },
+         {
+          "name": "Miss Amrita Gill",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/agill"
+         },
+         {
+          "name": "Edward Gluszak",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/egluszak"
+         },
+         {
+          "name": "Adelle Goodwin",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/agoodwin"
+         },
+         {
+          "name": "David Gozzard",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/dgozzard"
+         },
+         {
+          "name": "Dylan Grigg",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/dgrigg"
+         },
+         {
+          "name": "Jennifer Hardwick",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/jhardwick"
+         },
+         {
+          "name": "Ms ehartman",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/ehartman"
+         },
+         {
+          "name": "Natasha Hurley-Walker",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.icrar.org/people/nhw"
+         },
+         {
+          "name": "Clancy James",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/cjames"
+         },
+         {
+          "name": "Maria Kovaleva",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/mkovaleva"
+         },
+         {
+          "name": "Mike Kriele",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/mkriele"
+         },
+         {
+          "name": "Claudia Lagos",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/clagos"
+         },
+         {
+          "name": "Trystan Lambert",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/tlambert"
+         },
+         {
+          "name": "Andrew Lance",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/alance"
+         },
+         {
+          "name": "Karen Lee-Waddell",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.icrar.org/people/klw"
+         },
+         {
+          "name": "Aaron Ludlow",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.icrar.org/people/aludlow"
+         },
+         {
+          "name": "Nicolas Maron",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/nmaron"
+         },
+         {
+          "name": "Adam Marshall",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/amarshall"
+         },
+         {
+          "name": "Barbara Mazzilli Ciraulo",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/bmazzilliciraulo"
+         },
+         {
+          "name": "Mr Ayden McCann",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/amccann"
+         },
+         {
+          "name": "Martin Meyer",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/mmeyer"
+         },
+         {
+          "name": "Bradley Meyers",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/bmeyers"
+         },
+         {
+          "name": "Tyrone O'Doherty",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/todoherty"
+         },
+         {
+          "name": "Danail Obreschkow",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.icrar.org/people/dobreschkow"
+         },
+         {
+          "name": "Chris Power",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/cpower"
+         },
+         {
+          "name": "Peter Quinn",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.icrar.org/people/pquinn"
+         },
+         {
+          "name": "Maria Rioja",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/mrioja"
+         },
+         {
+          "name": "Aaron Robotham",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/arobotham"
+         },
+         {
+          "name": "Kathryn Ross",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/kross"
+         },
+         {
+          "name": "Eleanor Sansom",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/esansom"
+         },
+         {
+          "name": "Sascha Schediwy",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/sschediwy"
+         },
+         {
+          "name": "Nick Seymour",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/nseymour"
+         },
+         {
+          "name": "Sabrina Slimani",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/sslimani"
+         },
+         {
+          "name": "Lister Staveley-Smith",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.icrar.org/people/lss"
+         },
+         {
+          "name": "Adrian Sutinjo",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/asutinjo"
+         },
+         {
+          "name": "Chia Min Tan",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/cmtan"
+         },
+         {
+          "name": "Nicole Thomas",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/nthomas"
+         },
+         {
+          "name": "Cathryn Trott",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.icrar.org/people/ctrott"
+         },
+         {
+          "name": "Mr Kevin Vinsen",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/kvinsen"
+         },
+         {
+          "name": "Lyra Walsh",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/lwalsh"
+         },
+         {
+          "name": "Ziteng Wang",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.icrar.org/people/ziteng-wangicrar-org"
+         },
+         {
+          "name": "Tobias Westmeier",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://www.icrar.org/people/twestmeier"
+         },
+         {
+          "name": "Andrew Williams",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/awilliams"
+         },
+         {
+          "name": "Ruby Wright",
+          "role": "Nghiên cứu sau tiến sĩ (Research Fellow)",
+          "url": "https://www.icrar.org/people/rwright"
+         },
+         {
+          "name": "Matthew Young",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.icrar.org/people/myoung"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icrar.org/about/our-people/researchers/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "ICRAR — Research Students (PhD)",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn vô tuyến & vũ trụ học",
+       "url": "https://www.icrar.org/about/our-people/research-students/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mr Kenil Ajudiya",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/kajudiya"
+         },
+         {
+          "name": "Ms Amy Attwater",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/amy-attwater"
+         },
+         {
+          "name": "Mr Joel Balzan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jbalzan"
+         },
+         {
+          "name": "Ms Rebecca Barrett",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/rbarrett"
+         },
+         {
+          "name": "Mr Tavis Bennett",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/tbennett"
+         },
+         {
+          "name": "Ms Alex Bennett",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/alex-bennett"
+         },
+         {
+          "name": "Mr Joseph Bonavita",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jbonavita"
+         },
+         {
+          "name": "Mr Anthony Bulich",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/abulich"
+         },
+         {
+          "name": "Mr Matthew Burn",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/mburn"
+         },
+         {
+          "name": "Mr Ben Burridge",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/bburridge"
+         },
+         {
+          "name": "Mx Rebeca Canales",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/rcanales"
+         },
+         {
+          "name": "Mr Angel Chandro Gomez",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/angel-chandrogomez"
+         },
+         {
+          "name": "Mr Jagdish Chawla",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jchawla"
+         },
+         {
+          "name": "Mx Joshua Collier",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jcollier"
+         },
+         {
+          "name": "Mr Ryan Craft",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/rcraft"
+         },
+         {
+          "name": "Mr Thomas Crowther",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/tcrowther"
+         },
+         {
+          "name": "Mr Jordan D’Silva",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jdsilva"
+         },
+         {
+          "name": "Christopher Danner",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/cdanner"
+         },
+         {
+          "name": "Mr Sebastian Darr",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/sdarr"
+         },
+         {
+          "name": "Mr Ajay Dev",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/adev"
+         },
+         {
+          "name": "Mr Cristian di Pietrantonio",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/cdipietrantonio"
+         },
+         {
+          "name": "Mr Shih Ching Fu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/sfu"
+         },
+         {
+          "name": "Ms Melissa Fuentealba Fuentes",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/mfuentealba"
+         },
+         {
+          "name": "Ms Lucia Garate Nunez",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/lgaratenunez"
+         },
+         {
+          "name": "Ms Srijita Hazra",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/srijitahazra"
+         },
+         {
+          "name": "Millicent Heber",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/mheber"
+         },
+         {
+          "name": "Mr Alexander Hedge",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ajhedge"
+         },
+         {
+          "name": "Ms Astrid Henderson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ahenderson"
+         },
+         {
+          "name": "Mr Jordan Hoffmann",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jhoffmann"
+         },
+         {
+          "name": "Mr Csanad Horvath",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/chorvath"
+         },
+         {
+          "name": "Mr Rongjun Huang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/rhuang"
+         },
+         {
+          "name": "Mr Param Joshi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/pjoshi"
+         },
+         {
+          "name": "Shinna Kim",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/skim"
+         },
+         {
+          "name": "Mr Luke Kirkby",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/luke-kirkby"
+         },
+         {
+          "name": "Mr Sooryajith kizhakkeparambil Santhosh",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/sks"
+         },
+         {
+          "name": "Mr Kavin Kumar",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/kkumar"
+         },
+         {
+          "name": "Ms Natalie Langford",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/nlangford"
+         },
+         {
+          "name": "Ms Seona Lee",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/seona-lee"
+         },
+         {
+          "name": "Mr Christoper Lee",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/clee"
+         },
+         {
+          "name": "Mr Juno Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jli"
+         },
+         {
+          "name": "Mr Ben Linsten",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ben-linsten"
+         },
+         {
+          "name": "Mr Chris Macpherson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/cmacpherson"
+         },
+         {
+          "name": "Ms Angiraben Darshansinh Mahida",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/amahida"
+         },
+         {
+          "name": "Mr Nikolaos maragkakis",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/nikolaos-maragkakis"
+         },
+         {
+          "name": "Mr Fergus McFarlane",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/fmcfarlane"
+         },
+         {
+          "name": "Mr Jamie McGregor",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/james-mcgregor"
+         },
+         {
+          "name": "Mr Alistair McLeod",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/amcleod"
+         },
+         {
+          "name": "Ms Eloise Moore",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/emoore"
+         },
+         {
+          "name": "Ms Claire Morley",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/cmorley"
+         },
+         {
+          "name": "Essam Morsy",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/emorsy"
+         },
+         {
+          "name": "Mr Sharath Parasuraman Sowmiya",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/sharathps"
+         },
+         {
+          "name": "Mr Sean Paterson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/spaterson"
+         },
+         {
+          "name": "Mr Nicholas Pritchard",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/npritchard"
+         },
+         {
+          "name": "Mr Dan Ralph",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/dan-ralph"
+         },
+         {
+          "name": "Mr Ahmad Raza",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/araza"
+         },
+         {
+          "name": "Mr Hugh Roxburgh",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/hroxburgh"
+         },
+         {
+          "name": "Mr Sriram Sankar",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ssankar"
+         },
+         {
+          "name": "Ms Laura Serrano Rodriguez",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/lserranorodriguez"
+         },
+         {
+          "name": "Mr Venkatesh Sreramasubramanian Krishnapriya",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/venkateshsk"
+         },
+         {
+          "name": "Mr Andrew Sullivan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/asullivan"
+         },
+         {
+          "name": "Mr Truman Tapia Mora",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ttapiamora"
+         },
+         {
+          "name": "Mr Scott Tompkins",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/stompkins"
+         },
+         {
+          "name": "Mr Calvin Tran",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ctran"
+         },
+         {
+          "name": "Mr Aakash Varier",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/aakash-varier"
+         },
+         {
+          "name": "Mr Brandon Vuong",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/bvuong"
+         },
+         {
+          "name": "Ms Sai Wagh",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/swagh"
+         },
+         {
+          "name": "Mr Kris Walker",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/kwalker"
+         },
+         {
+          "name": "Ms Olivia Walters",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/owalters"
+         },
+         {
+          "name": "Jordan Winstanley",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jwinstanley"
+         },
+         {
+          "name": "Mr Jiiaqi Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/jyang"
+         },
+         {
+          "name": "Ms Emma Zandi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.icrar.org/people/ezandi"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icrar.org/about/our-people/research-students/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sydney",
+   "city": "Sydney",
+   "coordinates": [
+    151.21,
+    -33.87
+   ],
+   "institutions": [
+    {
+     "name": "University of Sydney — Sydney Institute for Astronomy (SIfA)",
+     "type": "university",
+     "research": "Thiên văn vô tuyến và quang học, khảo sát thiên hà, tinh vân, tiến hóa sao, exoplanet, thiết bị thiên văn và vũ trụ học.",
+     "url": "https://sifa.sydney.edu.au/people/",
+     "coverage": "full",
+     "structure": "Viện Thiên văn Sydney (SIfA), Trường Vật lý, Đại học Sydney.",
+     "structureUrl": "https://sifa.sydney.edu.au/people/",
+     "scopeNote": "Toàn bộ giảng viên hiện tại (bỏ Emeritus Professor), nghiên cứu viên sau tiến sĩ và nghiên cứu sinh PhD từ sifa.sydney.edu.au/people/. Không tính Astralis & Engineering Staff và khách mời.",
+     "units": [
+      {
+       "name": "SIfA — Academic Staff",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn học & Vật lý thiên văn",
+       "url": "https://sifa.sydney.edu.au/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tim Bedding",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/tim-bedding.html"
+         },
+         {
+          "name": "Joss Bland-Hawthorn",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/jonathan-bland-hawthorn.html"
+         },
+         {
+          "name": "Céline Boehm",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/celine-boehm.html"
+         },
+         {
+          "name": "Julia Bryant",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/julia-bryant.html"
+         },
+         {
+          "name": "Manisha Caleb",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/manisha-caleb.html#collapseprofileresearchinterest https://www.sydney.edu.au/science/about/our-people/academic-staff/manisha-caleb.html"
+         },
+         {
+          "name": "Scott Croom",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/scott-croom.html"
+         },
+         {
+          "name": "Anita Hafner",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Helen Johnston",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/h-johnston.html"
+         },
+         {
+          "name": "Sergio Leon-Saval",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/sergio-leon-saval.html"
+         },
+         {
+          "name": "Geraint Lewis",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/geraint-lewis.html"
+         },
+         {
+          "name": "Tara Murphy",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/tara-murphy.html"
+         },
+         {
+          "name": "John O’Byrne",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/john-obyrne.html"
+         },
+         {
+          "name": "Elaine Sadler",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/elaine-sadler.html"
+         },
+         {
+          "name": "Peter Tuthill",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/peter-tuthill.html"
+         },
+         {
+          "name": "Mike Wheatland",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/michael-wheatland.html"
+         },
+         {
+          "name": "Themiya Nanayakkara",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sifa.sydney.edu.au/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "SIfA — Postdoctoral Researcher Staff",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn học & Vật lý thiên văn",
+       "url": "https://sifa.sydney.edu.au/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dan Ballard",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Stefania Barsanti",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Christopher Betters",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/christopher-betters.html"
+         },
+         {
+          "name": "Courtney Crawford",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Dougal Dobie",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Laura Driessen",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Nastaran Farhang",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "May Gade Pedersen",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Nathan Long",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Daniel Dahl",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Prasad Mani",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Barnaby Norris",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Joel Ong",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Iris de Ruiter",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "David Sweeney",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Kyriakos Tapinou",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Thorsten Tepper García",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://www.sydney.edu.au/science/about/our-people/academic-staff/thorsten-teppergarcia.html"
+         },
+         {
+          "name": "Angharad Weeks",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoc)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sifa.sydney.edu.au/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "SIfA — PhD Students",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Thiên văn học & Vật lý thiên văn",
+       "url": "https://sifa.sydney.edu.au/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tim Adams",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Redyan Ahmed",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Smrithi Gireesh Babu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Mara Bernizzoni",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Gurashish Bhatia",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Surabhi Chandra",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Max Charles",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Filip Chatys",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Arnab Chowhan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Samuel Colliver",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Matteo Colombo",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Viraj Ekanayaka",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Abhinav Iyer",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Robin Joshi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Qichen Huang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Mali Land-Strykowski",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Alexia Landry",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Connor Langford",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Joshua Lee",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Teodor Malendevych",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Saad Mehmood",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Vasudev Mittal",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Oliver Oayda",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Grace Piroscia",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Huimin Qu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Kovi Rose",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Stephanie Rossini-Bryson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Nada Salama",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Lea Schimak",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Kavya Shaji",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Lachlan Stuart",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Dylan Theron",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Justin Vella",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Fiona Wei",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Jordan Winstanley",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Pavadol Yamsiri",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Cameron Davidson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Milo Langker",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Thomas Dunn",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Mitchell Spanner",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Paris Gordon-Hall",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Matthew Murphy",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Dorsa Majidi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Johan Villa-Alatorre",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         },
+         {
+          "name": "Samhita Sodhi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://sifa.sydney.edu.au/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sifa.sydney.edu.au/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "melbourne",
+   "city": "Melbourne",
+   "coordinates": [
+    144.96,
+    -37.81
+   ],
+   "institutions": [
+    {
+     "name": "Swinburne University of Technology — Centre for Astrophysics and Supercomputing (CAS)",
+     "type": "institute",
+     "research": "Vật lý thiên văn tính toán, sao xung, sóng hấp dẫn, tiến hóa thiên hà và siêu máy tính thiên văn.",
+     "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/",
+     "coverage": "full",
+     "structure": "Trung tâm Vật lý Thiên văn và Siêu máy tính (CAS), Đại học Swinburne.",
+     "structureUrl": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/",
+     "scopeNote": "Trích xuất từ swinburne.edu.au/.../our-people/ (giữ Leadership, Academic staff, Postdocs và Postgraduate students; loại Adjuncts và Support/Technical staff).",
+     "units": [
+      {
+       "name": "CAS Leadership & Academic Staff",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý thiên văn, thiên hà và siêu máy tính.",
+       "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean Brodie",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Michelle Cluver",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Rebecca Allen",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/1677-Rebecca-Allen"
+         },
+         {
+          "name": "Matthew Bailes",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/231-Matthew-Bailes"
+         },
+         {
+          "name": "Chris Blake",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://experts.swinburne.edu.au/811-Chris-Blake"
+         },
+         {
+          "name": "Jeff Cooke",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/1354-Jeff-Cooke"
+         },
+         {
+          "name": "Warrick Couch",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "http://experts.swinburne.edu.au/794-Warrick-Couch"
+         },
+         {
+          "name": "Darren Croton",
+          "role": "Giáo sư nghiên cứu (Research Professor)",
+          "url": "http://experts.swinburne.edu.au/1036-Darren-Croton"
+         },
+         {
+          "name": "Adam Deller",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://experts.swinburne.edu.au/407-Adam-Deller"
+         },
+         {
+          "name": "Alan Duffy",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://experts.swinburne.edu.au/2068-Alan-Duffy"
+         },
+         {
+          "name": "Deanne Fisher",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://experts.swinburne.edu.au/1916-Deanne-Fisher"
+         },
+         {
+          "name": "Christopher Fluke",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/271-Christopher-Fluke"
+         },
+         {
+          "name": "Duncan Forbes",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/403-Duncan-Forbes"
+         },
+         {
+          "name": "Karl Glazebrook",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "http://experts.swinburne.edu.au/812-Karl-Glazebrook"
+         },
+         {
+          "name": "Glenn Kacprzak",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://experts.swinburne.edu.au/1035-Glenn-Kacprzak"
+         },
+         {
+          "name": "Virginia Kilborn",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://experts.swinburne.edu.au/585-Virginia-Kilborn"
+         },
+         {
+          "name": "Anais Möller",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://experts.swinburne.edu.au/8064-anais-moller"
+         },
+         {
+          "name": "Jeremy Mould",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://experts.swinburne.edu.au/1416-Jeremy-Mould"
+         },
+         {
+          "name": "Michael Murphy",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://experts.swinburne.edu.au/473-Michael-Murphy"
+         },
+         {
+          "name": "Jade Powell",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://experts.swinburne.edu.au/3578-jade-powell"
+         },
+         {
+          "name": "Emma Ryan-Weber",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/1057-Emma-RyanWeber"
+         },
+         {
+          "name": "Ryan Shannon",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/3635-Ryan-Shannon"
+         },
+         {
+          "name": "Edward (ned) Taylor",
+          "role": "Giáo sư (Professor)",
+          "url": "http://experts.swinburne.edu.au/2573-Edward-Taylor"
+         },
+         {
+          "name": "Sara Webb",
+          "role": "Giáo sư (Professor)",
+          "url": "https://experts.swinburne.edu.au/2535-sara-webb"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "CAS Postdoctoral Fellows",
+       "kind": "Nghiên cứu sau tiến sĩ",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ về vật lý thiên văn tại CAS.",
+       "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tania Barone",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/7816-tania-barone"
+         },
+         {
+          "name": "Emma Carli",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/12164-emma-carli"
+         },
+         {
+          "name": "Harry Chittenden",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/10178-harry-chittenden"
+         },
+         {
+          "name": "Daniel Vaz",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/13979-daniel-vaz"
+         },
+         {
+          "name": "Chris Flynn",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Leonardo Giani",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/14021-leonardo-giani"
+         },
+         {
+          "name": "Joscha Jahns-Schindler",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/10690-joscha-jahnsschindler"
+         },
+         {
+          "name": "Lalitwadee Kawinwanichakij",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/10489-lalitwadee-kawinwanichakij"
+         },
+         {
+          "name": "Renee Key",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/7142-renee-key"
+         },
+         {
+          "name": "Marcus Lower",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://experts.swinburne.edu.au/4052-marcus-lower"
+         },
+         {
+          "name": "Ben McAllister",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/8124-ben-mcallister"
+         },
+         {
+          "name": "Toby Mitchell",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/12046-toby-mitchell"
+         },
+         {
+          "name": "Robert Mostoghiu",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://experts.swinburne.edu.au/8378-Robert-Mostoghiu-Paun"
+         },
+         {
+          "name": "Daniel Reardon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "http://experts.swinburne.edu.au/3932-Daniel-Reardon"
+         },
+         {
+          "name": "Andrei Ristea",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/13065-andrei-ristea"
+         },
+         {
+          "name": "Federico Scutti",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/8182-federico-scutti"
+         },
+         {
+          "name": "Agne Semenaite",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://experts.swinburne.edu.au/10655-agne-semenaite"
+         },
+         {
+          "name": "Ashley Stock",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/13252-ashley-stock"
+         },
+         {
+          "name": "Yuanming Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://experts.swinburne.edu.au/10203-yuanming-wang"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "CAS Postgraduate Students",
+       "kind": "Nghiên cứu sinh",
+       "parent": "",
+       "topics": "Học viên cao học và nghiên cứu sinh tại CAS.",
+       "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Asha Abd",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Jasmine Anderson-Baldwin",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Patricia Arens",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Amrita Banerjee",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Aryan Bansal",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Adarsh Bathula",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Michael Bradley",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Brian Brady",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Stephen Brown",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Hendrik Combrinck",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Sarbeswar Das",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Lewis de Zoete Grundy",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tyson Dial",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Rory Elliott",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Nimas Emas",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Fahmi Muhammad Al Farisy",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Antonia Fernandez Figueroa",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Pratyasha Gitika",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Kaustubh Rajesh Gupta",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Lydia Haacke",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Magdalena Hamel Bravo",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Qiaoyu Han",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tahlia Hill",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Ray Hilton",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tzu-Yin Hsu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Akhil Jaini",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Vanshika Kansal",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Atharva Kulkarni",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Brayden Leicester",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Arsen Levitskiy",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Daniel Lyon",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Ankita Mondal",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Aditi Manchanda",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Viren Mandaogane",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Saurav Mishra",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Marco Monaci",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Aaron Myszka",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Ashwathi Nair",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Andrew Nguyen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tamsyn O'Beirne",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tony Pilkington",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Lena Pless",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Sparrow Roch",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Stephanie Rowlands",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Neal Salan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Jade Salisbury",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Edoardo Santo",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Ben Scott",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Alma Sebastian",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Matthew Shackleton",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Megha Sharma",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Raj Aryan Singh",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Jay Smallwood",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Daniel Smith",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Lukas Steinwender",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Mark Suhr",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Paige Taylor",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Pavan Uttarkar",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Natasha Van Bemmel",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Wesley Van Kempen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Olivia Vidal Velazquez",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Hugo Walsh",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Tallulah Waterson",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Jayde Willingham",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         },
+         {
+          "name": "Bailee Wolfe",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing/our-people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUS",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

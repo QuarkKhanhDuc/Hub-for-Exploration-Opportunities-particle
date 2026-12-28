@@ -1,0 +1,165 @@
+{
+ "cities": [
+  {
+   "id": "seoul",
+   "city": "Seoul",
+   "coordinates": [
+    126.98,
+    37.57
+   ],
+   "institutions": [
+    {
+     "name": "University of Seoul — Department of Geoinformatics",
+     "type": "university",
+     "research": "Viễn thám, đo ảnh, 3D GIS, GNSS và địa tin học.",
+     "url": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_08",
+     "coverage": "full",
+     "structure": "Khoa Địa tin học, Đại học Seoul (UOS).",
+     "structureUrl": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_08",
+     "scopeNote": "Trích xuất từ uos.ac.kr/eng/web/contents/UOS_Academics_01_06_08 kèm hồ sơ PURE (loại Giáo sư danh dự).",
+     "units": [
+      {
+       "name": "Department of Geoinformatics — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Viễn thám, đo ảnh, 3D GIS và GNSS.",
+       "url": "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_08",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chulmin Jun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/chulmin-jun"
+         },
+         {
+          "name": "Yun Soo CHOI",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/yunsoo-choi"
+         },
+         {
+          "name": "Impyeong Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/impyeong-lee"
+         },
+         {
+          "name": "Jay Hyoun Kwon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/jay-hyoun-kwon"
+         },
+         {
+          "name": "Jiyeong Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/jiyeong-lee"
+         },
+         {
+          "name": "Hyung-Sup Jung",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/hyung-sup-jung"
+         },
+         {
+          "name": "Hyeongmo Gu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/hyeongmo-koo"
+         },
+         {
+          "name": "Seongkil Cho",
+          "role": "Giáo sư (Professor)",
+          "url": "https://pure.uos.ac.kr/en/persons/seongkil-cho"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uos.ac.kr/eng/web/contents/UOS_Academics_01_06_08"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "incheon",
+   "city": "Incheon",
+   "coordinates": [
+    126.71,
+    37.46
+   ],
+   "institutions": [
+    {
+     "name": "Inha University — Department of Geoinformatic Engineering",
+     "type": "university",
+     "research": "Kỹ thuật địa tin học, viễn thám, đo ảnh, trắc địa và GIS.",
+     "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Địa tin học, Đại học Inha.",
+     "structureUrl": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2",
+     "scopeNote": "Trích xuất từ danh bạ giảng viên tiếng Anh chính thức của Đại học Inha.",
+     "units": [
+      {
+       "name": "Department of Geoinformatic Engineering — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Địa tin học, viễn thám và trắc địa.",
+       "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Soohong Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "Taejung Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "Park Kwan Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "No Wook Park",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "Sungchul Hong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "Kwangyul Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         },
+         {
+          "name": "Kang Hyeok Choi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

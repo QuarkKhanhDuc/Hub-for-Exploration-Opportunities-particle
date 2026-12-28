@@ -1,0 +1,1929 @@
+{
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "Beijing",
+   "coordinates": [
+    116.4,
+    39.9
+   ],
+   "institutions": [
+    {
+     "name": "Peking University — Kavli Institute for Astronomy and Astrophysics (KIAA)",
+     "type": "institute",
+     "research": "Thiên hà và nhân thiên hà hoạt động, vũ trụ học, ngoại hành tinh, vật lý thiên văn năng lượng cao và sao.",
+     "url": "https://kiaa.pku.edu.cn/People/Faculty.htm",
+     "coverage": "full",
+     "structure": "Viện Kavli về Thiên văn học và Vật lý Thiên văn (KIAA), Đại học Bắc Kinh.",
+     "structureUrl": "https://kiaa.pku.edu.cn/People/Faculty.htm",
+     "scopeNote": "Toàn bộ giảng viên (Faculty) và nghiên cứu viên sau tiến sĩ (Postdoctoral Research Fellows) từ danh bạ chính thức kiaa.pku.edu.cn.",
+     "units": [
+      {
+       "name": "KIAA — Faculty",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Vật lý thiên văn & vũ trụ học",
+       "url": "https://kiaa.pku.edu.cn/People/Faculty.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xian Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/2663.htm"
+         },
+         {
+          "name": "Ruobing Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/9379.htm"
+         },
+         {
+          "name": "Subo Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1021.htm"
+         },
+         {
+          "name": "Gregory J. Herczeg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1023.htm"
+         },
+         {
+          "name": "Luis C. Ho",
+          "role": "Giáo sư (Professor)",
+          "url": "http://kavli.pku.edu.cn/~lho/"
+         },
+         {
+          "name": "Kohei Inayoshi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1020.htm"
+         },
+         {
+          "name": "Fangzhou Jiang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/8729.htm"
+         },
+         {
+          "name": "Linhua Jiang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1019.htm"
+         },
+         {
+          "name": "Feng Long",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/10241.htm"
+         },
+         {
+          "name": "Kejia Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1018.htm"
+         },
+         {
+          "name": "Li-Xin Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1017.htm"
+         },
+         {
+          "name": "Zhuo Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/2662.htm"
+         },
+         {
+          "name": "Fukun Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/2661.htm"
+         },
+         {
+          "name": "Yingjie Peng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1016.htm"
+         },
+         {
+          "name": "Fangzhou Ren",
+          "role": "Giáo sư / giảng viên (Faculty)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/9920.htm"
+         },
+         {
+          "name": "Jinyi Shangguan",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/9774.htm"
+         },
+         {
+          "name": "Lijing Shao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1015.htm"
+         },
+         {
+          "name": "Jing Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1014.htm"
+         },
+         {
+          "name": "Ke Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1013.htm"
+         },
+         {
+          "name": "Lile Wang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/8071.htm"
+         },
+         {
+          "name": "Ran Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1012.htm"
+         },
+         {
+          "name": "Xue-Bing Wu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/1008.htm"
+         },
+         {
+          "name": "Renxin Xu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/2657.htm"
+         },
+         {
+          "name": "Yuhan Yao",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/11802.htm"
+         },
+         {
+          "name": "Qingjuan Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/12922.htm"
+         },
+         {
+          "name": "Huawei Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1010/2654.htm"
+         },
+         {
+          "name": "Pau Amaro-Seoane",
+          "role": "Giáo sư / giảng viên (Faculty)",
+          "url": "https://kiaa.pku.edu.cn/info/1011/2664.htm"
+         },
+         {
+          "name": "Claudio Ricci",
+          "role": "Giáo sư / giảng viên (Faculty)",
+          "url": "https://kiaa.pku.edu.cn/info/1011/2659.htm"
+         },
+         {
+          "name": "Rainer Spurzem",
+          "role": "Giáo sư / giảng viên (Faculty)",
+          "url": "https://kiaa.pku.edu.cn/info/1011/2658.htm"
+         },
+         {
+          "name": "Feng Yuan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1011/2656.htm"
+         },
+         {
+          "name": "Hu Zhan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1011/2655.htm"
+         },
+         {
+          "name": "Zuhui Fan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/People/Faculty.htm"
+         },
+         {
+          "name": "Richard de Grijs",
+          "role": "Giáo sư (Professor)",
+          "url": "http://astro-expat.info"
+         },
+         {
+          "name": "M.B.N. Kouwenhoven",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1012/3855.htm"
+         },
+         {
+          "name": "Douglas N. C. Lin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/People/Faculty.htm"
+         },
+         {
+          "name": "Xiaowei Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/People/Faculty.htm"
+         },
+         {
+          "name": "Eric Peng",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kiaa.pku.edu.cn/info/1012/2660.htm"
+         },
+         {
+          "name": "Martin C. Smith",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/People/Faculty.htm"
+         },
+         {
+          "name": "Huirong Yan",
+          "role": "Giáo sư (Professor)",
+          "url": "http://kavli.pku.edu.cn/~hryan/"
+         },
+         {
+          "name": "Marcel Zemp",
+          "role": "Giáo sư (Professor)",
+          "url": "https://kiaa.pku.edu.cn/People/Faculty.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kiaa.pku.edu.cn/People/Faculty.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "KIAA — Postdoctoral Research Fellows",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Vật lý thiên văn & vũ trụ học",
+       "url": "https://kiaa.pku.edu.cn/People/Postdoctoral_Research_Fellows.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leon-Alexander Huehn",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12402.htm"
+         },
+         {
+          "name": "Naval Kishor Bhadari",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/9835.htm"
+         },
+         {
+          "name": "Kan Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10244.htm"
+         },
+         {
+          "name": "Lin Du",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12862.htm"
+         },
+         {
+          "name": "Logan Brett Fries",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10282.htm"
+         },
+         {
+          "name": "Hong Guo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11442.htm"
+         },
+         {
+          "name": "Atsushi Hoshi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12042.htm"
+         },
+         {
+          "name": "Feihong He",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10332.htm"
+         },
+         {
+          "name": "Xinyan Hua",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11432.htm"
+         },
+         {
+          "name": "Zipeng Hu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/9912.htm"
+         },
+         {
+          "name": "Boris S. Kalita",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/9990.htm"
+         },
+         {
+          "name": "Yong Hee Lee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10292.htm"
+         },
+         {
+          "name": "Yingxi Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11862.htm"
+         },
+         {
+          "name": "Zhirui Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11882.htm"
+         },
+         {
+          "name": "Kirk Alan Long",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12062.htm"
+         },
+         {
+          "name": "Vibhore Negi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10037.htm"
+         },
+         {
+          "name": "Dan Qiu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10213.htm"
+         },
+         {
+          "name": "Ian Rabago",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12692.htm"
+         },
+         {
+          "name": "Anindya Saha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10472.htm"
+         },
+         {
+          "name": "Ekta Sharma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10572.htm"
+         },
+         {
+          "name": "Suyeon Son",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10502.htm"
+         },
+         {
+          "name": "Han Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10192.htm"
+         },
+         {
+          "name": "Jing Wen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11832.htm"
+         },
+         {
+          "name": "Dong Yang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10211.htm"
+         },
+         {
+          "name": "Dingyi Zhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10191.htm"
+         },
+         {
+          "name": "Haonan Zheng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/9766.htm"
+         },
+         {
+          "name": "Pinsong Zhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/9405.htm"
+         },
+         {
+          "name": "Yijia Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/11582.htm"
+         },
+         {
+          "name": "Guangxuan Lan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/8372.htm"
+         },
+         {
+          "name": "Zhao Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10190.htm"
+         },
+         {
+          "name": "Wenjun Tan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/12632.htm"
+         },
+         {
+          "name": "Tong Zhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1014/10542.htm"
+         },
+         {
+          "name": "Guodong Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12672.htm"
+         },
+         {
+          "name": "Vineet Ojha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12642.htm"
+         },
+         {
+          "name": "Hongbo Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12652.htm"
+         },
+         {
+          "name": "Wenfan Feng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12662.htm"
+         },
+         {
+          "name": "Verónica Vázquez-Aceves",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12182.htm"
+         },
+         {
+          "name": "Wenli Yuan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12202.htm"
+         },
+         {
+          "name": "Bing Lyu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12212.htm"
+         },
+         {
+          "name": "Tuan Yi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8990.htm"
+         },
+         {
+          "name": "Torben Frost",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8850.htm"
+         },
+         {
+          "name": "Yudong Luo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/12192.htm"
+         },
+         {
+          "name": "Siqi Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/9074.htm"
+         },
+         {
+          "name": "Liang-Gui Zhu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8571.htm"
+         },
+         {
+          "name": "Meng-Hua Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/9025.htm"
+         },
+         {
+          "name": "Haoxiang Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8614.htm"
+         },
+         {
+          "name": "Zhenwei Lyu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8615.htm"
+         },
+         {
+          "name": "Zhan-Feng Mai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8612.htm"
+         },
+         {
+          "name": "Haitian Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8560.htm"
+         },
+         {
+          "name": "Garvin Yim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8575.htm"
+         },
+         {
+          "name": "Lin Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8380.htm"
+         },
+         {
+          "name": "Kai Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8361.htm"
+         },
+         {
+          "name": "Yuhiko Aoyama",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8371.htm"
+         },
+         {
+          "name": "Siyuan Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8160.htm"
+         },
+         {
+          "name": "Masafusa Onoue",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8150.htm"
+         },
+         {
+          "name": "Haifeng Yang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/8070.htm"
+         },
+         {
+          "name": "Bitao Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7839.htm"
+         },
+         {
+          "name": "Meicun Hou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7777.htm"
+         },
+         {
+          "name": "Dicong Liang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7779.htm"
+         },
+         {
+          "name": "Yuming Fu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7778.htm"
+         },
+         {
+          "name": "Siju Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7618.htm"
+         },
+         {
+          "name": "Tingting Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7602.htm"
+         },
+         {
+          "name": "Weiyang Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7560.htm"
+         },
+         {
+          "name": "Nannan Yue",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7393.htm"
+         },
+         {
+          "name": "Jin Wu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7270.htm"
+         },
+         {
+          "name": "Shuo Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/6980.htm"
+         },
+         {
+          "name": "Yun Fang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/7272.htm"
+         },
+         {
+          "name": "Bumhyun Lee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2686.htm"
+         },
+         {
+          "name": "Junjie Jin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2690.htm"
+         },
+         {
+          "name": "Juan Molina",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2682.htm"
+         },
+         {
+          "name": "Yu Qiu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2669.htm"
+         },
+         {
+          "name": "Moran Xia",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2675.htm"
+         },
+         {
+          "name": "Chao Ma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2684.htm"
+         },
+         {
+          "name": "Tomonari Michiyama",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2683.htm"
+         },
+         {
+          "name": "Bingxiao Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2673.htm"
+         },
+         {
+          "name": "Xuhao Wu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2676.htm"
+         },
+         {
+          "name": "Yongjung Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2687.htm"
+         },
+         {
+          "name": "Shravan Chandra Shetty",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2680.htm"
+         },
+         {
+          "name": "Shuang Du",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2696.htm"
+         },
+         {
+          "name": "Rui Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2672.htm"
+         },
+         {
+          "name": "Weihua Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2677.htm"
+         },
+         {
+          "name": "Xiaoting Fu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2693.htm"
+         },
+         {
+          "name": "Weiwei Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2671.htm"
+         },
+         {
+          "name": "Siwei Zou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2666.htm"
+         },
+         {
+          "name": "David Fernández Arenas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2694.htm"
+         },
+         {
+          "name": "Pei Zuo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2665.htm"
+         },
+         {
+          "name": "Dohyeong Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2688.htm"
+         },
+         {
+          "name": "Hassen Yesuf",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2670.htm"
+         },
+         {
+          "name": "Sonali Sachdeva",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2679.htm"
+         },
+         {
+          "name": "Nicolas Caballero",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2698.htm"
+         },
+         {
+          "name": "Chun Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2678.htm"
+         },
+         {
+          "name": "Anupam Bhardwaj",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2699.htm"
+         },
+         {
+          "name": "Jingjing Shi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2752.htm"
+         },
+         {
+          "name": "Toky Herimandimby Randriamampandry",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2681.htm"
+         },
+         {
+          "name": "Tapas Baug",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2700.htm"
+         },
+         {
+          "name": "Ye Li",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2685.htm"
+         },
+         {
+          "name": "Youkyung Ko",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2751.htm"
+         },
+         {
+          "name": "Ming-yi Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2750.htm"
+         },
+         {
+          "name": "Li Shao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2748.htm"
+         },
+         {
+          "name": "Yutao Zhou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2667.htm"
+         },
+         {
+          "name": "Min Du",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2695.htm"
+         },
+         {
+          "name": "Ravi Joshi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2689.htm"
+         },
+         {
+          "name": "Chandrachur Chakraborty",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2697.htm"
+         },
+         {
+          "name": "Xiaolong Yang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2747.htm"
+         },
+         {
+          "name": "John Graham",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2692.htm"
+         },
+         {
+          "name": "Dongyao Zhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/6960.htm"
+         },
+         {
+          "name": "Yang Huang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2746.htm"
+         },
+         {
+          "name": "Kexin Guo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2691.htm"
+         },
+         {
+          "name": "Jongsuk Hong",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2743.htm"
+         },
+         {
+          "name": "Jincheng Guo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2745.htm"
+         },
+         {
+          "name": "Alessia Longobardi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2742.htm"
+         },
+         {
+          "name": "Claudio Ricci",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2737.htm"
+         },
+         {
+          "name": "Kohei Hayashi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2744.htm"
+         },
+         {
+          "name": "Su Yao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2740.htm"
+         },
+         {
+          "name": "Shu Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2741.htm"
+         },
+         {
+          "name": "Subhash Bose",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2739.htm"
+         },
+         {
+          "name": "Yuanpei Yang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2738.htm"
+         },
+         {
+          "name": "Xiangkun Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2736.htm"
+         },
+         {
+          "name": "Smitha Subramanian Hari Sharma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2731.htm"
+         },
+         {
+          "name": "Zhijia Tian",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2730.htm"
+         },
+         {
+          "name": "Yanxia Xie",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2674.htm"
+         },
+         {
+          "name": "Yonghwi Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2734.htm"
+         },
+         {
+          "name": "Alexander Kolodzig",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2733.htm"
+         },
+         {
+          "name": "Petchara Pattarakijwanich",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2732.htm"
+         },
+         {
+          "name": "Michael Anthony Gully-Santiago",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2735.htm"
+         },
+         {
+          "name": "Sungsoon Lim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2728.htm"
+         },
+         {
+          "name": "Jessy Jose",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2729.htm"
+         },
+         {
+          "name": "Hao-Ran Yu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2725.htm"
+         },
+         {
+          "name": "Juanjuan Ren",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2726.htm"
+         },
+         {
+          "name": "Bingqiu Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2721.htm"
+         },
+         {
+          "name": "Karla Alamo-Martínez",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://kiaa.pku.edu.cn/info/1067/2727.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kiaa.pku.edu.cn/People/Postdoctoral_Research_Fellows.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Tsinghua University — Department of Astronomy (DoA)",
+     "type": "university",
+     "research": "Vũ trụ học quan sát, thiên hà, ngoại hành tinh, vật lý thiên văn năng lượng cao và thiết bị thiên văn.",
+     "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn học (DoA), Đại học Thanh Hoa, Bắc Kinh.",
+     "structureUrl": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm",
+     "scopeNote": "Toàn bộ giảng viên biên chế và nghiên cứu sinh niêm yết trên trang chính thức astro.tsinghua.edu.cn.",
+     "units": [
+      {
+       "name": "DoA — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Vật lý thiên văn & vũ trụ học",
+       "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zheng Cai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Wei Cui",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Meng Gu",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Song Huang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Cheng Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Di Li",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Dongzi Li",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Hui Li",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Xinyu Li",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Junjie Mao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Yi Mao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Chris Ormel",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Zhijie Qu",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Xuesong Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Dandan Xu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Huan Yang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Cheng Zhao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Wei Zhu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Xuening Bai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         },
+         {
+          "name": "Lei Huang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.tsinghua.edu.cn/en/Faculty/Faculty.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "DoA — PhD Students",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Nhánh: Vật lý thiên văn & vũ trụ học",
+       "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sijia Cai",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Wei Cheng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiayi Chen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Mengxuan Chen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Naihui Chen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiani Chu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yunwei Deng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Ziheng Ding",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Ruizhe Feng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Youquan Fu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Ce Gao",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Shihan Gou",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yuqian Gui",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yaofei He",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Helong Huang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Qingru Hu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Tong Hu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yiming Hu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhecheng Hu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chunyang Jiang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chenyang Ji",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiang Ji",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chuizheng Kong",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Haoran Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Hongyu Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiayi Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiayin Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Mingyu Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiaojing Lin",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zitao Lin",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Shuaiyi Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Taiyu Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Tianhao Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chao Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Fei Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Guanfu Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiejia Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Quanyi Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yiheng Liu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Wenjie Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhixuan Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhuoyang Li",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Qirui Long",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jian Lu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Pengjun Lu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jian Ma",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Qinglin Ma",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xuelun Mei",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yuchen Nie",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yang Ni",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Qiyue Qian",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xin Qiao",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jin Qin",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhishuo Qu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Haibin Ren",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Li Shen",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Junquan Su",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Houyi Sun",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zechang Sun",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zehao Su",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiaxin Tang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiaohong Tang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yunyi Tang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Ruixuan Tian",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chenyu Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Haitong Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Haoyi Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jingbo Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Junle Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Wenhao Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xuanwei Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yifan Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zixu Wang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Leyao Wei",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiaoyang Wei",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Tianshu Wu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Shuo Xu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Wenshuo Xu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhenghao Xu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Chaoyi Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jing Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jingshuo Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jixuan Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiaorui Yang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Tian Yi",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yuxuan Yuan",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Fujiang Yu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiayue Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jingyi Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Jiyuan Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xiaoya Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xinyang Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yidian Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yilun Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Zhejian Zhang",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Siyi Zhao",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Xinyu Zheng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Yifan Zheng",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Lingli Zhu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         },
+         {
+          "name": "Qinnan Zhu",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.tsinghua.edu.cn/en/Teaching/Students.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "nanjing",
+   "city": "Nanjing",
+   "coordinates": [
+    118.8,
+    32.06
+   ],
+   "institutions": [
+    {
+     "name": "Nanjing University — School of Astronomy and Space Science",
+     "type": "university",
+     "research": "Vật lý thiên văn năng lượng cao, vật lý Mặt Trời, cơ học thiên thể, thiên hà và ngoại hành tinh.",
+     "url": "https://astronomylab.nju.edu.cn/English/Faculty/index.html",
+     "coverage": "full",
+     "structure": "Trường Thiên văn học và Khoa học Vũ trụ, Đại học Nam Kinh (NJU).",
+     "structureUrl": "https://astronomylab.nju.edu.cn/English/Faculty/index.html",
+     "scopeNote": "Trích xuất từ astronomylab.nju.edu.cn/English/Faculty/index.html (loại kỹ sư và hành chính).",
+     "units": [
+      {
+       "name": "School of Astronomy and Space Science — Faculty",
+       "kind": "Khoa",
+       "parent": "",
+       "topics": "Mặt Trời, cơ học thiên thể, thiên hà và ngoại hành tinh.",
+       "url": "https://astronomylab.nju.edu.cn/English/Faculty/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Qu Qinyue",
+          "role": "Giáo sư (Academician)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Academicians/20210207/i187797.html"
+         },
+         {
+          "name": "Su Dingqiang",
+          "role": "Giáo sư (Academician)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Academicians/20210207/i187796.html"
+         },
+         {
+          "name": "Fang Cheng",
+          "role": "Giáo sư (Academician)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Academicians/20210207/i187798.html"
+         },
+         {
+          "name": "Sun Yisui",
+          "role": "Giáo sư (Academician)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Academicians/20210207/i187799.html"
+         },
+         {
+          "name": "Zhang Binbin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20230107/i237583.html"
+         },
+         {
+          "name": "Chen Pengfei",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187802.html"
+         },
+         {
+          "name": "Chen Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187813.html"
+         },
+         {
+          "name": "Chen Yanmei",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187801.html"
+         },
+         {
+          "name": "Dai Zigao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187800.html"
+         },
+         {
+          "name": "Ding Mingde",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187819.html"
+         },
+         {
+          "name": "Gu Qiusheng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187808.html"
+         },
+         {
+          "name": "Huang Yongfeng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187814.html"
+         },
+         {
+          "name": "Hou Xiyun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187810.html"
+         },
+         {
+          "name": "Li Xiangdong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187804.html"
+         },
+         {
+          "name": "Li Zhiyuan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187816.html"
+         },
+         {
+          "name": "Luo Bin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187815.html"
+         },
+         {
+          "name": "Qiu Keping",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187812.html"
+         },
+         {
+          "name": "Shi Yong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187817.html"
+         },
+         {
+          "name": "Wang Xiangyu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187807.html"
+         },
+         {
+          "name": "Wang Fayin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187818.html"
+         },
+         {
+          "name": "Xie Yi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187805.html"
+         },
+         {
+          "name": "Xie Jiwei",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187827.html"
+         },
+         {
+          "name": "Zhang Zhiyu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187806.html"
+         },
+         {
+          "name": "Zhou Jilin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187803.html"
+         },
+         {
+          "name": "Zhou Liyong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187809.html"
+         },
+         {
+          "name": "Zhu Zi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professors/20210207/i187811.html"
+         },
+         {
+          "name": "Chen Feng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210209/i187991.html"
+         },
+         {
+          "name": "Cheng Xin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187835.html"
+         },
+         {
+          "name": "Dai Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187836.html"
+         },
+         {
+          "name": "Guo Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187834.html"
+         },
+         {
+          "name": "Hao Qi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187846.html"
+         },
+         {
+          "name": "He Jianhua",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187829.html"
+         },
+         {
+          "name": "Lei Hanlun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187820.html"
+         },
+         {
+          "name": "Li Jian",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187826.html"
+         },
+         {
+          "name": "Li Chuan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187824.html"
+         },
+         {
+          "name": "Liu Huigen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187823.html"
+         },
+         {
+          "name": "Liu Jiacheng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187825.html"
+         },
+         {
+          "name": "Luo Xinlian",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187832.html"
+         },
+         {
+          "name": "Shao Yong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187840.html"
+         },
+         {
+          "name": "Tang Jingshi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187837.html"
+         },
+         {
+          "name": "Xu Xiaojie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187844.html"
+         },
+         {
+          "name": "Zhang Hong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187830.html"
+         },
+         {
+          "name": "Zhang Zenghua",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Associateprofessors/20210207/i187833.html"
+         },
+         {
+          "name": "Liu Ruoyu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210209/i187990.html"
+         },
+         {
+          "name": "Zhou Ping",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210209/i187989.html"
+         },
+         {
+          "name": "Xiao Di",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210207/i187839.html"
+         },
+         {
+          "name": "Yang Ming",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210207/i187842.html"
+         },
+         {
+          "name": "Zhang Xiao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210207/i187843.html"
+         },
+         {
+          "name": "Hong Jie",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210207/i187841.html"
+         },
+         {
+          "name": "Yu Zhouyi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210209/i188008.html"
+         },
+         {
+          "name": "Zhu Qinyu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Professionalresearchers/20210209/i188009.html"
+         },
+         {
+          "name": "Liu Niu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188018.html"
+         },
+         {
+          "name": "Hong Bin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188025.html"
+         },
+         {
+          "name": "Hu Bo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210207/i187847.html"
+         },
+         {
+          "name": "Joshi Jagdish Chandra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188012.html"
+         },
+         {
+          "name": "Li Chong",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188026.html"
+         },
+         {
+          "name": "Li Fei",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188020.html"
+         },
+         {
+          "name": "Luo Gan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188022.html"
+         },
+         {
+          "name": "Meng Yanzhi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188023.html"
+         },
+         {
+          "name": "Shi Xinyue",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188021.html"
+         },
+         {
+          "name": "Vikas Chand",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188013.html"
+         },
+         {
+          "name": "Yang Kai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i187992.html"
+         },
+         {
+          "name": "Ye Haoyang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188024.html"
+         },
+         {
+          "name": "Zhang Mengfei",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astronomylab.nju.edu.cn/English/Faculty/Postdocs/20210209/i188019.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astronomylab.nju.edu.cn/English/Faculty/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CHN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

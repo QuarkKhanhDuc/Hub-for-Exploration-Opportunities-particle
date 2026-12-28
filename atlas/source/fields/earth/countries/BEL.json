@@ -1,0 +1,455 @@
+{
+ "cities": [
+  {
+   "id": "leuven",
+   "city": "Leuven",
+   "coordinates": [
+    4.7,
+    50.88
+   ],
+   "institutions": [
+    {
+     "name": "KU Leuven — Department of Earth and Environmental Sciences (Geology)",
+     "type": "university",
+     "research": "Địa chất cấu trúc, khoáng vật học, thạch luận macma và biến chất, trầm tích học, cổ sinh và địa khảo cổ.",
+     "url": "https://ees.kuleuven.be/en/geology",
+     "coverage": "full",
+     "structure": "Phân ban Geology thuộc Khoa Khoa học Trái Đất và Môi trường (EES), KU Leuven.",
+     "structureUrl": "https://ees.kuleuven.be/en/geology/staff",
+     "scopeNote": "Toàn bộ nhân sự phân ban Geology (giáo sư, chuyên gia nghiên cứu, postdoc, trợ giảng/NCS); bỏ giáo sư danh dự, thỉnh giảng, hành chính–kỹ thuật và các phân ban kinh tế nông nghiệp/đất–nước/rừng/du lịch. Hồ sơ cá nhân trỏ tới danh bạ KU Leuven Wie-is-wie theo mã u-number.",
+     "units": [
+      {
+       "name": "Geology — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://ees.kuleuven.be/en/geology/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Degryse",
+          "role": "Giáo sư (Professor; department chair)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0006002"
+         },
+         {
+          "name": "Olivier Namur",
+          "role": "Giáo sư (Professor; head of division)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0115929"
+         },
+         {
+          "name": "Anouk Borst",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0143067"
+         },
+         {
+          "name": "Valérie Cappuyns",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0037340"
+         },
+         {
+          "name": "Marijke Huysmans",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0040949"
+         },
+         {
+          "name": "Philippe Muchez",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0013297"
+         },
+         {
+          "name": "Manuel Sintubin",
+          "role": "Giáo sư (Professor; program director of POC Geowetenschappen)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0011680"
+         },
+         {
+          "name": "Ruben Snellings",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0054824"
+         },
+         {
+          "name": "Robert Speijer",
+          "role": "Giáo sư (Professor; chair of OC Geologie / Geology)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0043568"
+         },
+         {
+          "name": "Johan Vellekoop",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0101889"
+         },
+         {
+          "name": "Gert Jan Weltje",
+          "role": "Giáo sư (Professor; LLP/Erasmus coordinator Geologie)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0097100"
+         },
+         {
+          "name": "Laetitia Allibert",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0178490"
+         },
+         {
+          "name": "Hannes Claes",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0063682"
+         },
+         {
+          "name": "Laura González Panicello",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0177227"
+         },
+         {
+          "name": "Giulia Marras",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0178487"
+         },
+         {
+          "name": "Veronica Occari",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0183912"
+         },
+         {
+          "name": "Fernando Prado Araujo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0125722"
+         },
+         {
+          "name": "Frederik Rademakers",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0073907"
+         },
+         {
+          "name": "Cem Usta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0178462"
+         },
+         {
+          "name": "Aigerim Zhuman",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0182681"
+         },
+         {
+          "name": "Jolan Acke",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0139082"
+         },
+         {
+          "name": "Juan Diego Alvarez Ospina",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0168659"
+         },
+         {
+          "name": "Sophie Boerman",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0146866"
+         },
+         {
+          "name": "Hasmik Bou Farhat",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0166811"
+         },
+         {
+          "name": "Chris Cammaer",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0013159"
+         },
+         {
+          "name": "Bohao Chen",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0183890"
+         },
+         {
+          "name": "Inge Cools",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0157743"
+         },
+         {
+          "name": "Sarah De Ceuster",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0103525"
+         },
+         {
+          "name": "Diogo de Carvalho Menezes",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0173620"
+         },
+         {
+          "name": "Hella Devriese",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0154192"
+         },
+         {
+          "name": "Ophelie Faÿ-Gomord",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0089786"
+         },
+         {
+          "name": "Shuchang Gao",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0175916"
+         },
+         {
+          "name": "Carina Gerritzen",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0184176"
+         },
+         {
+          "name": "Ahmad Goudarzi",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0184262"
+         },
+         {
+          "name": "Pieter Jan Haest",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0046931"
+         },
+         {
+          "name": "Kosar Hassannezhad",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0154433"
+         },
+         {
+          "name": "Rahaf Ishkokani",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0183756"
+         },
+         {
+          "name": "Inge Jelu",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0177285"
+         },
+         {
+          "name": "Linyan kang linyan",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0190063"
+         },
+         {
+          "name": "Laura Kellner",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0184932"
+         },
+         {
+          "name": "David Lagrou",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0018503"
+         },
+         {
+          "name": "Daniel Humberto Larrota Rincon",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0191165"
+         },
+         {
+          "name": "Guillaume Lepêcheur",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0166511"
+         },
+         {
+          "name": "Nanxing Li",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0175915"
+         },
+         {
+          "name": "Valentina Lončarić",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0168330"
+         },
+         {
+          "name": "Fábio Maia",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0182432"
+         },
+         {
+          "name": "Sandra Navaz Rubio",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0185587"
+         },
+         {
+          "name": "Sebastian Rodriguez Ardila",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0156553"
+         },
+         {
+          "name": "Anjana Shaju",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0184907"
+         },
+         {
+          "name": "Wenxin Shi",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0183893"
+         },
+         {
+          "name": "Gaelle Silvant",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0185099"
+         },
+         {
+          "name": "Lara Speijer",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0163695"
+         },
+         {
+          "name": "Jil Spoto",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0177292"
+         },
+         {
+          "name": "Michael Steenhuyse-Vandevelde",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0139812"
+         },
+         {
+          "name": "Saffy Thorn",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0149514"
+         },
+         {
+          "name": "Franck Twite Banza",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0176865"
+         },
+         {
+          "name": "Pieter Van Rompaey",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0174730"
+         },
+         {
+          "name": "Eva Vets",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0153133"
+         },
+         {
+          "name": "Soetkin Willemyns",
+          "role": "Nghiên cứu sinh / trợ giảng / cán bộ khoa học (PhD student / teaching assistant / scientific staff)",
+          "url": "https://www.kuleuven.be/wieiswie/en/person/u0166627"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ees.kuleuven.be/en/geology/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "gent",
+   "city": "Gent",
+   "coordinates": [
+    3.72,
+    51.05
+   ],
+   "institutions": [
+    {
+     "name": "Ghent University (UGent) — Department of Geology (MinPet)",
+     "type": "university",
+     "research": "Khoáng vật học, thạch luận, địa hóa học, địa niên đại nhiệt (thermochronology), kiến tạo và tài nguyên thiên nhiên.",
+     "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu Mineralogy and Petrology (MinPet), Khoa Địa chất, Ghent University.",
+     "structureUrl": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members",
+     "scopeNote": "Thành viên khoa học của nhóm MinPet; loại trừ kỹ thuật viên phòng thí nghiệm (lab technician, thin section lab) và giáo sư danh dự.",
+     "units": [
+      {
+       "name": "MinPet — Khoáng vật học & thạch luận",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & địa hóa",
+       "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Johan De Grave",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Stijn Dewaele",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Dimitri Vandenberghe",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Simon Nachtergaele",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Shana De Clercq",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Nasrin Karimi",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Zhiyuan He",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Wenbo Su",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Florias Mees",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Vera Marcelino",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Liming ye",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Em. Prof. Dr. Cyriel Verbruggen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Hon. Prof. Dr. Paul De Paepe",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         },
+         {
+          "name": "Hon. Prof. Dr. Peter Van den haute",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ugent.be/we/geologie/en/research/minpet/staff-members"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BEL",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

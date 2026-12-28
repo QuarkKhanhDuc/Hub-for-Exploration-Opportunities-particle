@@ -1,0 +1,928 @@
+{
+ "cities": [
+  {
+   "id": "praha",
+   "city": "Praha",
+   "coordinates": [
+    14.42,
+    50.09
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Geophysics, Czech Academy of Sciences (IG CAS)",
+     "type": "institute",
+     "research": "Địa chấn học, quá trình núi lửa–macma, mô hình hóa kiến tạo, thạch quyển lục địa, cổ khí hậu và mạng đài địa vật lý.",
+     "url": "https://www.ig.cas.cz/en/",
+     "coverage": "full",
+     "structure": "Viện Địa vật lý thuộc Viện Hàn lâm Khoa học Cộng hòa Séc (CAS).",
+     "structureUrl": "https://www.ig.cas.cz/en/contact/staff/",
+     "scopeNote": "Danh sách đầy đủ các nhóm nghiên cứu trên bảng nhân sự chính thức; bỏ Administration, IT, Library, HR, PR, bảo trì. Bảng nguồn không ghi học hàm chi tiết nên tất cả xếp vào nhóm nghiên cứu viên chung.",
+     "units": [
+      {
+       "name": "IG CAS — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ig.cas.cz/en/contact/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Petra Adamová",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/petra-adamova"
+         },
+         {
+          "name": "Tomáš Bayer",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/tomas-bayer/"
+         },
+         {
+          "name": "Roman Beránek",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Milan Brož",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Jan Burjánek",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-burjanek/"
+         },
+         {
+          "name": "Petr Dědeček",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/petr-dedecek/"
+         },
+         {
+          "name": "Jana Doubravová",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jana-doubravova/"
+         },
+         {
+          "name": "Hana Grison",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/hana-grison/"
+         },
+         {
+          "name": "Pavel Hejda",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/pavel-hejda/"
+         },
+         {
+          "name": "Pavla Hrubcová",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/pavla-hrubcova/"
+         },
+         {
+          "name": "Hana Jakoubková",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/hana-jakoubkova/"
+         },
+         {
+          "name": "Zuzana Jechumtálová",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/zuzana-jechumtalova/"
+         },
+         {
+          "name": "Robert Kincler",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Radek Klanica",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/radek-klanica/"
+         },
+         {
+          "name": "Jakub Klicpera",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jakub-klicpera/"
+         },
+         {
+          "name": "Petr Kolář",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/petr-kolar/"
+         },
+         {
+          "name": "Diana Konrádová",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/diana-konradova/"
+         },
+         {
+          "name": "Josef Kotek",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Adrian Michálek",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Jan Michálek",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-michalek/"
+         },
+         {
+          "name": "Jan Mrlina",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-mrlina/"
+         },
+         {
+          "name": "Ivo Opršal",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Eduard Petrovský",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/eduard-petrovsky/"
+         },
+         {
+          "name": "Anna Plačková",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact-staff-anna-plackova/"
+         },
+         {
+          "name": "Václav Polák",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/vaclav-polak/"
+         },
+         {
+          "name": "Zuzana Procházková",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Ivan Pšenčík",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/ivan-psencik/"
+         },
+         {
+          "name": "Bohuslav Růžek",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/bohuslav-ruzek/"
+         },
+         {
+          "name": "Seal Aditi",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact-staff-aditi-seal/"
+         },
+         {
+          "name": "Michal Seidl",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/michal-seidl/"
+         },
+         {
+          "name": "Petr Skalský",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Šárka Stejskalová",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/stejskalova/"
+         },
+         {
+          "name": "Jan Šafanda",
+          "role": "Nghiên cứu viên — Environmental & Applied Geophysics (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-safanda/"
+         },
+         {
+          "name": "Jan Šílený",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-sileny/"
+         },
+         {
+          "name": "Václav Vavryčuk",
+          "role": "Nghiên cứu viên — Seismic wave & source studies (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/vaclav-vavrycuk/"
+         },
+         {
+          "name": "Michal Vlk",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/michal-vlk/"
+         },
+         {
+          "name": "Lucie Voborníková",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Jan Zedník",
+          "role": "Nghiên cứu viên — Earth Observatories (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jan-zednik/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ig.cas.cz/en/contact/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IG CAS — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ig.cas.cz/en/contact/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elia Altimani",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Catherine Annen",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/catherine-annen/"
+         },
+         {
+          "name": "Priyanka Biju Sindhu",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Petr Brož",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/petr-broz/"
+         },
+         {
+          "name": "Cesar Castro Soto",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/cesar-daniel-castro/"
+         },
+         {
+          "name": "Nagarjuna Danda",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Gabriel Negrucci Dragone",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Guillaume Ferlin",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Guido Gianni",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/kontakty-seznam-pracovniku-guido-gianni/"
+         },
+         {
+          "name": "Dominika Godová",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/dominika-godova/"
+         },
+         {
+          "name": "Nazia Hassan",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Graham Hill",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/graham-hill/"
+         },
+         {
+          "name": "Jorge Puente Huerta",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Petr Jedlička",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Hana Kampfová Exnerová",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/hana-kampfova-exnerova/"
+         },
+         {
+          "name": "Petr Kolínský",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/petr-kolinsky/"
+         },
+         {
+          "name": "Svetlana Kováčiková",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/svetlana-kovacikova/"
+         },
+         {
+          "name": "Ondřej Krýza",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/ondrej-kryza/"
+         },
+         {
+          "name": "Václav Kuna",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/vaclav-kuna/"
+         },
+         {
+          "name": "Vladimír Kusbach",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/vladimir-kusbach/"
+         },
+         {
+          "name": "Jiří Kvapil",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jiri-kvapil/"
+         },
+         {
+          "name": "Juraj Kyselica",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/juraj-kyselica-2/"
+         },
+         {
+          "name": "Matěj Machek",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/matej-machek/"
+         },
+         {
+          "name": "Marcos Morfulis",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Nooshin Najafipour",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Jaroslava Plomerová",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jaroslava-plomerova/"
+         },
+         {
+          "name": "Emily Rodriguez",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/contact-staff-emily-rodriguez/"
+         },
+         {
+          "name": "Erik Roots",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Zuzana Roxerová",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/zuzana-roxerova/"
+         },
+         {
+          "name": "Jiří Semerád",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Christian Sippl",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/kontakty/seznam-pracovniku/christian-sippl/"
+         },
+         {
+          "name": "Martin Staněk",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/martin-stanek/"
+         },
+         {
+          "name": "Aleš Špičák",
+          "role": "Nghiên cứu viên — Active Plate Tectonic Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/ales-spicak/"
+         },
+         {
+          "name": "Anna Vávrová",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Luděk Vecsey",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/ludek-vecsey/"
+         },
+         {
+          "name": "Alice Wantz",
+          "role": "Nghiên cứu viên — Volcanic & magmatic processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Prokop Závada",
+          "role": "Nghiên cứu viên — Tectonic Modelling (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/prokop-zavada/"
+         },
+         {
+          "name": "Helena Žlebčíková",
+          "role": "Nghiên cứu viên — Structure of Continental Lithosphere (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/helena-munzarova/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ig.cas.cz/en/contact/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IG CAS — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.ig.cas.cz/en/contact/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vladimír Cajz",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/vladimir-cajz/"
+         },
+         {
+          "name": "Filip Havlíček",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "John Jansen",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/john-jansen/"
+         },
+         {
+          "name": "Jiří Laurin",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/jiri-laurin/"
+         },
+         {
+          "name": "Angus Moore",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Michal Rajchl",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/"
+         },
+         {
+          "name": "Gregory A. Ruetenik",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/gregory-ruetenik/"
+         },
+         {
+          "name": "Lenka Špičáková",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/lenka-spicakova/"
+         },
+         {
+          "name": "David Uličný",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/david-ulicny/"
+         },
+         {
+          "name": "Tomáš Uxa",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/tomas-uxa/"
+         },
+         {
+          "name": "Kaleb Wagner",
+          "role": "Nghiên cứu viên — Surface Processes & Palaeoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/contact/staff/kaleb-wagner/"
+         },
+         {
+          "name": "Lotta Ylä-Mella",
+          "role": "Nghiên cứu viên — Surface Processes & Paleoclimate (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.ig.cas.cz/en/research/teams/surface-processes-palaeoclimate/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ig.cas.cz/en/contact/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Geology, Czech Academy of Sciences (GLI CAS)",
+     "type": "institute",
+     "research": "Quá trình địa chất, cổ sinh–cổ sinh thái, địa chất môi trường, địa hóa học, cổ từ và phương pháp phân tích.",
+     "url": "https://www.gli.cas.cz/en/",
+     "coverage": "full",
+     "structure": "Viện Địa chất thuộc Viện Hàn lâm Khoa học Cộng hòa Séc (CAS).",
+     "structureUrl": "https://www.gli.cas.cz/en/employees",
+     "scopeNote": "Danh sách các bộ môn nghiên cứu trên trang employees chính thức; bỏ Technical-Economic Section và Library. Bảng nguồn không ghi học hàm chi tiết nên tất cả xếp vào nhóm nghiên cứu viên chung.",
+     "units": [
+      {
+       "name": "GLI CAS — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.gli.cas.cz/en/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lukáš Ackerman",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/ackerman"
+         },
+         {
+          "name": "Jiří Adamovič",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/adamovic"
+         },
+         {
+          "name": "Jiří Bek",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/bek"
+         },
+         {
+          "name": "Karel Breiter",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/breiter"
+         },
+         {
+          "name": "Stanislav Čermák",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/cermaks"
+         },
+         {
+          "name": "Jiřina Dašková",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/daskova"
+         },
+         {
+          "name": "Jana Ďurišová",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/durisova"
+         },
+         {
+          "name": "Tomas Hrstka",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/hrstka"
+         },
+         {
+          "name": "Leona Chadimová",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/koptikova"
+         },
+         {
+          "name": "Milan Chroust",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/chroust"
+         },
+         {
+          "name": "Tamara Ildžová",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/ildzova"
+         },
+         {
+          "name": "Martina Kočová Veselská",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/kocovam"
+         },
+         {
+          "name": "Dagmar Kořínková",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/korinkova"
+         },
+         {
+          "name": "Lukáš Krmíček",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/krmicek"
+         },
+         {
+          "name": "Simona Krmíčková",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/krmickova"
+         },
+         {
+          "name": "Lukáš Laibl",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/laibl"
+         },
+         {
+          "name": "Lenka Lisá",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/lisa"
+         },
+         {
+          "name": "Pavel Lisý",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/lisy"
+         },
+         {
+          "name": "Šárka Matoušková",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/matouskov"
+         },
+         {
+          "name": "Radek Mikuláš",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/mikulas"
+         },
+         {
+          "name": "Lucie Mrázková",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/mrazkova"
+         },
+         {
+          "name": "Ladislav Polák",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/polakl"
+         },
+         {
+          "name": "Tomáš Přikryl",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/prikryl"
+         },
+         {
+          "name": "Jana Rajlichová",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/rajlichova"
+         },
+         {
+          "name": "Jan Rejšek",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/rejsek"
+         },
+         {
+          "name": "Veronika Renčiuková",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/renciukova"
+         },
+         {
+          "name": "Václav Santolík",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/santolik"
+         },
+         {
+          "name": "Filip Scheiner",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/scheiner"
+         },
+         {
+          "name": "Jiří Sláma",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/slama"
+         },
+         {
+          "name": "Ladislav Slavík",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/slavik"
+         },
+         {
+          "name": "Petr Storch",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/storch"
+         },
+         {
+          "name": "Marcela Svobodová",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/msvobodova"
+         },
+         {
+          "name": "Martin Svojtka",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/svojtka"
+         },
+         {
+          "name": "Martin Šťastný",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/stastny"
+         },
+         {
+          "name": "Filip Tomek",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/tomek"
+         },
+         {
+          "name": "Monika Uhlířová",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/uhlirova"
+         },
+         {
+          "name": "Lucie Vaňková",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/vankoval"
+         },
+         {
+          "name": "Petr Vitouš",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/vitous"
+         },
+         {
+          "name": "Eva Vosáhlová - parental leave",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/haluzova"
+         },
+         {
+          "name": "Jana Votočková Frojdová",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/frojdova"
+         },
+         {
+          "name": "Tomáš Weiner",
+          "role": "Nghiên cứu viên — Department of Paleobiology and Paleoecology (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/weiner"
+         },
+         {
+          "name": "Hedvika Weinerová - parenta...",
+          "role": "Nghiên cứu viên — Department of Geological Processes (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/weinerova"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gli.cas.cz/en/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "GLI CAS — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.gli.cas.cz/en/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Borovička",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/borovicka"
+         },
+         {
+          "name": "Ramilla Briková",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/brikova-0"
+         },
+         {
+          "name": "Václav Cílek",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/cilek"
+         },
+         {
+          "name": "Irena Dobešová",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/dobesova"
+         },
+         {
+          "name": "Michal Filippi",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/filippi"
+         },
+         {
+          "name": "Světlana Hubičková",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/hubickova"
+         },
+         {
+          "name": "Jaroslava Jabůrková",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/jaburkova"
+         },
+         {
+          "name": "Zuzana Korbelová",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/korbelova"
+         },
+         {
+          "name": "Noemi Mészárosová",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/meszarosova"
+         },
+         {
+          "name": "Petr Mikysek",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/mikysek"
+         },
+         {
+          "name": "Tomáš Navrátil",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/navratil"
+         },
+         {
+          "name": "Tereza Nováková",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/novakovat"
+         },
+         {
+          "name": "Eva Pecková",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/peckova"
+         },
+         {
+          "name": "Jan Rohovec",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/rohovec"
+         },
+         {
+          "name": "Michal Roll",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/roll"
+         },
+         {
+          "name": "Roman Skála",
+          "role": "Nghiên cứu viên — Department of Analytical Methods (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/skala"
+         },
+         {
+          "name": "Anna Žigová",
+          "role": "Nghiên cứu viên — Department of Environmental Geology and Geochemistry (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/zigova"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gli.cas.cz/en/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "GLI CAS — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.gli.cas.cz/en/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pavel Bosák",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/bosak"
+         },
+         {
+          "name": "Tiiu Elbra",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/elbra"
+         },
+         {
+          "name": "Martin Chadima",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/chadima"
+         },
+         {
+          "name": "Šimon Kdýr",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/kdyr"
+         },
+         {
+          "name": "Tomáš Kohout",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/kohout"
+         },
+         {
+          "name": "Jiří Petráček",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/petracek"
+         },
+         {
+          "name": "Petr Pruner",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/pruner"
+         },
+         {
+          "name": "Kristýna Šifnerová",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/sifnerova"
+         },
+         {
+          "name": "Hakan Ucar",
+          "role": "Nghiên cứu viên — Department of Paleomagnetism (chức danh chi tiết không ghi trên bảng)",
+          "url": "https://www.gli.cas.cz/en/user/ucar"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gli.cas.cz/en/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CZE",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

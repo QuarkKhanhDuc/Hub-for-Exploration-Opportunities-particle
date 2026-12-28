@@ -1,0 +1,452 @@
+{
+ "cities": [
+  {
+   "id": "hanoi",
+   "city": "Hà Nội",
+   "coordinates": [
+    105.85,
+    21.03
+   ],
+   "institutions": [
+    {
+     "name": "VNU-HUS — Khoa Địa chất (Faculty of Geology)",
+     "type": "university",
+     "research": "Địa chất học, trầm tích, địa chất biển, địa kỹ thuật, tài nguyên và địa chất môi trường.",
+     "url": "https://geology.hus.vnu.edu.vn/",
+     "coverage": "full",
+     "structure": "Khoa Địa chất thuộc Trường Đại học Khoa học Tự nhiên, ĐHQGHN.",
+     "structureUrl": "https://geology.hus.vnu.edu.vn/about/danh-sach-can-bo/",
+     "scopeNote": "Toàn bộ 22 giảng viên trên trang danh sách cán bộ chính thức (kèm link hồ sơ cá nhân); bỏ cựu giáo chức.",
+     "units": [
+      {
+       "name": "HUS Geology — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://geology.hus.vnu.edu.vn/about/danh-sach-can-bo/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nguyễn Thị Thu Cúc",
+          "role": "Giảng viên chính",
+          "url": "https://geology.hus.vnu.edu.vn/ts-nguyen-thi-thu-cuc/"
+         },
+         {
+          "name": "Bùi Văn Đông",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-bui-van-dong/"
+         },
+         {
+          "name": "Trần Thị Dung",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ths-tran-thi-dung/"
+         },
+         {
+          "name": "Lưu Việt Dũng",
+          "role": "Giảng viên cao cấp",
+          "url": "https://geology.hus.vnu.edu.vn/ts-luu-viet-dung/"
+         },
+         {
+          "name": "Nguyễn Thùy Dương",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-nguyen-thuy-duongb/"
+         },
+         {
+          "name": "Đỗ Minh Đức",
+          "role": "Giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-do-minh-duc/"
+         },
+         {
+          "name": "Nguyễn Thị Thu Hà",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-nguyen-thi-thu-ha/"
+         },
+         {
+          "name": "Lường Thị Thu Hoài",
+          "role": "Giảng viên chính",
+          "url": "https://geology.hus.vnu.edu.vn/ts-luong-thi-thu-hoai/"
+         },
+         {
+          "name": "Nguyễn Thị Hồng",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-nguyen-thi-hong/"
+         },
+         {
+          "name": "Nguyễn Văn Hướng",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/hn/"
+         },
+         {
+          "name": "Đặng Quang Khang",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-dang-quang-khang/"
+         },
+         {
+          "name": "Trần Thị Thanh Nhàn",
+          "role": "Giảng viên chính",
+          "url": "https://geology.hus.vnu.edu.vn/ts-tran-thi-thanh-nhan/"
+         },
+         {
+          "name": "Trần Đăng Quy",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-tran-dang-quy/"
+         },
+         {
+          "name": "Nguyễn Đình Thái",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-nguyen-dinh-thai/"
+         },
+         {
+          "name": "Đinh Xuân Thành",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-dinh-xuan-thanh/"
+         },
+         {
+          "name": "Hoàng Thị Minh Thảo",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-hoang-thi-minh-thao/"
+         },
+         {
+          "name": "Nguyễn Thị Minh Thuyết",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-nguyen-thi-minh-thuyet/"
+         },
+         {
+          "name": "Dương Thị Toan",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-duong-thi-toan/"
+         },
+         {
+          "name": "Nguyễn Thị Huyền Trang",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ths-nguyen-thi-huyen-trang/"
+         },
+         {
+          "name": "Nguyễn Tài Tuệ",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/ts-nguyen-tai-tue/"
+         },
+         {
+          "name": "Phạm Nguyễn Hà Vũ",
+          "role": "Giảng viên",
+          "url": "https://geology.hus.vnu.edu.vn/ts-pham-nguyen-ha-vu/"
+         },
+         {
+          "name": "Nguyễn Văn Vượng",
+          "role": "Phó giáo sư (Giảng viên cao cấp)",
+          "url": "https://geology.hus.vnu.edu.vn/pgs-ts-nguyen-van-vuong/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geology.hus.vnu.edu.vn/about/danh-sach-can-bo/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "IGP-VAST — Viện Vật lý Địa cầu (Institute of Geophysics)",
+     "type": "institute",
+     "research": "Địa chấn học, địa từ, động đất và sóng thần, vật lý khí quyển, địa động lực và vật lý kiến tạo.",
+     "url": "http://igp-vast.vn/index.php/vi/to-chuc",
+     "coverage": "partial",
+     "structure": "6 phòng chuyên môn có danh sách nhân sự trực tuyến thuộc Viện Vật lý Địa cầu (VAST): Địa Chấn, Địa từ, Quan sát động đất, Vật lý khí quyển, Địa động lực, Vật lý kiến tạo.",
+     "structureUrl": "http://igp-vast.vn/index.php/vi/to-chuc",
+     "scopeNote": "Trích xuất cán bộ nghiên cứu ghi trực tiếp trên 6 trang phòng chuyên môn (HTTP). Một số phòng chỉ ghi tổng số cán bộ hoặc bị ngắt bởi script che email nên danh sách chưa đầy đủ.",
+     "units": [
+      {
+       "name": "IGP-VAST — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "http://igp-vast.vn/index.php/vi/to-chuc",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nguyễn Ánh Dương",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Trần Thị Mỹ Thành",
+          "role": "Nghiên cứu viên cao cấp (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Bùi Văn Duẩn",
+          "role": "Nghiên cứu viên chính (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Vũ Minh Tuấn",
+          "role": "Nghiên cứu viên (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Nguyễn Thuỳ Linh",
+          "role": "Nghiên cứu viên (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Vi Văn Vững",
+          "role": "Nghiên cứu viên (Phòng Địa Chấn)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Nguyễn Văn Giảng",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Lê Tử Sơn",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Phạm Đình Nguyên",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Trần Thị An",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Võ Thị Thuý",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-chan"
+         },
+         {
+          "name": "Lê Trường Thanh",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Nguyễn Chiến Thắng",
+          "role": "Phó trưởng phòng (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Lê Huy Minh",
+          "role": "Nghiên cứu viên cao cấp (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Lưu Thị Phương Lan",
+          "role": "Nghiên cứu viên cao cấp (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Nguyễn Thanh Dung",
+          "role": "Nghiên cứu viên (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Nguyễn Hà Thành",
+          "role": "Nghiên cứu viên (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Nguyễn Thị Mai",
+          "role": "Nghiên cứu viên (Phòng Địa từ)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-tu"
+         },
+         {
+          "name": "Nguyễn Lê Minh",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Quan sát động đất)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-quan-sat-dong-dat"
+         },
+         {
+          "name": "C. Đinh Quốc Văn",
+          "role": "Phó trưởng phòng (Phòng Quan sát động đất)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-quan-sat-dong-dat"
+         },
+         {
+          "name": "Lê Văn Dũng",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Địa động lực)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-dong-luc"
+         },
+         {
+          "name": "Thái Anh Tuấn",
+          "role": "Phó trưởng phòng (Phòng Địa động lực)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-dia-dong-luc"
+         },
+         {
+          "name": "Nguyễn Hữu Tuyên",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Vật lý kiến tạo)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-kien-tao"
+         },
+         {
+          "name": "Vũ Hoà An",
+          "role": "Nghiên cứu viên (Phòng Vật lý kiến tạo)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-kien-tao"
+         },
+         {
+          "name": "Trần Việt Phương",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-kien-tao"
+         },
+         {
+          "name": "Ngô Gia Thắng",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-kien-tao"
+         },
+         {
+          "name": "Ngô Thị Lư",
+          "role": "Cộng tác viên khoa học (CTV)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-kien-tao"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "http://igp-vast.vn/index.php/vi/to-chuc"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IGP-VAST — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "http://igp-vast.vn/index.php/vi/to-chuc",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nguyễn Xuân Anh",
+          "role": "Trưởng phòng / Nghiên cứu viên cao cấp (Phòng Vật lý khí quyển)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-khi-quyen"
+         },
+         {
+          "name": "Phạm Xuân Thành",
+          "role": "Phó trưởng phòng (Phòng Vật lý khí quyển)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-khi-quyen"
+         },
+         {
+          "name": "Phạm Lê Khương",
+          "role": "Phó trưởng phòng (Phòng Vật lý khí quyển)",
+          "url": "http://igp-vast.vn/index.php/vi/to-chuc/phong-vat-ly-khi-quyen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "http://igp-vast.vn/index.php/vi/to-chuc"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "USTH — Department of Space and Earth Sciences (Earth & Climate)",
+     "type": "university",
+     "research": "Khoa học Trái Đất, khí hậu học, thủy văn, môi trường và quan trắc vệ tinh.",
+     "url": "https://usth.edu.vn/en/department-of-space-and-earth-sciences/",
+     "coverage": "partial",
+     "structure": "Các giảng viên mảng Khoa học Trái Đất, khí hậu và môi trường thuộc Khoa Khoa học Vũ trụ và Trái Đất (USTH).",
+     "structureUrl": "https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/",
+     "scopeNote": "13 giảng viên còn lại sau khi tách nhóm thiên văn – vũ trụ học.",
+     "units": [
+      {
+       "name": "USTH Earth & Climate — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tong Si Son",
+          "role": "Phó giáo sư / Ban giám đốc khoa (Deputy Director in charge)",
+          "url": "https://usth.edu.vn/en/dr-tong-si-son-4929/"
+         },
+         {
+          "name": "Alexis Chaigneau",
+          "role": "Phó trưởng khoa / Giảng viên (Deputy Director)",
+          "url": "https://usth.edu.vn/en/dr-alexis-chaigneau-9702/"
+         },
+         {
+          "name": "Ngo Duc Thanh",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://usth.edu.vn/en/assoc-prof-ngo-duc-thanh-4945/"
+         },
+         {
+          "name": "Trinh Bich Ngoc",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-trinh-bich-ngoc-5876/"
+         },
+         {
+          "name": "Nguyen Quoc Son",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-nguyen-quoc-son-5039/"
+         },
+         {
+          "name": "Pham Le Anh",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-pham-le-anh-5020/"
+         },
+         {
+          "name": "Nguyen Thanh Hien",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-nguyen-thanh-hien-5016/"
+         },
+         {
+          "name": "Pham Duc Binh",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-pham-duc-binh-4916/"
+         },
+         {
+          "name": "Nguyen Le Dung",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-nguyen-le-dung-4908/"
+         },
+         {
+          "name": "Nguyen Xuan Thanh",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-nguyen-xuan-thanh-4900/"
+         },
+         {
+          "name": "Vu Anh Tuan",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-vu-anh-tuan-13601/"
+         },
+         {
+          "name": "Vu Duong",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-vu-duong-13603/"
+         },
+         {
+          "name": "Do Xuan Phong",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://usth.edu.vn/en/dr-do-xuan-phong-13607/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "VNM",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
