@@ -2061,7 +2061,7 @@
      "name": "McGill University – Trottier Space Institute (TSI) & Dept. of Physics",
      "type": "university",
      "research": "Pulsar và sao từ, chớp sóng vô tuyến nhanh (FRB / CHIME), lỗ đen siêu khối lượng (EHT), vũ trụ học vô tuyến 21cm, ngoại hành tinh và sao đặc.",
-     "url": "https://tsi.mcgill.ca/",
+     "url": "https://tsi.mcgill.ca/index.php?page=faculty",
      "coverage": "partial",
      "structure": "Viện Không gian Trottier (TSI) và nhóm Vật lý thiên văn thuộc Khoa Vật lý, Đại học McGill; giám đốc Vicky Kaspi.",
      "structureUrl": "https://tsi.mcgill.ca/index.php?page=people",
@@ -2158,7 +2158,7 @@
          {
           "name": "Robert H. Brandenberger",
           "role": "Danh dự (emeritus)",
-          "url": "https://www.physics.mcgill.ca/"
+          "url": "https://tsi.mcgill.ca/index.php?page=faculty"
          },
          {
           "name": "Eesha Das Gupta",
@@ -3910,10 +3910,10 @@
      "name": "SNOLAB",
      "type": "institute",
      "research": "Phòng thí nghiệm ngầm sâu chuyên về vật lý thiên văn hạt: săn tìm vật chất tối (DEAP-3600, SuperCDMS, PICO), neutrino Mặt Trời/siêu tân tinh (SNO+) và phân rã beta kép không neutrino (nEXO).",
-     "url": "https://www.snolab.ca/",
+     "url": "https://www.snolab.ca/about/our-people/research-scientists/",
      "coverage": "partial",
      "structure": "Phòng thí nghiệm vật lý ngầm sâu quốc gia Canada đặt tại mỏ Vale Creighton, Sudbury (Ontario).",
-     "structureUrl": "https://www.snolab.ca/",
+     "structureUrl": "https://www.snolab.ca/about/our-people/research-scientists/",
      "scopeNote": "Đã ghi nhận giám đốc điều hành, trưởng nhóm nghiên cứu, 15 nhà khoa học nghiên cứu, 4 nhà khoa học hỗ trợ cùng 2 cộng tác viên liên kết theo danh bạ snolab.ca (12/2026); chưa gồm toàn bộ kỹ sư và nghiên cứu sinh lưu trú.",
      "units": [
       {
@@ -3921,13 +3921,13 @@
        "kind": "Nhóm nghiên cứu",
        "parent": "SNOLAB",
        "topics": "Vật chất tối, neutrino, vật lý nền cực thấp, DEAP-3600, SuperCDMS, SNO+.",
-       "url": "https://www.snolab.ca/",
+       "url": "https://www.snolab.ca/about/our-people/research-scientists/",
        "researchers": {
         "people": [
          {
           "name": "Jodi Cooley",
           "role": "Giám đốc điều hành; giáo sư",
-          "url": "https://www.snolab.ca/"
+          "url": "https://www.snolab.ca/people/dr-jodi-cooley/"
          },
          {
           "name": "Stephen Sekula",
@@ -4028,6 +4028,46 @@
           "name": "Thomas Sonley",
           "role": "Nghiên cứu viên",
           "url": "https://www.snolab.ca/"
+         },
+         {
+          "name": "Ray Bunker",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.snolab.ca/people/dr-ray-bunker/"
+         },
+         {
+          "name": "Richard Ford",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.snolab.ca/people/dr-richard-ford-director/"
+         },
+         {
+          "name": "Billy Mekers",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/billy-mekers/"
+         },
+         {
+          "name": "Sandra Moskal",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/sandra-moskal/"
+         },
+         {
+          "name": "Stephanie Fuller",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/stephanie-fuller/"
+         },
+         {
+          "name": "Kipp Grose",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/it-officer/"
+         },
+         {
+          "name": "Regan Picotte",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/regan-picotte/"
+         },
+         {
+          "name": "Michael Whitehouse",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.snolab.ca/people/michael-whitehouse/"
          }
         ],
         "external": [
@@ -4665,6 +4705,306 @@
           "name": "Rohan Dahale",
           "role": "Nghiên cứu sau tiến sĩ",
           "url": "https://www.cita.utoronto.ca/people/"
+         },
+         {
+          "name": "Carter Anderson",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/carter-anderson/"
+         },
+         {
+          "name": "Vittoria Berta",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/vittoria-berta/"
+         },
+         {
+          "name": "Maya Cadieux",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/maya-cadieux/"
+         },
+         {
+          "name": "Jewel Cao",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/jewel-cao/"
+         },
+         {
+          "name": "Koushik Chatterjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/koushik-chatterjee/"
+         },
+         {
+          "name": "Cheng Chen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/cheng-chen/"
+         },
+         {
+          "name": "Radhika Achikanath Chirakkara",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/radhika-achikanath-chirakkara/"
+         },
+         {
+          "name": "Daven Cocroft",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/daven-cocroft/"
+         },
+         {
+          "name": "Weikai Cui",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/weikai-cui/"
+         },
+         {
+          "name": "Pratika Dayal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/pratika-dayal/"
+         },
+         {
+          "name": "Vera Delfavero",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/vera-delfavero/"
+         },
+         {
+          "name": "Biprateep Dey",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/biprateep-dey/"
+         },
+         {
+          "name": "Reed Essick",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.cita.utoronto.ca/reed-essick/"
+         },
+         {
+          "name": "Amanda Farah",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/amanda-farah/"
+         },
+         {
+          "name": "Michael Grehan",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/michael-grehan/"
+         },
+         {
+          "name": "Sarah Han",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/sarah-han/"
+         },
+         {
+          "name": "Emily Hu",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/emily-hu/"
+         },
+         {
+          "name": "Paul Huet",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/paul-huet/"
+         },
+         {
+          "name": "Sóley Hyman",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/soley-hyman/"
+         },
+         {
+          "name": "Christian Kragh Jespersen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/christian-kragh-jespersen/"
+         },
+         {
+          "name": "Xuan Ji",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/xuan-ji/"
+         },
+         {
+          "name": "Chaitanya Khamar",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/chaitanya-khamar/"
+         },
+         {
+          "name": "Aretaios (Aris) Lalakos",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/aretaios-aris-lalakos/"
+         },
+         {
+          "name": "Tina Li",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.cita.utoronto.ca/tina-li/"
+         },
+         {
+          "name": "Yong Xian Liao",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/yong-xian-liao/"
+         },
+         {
+          "name": "Meng-Xiang Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/meng-xiang-lin/"
+         },
+         {
+          "name": "Utkarsh Mali",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/utkarsh-mali/"
+         },
+         {
+          "name": "Anupam Mazumdar",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/anupam-mazumdar/"
+         },
+         {
+          "name": "William McClymont",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/william-mcclymont/"
+         },
+         {
+          "name": "Evan McDonough",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.cita.utoronto.ca/evan-mcdonough/"
+         },
+         {
+          "name": "Ilija Medan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/ilija-medan/"
+         },
+         {
+          "name": "Diego Montalvo",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/diego-montalvo/"
+         },
+         {
+          "name": "Thomas Morrison",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/thomas-morrison/"
+         },
+         {
+          "name": "Maja Lujan Niemeyer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/maja-lujan-niemeyer/"
+         },
+         {
+          "name": "Dmitri Pogosyan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/dmitri-pogosyan/"
+         },
+         {
+          "name": "Catherine Psarakis",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/catherine-psarakis/"
+         },
+         {
+          "name": "Vasilii Pustovoit",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/vasilii-pustovoit/"
+         },
+         {
+          "name": "Soumendra Kishore Roy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/soumendra-roy/"
+         },
+         {
+          "name": "Sabina Sagynbayeva",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/sabina-sagynbayeva/"
+         },
+         {
+          "name": "Alicia Savelli",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/alicia-savelli/"
+         },
+         {
+          "name": "Aryanna Schiebelbein-Zwack",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/aryanna-schiebelbein-zwack/"
+         },
+         {
+          "name": "Benjamin Scully",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/benjamin-scully/"
+         },
+         {
+          "name": "Sara Seager",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/sara-seager/"
+         },
+         {
+          "name": "Braden Seefeldt-Gail",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/braden-seefeldt-gail/"
+         },
+         {
+          "name": "Kimberly Strong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.cita.utoronto.ca/kimberly-strong/"
+         },
+         {
+          "name": "Chris Thompson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/chris-thompson/"
+         },
+         {
+          "name": "Doga Tolgay",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/doga-tolgay/"
+         },
+         {
+          "name": "Hui Tong",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/hui-tong/"
+         },
+         {
+          "name": "Anna Tsai",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/anna-tsai/"
+         },
+         {
+          "name": "James Wadsley",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.cita.utoronto.ca/james-wadsley/"
+         },
+         {
+          "name": "Jacob Widmer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/jacob-widmer/"
+         },
+         {
+          "name": "Yiqi Xie",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/yiqi-xie/"
+         },
+         {
+          "name": "Duo Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/duo-xu/"
+         },
+         {
+          "name": "Danny Yaacoub",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/danny-yaacoub/"
+         },
+         {
+          "name": "Claire Ye",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/claire-ye/"
+         },
+         {
+          "name": "Mariah Amel Zeroug",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.cita.utoronto.ca/mariah-zeroug/"
+         },
+         {
+          "name": "Haowen Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/haowen-zhang/"
+         },
+         {
+          "name": "Jonathan Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/jonathan-zhang/"
+         },
+         {
+          "name": "Saiyang Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.cita.utoronto.ca/saiyang-zhang/"
+         },
+         {
+          "name": "Yiru Zhou",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.cita.utoronto.ca/yiru-zhou/"
          }
         ],
         "external": [],
@@ -4883,6 +5223,46 @@
           "name": "Andre Renard",
           "role": "Kỹ thuật viên",
           "url": "https://www.dunlap.utoronto.ca/people/"
+         },
+         {
+          "name": "Rachael Alexandroff",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/dr-rachael-alexandroff/"
+         },
+         {
+          "name": "John Antoniadis",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/dr-john-antoniadis/"
+         },
+         {
+          "name": "Alyssa Atkinson",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/alyssa-atkinson/"
+         },
+         {
+          "name": "Mark Barnet",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/mark-barnet/"
+         },
+         {
+          "name": "Julie Bolduc-Duval",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/julie-bolduc-duval/"
+         },
+         {
+          "name": "Shannon Bowes",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/shannon-bowes/"
+         },
+         {
+          "name": "Jennifer Chan",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/dr-jennifer-chan/"
+         },
+         {
+          "name": "Brian Cherinka",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dunlap.utoronto.ca/directory/dr-brian-cherinka/"
          }
         ],
         "external": [],
@@ -5247,6 +5627,71 @@
           "name": "Alyssa Cassity",
           "role": "Học viên thạc sĩ",
           "url": "https://phas.ubc.ca/researchers"
+         },
+         {
+          "name": "Xiao Feng",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://phas.ubc.ca/users/xiao-feng-hu"
+         },
+         {
+          "name": "Ronald David",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://phas.ubc.ca/users/ronald-david-parachoniak"
+         },
+         {
+          "name": "Bagheri Najmi",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://phas.ubc.ca/users/simin-bagheri-najmi"
+         },
+         {
+          "name": "El Baggari",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://phas.ubc.ca/users/ismail-el-baggari"
+         },
+         {
+          "name": "Van Raamsdonk",
+          "role": "Giáo sư (Professor)",
+          "url": "https://phas.ubc.ca/users/mark-van-raamsdonk"
+         },
+         {
+          "name": "Van Waerbeke",
+          "role": "Giáo sư (Professor)",
+          "url": "https://phas.ubc.ca/users/ludovic-van-waerbeke"
+         },
+         {
+          "name": "Lujan Niemeyer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://phas.ubc.ca/users/maja-lujan-niemeyer"
+         },
+         {
+          "name": "Mojarro Ramirez",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://phas.ubc.ca/users/miguel-mojarro-ramirez"
+         },
+         {
+          "name": "Vilar Lopez",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://phas.ubc.ca/users/alejandro-vilar-lopez"
+         },
+         {
+          "name": "Samikshya Sahu",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://phas.ubc.ca/phas-graduate-student-feature-samikshya-sahu"
+         },
+         {
+          "name": "Cassandra Miller",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.grad.ubc.ca/campus-community/meet-our-students/miller-cassandra"
+         },
+         {
+          "name": "Andrew Robertson",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.grad.ubc.ca/campus-community/meet-our-students/robertson-andrew"
+         },
+         {
+          "name": "Dominique Trischuk",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.grad.ubc.ca/campus-community/meet-our-students/trischuk-dominique"
          }
         ],
         "external": [],
@@ -5425,7 +5870,7 @@
          {
           "name": "Luc Simard",
           "role": "Tổng giám đốc (Director-General); nghiên cứu viên",
-          "url": "https://astroherzberg.org/people/"
+          "url": "http://astroherzberg.org/people/luc-simard/"
          },
          {
           "name": "Alan McConnachie",
@@ -5616,20 +6061,109 @@
           "name": "Dennis Crabtree",
           "role": "Danh dự (emeritus)",
           "url": "https://astroherzberg.org/people/"
-         }
-        ],
-        "external": [
+         },
+         {
+          "name": "Brent Carlson",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/brent-carlson/"
+         },
+         {
+          "name": "Sean Dougherty",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/sean-dougherty/"
+         },
+         {
+          "name": "Andrew Gray",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/andrew-gray/"
+         },
          {
           "name": "Elizabeth Griffin",
-          "role": "Khách mời",
-          "url": "https://astroherzberg.org/people/"
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/elizabeth-griffin/"
+         },
+         {
+          "name": "Stephen Harrison",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/stephen-harrison/"
+         },
+         {
+          "name": "Mohammad Islam",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/mohammad-islam/"
+         },
+         {
+          "name": "Douglas Johnstone",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/doug-johnstone/"
+         },
+         {
+          "name": "Lewis Knee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/lewis-knee/"
+         },
+         {
+          "name": "Roland Kothes",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/roland-kothes/"
+         },
+         {
+          "name": "Gordon Lacy",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/gordon-lacy/"
+         },
+         {
+          "name": "Tom Landecker",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/tom-landecker/"
+         },
+         {
+          "name": "Don Morton",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/don-morton-2/"
+         },
+         {
+          "name": "Anna Ordog",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/anna-ordog/"
+         },
+         {
+          "name": "Bill Petrachenko",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/bill-petrachenko/"
+         },
+         {
+          "name": "Tim Robishaw",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/tim-robishaw/"
+         },
+         {
+          "name": "Ken Tapping",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/ken-tapping/"
          },
          {
           "name": "Jacques Vallée",
-          "role": "Khách mời",
-          "url": "https://astroherzberg.org/people/"
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/jacques-vallee/"
+         },
+         {
+          "name": "Bruce Veidt",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/bruce-veidt/"
+         },
+         {
+          "name": "Jennifer West",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://astroherzberg.org/people/jennifer-west/"
+         },
+         {
+          "name": "Tyrone Woods",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "http://astroherzberg.org/people/tyrone-woods/"
          }
         ],
+        "external": [],
         "sources": [
          "https://astroherzberg.org/people/"
         ],

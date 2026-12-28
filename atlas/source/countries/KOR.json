@@ -12,7 +12,7 @@
      "name": "Seoul National University (SNU) — Astronomy Program",
      "type": "university",
      "research": "Vật lý Mặt Trời, vũ trụ học quan sát và lý thuyết, thiên hà, lỗ đen siêu nặng, hình thành sao và hành tinh, hóa học thiên văn.",
-     "url": "https://astron.snu.ac.kr/",
+     "url": "https://astron.snu.ac.kr/en/%EA%B5%90%EC%88%98/",
      "coverage": "leaders",
      "structure": "Chương trình Thiên văn học thuộc Khoa Vật lý & Thiên văn, Đại học Quốc gia Seoul (SNU).",
      "structureUrl": "https://astron.snu.ac.kr/%ea%b5%90%ec%88%98/",
@@ -165,6 +165,631 @@
         "external": [],
         "sources": [
          "https://bk21eaa.yonsei.ac.kr/en/index.php?hCode=MEMBERS_02_02&department=3"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Hanyang University — Department of Physics",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://physics.hanyang.ac.kr/faculty",
+     "coverage": "partial",
+     "structure": "Hanyang University — Department of Physics.",
+     "structureUrl": "https://physics.hanyang.ac.kr/faculty",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức đã cache (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://physics.hanyang.ac.kr/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jae-Yong Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Hang-Bae Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Cha-Hwan Oh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Myoung-Jae Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Won-wook Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Eun-Ja Ha",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         },
+         {
+          "name": "Lee Young-Baek",
+          "role": "Giáo sư (Professor)",
+          "url": "https://physics.hanyang.ac.kr/faculty"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.hanyang.ac.kr/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Ewha Womans University — Department of Physics",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://physics.ewha.ac.kr/physics/member/professor.do",
+     "coverage": "partial",
+     "structure": "Ewha Womans University — Department of Physics.",
+     "structureUrl": "https://physics.ewha.ac.kr/physics/member/professor.do",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức đã cache (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://physics.ewha.ac.kr/physics/member/professor.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Heinrich",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.ewha.ac.kr/ewha/professor/info.do?mode=view&pId=AJI4WOaHmNuhUdMNL4TCBg%3D%3D"
+         },
+         {
+          "name": "Fabio Donati",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.ewha.ac.kr/ewha/professor/info.do?mode=view&pId=MFJvtC5qJWsEeTdxhRfhnQ%3D%3D"
+         },
+         {
+          "name": "Dae-Yun Kim",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.ewha.ac.kr/ewhaen/professor/info.do?mode=view&pId=xjhfCUZn2BlP0M8NPS9Xng%3D%3D"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.ewha.ac.kr/physics/member/professor.do"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "daejeon",
+   "city": "Daejeon",
+   "coordinates": [
+    127.38,
+    36.35
+   ],
+   "institutions": [
+    {
+     "name": "KAIST — Department of Physics (Astrophysics & Cosmology)",
+     "type": "institute",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://physics.kaist.ac.kr/p_people1/15566",
+     "coverage": "partial",
+     "structure": "KAIST — Department of Physics (Astrophysics & Cosmology).",
+     "structureUrl": "https://physics.kaist.ac.kr/p_people1/15566",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://physics.kaist.ac.kr/p_people1/15566",
+       "researchers": {
+        "people": [
+         {
+          "name": "Junhan Kim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://astro.kaist.ac.kr/members/kim-junhan"
+         },
+         {
+          "name": "MinSu Ko",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://astro.kaist.ac.kr/members/ko-minsu"
+         },
+         {
+          "name": "Yeomoon Yoon",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://astro.kaist.ac.kr/members/yoon-yeomoon"
+         },
+         {
+          "name": "Heebeom Yang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://astro.kaist.ac.kr/members/yang-heebeom"
+         },
+         {
+          "name": "Jiwon Jang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://astro.kaist.ac.kr/members/jang-jiwon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.kaist.ac.kr/p_people1/15566"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute for Basic Science (IBS) — Center for Theoretical Physics of the Universe (CTPU)",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221",
+     "coverage": "partial",
+     "structure": "Institute for Basic Science (IBS) — Center for Theoretical Physics of the Universe (CTPU).",
+     "structureUrl": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kiwoon Choi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+         },
+         {
+          "name": "Jai-Chan Hwang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+         },
+         {
+          "name": "Sang Hui Im",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+         },
+         {
+          "name": "Tae Hyun Jung",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+         },
+         {
+          "name": "Gongjun Choi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+         },
+         {
+          "name": "Jong-Wan Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Sung Hak Lim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Sougata Ganguly",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Huayang Song",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Sören Kotlewski",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Dongwook Ghim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Chui-Fan Kong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Yeji Park",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Yi Chung",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Sudhakantha Girmohanta",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Hyeonmo Koo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Worapat Piensuk",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Jinzheng Li",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         },
+         {
+          "name": "Yu-Ming Chen",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute for Basic Science (IBS) — Center for Underground Physics (CUP)",
+     "type": "institute",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html",
+     "coverage": "partial",
+     "structure": "Institute for Basic Science (IBS) — Center for Underground Physics (CUP).",
+     "structureUrl": "https://centers.ibs.re.kr/html/cup/people/people_02.html",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yeongduk Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html"
+         },
+         {
+          "name": "Yong-Hamb Kim",
+          "role": "Giáo sư (Professor)",
+          "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html"
+         },
+         {
+          "name": "Hyunsu Lee",
+          "role": "Giáo sư (Professor)",
+          "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html"
+         },
+         {
+          "name": "Bongho Kim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/html/cup/people/people_02.html"
+         },
+         {
+          "name": "Cho Rok Byeon",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Jaeyoung Cho",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Dong Hyun Hwang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Eunju Jeon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Gowoon Kim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Hyelim Kim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Minbin Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Seung Cheon Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Woo Tae Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Young Ju Ko",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "InSoo Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Jaison Lee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Moo Hyun Lee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Seunghun Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Seungmok Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Douglas Leonard",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Yoomin Oh",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Su-yeon Park",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Jeewon Seo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Deepak Tiwari",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Kyung-Rae Woo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Jeong Yeol Yang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         },
+         {
+          "name": "Elena Sala",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://centers.ibs.re.kr/html/cup/people/people_02.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Astronomy and Space Science Institute (KASI)",
+     "type": "institute",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://www.kasi.re.kr/eng/pageView/368",
+     "coverage": "partial",
+     "structure": "Korea Astronomy and Space Science Institute (KASI).",
+     "structureUrl": "https://www.kasi.re.kr/eng/pageView/368",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức đã cache (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://www.kasi.re.kr/eng/pageView/368",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Parkinson",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.kasi.re.kr/eng/pageView/368"
+         },
+         {
+          "name": "Thiem Hoang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.kasi.re.kr/eng/pageView/368"
+         },
+         {
+          "name": "Kiyoaki Wajima",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.kasi.re.kr/eng/pageView/368"
+         },
+         {
+          "name": "Yukinaga Miyashita",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.kasi.re.kr/eng/pageView/368"
+         },
+         {
+          "name": "Yusuke Aso",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.kasi.re.kr/eng/pageView/368"
+         },
+         {
+          "name": "Sungwook E Hong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=swhong"
+         },
+         {
+          "name": "Arman Shafieloo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=shafieloo"
+         },
+         {
+          "name": "Chandra Shekhar Saraf",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=chandra"
+         },
+         {
+          "name": "Jun-Qian Jiang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=jiang"
+         },
+         {
+          "name": "Purba Mukherjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=purba"
+         },
+         {
+          "name": "Brandon Venville",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://cosmology.kasi.re.kr/members.php?member=brandon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kasi.re.kr/eng/pageView/368"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pohang",
+   "city": "Pohang",
+   "coordinates": [
+    129.37,
+    36.02
+   ],
+   "institutions": [
+    {
+     "name": "POSTECH — Department of Physics",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=list&article.offset=0",
+     "coverage": "partial",
+     "structure": "POSTECH — Department of Physics.",
+     "structureUrl": "https://ph.postech.ac.kr/physics/member/professor.do?mode=list&article.offset=0",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức đã cache (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=list&article.offset=0",
+       "researchers": {
+        "people": [
+         {
+          "name": "Casiulis Mathias",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=50316&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Escriva Manas Alberto",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=50314&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Heribertus Bayu Hartanto",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=48228&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Misao Sasaki",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=47837&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Okawa Shohei",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=48229&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Rebolledo Patricio Salgado",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=43433&article.offset=0&articleLimit=12"
+         },
+         {
+          "name": "Zhesen Yang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://ph.postech.ac.kr/physics/member/professor.do?mode=view&articleNo=43431&article.offset=0&articleLimit=12"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ph.postech.ac.kr/physics/member/professor.do?mode=list&article.offset=0"
         ],
         "note": "",
         "checked": "2026-12-28"

@@ -1,0 +1,235 @@
+{
+ "cities": [
+  {
+   "id": "almaty",
+   "city": "Almaty",
+   "coordinates": [
+    76.89,
+    43.24
+   ],
+   "institutions": [
+    {
+     "name": "Fesenkov Astrophysical Institute (FAI)",
+     "type": "institute",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://fai.kz/personnel",
+     "coverage": "partial",
+     "structure": "Fesenkov Astrophysical Institute (FAI).",
+     "structureUrl": "https://fai.kz/personnel",
+     "scopeNote": "Trích xuất trực tiếp từ danh bạ chính thức qua Windows Schannel TLS xác thực (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://fai.kz/personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gauhar Aimanova",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/aimanova"
+         },
+         {
+          "name": "Yerlan Aimuratov",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/aimuratov"
+         },
+         {
+          "name": "Nosratollah Jafari",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Vitaliy Kim",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/kim"
+         },
+         {
+          "name": "Anatoly Kusakin",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/kusakin"
+         },
+         {
+          "name": "Makukov Maxim Sp",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/makukov"
+         },
+         {
+          "name": "Mychelkin Eduard Sp",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/mychelkin"
+         },
+         {
+          "name": "Chingis Omarov",
+          "role": "Giáo sư (Professor)",
+          "url": "https://fai.kz/personnel/omarov"
+         },
+         {
+          "name": "Taras Panamarev",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/panamarev"
+         },
+         {
+          "name": "Alexander Serebryanskiy",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/serebryanskiy"
+         },
+         {
+          "name": "Lyubov Shestakova",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/shestakova"
+         },
+         {
+          "name": "Saule Shomshekova",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/shomshekova"
+         },
+         {
+          "name": "Gulnara Suliyeva",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/suliyeva"
+         },
+         {
+          "name": "Rashit Valiullin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://fai.kz/personnel/valiullin"
+         },
+         {
+          "name": "Vladimir Vdovichenko",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/vdovichenko"
+         },
+         {
+          "name": "Denis Yurin",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/yurin"
+         },
+         {
+          "name": "Medeu Abishev",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Laura Aktay",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/aktay"
+         },
+         {
+          "name": "Pau Amaro Seoane",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Peter Berczik",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Maryna Ishchenko",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Mukhagali Kalambay",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Manas Khasanov",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Serik Khokhlov",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Andrei Komarov",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Mukhtar Minglibayev",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Anatoly Miroshnichenko",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Aigerim Otebay",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel"
+         },
+         {
+          "name": "Bekdaulet Shukirgaliyev",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://fai.kz/personnel/shukirgaliyev"
+         },
+         {
+          "name": "Anton Gluchshenko",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/gluchshenko"
+         },
+         {
+          "name": "Ildana Izmailova",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/izmailova"
+         },
+         {
+          "name": "Dana Kuvatova",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/kuvatova"
+         },
+         {
+          "name": "Gabit Nazymbekov",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/nazymbekov"
+         },
+         {
+          "name": "Inna Reva",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/reva"
+         },
+         {
+          "name": "Ruslan Spassyuk",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/spassyuk"
+         },
+         {
+          "name": "Nadezhda Vaidman",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/vaidman"
+         },
+         {
+          "name": "Aslan Zhumagulov",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://fai.kz/personnel/zhumagulov"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fai.kz/personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KAZ",
+ "checked": "2026-12-29",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

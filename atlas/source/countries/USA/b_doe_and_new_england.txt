@@ -63,6 +63,8 @@ topics: Vũ trụ học quan sát và lý thuyết, DESI, CMB và học máy thi
 url: https://bccp.berkeley.edu/people/
 src: https://bccp.berkeley.edu/people/
 pp: NCS | Julius Adolff; Makai Baker; Alexa Bartlett; Jean Choppin de Janvry; Anna Coerver; Haruki Ebina; Anousha Greiveldinger; Henry Liu; Lia Lubit; Liam Parker; Julien Tang; Jannik Truong; Tian Xiao
+p: Other Affiliates | Nghiên cứu viên (Research Scientist) | https://cosmology.lbl.gov/directory.html
+
 
 
 @inst SLAC National Accelerator Laboratory – KIPAC
@@ -103,44 +105,46 @@ pp: NCS | Roy Zhao; Ben Dodge; Liam Sherman; Dylan Britt; George Halal; Yunchong
 @inst Los Alamos National Laboratory (LANL) – Center for Theoretical Astrophysics
 city: los_alamos
 type: institute
-url: https://cta.lanl.gov/
+url: https://cta.lanl.gov/staff/people.html
 research: Vật lý thiên văn lý thuyết, siêu tân tinh, chớp tia gamma, sóng hấp dẫn, hố đen, sao đặc, độ đục nguyên tử/plasma, hình thành sao/hành tinh và vũ trụ học tính toán
 coverage: partial
 structure: Trung tâm Vật lý thiên văn Lý thuyết (CTA) kết nối hơn 50 nhà khoa học, postdoc và sinh viên từ nhiều ban chuyên môn trong LANL.
-structureUrl: https://cta.lanl.gov/
+structureUrl: https://cta.lanl.gov/staff/people.html
 scope: Liệt kê ban giám đốc, các nhà khoa học biên chế chủ chốt, Los Alamos Laboratory Fellows và các nghiên cứu sinh sau tiến sĩ hiện tại (2026) được công bố trên trang CTA; chưa bao gồm đầy đủ hơn 50 thành viên cộng tác và sinh viên luân phiên giữa các ban.
 
 #unit Center for Theoretical Astrophysics (CTA)
 kind: Trung tâm nghiên cứu
 topics: Hiện tượng bùng nổ thiên văn (transients), hợp nhất vật thể đặc, sóng hấp dẫn, kilonova, bức xạ-từ thủy động lực học, vật lý nguyên tử thiên văn và tổng hợp hạt nhân
-url: https://cta.lanl.gov/
-src: https://cta.lanl.gov/
+url: https://cta.lanl.gov/staff/people.html
+src: https://cta.lanl.gov/staff/people.html
 pp: GD | Nicole Lloyd-Ronning
 pp: TN | Alexander Kaltenborn; Grant Meadors; Wes Even; Aimee Hungerford
 pp: NCV | Dennis Bowen; Soumi De; Josh Dolence; Philipp Edelmann; Erica Fogerty; Chris Fontes; Chris Fryer; Oleg Korobkin; Brendan Krueger; Jonah Miller; Matthew Mumpower; Rachel Smullen; Amanda Stricklan; Ingo Tews; Phoebe Upton Sanderbeck; Tim Waters; Ryan Wollaeger; Suzannah Wood
 pp: PD | Brandon Barker; Martin Krivos; Madeline Marshall; Marko Ristic; Makana Silva; Sarah Stangl
 pp: EM | Ed Fenimore; Bill Priedhorsky
 
+
 @inst Argonne National Laboratory (ANL) – Cosmological Physics and Advanced Computing
 city: lemont
 type: institute
-url: https://cpac.hep.anl.gov/
+url: https://cpac.hep.anl.gov/people/
 research: Mô phỏng vũ trụ học quy mô lớn (HACC), năng lượng tối, thấu kính hấp dẫn yếu, cụm thiên hà, CMB và trí tuệ nhân tạo trong vũ trụ học
 coverage: partial
 structure: Nhóm Vật lý Vũ trụ và Tính toán Tiên tiến (CPAC) thuộc Ban Vật lý Năng lượng cao (High Energy Physics Division) của Argonne National Laboratory.
-structureUrl: https://cpac.hep.anl.gov/
+structureUrl: https://cpac.hep.anl.gov/people/
 scope: Gồm ban lãnh đạo, các nhà khoa học biên chế, nghiên cứu sinh sau tiến sĩ (bao gồm Maria Goeppert Mayer Fellow) và thành viên liên kết từ UChicago của nhóm CPAC từ tài liệu chính thức ANL/AAS; chưa bao gồm đầy đủ sinh viên và cộng tác viên bên ngoài.
 
 #unit Cosmological Physics and Advanced Computing (CPAC)
 kind: Nhóm nghiên cứu
 topics: Mô phỏng vũ trụ học hiệu năng cao, khảo sát DES/DESI/SPT/LSST, thiết bị CMB, thấu kính hấp dẫn yếu và học máy trong thiên văn
-url: https://cpac.hep.anl.gov/
-src: https://cpac.hep.anl.gov/
+url: https://cpac.hep.anl.gov/people/
+src: https://cpac.hep.anl.gov/people/
 pp: GD | Katrin Heitmann
 pp: TN | Andrew Hearin; Salman Habib
 pp: NCV | Matt Becker; Amy Bender; Lindsey Bleem; Clarence Chang; J.D. Emberson; Katie Harrington; Eve Kovacs; Patricia Larsen; Adrian Pope; Nesar Ramachandra; Esteban Rangel; Gensheng Wang; Volodymyr G. Yefremenko
 pp: PD | Biswajit Biswas; Chiara Bissolotti; Maria Giulia Campitiello; William McNeill Hicks; Alex Alarcon; Michael Buehlmann; Nicholas Frontiere; Riccardo Gualtieri; Florian Keruzore; Zhaodi Pan; Markus Rau; Gillian Beltz-Mohrmann; Wei Quan; Patrick Wells; Georgios Zacharegkas
 xx: LK | John Eric Carlstrom
+
 
 @inst Brookhaven National Laboratory (BNL) – Cosmology & Astrophysics Group
 city: upton
@@ -165,7 +169,7 @@ pp: EM | Morgan May
 @inst Lawrence Livermore National Laboratory (LLNL) – Space Science Institute
 city: livermore
 type: institute
-url: https://space-science.llnl.gov/
+url: https://space-science.llnl.gov/team
 research: Thiên văn quang học & vũ trụ học tính toán, thấu kính hấp dẫn yếu, quang học thích ứng, vật lý thiên văn tia X/plasma phòng thí nghiệm và thiết bị nhiệm vụ không gian
 coverage: partial
 structure: Viện Khoa học Không gian (Space Science Institute) của LLNL phối hợp liên ngành về vật lý thiên văn, vũ trụ học, khoa học hành tinh và công nghệ không gian giữa các ban Physics, Computing và Global Security.
@@ -175,7 +179,7 @@ scope: Trang chủ SSI không công bố danh bạ nhân sự đầy đủ; li�
 #unit Space Science & Astrophysics
 kind: Viện nghiên cứu
 topics: Năng lượng tối, vật chất tối, thấu kính hấp dẫn, thiên văn học miền thời gian, quang học thích ứng, vật lý thiên văn tia X (XRISM/Athena), quang phổ plasma phòng thí nghiệm (EBIT/NIF), phổ kế tia gamma (Psyche) và phòng thủ hành tinh
-url: https://space-science.llnl.gov/
+url: https://space-science.llnl.gov/team
 src: https://space-science.llnl.gov/ ; https://space-science.llnl.gov/team
 pp: TN | Michael Schneider; Gregory Brown
 pp: NCV | William Dawson; Nathan Golovich; Peter McGill; George Chapline; Imene Goumiri; Benjamin Gerard; Caleb Miller; Lisa Poyneer; S. Mark Ammons; Megan E. Eckart; Aaron Lemmer; Peter Beiersdorfer; Julia Vogel; Willem de Vries; Gregory Burton; Brian Bauman; Morgan Burks; Megan Bruck Syal; Mike Owen; Katie Kumamoto; Isaiah Santistevan; Geonbo Kim; Nathan Hines
@@ -184,6 +188,7 @@ pp: PD | Alexander Fairchild
 // =========================================================================
 // PHẦN 2: 34 ĐẠI HỌC & CAO ĐẲNG VÙNG NEW ENGLAND
 // =========================================================================
+
 
 @inst Harvard University – Department of Astronomy (CfA)
 city: cambridge_ma
@@ -522,6 +527,23 @@ topics: Thiên văn học thiên hà/ngoài thiên hà, vũ trụ học, ngoại
 url: https://astronomy.yale.edu/people
 src: https://astronomy.yale.edu/people
 pp: NCS | Josephine Baggen; Surendra Bhattarai; Rewa Bush; William Cerny; William Chang; Barry T. Chiang; Aislinn Coleman-Plante; Shashank Dattathri; Noah Downing; Isaque Dutra; Thiago Ferreira dos Santos; Arielle Frommer; Naomi Gluck; Andy Hicks; Juliëtte Hilhorst; Connor Jennings; Selim Kalici; Michael Keim; Christopher Lindsay; Isabel Medlock; Sebastian Monzon; Chloe Neufeld; Kendra Nguyen; Ramisa Rahman; Harrison Souchereau
+p: Nick Choksi | Trợ lý giáo sư (Assistant Professor) | https://astronomy.yale.edu/people/nick-choksi
+p: Larry Gladney | Giáo sư (Professor) | https://astronomy.yale.edu/people/larry-gladney
+p: Laura Newburgh | Trợ lý giáo sư (Assistant Professor) | https://astronomy.yale.edu/people/laura-newburgh
+p: William Bowman | Nghiên cứu viên (Research Scientist) | https://astronomy.yale.edu/people/william-bowman
+p: Katie Ciurleo | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/katie-ciurleo
+p: Imad Pasha | Nghiên cứu viên (Research Scientist) | https://astronomy.yale.edu/people/imad-pasha
+p: Payaswini Saikia | Nghiên cứu viên (Research Scientist) | https://astronomy.yale.edu/people/payaswini-saikia
+p: Andrew Szymkowiak | Nghiên cứu viên (Research Scientist) | https://astronomy.yale.edu/people/andrew-szymkowiak
+p: Alan Nguyen | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/alan-nguyen
+p: Bhavya Pardasani | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/bhavya-pardasani
+p: Andy Santarelli | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/andy-santarelli
+p: Adwitiya Sarkar | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/adwitiya-sarkar
+p: Tristen Shields | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/tristen-shields
+p: Yarone Tokayer | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/yarone-tokayer
+p: Navya Uberoi | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/navya-uberoi
+p: Iver Warburton | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/iver-warburton
+p: Emma Weller | Nghiên cứu sinh (Graduate Student) | https://astronomy.yale.edu/people/emma-weller
 
 @inst Wesleyan University – Department of Astronomy
 city: middletown

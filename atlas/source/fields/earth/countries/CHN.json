@@ -89,6 +89,121 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "hongkong",
+   "city": "Hong Kong",
+   "coordinates": [
+    114.17,
+    22.32
+   ],
+   "institutions": [
+    {
+     "name": "The University of Hong Kong (HKU) — Department of Earth and Planetary Sciences",
+     "type": "university",
+     "research": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+     "url": "https://www.earthsciences.hku.hk/people/research_postgraduate_students/",
+     "coverage": "partial",
+     "structure": "The University of Hong Kong (HKU) — Department of Earth and Planetary Sciences.",
+     "structureUrl": "https://www.earthsciences.hku.hk/people/research_postgraduate_students/",
+     "scopeNote": "Trích xuất trực tiếp từ danh bạ chính thức qua Windows Schannel TLS xác thực (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Earth Sciences Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+       "url": "https://www.earthsciences.hku.hk/people/research_postgraduate_students/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Cawood",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/40/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Ruihong Chang",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/15/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Houbin Chen",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/45/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Chen Jianan",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/30/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Cui Duo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/29/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Xing Cui",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/13/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Yajie Gao",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/research_staff/44/?back=875a8616f72560f9277e5d9bc868ee7d"
+         },
+         {
+          "name": "Peng Gong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/3/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Guochun Zhao",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/7/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Nicolas Dauphas",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/125/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Jimmy Jiao",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/4/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Man Hoi Lee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/11/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "YiLiang Li",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/10/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Zhonghui Liu",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/1/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         },
+         {
+          "name": "Joseph Michalski",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.earthsciences.hku.hk/people/academic_staff/89/?back=af3a6f1ace1fc32210286eb66ab8ef53"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.earthsciences.hku.hk/people/research_postgraduate_students/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

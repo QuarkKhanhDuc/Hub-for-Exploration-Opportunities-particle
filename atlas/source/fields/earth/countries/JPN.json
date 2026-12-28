@@ -2175,6 +2175,716 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "kyoto",
+   "city": "Kyoto",
+   "coordinates": [
+    135.77,
+    35.01
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Division of Earth and Planetary Sciences",
+     "type": "university",
+     "research": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+     "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html",
+     "coverage": "partial",
+     "structure": "Kyoto University — Division of Earth and Planetary Sciences.",
+     "structureUrl": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html",
+     "scopeNote": "Trích xuất trực tiếp từ danh bạ chính thức qua Windows Schannel TLS xác thực (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Earth Sciences Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+       "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bogdan Enescu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www-seis.kugi.kyoto-u.ac.jp/~benescu/e-index.html"
+         },
+         {
+          "name": "Keiichi Ishioka",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www-mete.kugi.kyoto-u.ac.jp/mete/E/index.html"
+         },
+         {
+          "name": "Yoshihiro Kaneko",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takahito Kazama",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www-geod.kugi.kyoto-u.ac.jp/english.html"
+         },
+         {
+          "name": "Keiko Kuge",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Shinichi Miyazaki",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www-geod.kugi.kyoto-u.ac.jp/english.html"
+         },
+         {
+          "name": "Shizuka Ohhata",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Makiko Ohtani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Akinori Saito",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www-step.kugi.kyoto-u.ac.jp/members/english.html"
+         },
+         {
+          "name": "Kei Sakamoto",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takatoshi Sakazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Shoichi Shige",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www-clim.kugi.kyoto-u.ac.jp/shige/index_e.html"
+         },
+         {
+          "name": "Ichiko Shimizu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Satoshi Taguchi",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www-step.kugi.kyoto-u.ac.jp/members/english.html"
+         },
+         {
+          "name": "Yutaka Yoshikawa",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Kazuno Arai",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Fumiko Higashino",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-pet/higashino_e.htm"
+         },
+         {
+          "name": "Yohei Igami",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-min/index-e.html"
+         },
+         {
+          "name": "Shoichi Itoh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Ikuo Katayama",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Tetsuo Kawakami",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-pet/kawakami.htm"
+         },
+         {
+          "name": "Akira Miyake",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-min/index-e.html"
+         },
+         {
+          "name": "Hajime Naruse",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Haruka Ono",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-min/index-e.html"
+         },
+         {
+          "name": "Takaaki Noguchi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Katsushi Sato",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.kueps.kyoto-u.ac.jp/~web-bs/k_sato"
+         },
+         {
+          "name": "Akito Tsutsumi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takao Ubukata",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Yumiko Watanabe",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Kazuko Yoshizawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Shun Imajo",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Tsubasa Kotani",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Ayako Matsuoka",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Hiroaki Toh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://wdc.kugi.kyoto-u.ac.jp/~toh/index-e.html"
+         },
+         {
+          "name": "Ishii Kyoka",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Shigekazu Kusumoto",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.sci.kyoto-u.ac.jp/en/research/researcher/shigekazukusumoto-in.html"
+         },
+         {
+          "name": "Takahiro Ohkura",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.vgs.kyoto-u.ac.jp/english/e-research.html"
+         },
+         {
+          "name": "Kazuki Sawayama",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.vgs.kyoto-u.ac.jp/idi/sawayama/en/"
+         },
+         {
+          "name": "Mitsuru Utsugi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.vgs.kyoto-u.ac.jp/english/e-research.html"
+         },
+         {
+          "name": "Akihiko Yokoo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.aso.vgs.kyoto-u.ac.jp/staff/yokoo/"
+         },
+         {
+          "name": "Ashis Acharya",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Kimiyuki Asano",
+          "role": "Giáo sư (Professor)",
+          "url": "http://sms.dpri.kyoto-u.ac.jp/k-asano/e-index.html"
+         },
+         {
+          "name": "Issei Doi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takeshi Enomoto",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.dpac.dpri.kyoto-u.ac.jp/en/eno"
+         },
+         {
+          "name": "Yukitoshi Fukahata",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www1.rcep.dpri.kyoto-u.ac.jp/~fukahata/"
+         },
+         {
+          "name": "Maki Hata",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Koichi Hayashi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takao Iguchi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Kosuke Ito",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://ssrs.dpri.kyoto-u.ac.jp/itokosk/index_e.html"
+         },
+         {
+          "name": "Yoshihiro Ito",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.rcep.dpri.kyoto-u.ac.jp/yito/index-e.html"
+         },
+         {
+          "name": "Masayuki Kano",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Akira Kuwano-Yoshida",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Tetsuya Kogure",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Changze Li",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.scs.dpri.kyoto-u.ac.jp/html/lichangze_en.html"
+         },
+         {
+          "name": "Yuki Matsushi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Makoto Matsuzawa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Masatoshi Miyazawa",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www1.rcep.dpri.kyoto-u.ac.jp/~miyazawa/"
+         },
+         {
+          "name": "Haruhisa Nakamichi",
+          "role": "Giáo sư (Professor)",
+          "url": "http://kyouindb.iimc.kyoto-u.ac.jp/e/kM1mM"
+         },
+         {
+          "name": "Saori Nakashita",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Masayuki Nakayama",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Tomoaki Nishikawa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Takuya Nishimura",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www1.rcep.dpri.kyoto-u.ac.jp/~nishimura/index.html"
+         },
+         {
+          "name": "Hiroyuki Noda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www1.rcep.dpri.kyoto-u.ac.jp/~hnoda/"
+         },
+         {
+          "name": "Shiro Ohmi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Tomohisa Okazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Haruko Sekiguchi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://fire.dpri.kyoto-u.ac.jp/memHP/Sekiguchi/E_index.html"
+         },
+         {
+          "name": "Tetsuya Takemi",
+          "role": "Giáo sư (Professor)",
+          "url": "http://ssrs.dpri.kyoto-u.ac.jp/en/member_takemi.html"
+         },
+         {
+          "name": "Kosei Takishita",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "http://www.svo.dpri.kyoto-u.ac.jp/svo/english-top-page/"
+         },
+         {
+          "name": "Takeshi Tameguri",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Seika Tanji",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Gonghui Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "http://landslide.dpri.kyoto-u.ac.jp/WangGH-HP/wanggh.htm"
+         },
+         {
+          "name": "Peiliang Xu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Masumi Yamada",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "http://www.eqh.dpri.kyoto-u.ac.jp/~masumi/index.htm"
+         },
+         {
+          "name": "Taishi Yamada",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Keigo Yamamoto",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Ken'ichi Yamazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Shintaro Yamazaki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Ryokei Yoshimura",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         },
+         {
+          "name": "Masayuki Itoh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.rish.kyoto-u.ac.jp/laeia/members/MItoh/index_en.html"
+         },
+         {
+          "name": "Hiroyuki Hashiguti",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.rish.kyoto-u.ac.jp/~hasiguti/index-e.html"
+         },
+         {
+          "name": "Kenshi Takahashi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.eps.sci.kyoto-u.ac.jp/division/staff/index-e.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Kyoto University — Disaster Prevention Research Institute (DPRI)",
+     "type": "university",
+     "research": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+     "url": "https://www.dpri.kyoto-u.ac.jp/member_en/",
+     "coverage": "partial",
+     "structure": "Kyoto University — Disaster Prevention Research Institute (DPRI).",
+     "structureUrl": "https://www.dpri.kyoto-u.ac.jp/member_en/",
+     "scopeNote": "Trích xuất trực tiếp từ danh bạ chính thức qua Windows Schannel TLS xác thực (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Earth Sciences Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khoa học Trái Đất, địa vật lý, khí quyển, đại dương học và biến đổi khí hậu.",
+       "url": "https://www.dpri.kyoto-u.ac.jp/member_en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ryosuke Uzuoka",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4008/"
+         },
+         {
+          "name": "Yuki Sakai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/14642/"
+         },
+         {
+          "name": "Norio Maki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3864/"
+         },
+         {
+          "name": "Takahiro Sayama",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3872/"
+         },
+         {
+          "name": "Shigeru Ohtsuru",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.e95ba340bcf27205.html"
+         },
+         {
+          "name": "Tatsuhiko md Kubo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/"
+         },
+         {
+          "name": "Takashi Akazawa",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/22762/"
+         },
+         {
+          "name": "Katsuya Yamori",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3883/"
+         },
+         {
+          "name": "Michinori Hatayama",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3876/"
+         },
+         {
+          "name": "Yoko Matsuda",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/21202/"
+         },
+         {
+          "name": "Masatoshi Miyazawa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3988/"
+         },
+         {
+          "name": "Kimiyuki Asano",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3910/"
+         },
+         {
+          "name": "Hiroyuki Goto",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3914/"
+         },
+         {
+          "name": "Yoshiki Ikeda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3921/"
+         },
+         {
+          "name": "Shiro Ohmi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3955/"
+         },
+         {
+          "name": "Space Geodesy",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/svhm_en/rcep/sze"
+         },
+         {
+          "name": "Yukitoshi Fukahata",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3973/"
+         },
+         {
+          "name": "Yoshihiro Ito",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3978/"
+         },
+         {
+          "name": "Seismic Ground Response",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/svhm_en/rcep/sd/"
+         },
+         {
+          "name": "Tomoaki Nishikawa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/15210/"
+         },
+         {
+          "name": "Hiroyuki Noda",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/6722/"
+         },
+         {
+          "name": "Prediction of Volcanic Eruptions",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/svhm_en/svrc/pve"
+         },
+         {
+          "name": "Ryokei Yoshimura",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3929/"
+         },
+         {
+          "name": "Colossal Eruptions",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/svhm_en/vt"
+         },
+         {
+          "name": "Volcanic Sabo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/svhm_en/svrc/vs_en/"
+         },
+         {
+          "name": "Yuki Matsushi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4017/"
+         },
+         {
+          "name": "Slope Conservation",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/grg_en/rdg/sc/"
+         },
+         {
+          "name": "Koichi Hayashi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/21215/"
+         },
+         {
+          "name": "Gonghui Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4030/"
+         },
+         {
+          "name": "Landslide Monitoring",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/grg_en/rcl/lm/"
+         },
+         {
+          "name": "Takeshi Enomoto",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4068/"
+         },
+         {
+          "name": "Kazuyoshi Nishijima",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4083/"
+         },
+         {
+          "name": "Kana Nakatani",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/18592/"
+         },
+         {
+          "name": "Akira Igarashi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4116/"
+         },
+         {
+          "name": "Michio Sanjou",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/19044/"
+         },
+         {
+          "name": "Adaptation Planning and Management",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/ahrg_en/rcfcd/ssdrg/"
+         },
+         {
+          "name": "Tetsuya Takemi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4076/"
+         },
+         {
+          "name": "Nobuhito Mori",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4089/"
+         },
+         {
+          "name": "Kosei Yamaguchi",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4107/"
+         },
+         {
+          "name": "Kenji Kawaike",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4123/"
+         },
+         {
+          "name": "River Basin Sediment Management",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/organization_en/ahrg_en/rcfcd/rism"
+         },
+         {
+          "name": "Tomoharu Hori",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4151/"
+         },
+         {
+          "name": "Kenji Tanaka",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/4159/"
+         },
+         {
+          "name": "Kentaro Taki",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/24459/"
+         },
+         {
+          "name": "Tsuyoshi Arimitsu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/22726/"
+         },
+         {
+          "name": "Hirokazu Tatano",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member_en/3874/"
+         },
+         {
+          "name": "Changze Li",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.dpri.kyoto-u.ac.jp/member/25971/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dpri.kyoto-u.ac.jp/member_en/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

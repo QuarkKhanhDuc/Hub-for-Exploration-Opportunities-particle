@@ -3,7 +3,7 @@
 @inst Caltech – Division of Physics, Mathematics and Astronomy
 city: pasadena
 type: university
-url: https://www.pma.caltech.edu/
+url: https://www.pma.caltech.edu/people
 research: Vật lý thiên văn quan sát và lý thuyết, ngoại hành tinh, thiên văn học vùng thời gian (ZTF), vũ trụ học CMB, sóng hấp dẫn (LIGO), thiên văn hồng ngoại và lưu trữ dữ liệu NASA (IPAC).
 coverage: partial
 structure: Gồm Department of Astronomy, Trung tâm dữ liệu và khoa học IPAC, và Phòng thí nghiệm LIGO (đồng vận hành với MIT) thuộc Division of Physics, Mathematics and Astronomy.
@@ -32,7 +32,7 @@ xx: GS | Konstantin Batygin; Heather Knutson; Katherine de Kleer; Fiona A. Harri
 kind: Nhóm nghiên cứu
 parent: Division of Physics, Mathematics and Astronomy
 topics: Vật lý thiên văn lý thuyết, thuyết tương đối rộng và sóng hấp dẫn, hố đen và sao neutron, mô phỏng hình thành thiên hà, sao và hành tinh, vũ trụ học lý thuyết.
-url: https://www.tapir.caltech.edu/
+url: https://www.pma.caltech.edu/people
 src: https://www.tapir.caltech.edu/ ; https://www.tapir.caltech.edu/postdocs.html ; https://www.pma.caltech.edu/resources/postdoctoral-scholars
 pp: GS | Katerina Chatziioannou; Yanbei Chen
 pp: NCV | Mark Scheel
@@ -65,7 +65,7 @@ pp: NCV | George Helou; Lee Armus; Peter Capak; Bruce Berriman; Dario Fadda; Ana
 kind: Phòng thí nghiệm
 parent: Division of Physics, Mathematics and Astronomy
 topics: Vật lý sóng hấp dẫn, giao thoa kế laser chính xác cao, nhiễu lượng tử, vật lý hố đen và sao neutron đôi, kiểm định thuyết tương đối rộng và phân tích dữ liệu đa tín hiệu.
-url: https://www.ligo.caltech.edu/
+url: https://www.pma.caltech.edu/people
 note: LIGO Laboratory do Caltech và MIT đồng vận hành; danh sách chỉ ghi lãnh đạo, giảng viên và nhà khoa học chính thức tại cơ sở Pasadena.
 src: https://www.ligo.caltech.edu/ ; https://www.pma.caltech.edu/people/professorial-faculty ; https://directory.caltech.edu/
 pp: GD | David Reitze
@@ -73,12 +73,319 @@ pp: TN | Albert Lazzarini; Alan Weinstein
 pp: GS | Rana Adhikari
 pp: NCV | Koji Arai
 pp: EM | Barry Barish
+p: Bertrand Echenard | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/bertrand-echenard?back_url=%2Fpeople
+p: Shina Adegoke | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/shina-adegoke?back_url=%2Fpeople
+p: Jason F. Alicea | Giáo sư (Professor) | https://www.pma.caltech.edu/people/jason-f-alicea?back_url=%2Fpeople
+p: Victor Almendros Abad | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/victor-almendros-abad?back_url=%2Fpeople
+p: Christopher Anderson | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/christopher-anderson?back_url=%2Fpeople
+p: Philip Appleton | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/philip-appleton?back_url=%2Fpeople
+p: Harry A. Atwater, Jr. | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/harry-a-atwater-jr?back_url=%2Fpeople
+p: Ovidiu-Neculai Avadanei | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/ovidiu-neculai-avadanei?back_url=%2Fpeople
+p: Leonardo Badurina | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/leonardo-badurina?back_url=%2Fpeople
+p: Ashley Baker | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/ashley-baker?back_url=%2Fpeople
+p: John Baker | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/john-baker?back_url=%2Fpeople
+p: Shankar Balasubramanian | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/shankar-balasubramanian?back_url=%2Fpeople
+p: Austin Batz | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/austin-batz?back_url=%2Fpeople
+p: Ines Belkhodja | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/ines-belkhodja?back_url=%2Fpeople
+p: Nitay Ben Shachar | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/nitay-ben-shachar?back_url=%2Fpeople
+p: Graham (Bruce) Berriman | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/graham-bruce-berriman?back_url=%2Fpeople
+p: Soham Bhattacharya | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/soham-bhattacharya?back_url=%2Fpeople
+p: Sophie Bini | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/sophie-bini?back_url=%2Fpeople
+p: Eric Black | Giảng viên (Lecturer) | https://www.pma.caltech.edu/people/eric-black?back_url=%2Fpeople
+p: James Kent Blackburn | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/james-kent-blackburn?back_url=%2Fpeople
+p: Natalia Blumke | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/natalia-blumke?back_url=%2Fpeople
+p: Andrew (Andy) Boden | Giáo sư (Professor) | https://www.pma.caltech.edu/people/andrew-boden?back_url=%2Fpeople
+p: Georgia Bolingbroke | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/georgia-bolingbroke?back_url=%2Fpeople
+p: Greg Boudreau | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/greg-boudreau?back_url=%2Fpeople
+p: Fernando Brandao | Giáo sư (Professor) | https://www.pma.caltech.edu/people/fernando-brandao?back_url=%2Fpeople
+p: Murray Brightman | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/murray-brightman?back_url=%2Fpeople
+p: Bjoern Bringmann | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/bjoern-bringmann?back_url=%2Fpeople
+p: Marcia Brown | Giáo sư (Professor) | https://www.pma.caltech.edu/people/marcia-brown?back_url=%2Fpeople
+p: Robert Brucato | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/robert-brucato?back_url=%2Fpeople
+p: Rick Burruss | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/rick-burruss?back_url=%2Fpeople
+p: Giorgi Butbaia | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/giorgi-butbaia?back_url=%2Fpeople
+p: Ruby Byrne | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/ruby-byrne?back_url=%2Fpeople
+p: Jose Calderon-Infante | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jose-calderon-infante?back_url=%2Fpeople
+p: Personal Website | Nghiên cứu viên (Research Scientist) | https://www.ipac.caltech.edu/science/staff/sean-carey
+p: Jose Ignacio (Ignacio) Cevallos-Aleman | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jose-ignacio-ignacio-cevallos-aleman?back_url=%2Fpeople
+p: Stephanie Cha-Ramos | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/stephanie-cha-ramos?back_url=%2Fpeople
+p: Wen-Hao Chang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/wen-hao-chang?back_url=%2Fpeople
+p: Cuncheng (Mandy) Chen | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/cuncheng-mandy-chen?back_url=%2Fpeople
+p: Tracy Chen | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/tracy-chen?back_url=%2Fpeople
+p: Xie Chen | Giáo sư (Professor) | https://www.pma.caltech.edu/people/xie-chen?back_url=%2Fpeople
+p: Yun Ting Cheng | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/yun-ting-cheng?back_url=%2Fpeople
+p: Clifford Cheung | Giáo sư (Professor) | https://www.pma.caltech.edu/people/clifford-w-cheung?back_url=%2Fpeople
+p: Faria Chowdhury | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/faria-chowdhury?back_url=%2Fpeople
+p: Maine Christos | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/maine-christos?back_url=%2Fpeople
+p: Whitney Clavin | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/whitney-clavin?back_url=%2Fpeople
+p: Kieran Cleary | Giáo sư (Professor) | https://www.pma.caltech.edu/people/kieran-cleary?back_url=%2Fpeople
+p: Christina Cohen | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/christina-cohen?back_url=%2Fpeople
+p: Milagros Colazo | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/milagros-colazo?back_url=%2Fpeople
+p: David Conlon | Giáo sư (Professor) | https://www.pma.caltech.edu/people/david-conlon?back_url=%2Fpeople
+p: Noel Corbin | Giáo sư (Professor) | https://www.pma.caltech.edu/people/noel-corbin?back_url=%2Fpeople
+p: Alan Cummings | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/alan-cummings?back_url=%2Fpeople
+p: Nelson Darkwah Oppong | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/nelson-darkwah-oppong?back_url=%2Fpeople
+p: Louis Dartez | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/louis-dartez?back_url=%2Fpeople
+p: Sujit Datta | Giáo sư (Professor) | https://www.pma.caltech.edu/people/sujit-datta?back_url=%2Fpeople
+p: Marharyta (Margarita) Davydova | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/marharyta-margarita-davydova?back_url=%2Fpeople
+p: Katherine R. de Kleer | Giáo sư (Professor) | https://www.pma.caltech.edu/people/katherine-r-de-kleer?back_url=%2Fpeople
+p: Marcelo Sales | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/marcelo-sales?back_url=%2Fpeople
+p: Richard Dekany | Giáo sư (Professor) | https://www.pma.caltech.edu/people/richard-dekany?back_url=%2Fpeople
+p: Nina del Ser Claudel | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/nina-del-ser-claudel?back_url=%2Fpeople
+p: Karia Dibert | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/karia-dibert?back_url=%2Fpeople
+p: Michael Dickinson | Giáo sư (Professor) | https://www.pma.caltech.edu/people/michael-dickinson?back_url=%2Fpeople
+p: Vesselin Dimitrov | Giáo sư (Professor) | https://www.pma.caltech.edu/people/vesselin-dimitrov?back_url=%2Fpeople
+p: Clarissa R. Do O | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/clarissa-r-do-o?back_url=%2Fpeople
+p: Dillon Dong | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/dillon-dong?back_url=%2Fpeople
+p: Dingding Dong | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/dingding-dong?back_url=%2Fpeople
+p: Zhiyu Dong | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zhiyu-dong?back_url=%2Fpeople
+p: Andrew Drake | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/andrew-drake?back_url=%2Fpeople
+p: Hannah Earnshaw | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/hannah-earnshaw?back_url=%2Fpeople
+p: Luisa Eck | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/luisa-eck?back_url=%2Fpeople
+p: Yassine El Maazouz | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yassine-el-maazouz?back_url=%2Fpeople
+p: Michael Elowitz | Giáo sư (Professor) | https://www.pma.caltech.edu/people/michael-elowitz?back_url=%2Fpeople
+p: Manuel A. Endres | Giáo sư (Professor) | https://www.pma.caltech.edu/people/manuel-a-endres?back_url=%2Fpeople
+p: Spencer Everett | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/spencer-everett?back_url=%2Fpeople
+p: Andrei Faraon | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/andrei-faraon?back_url=%2Fpeople
+p: Roland Farrell | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/roland-farrell?back_url=%2Fpeople
+p: Zili Feng | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zili-feng?back_url=%2Fpeople
+p: Bradley W. Filippone | Giáo sư (Professor) | https://www.pma.caltech.edu/people/bradley-w-filippone?back_url=%2Fpeople
+p: Matthias Flach | Giáo sư (Professor) | https://www.pma.caltech.edu/people/matthias-flach?back_url=%2Fpeople
+p: Logan Foote | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/logan-foote?back_url=%2Fpeople
+p: Marianna Foschi | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/marianna-foschi?back_url=%2Fpeople
+p: Christoffer Fremling | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/christoffer-fremling?back_url=%2Fpeople
+p: Valery Frolov | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/valery-frolov?back_url=%2Fpeople
+p: Jason Fucik | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jason-fucik?back_url=%2Fpeople
+p: James (Jim) Fuller | Giáo sư (Professor) | https://www.pma.caltech.edu/people/james-fuller?back_url=%2Fpeople
+p: Ephraim Gau | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/ephraim-gau?back_url=%2Fpeople
+p: Margarita Gavrilova | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/margarita-gavrilova?back_url=%2Fpeople
+p: Matthew Gherman | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/matthew-gherman?back_url=%2Fpeople
+p: Joseph Giaime | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/joseph-giaime?back_url=%2Fpeople
+p: Jane B. Glanzer | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jane-b-glanzer?back_url=%2Fpeople
+p: Jamie Goad | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jamie-goad?back_url=%2Fpeople
+p: Lea Goentoro | Giáo sư (Professor) | https://www.pma.caltech.edu/people/lea-goentoro?back_url=%2Fpeople
+p: Alexa Gordon | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/alexa-gordon?back_url=%2Fpeople
+p: Thomas B. Graber | Giáo sư (Professor) | https://www.pma.caltech.edu/people/thomas-b-graber?back_url=%2Fpeople
+p: Matthew Graham | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/matthew-graham?back_url=%2Fpeople
+p: Henry Gebhardt | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/henry-gebhardt?back_url=%2Fpeople
+p: Anns Greathouse | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/anns-greathouse?back_url=%2Fpeople
+p: Alexandra Greenbaum | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/alexandra-greenbaum?back_url=%2Fpeople
+p: Don Griffith | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/don-griffith?back_url=%2Fpeople
+p: Sergei Gukov | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/gukov?back_url=%2Fpeople
+p: Maude Gull | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/maude-gull?back_url=%2Fpeople
+p: Scott T. Habermehl | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/scott-t-habermehl?back_url=%2Fpeople
+p: Steven Hailey-Dunsheath | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/steven-hailey-dunsheath?back_url=%2Fpeople
+p: Hannah Hansen | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/hannah-hansen?back_url=%2Fpeople
+p: Fiona A. Harrison | Giáo sư (Professor) | https://www.pma.caltech.edu/people/fiona-a-harrison?back_url=%2Fpeople
+p: Temple He | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/temple-he?back_url=%2Fpeople
+p: Otte Heinaevaara | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/otte-heinaevaara?back_url=%2Fpeople
+p: Niclas Heinsdorf | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/niclas-heinsdorf?back_url=%2Fpeople
+p: Greg Hellbourg | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/greg-hellbourg?back_url=%2Fpeople
+p: Elli Heyes | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/elli-heyes?back_url=%2Fpeople
+p: Kristopher R. (K-Ryan) Hinds | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/kristopher-r-k-ryan-hinds?back_url=%2Fpeople
+p: David G. Hitlin | Giáo sư (Professor) | https://www.pma.caltech.edu/people/david-g-hitlin?back_url=%2Fpeople
+p: Mark Hodges | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/mark-hodges?back_url=%2Fpeople
+p: Nathan Holland | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/nathan-holland?back_url=%2Fpeople
+p: Alexandre Homrich | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/alexandre-homrich?back_url=%2Fpeople
+p: David Hsieh | Giáo sư (Professor) | https://www.pma.caltech.edu/people/david-hsieh?back_url=%2Fpeople
+p: Hsin-Yuan (Robert) Huang | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/robert-huang?back_url=%2Fpeople
+p: Yun-Jing Huang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yun-jing-huang?back_url=%2Fpeople
+p: Pat Huber | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/pat-huber?back_url=%2Fpeople
+p: Howard Hui | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/howard-hui?back_url=%2Fpeople
+p: Robert Hurt | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/robert-hurt?back_url=%2Fpeople
+p: Thomas M. (Tom) Hutchcroft | Giáo sư (Professor) | https://www.pma.caltech.edu/people/thomas-m-hutchcroft?back_url=%2Fpeople
+p: Nicholas R. (Nick) Hutzler | Giáo sư (Professor) | https://www.pma.caltech.edu/people/nicholas-r-nick-hutzler?back_url=%2Fpeople
+p: Philip (Phil) Isett | Giáo sư (Professor) | https://www.pma.caltech.edu/people/philip-phil-isett?back_url=%2Fpeople
+p: Jeffery (Jeff) Jacobson | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jeff-jacobson?back_url=%2Fpeople
+p: Wynn Jacobson-Galan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/wynn-jacobson-galan?back_url=%2Fpeople
+p: Mrunmay M. Jagadale | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/mrunmay-m-jagadale?back_url=%2Fpeople
+p: Owen Johnson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/owen-johnson?back_url=%2Fpeople
+p: Shruti Jose Maliakal | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/shruti-jose-maliakal?back_url=%2Fpeople
+p: Nemanja (Nem) Jovanovic | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/nemanja-nem-jovanovic?back_url=%2Fpeople
+p: Justin Kader | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/justin-kader?back_url=%2Fpeople
+p: Elias Kammoun | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/elias-kammoun?back_url=%2Fpeople
+p: Cole Kampa | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/cole-kampa?back_url=%2Fpeople
+p: Jae Hwan Kang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jae-hwan-kang?back_url=%2Fpeople
+p: Anton N. Kapustin | Giáo sư (Professor) | https://www.pma.caltech.edu/people/anton-n-kapustin?back_url=%2Fpeople
+p: Keita Kawabe | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/keita-kawabe?back_url=%2Fpeople
+p: Kangheun Kim | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/kangheun-kim?back_url=%2Fpeople
+p: Yoo Jung Kim | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yoo-jung-kim?back_url=%2Fpeople
+p: Joseph (Davy) Kirkpatrick | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/joseph-davy-kirkpatrick?back_url=%2Fpeople
+p: Demet Kirmizibayrak | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/demet-kirmizibayrak?back_url=%2Fpeople
+p: Alexei Kitaev | Giáo sư (Professor) | https://www.pma.caltech.edu/people/alexei-kitaev?back_url=%2Fpeople
+p: Kendall Kleinberg | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/kendall-kleinberg?back_url=%2Fpeople
+p: Tom Klinefelter | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/tom-klinefelter?back_url=%2Fpeople
+p: Marc Klinger | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/marc-klinger?back_url=%2Fpeople
+p: Phillip Korngut | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/phillip-korngut?back_url=%2Fpeople
+p: Kathleen Koviak | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/kathleen-koviak?back_url=%2Fpeople
+p: Jessica Krick | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jessica-krick?back_url=%2Fpeople
+p: Alex Krolewski | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/alex-krolewski?back_url=%2Fpeople
+p: Takashi Kurumaji | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/takashi-kurumaji?back_url=%2Fpeople
+p: Christopher Lam | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/christopher-lam?back_url=%2Fpeople
+p: James Lamb | Giáo sư (Professor) | https://www.pma.caltech.edu/people/james-lamb?back_url=%2Fpeople
+p: Michael Landry | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/michael-landry?back_url=%2Fpeople
+p: James Lansdown | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/james-lansdown?back_url=%2Fpeople
+p: Casey Law | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/casey-law?back_url=%2Fpeople
+p: Yuan Le | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yuan-le?back_url=%2Fpeople
+p: Jungwon Lee | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jungwon-lee?back_url=%2Fpeople
+p: Richard A. Leske | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/richard-a-leske?back_url=%2Fpeople
+p: Xingzhe Li | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/xingzhe-li?back_url=%2Fpeople
+p: Yue Zhou Li | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yue-zhou-li?back_url=%2Fpeople
+p: Kenneth G. Libbrecht | Giáo sư (Professor) | https://www.pma.caltech.edu/people/kenneth-g-libbrecht?back_url=%2Fpeople
+p: Andrea Lin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/andrea-lin?back_url=%2Fpeople
+p: Zeren Lin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zeren-lin?back_url=%2Fpeople
+p: Xiang (Cate) Liu | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/xiang-cate-liu?back_url=%2Fpeople
+p: Santiago Lombeyda | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/santiago-lombeyda?back_url=%2Fpeople
+p: Marc Lormand | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/marc-lormand?back_url=%2Fpeople
+p: Hudson Loughlin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/hudson-loughlin?back_url=%2Fpeople
+p: Patrick Lowrance | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/patrick-lowrance?back_url=%2Fpeople
+p: Ashish Mahabal | Giáo sư (Professor) | https://www.pma.caltech.edu/people/ashish-mahabal?back_url=%2Fpeople
+p: Vidyullata (Anu) Mahabal | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/vidyullata-anu-mahabal?back_url=%2Fpeople
+p: Nikolai Makarov | Giáo sư (Professor) | https://www.pma.caltech.edu/people/nikolai-makarov?back_url=%2Fpeople
+p: Elena Mantovan | Giáo sư (Professor) | https://www.pma.caltech.edu/people/elena-mantovan?back_url=%2Fpeople
+p: Alireza Marandi | Giáo sư (Professor) | https://www.pma.caltech.edu/people/alireza-marandi?back_url=%2Fpeople
+p: Matilde Marcolli | Giáo sư (Professor) | https://www.pma.caltech.edu/people/matilde-marcolli?back_url=%2Fpeople
+p: Lesly Nunez | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/lesly-nunez?back_url=%2Fpeople
+p: Joseph Masiero | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/joseph-masiero?back_url=%2Fpeople
+p: Daniel (Dan) Masters | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/dan-masters?back_url=%2Fpeople
+p: Keith Matthews | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/keith-matthews?back_url=%2Fpeople
+p: Matt Matuszewski | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/matt-matuszewski?back_url=%2Fpeople
+p: Joseph Mazzarella | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/joseph-mazzarella?back_url=%2Fpeople
+p: Melanie McCandless | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/melanie-mccandless?back_url=%2Fpeople
+p: Lee P. McCuller | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/lee-p-mcculler?back_url=%2Fpeople
+p: Arjun McDanal-Savel | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/arjun-mcdanal-savel?back_url=%2Fpeople
+p: Guillem Megias Homar | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/guillem-megias-homar?back_url=%2Fpeople
+p: Markus Meister | Giáo sư (Professor) | https://www.pma.caltech.edu/people/markus-meister?back_url=%2Fpeople
+p: Francesco A. Mele | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/francesco-a-mele?back_url=%2Fpeople
+p: Ricardo Meneses | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/ricardo-meneses?back_url=%2Fpeople
+p: Ed Merilh | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/ed-merilh?back_url=%2Fpeople
+p: Spiros Michalakis | Giảng viên (Lecturer) | https://www.pma.caltech.edu/people/spiros-michalakis?back_url=%2Fpeople
+p: Sophie Middleton | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/sophie-middleton?back_url=%2Fpeople
+p: Tracy Mikuriya | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/tracy-mikuriya?back_url=%2Fpeople
+p: Calder Miller | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/calder-miller?back_url=%2Fpeople
+p: Jordan Mirocha | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jordan-mirocha?back_url=%2Fpeople
+p: Sue Mitchell | Giáo sư (Professor) | https://www.pma.caltech.edu/people/sue-mitchell?back_url=%2Fpeople
+p: Hiromasa Miyasaka | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/hiromasa-miyasaka?back_url=%2Fpeople
+p: Geoffrey K. Mo | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/geoffrey-k-mo?back_url=%2Fpeople
+p: Patrick Morris | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/patrick-morris?back_url=%2Fpeople
+p: Olexei I. Motrunich | Giáo sư (Professor) | https://www.pma.caltech.edu/people/olexei-i-motrunich?back_url=%2Fpeople
+p: Gabriel D. Muro | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/gabriel-d-muro?back_url=%2Fpeople
+p: Yehonatan (Jonathan) Mushkin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yehonatan-jonathan-mushkin?back_url=%2Fpeople
+p: Amelia Nash | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/amelia-nash?back_url=%2Fpeople
+p: Don Neill | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/don-neill?back_url=%2Fpeople
+p: Harvey B. Newman | Giáo sư (Professor) | https://www.pma.caltech.edu/people/harvey-b-newman?back_url=%2Fpeople
+p: Ho Yin (Harry) Ng | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/ho-yin-harry-ng?back_url=%2Fpeople
+p: Yi Ni | Giáo sư (Professor) | https://www.pma.caltech.edu/people/yi-ni?back_url=%2Fpeople
+p: Holly Novack | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/holly-novack?back_url=%2Fpeople
+p: Stella K. Ocker | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/stella-k-ocker?back_url=%2Fpeople
+p: Hiroshi (Hirosi Ooguri) Oguri | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/hiroshi-hirosi-ooguri-oguri?back_url=%2Fpeople
+p: Charles (Chub) Osthelder | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/chub-osthelder?back_url=%2Fpeople
+p: Furkan Öztürk | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/furkan-%C3%B6zt%C3%BCrk?back_url=%2Fpeople
+p: Lior Pachter | Giáo sư (Professor) | https://www.pma.caltech.edu/people/lior-pachter?back_url=%2Fpeople
+p: Stephen Padin | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/stephen-padin?back_url=%2Fpeople
+p: Oskar J. Painter | Giáo sư (Professor) | https://www.pma.caltech.edu/people/oskar-j-painter?back_url=%2Fpeople
+p: Michele Papucci | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/michele-papucci?back_url=%2Fpeople
+p: Nancy Paradise | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/nancy-paradise?back_url=%2Fpeople
+p: Kyungmin Park | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/kyungmin-park?back_url=%2Fpeople
+p: Davide Passaro | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/davide-passaro?back_url=%2Fpeople
+p: Ryan B. Patterson | Giáo sư (Professor) | https://www.pma.caltech.edu/people/ryan-b-patterson?back_url=%2Fpeople
+p: Nisarga Paul | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/nisarga-paul?back_url=%2Fpeople
+p: Kajsa Peffer | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/kajsa-peffer?back_url=%2Fpeople
+p: Carolyn Peterson | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/carolyn-peterson?back_url=%2Fpeople
+p: Rob B. Phillips | Giáo sư (Professor) | https://www.pma.caltech.edu/people/rob-b-phillips?back_url=%2Fpeople
+p: Narot Piric | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/narot-piric?back_url=%2Fpeople
+p: Hugh D. (David) Politzer | Giáo sư (Professor) | https://www.pma.caltech.edu/people/hugh-d-david-politzer?back_url=%2Fpeople
+p: Frank C. Porter | Giáo sư (Professor) | https://www.pma.caltech.edu/people/frank-c-porter?back_url=%2Fpeople
+p: Corey Posner | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/corey-posner?back_url=%2Fpeople
+p: John P. Preskill | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/john-p-preskill?back_url=%2Fpeople
+p: Thomas A. (Tom) Prince | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/thomas-a-tom-prince?back_url=%2Fpeople
+p: Josiah Purdum | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/josiah-purdum?back_url=%2Fpeople
+p: Qianhe Qin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/qianhe-qin?back_url=%2Fpeople
+p: Huimin Qu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/huimin-qu?back_url=%2Fpeople
+p: Roy Ready | Giảng viên (Lecturer) | https://www.pma.caltech.edu/people/roy-ready?back_url=%2Fpeople
+p: Luisa M. Rebull | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/luisa-m-rebull?back_url=%2Fpeople
+p: Gil Refael | Giáo sư (Professor) | https://www.pma.caltech.edu/people/gil-refael?back_url=%2Fpeople
+p: Andres Rizo | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/andres-rizo?back_url=%2Fpeople
+p: Diana Roderick | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/diana-roderick?back_url=%2Fpeople
+p: Drew Roderick | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/drew-roderick?back_url=%2Fpeople
+p: Jameson Rollins | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jameson-rollins?back_url=%2Fpeople
+p: Viviana Rosero | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/viviana-rosero?back_url=%2Fpeople
+p: Nancy Roth-Rappard | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/nancy-roth-rappard?back_url=%2Fpeople
+p: Simon Rothman | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/simon-rothman?back_url=%2Fpeople
+p: Michael L. Roukes | Giáo sư (Professor) | https://www.pma.caltech.edu/people/michael-l-roukes?back_url=%2Fpeople
+p: Zafar D. Rustamkulov | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zafar-d-rustamkulov?back_url=%2Fpeople
+p: Andrew Ryan | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/andrew-ryan?back_url=%2Fpeople
+p: Ben Sappey | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/ben-sappey?back_url=%2Fpeople
+p: Zahra Sattari | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/zahra-sattari?back_url=%2Fpeople
+p: Richard Savage | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/richard-savage?back_url=%2Fpeople
+p: Jack Sayers | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/jack-sayers?back_url=%2Fpeople
+p: Axel Scherer | Giáo sư (Professor) | https://www.pma.caltech.edu/people/axel-scherer?back_url=%2Fpeople
+p: Kaitlyn Shin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/kaitlyn-shin?back_url=%2Fpeople
+p: David Shupe | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/david-shupe?back_url=%2Fpeople
+p: Daniel Sigg | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/daniel-sigg?back_url=%2Fpeople
+p: Alessandro Signorini | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/alessandro-signorini?back_url=%2Fpeople
+p: Shawna Silesky | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/shawna-silesky?back_url=%2Fpeople
+p: Daniel M. Silevitch | Giáo sư nghiên cứu (Research Professor) | https://www.pma.caltech.edu/people/daniel-m-silevitch?back_url=%2Fpeople
+p: David Simmons-Duffin | Giáo sư (Professor) | https://www.pma.caltech.edu/people/david-simmons-duffin?back_url=%2Fpeople
+p: Roger Smith | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/roger-smith?back_url=%2Fpeople
+p: Visal So | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/visal-so?back_url=%2Fpeople
+p: Antoine Song | Giáo sư (Professor) | https://www.pma.caltech.edu/people/antoine-song?back_url=%2Fpeople
+p: Francesco Spezzati | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/francesco-spezzati?back_url=%2Fpeople
+p: Maria Spiropulu | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/maria-spiropulu?back_url=%2Fpeople
+p: Nathaniel Stickley | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/nathaniel-stickley?back_url=%2Fpeople
+p: Shoma Sugimoto | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/shoma-sugimoto?back_url=%2Fpeople
+p: Bangzheng Sun | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/bangzheng-sun?back_url=%2Fpeople
+p: Josef Svoboda | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/josef-svoboda?back_url=%2Fpeople
+p: Marcella Ta | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/marcella-ta?back_url=%2Fpeople
+p: Omer Tamuz | Giáo sư (Professor) | https://www.pma.caltech.edu/people/omer-tamuz?back_url=%2Fpeople
+p: Justin Tan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/justin-tan?back_url=%2Fpeople
+p: Matt Thomson | Giáo sư (Professor) | https://www.pma.caltech.edu/people/matt-thomson?back_url=%2Fpeople
+p: Calum Torrie | Giáo sư (Professor) | https://www.pma.caltech.edu/people/calum-torrie?back_url=%2Fpeople
+p: Jordan Trim | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/jordan-trim?back_url=%2Fpeople
+p: Sandra Troian | Giáo sư (Professor) | https://www.pma.caltech.edu/people/sandra-troian?back_url=%2Fpeople
+p: Nam Ung | Giáo sư (Professor) | https://www.pma.caltech.edu/people/nam-k-ung?back_url=%2Fpeople
+p: Kerry J. Vahala | Giáo sư (Professor) | https://www.pma.caltech.edu/people/kerry-j-vahala?back_url=%2Fpeople
+p: Gabriele Vajente | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/gabriele-vajente?back_url=%2Fpeople
+p: Schuyler Van Dyk | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/schuyler-van-dyk?back_url=%2Fpeople
+p: Shreya Vardhan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/shreya-vardhan?back_url=%2Fpeople
+p: Lianna Ventura | Nghiên cứu sinh (Graduate Student) | https://www.pma.caltech.edu/people/lianna-ventura?back_url=%2Fpeople
+p: Lihong Wang | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/lihong-wang?back_url=%2Fpeople
+p: Wuji Wang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/wuji-wang?back_url=%2Fpeople
+p: Zhenyuan Wang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zhenyuan-wang?back_url=%2Fpeople
+p: Gaurav U. Waratkar | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/gaurav-u-waratkar?back_url=%2Fpeople
+p: Betsy Weaver | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/betsy-weaver?back_url=%2Fpeople
+p: Bob Weber | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/bob-weber?back_url=%2Fpeople
+p: Sander (Sandy) Weinreb | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/sander-weinreb?back_url=%2Fpeople
+p: Zachary (Zack) Weinstein | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zachary-zack-weinstein?back_url=%2Fpeople
+p: Christopher Wipf | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/christopher-wipf?back_url=%2Fpeople
+p: David Woody | Giáo sư (Professor) | https://www.pma.caltech.edu/people/david-woody?back_url=%2Fpeople
+p: Jennifer L. (Jennie) Wright | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/jennifer-l-jennie-wright?back_url=%2Fpeople
+p: Wai Ling (Kimmy) Wu | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/wai-ling-kimmy-wu?back_url=%2Fpeople
+p: Junwen Xiong | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/junwen-xiong?back_url=%2Fpeople
+p: Zigong Xu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/zigong-xu?back_url=%2Fpeople
+p: Lin Yan | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/lin-yan?back_url=%2Fpeople
+p: Linda Ye | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/linda-ye?back_url=%2Fpeople
+p: Nai-Chang Yeh | Giáo sư (Professor) | https://www.pma.caltech.edu/people/nai-chang-yeh?back_url=%2Fpeople
+p: Song Yu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/song-yu?back_url=%2Fpeople
+p: Tony Yue Yu | Giáo sư (Professor) | https://www.pma.caltech.edu/people/tony-yue-yu?back_url=%2Fpeople
+p: Peter (Ray) Zarzaca | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/peter-ray-zarzaca?back_url=%2Fpeople
+p: Nikita Zemlevskiy | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/nikita-zemlevskiy?back_url=%2Fpeople
+p: Lingfu Zhang | Trợ lý giáo sư (Assistant Professor) | https://www.pma.caltech.edu/people/lingfu-zhang?back_url=%2Fpeople
+p: Xincheng Zhang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/xincheng-zhang?back_url=%2Fpeople
+p: Yichen Zhang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/yichen-zhang?back_url=%2Fpeople
+p: Roy Zhao | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/roy-zhao?back_url=%2Fpeople
+p: Xiurui Zhao | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/xiurui-zhao?back_url=%2Fpeople
+p: Guoxin Zheng | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pma.caltech.edu/people/guoxin-zheng?back_url=%2Fpeople
+p: Jonas Zmuidzinas | Giáo sư (Professor) | https://www.pma.caltech.edu/people/jonas-zmuidzinas?back_url=%2Fpeople
+p: Michael Zucker | Nghiên cứu viên (Research Scientist) | https://www.pma.caltech.edu/people/michael-zucker?back_url=%2Fpeople
+p: Kathryn M. Zurek | Giáo sư (Professor) | https://www.pma.caltech.edu/people/kathryn-m-zurek?back_url=%2Fpeople
 xx: LK | Katerina Chatziioannou; Yanbei Chen; Kip Thorne
+
 
 @inst UC Berkeley – Department of Astronomy
 city: berkeley
 type: university
-url: https://astro.berkeley.edu/
+url: https://astro.berkeley.edu/people/faculty
 research: Vật lý thiên văn vùng thời gian, siêu tân tinh và đa tín hiệu, ngoại hành tinh, thiên văn vô tuyến và kỷ nguyên tái ion hóa (HERA), vũ trụ học lý thuyết và quan sát (BCCP), khoa học không gian (SSL).
 coverage: partial
 structure: Gồm Department of Astronomy liên kết chặt chẽ với Berkeley Center for Cosmological Physics (BCCP, hợp tác LBNL) và Space Sciences Laboratory (SSL).
@@ -104,8 +411,8 @@ xx: TrGS | Jenny Bergner
 kind: Nhóm nghiên cứu
 parent: UC Berkeley Department of Physics
 topics: Vũ trụ học lý thuyết và thực nghiệm, phân cực CMB, vật chất tối, neutrino thiên văn, vật lý plasma không gian và Nhật quyển.
-url: https://physics.berkeley.edu/
-src: https://physics.berkeley.edu/
+url: https://astro.berkeley.edu/people/faculty
+src: https://astro.berkeley.edu/people/faculty
 pp: GS | Stuart Bale; Raphael Bousso; William Holzapfel; Adrian Lee; Daniel McKinsey; Gabriel Orebi Gann
 pp: PGS | Matt Pyle; Benjamin Safdi
 pp: TrGS | Liang Dai
@@ -127,12 +434,18 @@ xx: LK | Uroš Seljak; Greg Aldering; James Bartlett; Joanne Cohn; Jacques Delab
 kind: Phòng thí nghiệm
 parent: UC Berkeley
 topics: Vật lý không gian, khoa học hành tinh, thiên văn năng lượng cao, vận hành sứ mệnh không gian và chế tạo thiết bị khoa học vũ trụ.
-url: https://www.ssl.berkeley.edu/
+url: https://astro.berkeley.edu/people/faculty
 note: Chỉ liệt kê ban giám đốc và phó giám đốc nghiên cứu/vận hành sứ mệnh từ trang thông tin chính thức của SSL.
-src: https://www.ssl.berkeley.edu/
+src: https://astro.berkeley.edu/people/faculty
 pp: GD | Lindy Elkins-Tanton
 pp: TN | John Tomsick; Robert Lillis; Thomas Immel; Abhi Tripathi
 pp: NCV | Andreas Zoglauer; Andrew Westphal; Oswald Siegmund; Anton Tremsin; Agnieszka Cieplak
+p: Jenny Bergner | Giáo sư (Professor) | https://astro.berkeley.edu/people/jenny-bergner
+p: Josh Bloom | Giáo sư (Professor) | https://astro.berkeley.edu/people/josh-bloom
+p: Steven Kahn | Giáo sư (Professor) | https://astro.berkeley.edu/people/steven-kahn
+p: Burkhard Militzer | Giáo sư (Professor) | https://astro.berkeley.edu/people/burkhard-militzer
+p: Dan Weisz | Giáo sư (Professor) | https://astro.berkeley.edu/people/dan-weisz
+
 
 @inst Stanford University – Department of Physics & KIPAC
 city: stanford
@@ -163,18 +476,18 @@ xx: LK | Daniel Akerib; Josh Frieman; Peter Graham; Todd Hoeksema; Brian Lantz; 
 @inst UCLA – Department of Physics and Astronomy
 city: los_angeles
 type: university
-url: https://www.pa.ucla.edu/
+url: https://www.pa.ucla.edu/faculty.html
 research: Trung tâm Ngân Hà và hố đen siêu khối lượng, thấu kính hấp dẫn và JWST, tiến hóa thiên hà, ngoại hành tinh và quang học thích nghi, vũ trụ học lý thuyết, vật thể Hệ Mặt Trời ngoài và thiên văn hồng ngoại.
 coverage: partial
 structure: Mảng Thiên văn và Vật lý thiên văn nằm trong Department of Physics and Astronomy (Division of Astronomy & Astrophysics).
-structureUrl: https://www.pa.ucla.edu/
+structureUrl: https://www.pa.ucla.edu/faculty.html
 scope: Liệt kê giảng viên cơ hữu, giáo sư danh dự, nhà nghiên cứu, hậu tiến sĩ và nghiên cứu sinh chủ chốt mảng thiên văn học, vật lý thiên văn và vũ trụ học tại UCLA.
 
 #unit Division of Astronomy & Astrophysics
 kind: Khoa
 parent: Department of Physics and Astronomy
 topics: Hố đen siêu khối lượng trung tâm Ngân Hà, thấu kính hấp dẫn, thiên hà xa và JWST, ngoại hành tinh và đĩa tiền hành tinh, động lực học Hệ Mặt Trời, vành đai Kuiper, môi trường liên sao và vật lý thiên văn hạt.
-url: https://www.pa.ucla.edu/
+url: https://www.pa.ucla.edu/faculty.html
 src: https://www.pa.ucla.edu/ ; https://www.astro.ucla.edu/
 pp: TN | Steven Furlanetto
 pp: GS | Michael Fitzgerald; Andrea Ghez; Brad Hansen; James Larkin; Matthew Malkan; Smadar Naoz; Erik Petigura; Hilke Schlichting; Tommaso Treu; Alice E. Shapley; Michael Rich; Jean L. Turner; David C. Jewitt; Alexander Kusenko; Jean-Luc Margot
@@ -184,11 +497,242 @@ pp: NCV | Anna Ciurlo; Eulalia Gallego Cano; Matthew William Hosek Jr.; Beth Kle
 pp: PD | Tatsuya Akiba; Rory Bentley; Justin Bracks; Mingyun Cao; James Tyler Carbin; Ricardo Castro Yarza; Yu Carl Chen; Diego Delmastro; Sydney Erickson; Emilio Xose Rodríguez Fernández; Tommy Garcia; Roman Geiko; Subham Ghosh; Aidan Gibbs; Weidong Jin; Jack Lubin; Erez Michaely; Pritom Mozumdar; Massimo Pascale; Alankrit Tomar; Christina Vides; Liangfeng Wei; Sam Yee
 pp: NCS | Kalvyn Adams; Hanna Adamski; Benjamin Agnew; Maria Almanza; Mishary Alrashed; J Anabi; Havyn Ancelin; Alexandros Androutsos; Peyton Benac; Leopold Bilder; Benjamin Calvin; Leonardo Clarke; Sannidhya Desai; Sydney Feldman; Nicholas Ferraro; Ben Gediman; Sean Granados; Zoe Haggard; Sahil Hegde; Morgan Himes; Liz Holzknecht; Jonathan Soriano de Jesus; Shreya Karthikeyan; Emily Kehoe; Shawn Knabel; Natalie Lam; Jacob Levine; Judah Luberto; Michael Wyatt; Tina Xie; Elm Zweig
 pp: EM | Eric Becklin; Ferdinand Coroniti; Edward L. Wright; Mark R. Morris; Ben Zuckerman
+p: Paulo Alves | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Katsushi Arisaka | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Michalis Bachtis | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Zvi Bern | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Dolores Bozovic | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Stuart Brown | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Richard Buttery | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Wes Campbell | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Sudip Chakravarty | Giáo sư nghiên cứu (Research Professor) | https://www.pa.ucla.edu/faculty.html
+p: Eric D'Hoker | Giáo sư nghiên cứu (Research Professor) | https://www.pa.ucla.edu/faculty.html
+p: Thomas Dumitrescu | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Graciela Gelmini | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Christopher Gutiérrez | Trợ lý giáo sư (Assistant Professor) | https://www.pa.ucla.edu/faculty.html
+p: Michael Gutperle | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Paul Hamilton | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Jay Hauser | Giáo sư nghiên cứu (Research Professor) | https://www.pa.ucla.edu/faculty.html
+p: Karoly Holczer | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Huan Huang | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Eric Hudson | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Hongwen Jiang | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Alvine Kamaha | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Zhongbo Kang | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Anshul Kogar | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Per Kraus | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: David Leibrandt | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Mayank Mehta | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Jianwei Miao | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Pietro Musumeci | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Christoph Niemann | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Rene Ong | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Jason Petta | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Seth Putterman | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: B.C. Regan | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Rahul Roy | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: David Saltzberg | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Joshua Samani | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Derek Schaeffer | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Qianhui Shi | Trợ lý giáo sư (Assistant Professor) | https://www.pa.ucla.edu/faculty.html
+p: Mikhail Solon | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Ryan Thorngren | Trợ lý giáo sư (Assistant Professor) | https://www.pa.ucla.edu/faculty.html
+p: Yaroslav Tserkovnyak | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Vladimir Vassiliev | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Shenshen Wang | Phó giáo sư (Associate Professor) | https://www.pa.ucla.edu/faculty.html
+p: Young Dae Yoon | Trợ lý giáo sư (Assistant Professor) | https://www.pa.ucla.edu/faculty.html
+p: Giovanni Zocchi | Giáo sư (Professor) | https://www.pa.ucla.edu/faculty.html
+p: Mohammad Hamdi | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Adam Hosier | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Hanhwi Jang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Sandeep Joy | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Durga Khatua | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Eric Kleinherbers | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Sheng-Chih Lin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Pengcheng Luan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Daniel McLoughlin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Jimmy Gonzalez Nunez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Parmesh Pasnoori | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Antonett Prado | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Xijie Qin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Michael Saavedra | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Brian Schaap | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Matteo Sergola | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Haozhi Sha | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Adar Sharon | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: João Silva | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Ranveer Singh | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Ruihai Tong | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Andrei Tretiakov | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Sebastian Wald | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Jiaxiang Wang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Yu Watanabe | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Lingfeng Wei | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Yizhou Xin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Riku Yamamoto | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Yining Yang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Samuel 'Sam' Yee | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Heun Mo Yoo | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Zhong Zhuang | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.pa.ucla.edu/postdocs.html
+p: Henry Asam | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Edward Athaide | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Aidan Bachmann | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Austin Baker | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Albert Bao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Michael Bareian | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Padrick Beggs | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sriram Bharadwaj | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Johnathan Bryan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Efe Cakar | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Luis Camargo-Carlos | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Delano Campos | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yu Hong Chan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Thanh Tri Chau | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Linhan Chen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Po-Yu Chen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yaxi Chen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yunshan Cheng | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Peter Connick | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Mohamed Asad Contractor | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Samantha Contreras | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Albert Countryman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Lela Creamer | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Samuel Crossley | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Alexander Czajka | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Chau Dao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Aditya Dash | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Junwen Diao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Steven Diaz | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yiyang Ding | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Edgar Elias-Bernabe | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sameer Erramilli | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Hassan Farhat | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Audrey Farrell | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Owen Fiedorowicz | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Gael Flores Avila | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jack Foley | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Alexander Galkin | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Abhinav Ganesh | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: David Garcia | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Benjamin Gediman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jake Gerenraich | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Saba Goodarzi | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jay Green | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Gabrielle Guttormsen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Elias Hansen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sven Harder | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Joel Herman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jiasheng He | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Kate Holwick | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Elizabeth Holzknecht | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yiting Hou | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jonah Hyman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jack Isen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Avery Jackman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Daniel Jacobs | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Tanner Janda | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jesus Jimenez Zepeda | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Byoungwoo Kang | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Robert Kao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Kyle Keipper | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Justin Kingsnorth | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Derrick Korponay | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jackson Kuklin | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Nick Lackmann | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jason Lee | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Rebecca Lewis | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Casey Li | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Matthew Litton | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: William Liu | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jonathan Loera | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Thomas Look | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yifan Lu | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Noah Luch | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Nathan Magari | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Morgaine Mandigo-Stoba | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Gareth Mansfield | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Raju Manthena | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Pratik Manwani | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jacob McConley | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Madox McGrae-Menge | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Charles Metzler-Winslow | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jinyan Miao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Arthur Miltner | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sophia Montgomery | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Robert Morgan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Ada Morral | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Samantha Morrison | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Gabriela Munoz-Hernandez | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Elijah Keene Mossman | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Neel Nagarajan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Andrew Nguyen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Laura Ni | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Travis Nichols | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Wenmeng Ning | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yotam Ofek | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Diego Padilla Monroy | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Rithwik Pandey | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Hrishikesh Patel | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Vijay Patel | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Hadrien Paugnat | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jesus Perez | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jack Phillips | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Leah Phillips | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Anastasia Pipi | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Niccolo' Porciani | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Govardhan Poondi | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jiawei Qiu | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sam Quinn | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Joshua Rabinowitz | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Stephen Randolph | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Dikshant Rathore | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Milan Roberson | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Stefano Roccasecca | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jackson Roth | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jack Root | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sara Saib | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jonathan Sanchez-Lopez | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jacob Schagene | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: David Schneidinger | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Samuel Sebastian | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Luke Sellers | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sai Vidyud Senthil Nathan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jesus Serrano | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Ziqian Shao | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: William Sheu | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sydney Skorpen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Tianci Song | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Alexander Stensen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Kewei Sun | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Shuai Sun | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Jacob Tycko | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Mychal Valle | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Dzmitry Vaido | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Timothy Van Hoomissen | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Sparsh Vashist | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Max Varverakis | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Annie Wang | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yen-Chieh Wang | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yifan Wang | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Grant Weldon | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Kuan-Yu Wey | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Claire Williams | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Devon Williams | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Anna Wolz | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Tunhui Xie | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Koichiro Yasuda | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Christina Yeo | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yue Yin | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Ilya Yurchenko | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Youqiu Zhan | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Congyue Zhang | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+p: Yanyan Zhu | Nghiên cứu sinh (Graduate Student) | https://www.pa.ucla.edu/grad-students.html
+
 
 @inst UC Santa Barbara – Department of Physics & KITP
 city: santa_barbara
 type: university
-url: https://www.physics.ucsb.edu/
+url: https://astro.physics.ucsb.edu/people/
 research: Vật lý thiên văn lý thuyết và tính toán, vật thể đặc và sao nổ, môi trường liên thiên hà và quasar, ngoại hành tinh, vũ trụ học CMB, thiết bị cảm biến siêu dẫn MKIDs và vật lý lý thuyết cơ bản (KITP).
 coverage: partial
 structure: Gồm nhóm Astrophysics & Cosmology thuộc Department of Physics và Kavli Institute for Theoretical Physics (KITP) đặt tại khuôn viên UCSB.
@@ -213,12 +757,163 @@ xx: NCV | Andy Howell
 kind: Viện nghiên cứu
 parent: UC Santa Barbara
 topics: Vật lý lý thuyết liên ngành bao gồm vật lý thiên văn lý thuyết, vũ trụ học, vật lý hạt và hấp dẫn, vật lý chất ngưng tụ lượng tử.
-url: https://www.kitp.ucsb.edu/
-src: https://www.kitp.ucsb.edu/
+url: https://astro.physics.ucsb.edu/people/
+src: https://astro.physics.ucsb.edu/people/
 pp: TN | Mark Bowick
 pp: GS | Leon Balents; Nathaniel Craig; David Gross; Boris Shraiman
 pp: PD | Neha Anil Kumar; Leonardo Almeida Lessa
+p: Ting-Yi Lu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/ting-yi-lu
+p: Jerry Xuan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/jerry-xuan
+p: Gary Hughes | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/gary-hughes
+p: Prashant Srinivasan | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/prashant-srinivasan
+p: Jiamu Huang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jiamu-huang
+p: Ish Kaul | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/ish-kaul
+p: Crystal Kim | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/crystal-kim
+p: Patrick King | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/patrick-king
+p: Katie Kudla | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/katie-kudla
+p: James Kwon | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/james-kwon
+p: Claire Lang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/claire-lang-0
+p: Hannah Lawson | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/hannah-lawson
+p: Naixin Liang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/naixin-liang
+p: Charlotte Moore | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/charlotte-moore
+p: Marvin Morgan | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/marvin-morgan
+p: Jake Ridenbaugh | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jake-ridenbaugh
+p: Jonathan Schiff | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/jonathan-schiff
+p: Kathlynn Simotas | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/kathlynn-simotas
+p: Benjamin Snyder | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/benjamin-snyder
+p: Will Surgent | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/will-surgent
+p: Connor Vancil | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/connor-vancil
+p: Kathryn Wynn | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/kathryn-wynn
+p: Nikki Zivkov | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/nikki-zivkov
+p: Francisco Acosta | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/francisco-acosta
+p: Jeffrey Ahlers | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jeffrey-ahlers
+p: Chami Amarasinghe | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/chami-amarasinghe
+p: Moira Andrews | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/moira-andrews
+p: Ian Banta | Giảng viên (Lecturer) | https://www.physics.ucsb.edu/people/ian-banta
+p: Seva Belikov | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/seva-belikov
+p: David Berenstein | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/david-berenstein
+p: Tengiz Bibilashvili | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/tengiz-bibilashvili
+p: Ania Bleszynski Jayich | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/ania-bleszynski-jayich
+p: Dirk Bouwmeester | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/dirk-bouwmeester
+p: Frank Brown | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/frank-brown
+p: Sean Buechele | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/sean-buechele
+p: Claudio Campagnari | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/claudio-campagnari
+p: David Caratelli | Trợ lý giáo sư (Assistant Professor) | https://www.physics.ucsb.edu/people/david-caratelli
+p: Jean Carlson | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/jean-carlson
+p: Connor Chatfield | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/connor-chatfield
+p: Lingjie Chen | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/lingjie-chen
+p: Yu-Chuan Cheng | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/yu-chuan-cheng
+p: Louisa Cornelis | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/louisa-cornelis
+p: Eva Deloa | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/eva-deloa
+p: Pieter Derksen | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/pieter-derksen
+p: Michel Devoret | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/michel-devoret
+p: Vivek Dhande | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/vivek-dhande
+p: Zvonimir Dogic | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/zvonimir-dogic
+p: Xi Dong | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/xi-dong
+p: Jeremy Estes | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/jeremy-estes
+p: Pathma Eswaran | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/pathma-eswaran
+p: Jennifer Farrar | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jennifer-farrar
+p: Lolita Favila | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/lolita-favila
+p: Matthew Fisher | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/matthew-fisher
+p: Ernest Freund | Giảng viên (Lecturer) | https://www.physics.ucsb.edu/people/ernest-freund
+p: Deborah Fygenson | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/deborah-fygenson
+p: Juan Gaitan | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/juan-gaitan
+p: Robert Geller | Giảng viên (Lecturer) | https://www.physics.ucsb.edu/people/robert-geller
+p: Steven Giddings | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/steven-giddings
+p: Sylvia Greene | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/sylvia-greene
+p: Chiara Grieco | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/chiara-grieco
+p: Dani Guillén | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/dani-guillen
+p: Jason Guo | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jason-guo
+p: Sathya Guruswamy | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/sathya-guruswamy
+p: Jacob Hauser | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jacob-hauser
+p: Ryan Hershey | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/ryan-hershey
+p: Gary Horowitz | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/gary-horowitz
+p: Meraj Hussain | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/meraj-hussain
+p: Dariush Imani | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/dariush-imani
+p: Joe Incandela | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/joe-incandela
+p: Rimika Jaiswal | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/rimika-jaiswal
+p: Andrew Jayich | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/andrew-jayich
+p: Chenhao Jin | Trợ lý giáo sư (Assistant Professor) | https://www.physics.ucsb.edu/people/chenhao-jin
+p: Clifford Johnson | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/clifford-johnson
+p: Jeonghwa Kim | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jeonghwa-kim
+p: Yonna Kim | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/yonna-kim-0
+p: Maciej Kolanowski | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/maciej-kolanowski
+p: Petros Kousis | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/petros-kousis
+p: Robert Kwapisz | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/robert-kwapisz
+p: Katherine Lai | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/katherine-lai
+p: Rey Lambert | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/rey-lambert
+p: Yu-Tse Lee | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/yu-tse-alan-lee
+p: Madeleine Bow Jun Leibovitch | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/madeleine-bow-jun-leibovitch
+p: Everett Lipman | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/everett-lipman
+p: Heather Liu | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/heather-liu
+p: Matthieu Louis | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/matthieu-louis
+p: Andreas Ludwig | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/andreas-ludwig
+p: Xiao Luo | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/xiao-luo
+p: Theo Mahaffey | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/theo-mahaffey
+p: Donald Marolf | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/donald-marolf
+p: John Martinis | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/john-martinis
+p: David Morrison | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/david-morrison
+p: Adele Myers | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/adele-myers
+p: Abhay Nayak | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/abhay-nayak
+p: Chetan Nayak | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/chetan-nayak
+p: Sai Neha Santpur | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/sai-neha-santpur
+p: Harry Nelson | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/harry-nelson
+p: Paul-Konstantin Oehlmann | Giảng viên (Lecturer) | https://www.physics.ucsb.edu/people/paul-konstantin-oehlmann
+p: S. Peng Oh | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/s-peng-oh
+p: Carl Padgett | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/carl-padgett
+p: Jared Pagett | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/jared-pagett
+p: Mathilde Papillon | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/mathilde-papillon-0
+p: Shreyas Parthasarathy | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/shreyas-parthasarathy
+p: Rushikesh Patil | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/rushikesh-patil-0
+p: David Patterson | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/david-patterson
+p: Winston Peloso | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/winston-peloso
+p: Zeyun Peng | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/zeyun-peng
+p: Christopher Ramirez | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/christopher-ramirez
+p: Roy Ready | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/roy-ready
+p: Thomas Reese | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/thomas-reese
+p: Jeffrey Richman | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/jeffrey-richman
+p: Victor A. Rodriguez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/victor-rodriguez
+p: Alexandra Roedel-Young | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/alexandra-roedel-young
+p: Isabel Ruffin | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/isabel-ruffin
+p: Cyrus Safinya | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/cyrus-safinya
+p: Omar A. Saleh | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/omar-saleh
+p: Akshay Sawhney | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/akshay-sawhney
+p: Max Schaefer | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/max-schaefer
+p: Joan-Emma Shea | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/joan-emma-shea
+p: Chung Shen | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/chung-shen
+p: Mark Sherwin | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/mark-sherwin
+p: Seungwoo Shin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/seungwoo-shin
+p: Divyoj Singh | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/divyoj-singh
+p: Antonin Sojka | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/antonin-sojka
+p: Elizabeth Strait | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/elizabeth-strait
+p: Sebastian Streichan | Phó giáo sư (Associate Professor) | https://www.physics.ucsb.edu/people/sebastian-streichan
+p: David Stuart | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/david-stuart
+p: Nate Tavakolian | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/nate-tavakolian
+p: Jordan Thomas | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/jordan-thomas-0
+p: Tamas Vami | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ucsb.edu/people/tamas-vami
+p: Tejaswi Venumadhav Nerella | Trợ lý giáo sư (Assistant Professor) | https://www.physics.ucsb.edu/people/tejaswi-venumadhav-nerella
+p: Sagar Vijay | Trợ lý giáo sư (Assistant Professor) | https://www.physics.ucsb.edu/people/sagar-vijay
+p: Will Wang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/will-wang
+p: David Weld | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/david-weld
+p: Qile Wu | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/qile-wu
+p: Cenke Xu | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/cenke-xu
+p: Stephen Yan | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/stephen-yan
+p: Andrea Young | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/andrea-young
+p: Anthony Zee | Giáo sư (Professor) | https://www.physics.ucsb.edu/people/anthony-zee
+p: Yuzhen Zhang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/yuzhen-zhang-0
+p: Samuel Brantly | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/samuel-brantly
+p: Viraj Dharod | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/viraj-dharod
+p: Sunghoon Kim | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/sunghoon-kim
+p: Stephanie Mencos | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/stephanie-mencos
+p: Majid Mohammed | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/majid-mohammed
+p: Reyna Murillo | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/reyna-murillo
+p: Tbd Na | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/tbd-na
+p: Eber Nolasco-Martinez | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/eber-nolasco-martinez
+p: Emi Sautot | Nghiên cứu viên (Research Scientist) | https://www.physics.ucsb.edu/people/emi-sautot
+p: Lucas Wang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ucsb.edu/people/lucas-wang
 xx: LK | Lars Bildsten
+
+
 
 @inst Las Cumbres Observatory
 city: goleta
@@ -244,7 +939,7 @@ pp: NCS | Moira Andrews; Kathryn Wynn
 @inst UC Santa Cruz – Dept. of Astronomy & Astrophysics
 city: santa_cruz
 type: university
-url: https://astronomy.ucsc.edu/
+url: https://astronomy.ucsc.edu/people/
 research: Ngoại hành tinh và khí quyển hành tinh, thiên văn năng lượng cao và biến quang, vũ trụ học lý thuyết và quan sát, thấu kính hấp dẫn yếu (DESI), tiến hóa thiên hà, quang học thích nghi và điều phối Đài thiên văn California (UCO/Lick).
 coverage: partial
 structure: Gồm Department of Astronomy & Astrophysics và trụ sở điều hành University of California Observatories (UCO/Lick Observatory).
@@ -270,7 +965,7 @@ pp: EM | Sandra Faber; Garth Illingworth; Douglas N.C. Lin
 kind: Nhóm nghiên cứu
 parent: UC Santa Cruz
 topics: Vật lý hạt thiên văn, vũ trụ học lý thuyết và quan sát, vật chất tối, cụm thiên hà, thiên văn tia X và tia gamma (Fermi-LAT).
-url: https://scipp.ucsc.edu/
+url: https://astronomy.ucsc.edu/people/
 src: https://scipp.ucsc.edu/ ; https://physics.ucsc.edu/
 pp: GS | Tesla Erin Jeltema; Stefano Profumo; Steven M. Ritz; David M. Smith
 pp: NCV | Anthony N. Aguirre
@@ -281,11 +976,60 @@ xx: LK | Ryan J. Foley; Alexie Leauthaud; Piero Madau; Brant E. Robertson
 kind: Đài quan sát
 parent: University of California / UC Santa Cruz
 topics: Quản lý và phát triển thiết bị quang học/hồng ngoại và quang học thích nghi cho Lick Observatory, Keck Observatory và mạng lưới đài quan sát của hệ thống UC.
-url: https://www.ucobservatories.org/
-src: https://www.ucobservatories.org/
+url: https://astronomy.ucsc.edu/people/
+src: https://astronomy.ucsc.edu/people/
 pp: GD | Bruce Macintosh
 pp: TN | Matthew Shetrone
+p: Bryan Gaensler | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=gaensler
+p: Alexie S Leauthaud-Harnett | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=alexie
+p: Steph Sallum | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ssallum
+p: Graeme H Smith | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ghsmith
+p: Aaron J Romanowsky | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=aromanow
+p: Emily Plume | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=eplume
+p: Debora Pelliccia | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=dpellicc
+p: Renate Kupke | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=rkupke
+p: Kyle B Westfall | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=kwestfal
+p: Jorge Cortes | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=jicortes
+p: Matthew Christian DeMartino | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=mcdemart
+p: Kyle Franson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=kfranson
+p: Benjamin Idini | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=bidini
+p: Maissa Salama | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=msalama
+p: Nathan Sandford | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=nasandfo
+p: Ethan Schreyer | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=eschreye
+p: Athira Unni | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=atunni
+p: Gerardo Urrutia Sánchez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=geurruti
+p: Jackson William Avery | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=jwavery
+p: Courtney Carreira | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ccarreir
+p: Anna Chen | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=achen413
+p: Christopher Evan Davis | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=chevdavi
+p: Rishank Diwan | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ridiwan
+p: Isabelle Jasmine Jones | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=isjajone
+p: Lordrick Aloyce Kahinga | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=lkahinga
+p: Mackenzie Renae Lach | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=mlach
+p: Mika Lambert | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=mlamber1
+p: Yihan Li | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=yli1169
+p: Petra Tenna Mengistu | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=pmengist
+p: Evan Conner Mahoney Morris | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ecmorris
+p: Avi Patel | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=avpapate
+p: Alejandra Rosselli-Calderon | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=aleroca
+p: Vivian L. Tang | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=vltang
+p: Yimeng Tang | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=ytang102
+p: Angela Awukubea Twum | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=atwum
+p: Anavi Uppal | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=anuppal
+p: Nicole Elizabeth Wolff | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=newolff
+p: Michele Woodland | Nghiên cứu sinh (Graduate Student) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=miwoodla
+p: Michael Bolte | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=mbolte
+p: Jean Brodie | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=jbrodie
+p: Harland W Epps | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=hwepps
+p: C Martin Gaskell | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=mgaskell
+p: Burton F Jones | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=bfjones
+p: Stanford E Woosley | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=swoosley
+p: Allison DeLauer | Giáo sư (Professor) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=adelauer
+p: Katrina C Kianpoor | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=kkianpoo
+p: Prateek Murgai | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=pmurgai
+p: Jay Ortiz | Nghiên cứu viên (Research Scientist) | https://astronomy.ucsc.edu/people/?directoryprofilecruzid=juceorti
 xx: LK | Constance Rockosi
+
 
 @inst UC San Diego – Department of Astronomy and Astrophysics
 city: la_jolla
@@ -337,6 +1081,13 @@ pp: TrGS | Paul Robertson
 pp: NCV | Vivian U
 pp: PD | Zach Hafen; Ye Cao
 pp: NCS | Thomas Li; Loraine Sandoval Ascencio; Josh Hill; Sophia Phelps; Pranav Premnath; Claire Rogers
+p: Mu-Chun Chen | Giáo sư (Professor) | http://www.physics.uci.edu/people/mu-chun-chen
+p: Andrew Lankford | Giáo sư (Professor) | http://physics.uci.edu/people/andrew-j-lankford
+p: William R. Molzon | Giáo sư (Professor) | http://physics.uci.edu/people/william-r-molzon
+p: Steve Barwick | Nghiên cứu viên (Research Scientist) | https://www.physics.uci.edu/people/steven-w-barwick
+p: Aomawa Shields | Nghiên cứu viên (Research Scientist) | https://www.physics.uci.edu/people/aomawa-shields
+
+
 
 
 @inst UC Davis – Dept. of Physics and Astronomy
@@ -365,18 +1116,18 @@ pp: EM | Andreas Albrecht; Robert Becker; Patricia Boeshaar; Tony Tyson
 @inst UC Riverside – Dept. of Physics and Astronomy
 city: riverside
 type: university
-url: https://physics.ucr.edu/
+url: https://www.physics.ucr.edu/people/researchers
 research: Tiến hóa thiên hà dịch chuyển đỏ cao, tái ion hóa và môi trường liên thiên hà, AGN và quasar, mô phỏng vật chất tối, vũ trụ học thực nghiệm và sóng hấp dẫn (LIGO), ngoại hành tinh và sinh vật học vũ trụ.
 coverage: full
 structure: Mảng Astronomy & Astrophysics và Experimental Gravity & Cosmology thuộc Department of Physics and Astronomy, liên kết với khoa Earth and Planetary Sciences.
-structureUrl: https://physics.ucr.edu/
+structureUrl: https://www.physics.ucr.edu/people/researchers
 scope: Liệt kê giảng viên cơ hữu, hậu tiến sĩ và nghiên cứu sinh mảng thiên văn, vũ trụ học, hấp dẫn thực nghiệm từ danh bạ chính thức UCR cùng giảng viên liên kết mảng khoa học hành tinh/sinh học vũ trụ.
 
 #unit Astronomy & Astrophysics and Experimental Gravity
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Thiên hà dịch chuyển đỏ cao, môi trường liên thiên hà và kỷ nguyên tái ion hóa, quasar/AGN, mô phỏng cấu trúc tối, sóng hấp dẫn, vật chất tối và vũ trụ học thực nghiệm.
-url: https://physics.ucr.edu/
+url: https://www.physics.ucr.edu/people/researchers
 src: https://physics.ucr.edu/ ; https://astro.ucr.edu/people
 pp: GS | Barry C. Barish; George Becker; Gabriela Canalizo; Bahram Mobasher; Naveen A. Reddy; Laura Sales; Brian D. Siana
 pp: PGS | Simeon Bird; Anson D'Aloisio; Jonathan Richardson
@@ -387,10 +1138,11 @@ pp: NCS | Yash Aggarwal; Niusha Ahvazi; Archana Aravindan; Justin Barber; Christ
 xx: GS | Stephen Kane
 xx: PGS | Edward Schwieterman
 
+
 @inst University of Washington – Dept. of Astronomy & DiRAC Institute
 city: seattle
 type: university
-url: https://astro.washington.edu/
+url: https://astro.washington.edu/people
 research: Thiên văn học dữ liệu lớn và khảo sát bầu trời (Vera C. Rubin Observatory/LSST), ngoại hành tinh và sinh vật học vũ trụ, tiến hóa thiên hà và môi trường quanh thiên hà (CGM), sao khối lượng lớn và vũ trụ học tính toán.
 coverage: partial
 structure: Gồm Department of Astronomy và DiRAC Institute (Data Intensive Research in Astrophysics and Cosmology) tại Seattle.
@@ -420,6 +1172,25 @@ topics: Thiên văn học và vũ trụ học chuyên sâu dữ liệu, thuật 
 url: https://dirac.astro.washington.edu/people/
 src: https://dirac.astro.washington.edu/people/
 pp: GD | James Davenport
+p: Melisa Anderson | Nghiên cứu viên (Research Scientist) | https://astro.washington.edu/people/melisa-anderson
+p: Ricky Chon | Nghiên cứu viên (Research Scientist) | https://astro.washington.edu/people/ricky-chon
+p: Sophia Cisneros | Giáo sư (Professor) | https://astro.washington.edu/people/sophia-cisneros
+p: Andy Connolly | Giáo sư (Professor) | https://astro.washington.edu/people/andy-connolly
+p: Chris Laws | Giáo sư (Professor) | https://astro.washington.edu/people/chris-laws
+p: Chester Li | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/chester-li
+p: Ranger Liu | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/ranger-liu
+p: Arianna Long | Trợ lý giáo sư (Assistant Professor) | https://astro.washington.edu/people/arianna-long
+p: Nikolin Mihajlovic Horvat | Nghiên cứu viên (Research Scientist) | https://astro.washington.edu/people/nikolin-mihajlovic-horvat
+p: Oge Okoronkwo | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/oge-okoronkwo
+p: Dmytro Salienko | Nghiên cứu viên (Research Scientist) | https://astro.washington.edu/people/dmytro-salienko
+p: José Sánchez-Gallego | Trợ lý giáo sư (Assistant Professor) | https://astro.washington.edu/people/jose-sanchez-gallego
+p: Toby Smith | Giáo sư (Professor) | https://astro.washington.edu/people/toby-smith
+p: Gabrielle Suissa | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/gabrielle-suissa
+p: Brianna Thomas | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/brianna-thomas
+p: Hurum Maksora Tohfa | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/hurum-maksora-tohfa
+p: Max West | Nghiên cứu viên (Research Scientist) | https://astro.washington.edu/people/max-west
+p: Charlie Willard | Nghiên cứu sinh (Graduate Student) | https://astro.washington.edu/people/charlie-willard
+p: Benjamin Williams | Giáo sư nghiên cứu (Research Professor) | https://astro.washington.edu/people/benjamin-williams
 
 @inst University of Oregon – Dept. of Physics
 city: eugene
@@ -813,6 +1584,13 @@ pp: TrGS | Vishnu Rajendra Kumar
 pp: NCV | Chung-Sang Ng; Doğacan Ozturk; Amani Reddy; Mykhaylo Shumko; Craig Heinselman; Curt Szuberla
 pp: NCS | Rajan Itani; Jake Montgomery; Magdalina Moses; Michael Ahrns; Matthew Blandin; Sean Counihan; Matthew Franciscovich; Athul Jose; Vincent Ledvina; Samuel McKay; Gabrielle Nowak; Stephen Omondi; Austin Smith; Chynna Spitler; Cameron Westerlund
 pp: EM | Syun-Ichi Akasofu
+p: Ataur Chowdhury | Phó giáo sư (Associate Professor) | https://www.uaf.edu/physics/about-us/
+p: Michael Hull | Trợ lý giáo sư (Assistant Professor) | https://www.uaf.edu/physics/about-us/
+p: Martin Truffer | Giáo sư (Professor) | https://www.uaf.edu/physics/about-us/
+p: Renate Wackerbauer | Giáo sư (Professor) | https://www.uaf.edu/physics/about-us/
+p: Wang Xu | Trợ lý giáo sư (Assistant Professor) | https://www.uaf.edu/physics/about-us/
+
+
 
 @inst University of Hawaiʻi at Hilo – Dept. of Physics and Astronomy
 city: hilo

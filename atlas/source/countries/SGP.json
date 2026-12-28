@@ -1,0 +1,285 @@
+{
+ "cities": [
+  {
+   "id": "singapore",
+   "city": "Singapore",
+   "coordinates": [
+    103.82,
+    1.35
+   ],
+   "institutions": [
+    {
+     "name": "Nanyang Technological University (NTU) — School of Physical and Mathematical Sciences (Physics)",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
+     "coverage": "partial",
+     "structure": "Nanyang Technological University (NTU) — School of Physical and Mathematical Sciences (Physics).",
+     "structureUrl": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guoqing Chang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00099"
+         },
+         {
+          "name": "Siew Ann Cheong",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00826"
+         },
+         {
+          "name": "Lock Yue Chew",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00394"
+         },
+         {
+          "name": "Ee Min, Elbert Chia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00794"
+         },
+         {
+          "name": "Thiparat Chotibut",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+         },
+         {
+          "name": "Shilei Ding",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/entities/person/Shilei-Ding"
+         },
+         {
+          "name": "Rainer Dumke",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00719"
+         },
+         {
+          "name": "Hongjin Fan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00999"
+         },
+         {
+          "name": "Xavier Garbet",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp02080"
+         },
+         {
+          "name": "Marek Gluza",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+         },
+         {
+          "name": "Mile Gu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00674"
+         },
+         {
+          "name": "Endao Han",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp02144"
+         },
+         {
+          "name": "Shen Yong Ho",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00120"
+         },
+         {
+          "name": "Teck Seng Koh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00943"
+         },
+         {
+          "name": "Wen Siang Lew",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00681"
+         },
+         {
+          "name": "Timothy C.H Liew",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00223"
+         },
+         {
+          "name": "Gerard Joseph Lim",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://dr.ntu.edu.sg/entities/person/Lim-Chu-Keong-Gerard-Joseph"
+         },
+         {
+          "name": "Kyungtak Lim",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp02553"
+         },
+         {
+          "name": "Huei Ying, Nelly Ng",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01145"
+         },
+         {
+          "name": "Christos Panagopoulos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01012"
+         },
+         {
+          "name": "Anh Tuân Phan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00711"
+         },
+         {
+          "name": "Massimo PICA Ciamarra",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00755"
+         },
+         {
+          "name": "S.N Piramanayagam",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00259"
+         },
+         {
+          "name": "Pinaki Sengupta",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00619"
+         },
+         {
+          "name": "Yijie Shen",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp02289"
+         },
+         {
+          "name": "Cesare Soci",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00580"
+         },
+         {
+          "name": "Justin Song",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00278"
+         },
+         {
+          "name": "Rui Su",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01976"
+         },
+         {
+          "name": "Tze Chien Sum",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00384"
+         },
+         {
+          "name": "Peter TÖRÖK",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01129"
+         },
+         {
+          "name": "Renshaw WANG Xiao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00742"
+         },
+         {
+          "name": "Bent Weber",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00330"
+         },
+         {
+          "name": "David Wilkowski",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00261"
+         },
+         {
+          "name": "Kai Xue",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+         },
+         {
+          "name": "Bo Yang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00595"
+         },
+         {
+          "name": "Baile Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00260"
+         },
+         {
+          "name": "Hilmi Volkan Demir",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01195"
+         },
+         {
+          "name": "Weibo Gao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01089"
+         },
+         {
+          "name": "Zhi Heng Loh",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00905"
+         },
+         {
+          "name": "Yuguang Mu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00074"
+         },
+         {
+          "name": "Howe Siang Tan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00363"
+         },
+         {
+          "name": "Jayne Thompson",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/entities/person/Jayne-Thompson"
+         },
+         {
+          "name": "Anh Tuan Tran",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00438"
+         },
+         {
+          "name": "Qijie Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00620"
+         },
+         {
+          "name": "Kok Lee, Edwin Yeow",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01188"
+         },
+         {
+          "name": "Zhengyang Zhang",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00796"
+         },
+         {
+          "name": "Nelly Ng Huei Ying",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.ntu.edu.sg/spms/about-us/physics/people/www.nellyng.com"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SGP",
+ "checked": "2026-12-29",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

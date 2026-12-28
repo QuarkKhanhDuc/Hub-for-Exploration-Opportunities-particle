@@ -4,7 +4,7 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 
 - Hard errors: **0**
 - Programme institution name variants: **0**
-- Intra-institution subset near-duplicates (review): **4**
+- Intra-institution subset near-duplicates (review): **14**
 - Single-word names (review): **30**
 
 ## Researcher Coverage & Quality Metrics
@@ -12,24 +12,24 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 | Field | Region | Countries | Active inst. | Empty inst. | Registry buckets | Unique people | Fuzzy unique | Confirmed supervisors (`staff`) | Unverified research staff (`researcher`) | `profile` % | Root URL % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `astro` | `eu` | 44 | 397 | 3 | 0 | 13057 | 13035 | 3527 | 2008 | 38.1% | 5.1% |
-| `astro` | `na` | 3 | 401 | 0 | 0 | 7736 | 7730 | 2426 | 1544 | 1.0% | 22.9% |
-| `astro` | `apac` | 7 | 21 | 0 | 0 | 1393 | 1393 | 416 | 114 | 63.0% | 0.1% |
+| `astro` | `na` | 3 | 401 | 0 | 0 | 9853 | 9845 | 2822 | 2034 | 13.9% | 15.3% |
+| `astro` | `apac` | 12 | 99 | 0 | 0 | 4446 | 4444 | 1474 | 1542 | 58.4% | 0.0% |
 | `astro` | `latam` | 2 | 2 | 0 | 0 | 104 | 104 | 54 | 0 | 100.0% | 0.0% |
 | `astro` | `mena_af` | 2 | 2 | 0 | 0 | 48 | 48 | 42 | 3 | 100.0% | 0.0% |
-| `astro` | `world` | 58 | 823 | 3 | 0 | 22198 | 22163 | 6453 | 3666 | 27.1% | 10.9% |
+| `astro` | `world` | 63 | 901 | 3 | 0 | 27250 | 27208 | 7892 | 5572 | 33.1% | 7.9% |
 | `earth` | `eu` | 24 | 92 | 0 | 0 | 6557 | 6555 | 2097 | 2269 | 58.4% | 0.0% |
-| `earth` | `na` | 3 | 358 | 0 | 0 | 8015 | 8013 | 3958 | 1502 | 4.9% | 22.3% |
-| `earth` | `apac` | 9 | 20 | 0 | 0 | 847 | 847 | 585 | 124 | 74.3% | 0.0% |
+| `earth` | `na` | 3 | 358 | 0 | 0 | 8075 | 8073 | 3988 | 1527 | 5.7% | 20.0% |
+| `earth` | `apac` | 9 | 23 | 0 | 0 | 975 | 975 | 663 | 181 | 72.7% | 0.0% |
 | `earth` | `latam` | 1 | 1 | 0 | 0 | 36 | 36 | 36 | 0 | 100.0% | 0.0% |
 | `earth` | `mena_af` | 1 | 1 | 0 | 0 | 32 | 32 | 32 | 0 | 100.0% | 0.0% |
-| `earth` | `world` | 38 | 472 | 0 | 0 | 15454 | 15449 | 6702 | 3894 | 31.9% | 11.5% |
+| `earth` | `world` | 38 | 475 | 0 | 0 | 15642 | 15637 | 6810 | 3976 | 32.4% | 10.3% |
 | `rs` | `eu` | 32 | 331 | 0 | 149 | 4404 | 4397 | 2135 | 443 | 72.7% | 3.8% |
 | `rs` | `na` | 3 | 263 | 0 | 0 | 3807 | 3807 | 1637 | 960 | 6.4% | 36.6% |
 | `rs` | `apac` | 9 | 14 | 0 | 0 | 324 | 324 | 188 | 74 | 20.1% | 0.0% |
 | `rs` | `world` | 44 | 608 | 0 | 149 | 8512 | 8505 | 3953 | 1476 | 41.2% | 18.3% |
 | `sat` | `eu` | 28 | 169 | 0 | 38 | 3871 | 3871 | 1228 | 355 | 43.9% | 3.5% |
 | `sat` | `na` | 3 | 228 | 0 | 0 | 3798 | 3798 | 1756 | 510 | 4.9% | 23.8% |
-| `sat` | `apac` | 6 | 10 | 0 | 0 | 354 | 354 | 351 | 2 | 51.7% | 0.0% |
+| `sat` | `apac` | 6 | 10 | 0 | 0 | 354 | 354 | 351 | 2 | 51.1% | 0.0% |
 | `sat` | `world` | 37 | 407 | 0 | 38 | 8016 | 8016 | 3332 | 867 | 25.8% | 12.9% |
 
 ## Master's Programmes Summary
@@ -43,7 +43,17 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 - astro/DEU: Max-Planck-Institut für Astronomie — "Peter Smith" vs "Peter James Smith"
 - astro/DEU: Ludwig-Maximilians-Universität München — Universitäts-Sternwarte — "Louise Nielsen" vs "Marie-Louise Lykke Nielsen"
 - astro/POL: Nicolaus Copernicus Astronomical Center (CAMK PAN) — "Samuel Habtemariam" vs "Samuel Belayneh Habtemariam"
+- astro/CAN: Canadian Institute for Theoretical Astrophysics (CITA) — "Aris Lalakos" vs "Aretaios (Aris) Lalakos"
+- astro/CAN: University of British Columbia (UBC) – Department of Physics and Astronomy — "Van Waerbeke" vs "Ludovic Van Waerbeke"
 - astro/GBR: Institute of Astronomy, University of Cambridge (IoA) — "Wyn Evans" vs "Dafydd Wyn Evans"
+- astro/USA: UCLA – Department of Physics and Astronomy — "Sam Yee" vs "Samuel 'Sam' Yee"
+- astro/USA: Caltech – Division of Physics, Mathematics and Astronomy — "Jim Fuller" vs "James (Jim) Fuller"
+- astro/USA: Caltech – Division of Physics, Mathematics and Astronomy — "Bruce Berriman" vs "Graham (Bruce) Berriman"
+- astro/USA: Caltech – Division of Physics, Mathematics and Astronomy — "Davy Kirkpatrick" vs "Joseph (Davy) Kirkpatrick"
+- astro/USA: UC Santa Barbara – Department of Physics & KITP — "S. Peng Oh" vs "Siang Peng Oh"
+- astro/USA: UC Santa Cruz – Dept. of Astronomy & Astrophysics — "Evan Davis" vs "Christopher Evan Davis"
+- astro/USA: University of Notre Dame – Dept. of Physics and Astronomy — "Arielle Phillips" vs "Lara Arielle Phillips"
+- astro/USA: University of Kansas – Dept. of Physics and Astronomy — "Kim Conger" vs "Kimberly (Kim) Conger"
 
 ### Single-Word Names (Review)
 

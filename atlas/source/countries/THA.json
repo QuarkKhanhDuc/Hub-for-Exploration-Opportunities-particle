@@ -1,0 +1,290 @@
+{
+ "cities": [
+  {
+   "id": "bangkok",
+   "city": "Bangkok",
+   "coordinates": [
+    100.5,
+    13.76
+   ],
+   "institutions": [
+    {
+     "name": "Chulalongkorn University — Department of Physics (Astrophysics)",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/",
+     "coverage": "partial",
+     "structure": "Chulalongkorn University — Department of Physics (Astrophysics).",
+     "structureUrl": "https://www.phys.sc.chula.ac.th/en/academic-staff/",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kittipitch Yooprasertchuti",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/kitti-ming"
+         },
+         {
+          "name": "Chatchai Srinitiwarawong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Chayanit Asawatangtrakuldee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/chayanit-a"
+         },
+         {
+          "name": "Choosri Wongmanerod",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Napat Poovuttikul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/napat-p"
+         },
+         {
+          "name": "Tonphong Kaewkongka",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Taweewat Somboonpanyakul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/taweewat-s"
+         },
+         {
+          "name": "Thanawuth Thanathibodee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/thanawut-w"
+         },
+         {
+          "name": "Thiti Taychatanapat",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Thiti Bovornratanaraks",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Thiparat Chotibut",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/thiparat-c"
+         },
+         {
+          "name": "Nakorn Phaisangittisakul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/nakorn-p"
+         },
+         {
+          "name": "Norraphat Srimanobhas",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/norraphat-s"
+         },
+         {
+          "name": "Narumon Suwonjandee",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/narumon-s"
+         },
+         {
+          "name": "Panadda Dechadilok",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Parinya Karndumri",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Patcha Chatraphorn",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/patcha-c"
+         },
+         {
+          "name": "Piyabut Burikham",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/p-b"
+         },
+         {
+          "name": "Pong Songpongs",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Porncharoen Palotaidamkerng",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Paisan Tooprakaim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Pawin Ittisamai",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/pawin-i"
+         },
+         {
+          "name": "Montian Tianprateep",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Yossathorn Tawabutr",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/yossathorn-t"
+         },
+         {
+          "name": "Yuttana Roongthumskul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/yuttana-r"
+         },
+         {
+          "name": "Rangsima Chanphana",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/rangsima-c"
+         },
+         {
+          "name": "Rattachat Mongkolnavin",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Rujikorn Dhanawittayapol",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Warakorn Yanwachirakul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/warakorn-y"
+         },
+         {
+          "name": "Varagorn Hengpunya",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/varagorn-h"
+         },
+         {
+          "name": "Vicharit Yingcharoenrat",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/vichharit-y"
+         },
+         {
+          "name": "Wiwittawin Sukmas",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Supanut Thanasilp",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/supanat-t"
+         },
+         {
+          "name": "Sojiphong Chatraphorn",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Sakuntam Sanorpim",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Satreerat Hodak",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/satreerat-h"
+         },
+         {
+          "name": "Sathon Vijarnwannaluk",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Somchai Kiatgamolchai",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Somrit Wongmanerod",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Salinporn Kittiwatanakul",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/salinporn-k"
+         },
+         {
+          "name": "Santipong Boribarn",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Sukkaneste Tungasmita",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/sukkaneste-t"
+         },
+         {
+          "name": "Surachate Limkumnerd",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/surachate-l"
+         },
+         {
+          "name": "Orapin Wannadelok",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Annop Ektarawong",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/annop-e"
+         },
+         {
+          "name": "Auttakit Chatrabhuti",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/auttakit-c"
+         },
+         {
+          "name": "Umnart Sathanon",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+         },
+         {
+          "name": "Udomsilp Pinsook",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://www.frontier.phys.sc.chula.ac.th/udomsilp-p"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.phys.sc.chula.ac.th/en/academic-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "THA",
+ "checked": "2026-12-29",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

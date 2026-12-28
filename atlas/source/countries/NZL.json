@@ -1,0 +1,65 @@
+{
+ "cities": [
+  {
+   "id": "auckland",
+   "city": "Auckland",
+   "coordinates": [
+    174.76,
+    -36.85
+   ],
+   "institutions": [
+    {
+     "name": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology)",
+     "type": "university",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
+     "coverage": "partial",
+     "structure": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology).",
+     "structureUrl": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Richard Easther",
+          "role": "Giáo sư (Professor)",
+          "url": "http://www.science.auckland.ac.nz/people/profile/r-easther"
+         },
+         {
+          "name": "JJ Eldridge",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://www.science.auckland.ac.nz/people/profile/j-eldridge"
+         },
+         {
+          "name": "Nicholas Rattenbury",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "http://www.science.auckland.ac.nz/people/profile/n-rattenbury"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NZL",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

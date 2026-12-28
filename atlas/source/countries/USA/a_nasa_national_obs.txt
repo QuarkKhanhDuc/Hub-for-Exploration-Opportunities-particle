@@ -3,7 +3,7 @@
 @inst NASA Goddard Space Flight Center (GSFC) – Astrophysics Science Division
 city: greenbelt
 type: institute
-url: https://science.gsfc.nasa.gov/
+url: https://science.gsfc.nasa.gov/astrophysics/staff/
 research: Vật lý thiên văn năng lượng cao, sóng hấp dẫn, vũ trụ học quan sát, ngoại hành tinh, vật lý sao và phát triển các sứ mệnh không gian chủ lực của NASA (JWST, Fermi, Swift, NICER, XRISM, LISA).
 coverage: partial
 structure: Khối Code 660 gồm văn phòng lãnh đạo, HEASARC (Code 660.1), tính toán khoa học (Code 660.2), nhóm phát triển thiết bị (Code 660.3) và 5 phòng thí nghiệm chuyên môn (Code 661, 662, 663, 665, 667).
@@ -16,9 +16,9 @@ parent: Astrophysics Science Division (Code 660)
 topics: quản trị khoa học, JWST, vật lý thiên văn đa thông tin, tia X, vũ trụ học
 url: https://science.gsfc.nasa.gov/astrophysics/
 src: https://science.gsfc.nasa.gov/astrophysics/
-p: Robert Petre | GD | https://science.gsfc.nasa.gov/astrophysics/
-p: Rita M. Sambruna | GD | https://science.gsfc.nasa.gov/astrophysics/
-p: Ryan Joseph Smallcomb | TN | https://science.gsfc.nasa.gov/astrophysics/
+p: Robert Petre | GD | https://science.gsfc.nasa.gov/astrophysics/bio/robert.petre-1
+p: Rita M. Sambruna | GD | https://science.gsfc.nasa.gov/astrophysics/bio/rita.m.sambruna
+p: Ryan Joseph Smallcomb | TN | https://science.gsfc.nasa.gov/astrophysics/bio/ryan.smallcomb
 pp: NCV | John Mather; Jane R. Rigby; Aki Roberge; Francesca Civano; Regina M. Caputo; Amber Straughn; Tess Jaffe
 
 #unit Astroparticle / Multi-Messenger Astrophysics Laboratory (Code 661)
@@ -27,7 +27,7 @@ parent: Astrophysics Science Division (Code 660)
 topics: vật lý hạt thiên văn, tia gamma, tia vũ trụ, thiên văn học đa thông tin, sứ mệnh Fermi, Swift
 url: https://science.gsfc.nasa.gov/astrophysics
 src: https://science.gsfc.nasa.gov/astrophysics
-p: Elizabeth Anne Hays | TN | https://science.gsfc.nasa.gov/astrophysics
+p: Elizabeth Anne Hays | TN | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/elizabeth.a.hays
 pp: NCV | Julie McEnery; S. Bradley Cenko; Judith Racusin; Tonia Venters; Floyd William Stecker; Milena Crnogorcevic; Abhishek Desai; Jordan Forman; Michela Negro; Rahul Gupta; Zorawar Wadiasingh
 pp: EM | Alice Harding; David J. Thompson
 
@@ -70,11 +70,49 @@ url: https://science.gsfc.nasa.gov/astrophysics/
 src: https://science.gsfc.nasa.gov/astrophysics/
 pp: TN | Michael W. McElwain; David T. Leisawitz
 pp: NCV | Avi M. Mandell; Joshua E. Schlieder; Christopher Stark; Kenneth G. Carpenter; Knicole Colón; Richard Keith Barry; Eleonora Alei; Lauren Nicole Aldoroty
+p: Joseph S Adams | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/joseph.s.adams
+p: Owen Akers | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/owen.akers
+p: Marcus A Alfred | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/76978
+p: Jesse S Allen | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/jesse.s.allen
+p: Conjeepuram Venkatasubramani Ambarish | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/conjeepuramvenkatasubramani.ambarish
+p: Keya Amundsen | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/keya.amundsen
+p: Richard G Arendt | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/richard.g.arendt
+p: Michael Arida | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/michael.j.arida
+p: Pablo Arrabal Haro | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/pablo.arrabalharo
+p: Yesenia Arroyo | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/yesenia.arroyo
+p: Kavitha Arur | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/kavitha.arur
+p: Jeremy Lee Asbill | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/jeremy.l.asbill
+p: Joseph A Asercion | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/joseph.a.asercion
+p: Andrea Ximena Astorga Bedoya | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/andrea.x.astorgabedoya
+p: Ralf Ballhausen | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/ralf.ballhausen
+p: Christopher Baluta | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/christopher.baluta-1
+p: Ashley Balzer | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/ashley.m.balzer
+p: Simon Richard Bandler | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/simon.r.bandler.1
+p: Taalibah Muhammad | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/bio/taalibah.muhammad
+p: Jerry T Bonnell | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/jerry.t.bonnell
+p: Demi Butler | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/demi.butler
+p: Nicholas Wade Cannady | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/nicholas.w.cannady
+p: Brad Cenko | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/stephen.b.cenko
+p: Chi C Cheung | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/chi.c.cheung
+p: Cecilia Chirenti | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/cecilia.bertonimarthahadlerchirenti
+p: Joel Barry Coley | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/joel.b.coley
+p: Kamara Culbreath | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/132505
+p: Ryan T Derosa | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/ryan.t.derosa
+p: Maíra Dutra | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/maira.dutravasconcelosdossantos
+p: Yash Ejjagiri | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/yaswantsai.ejjagiri
+p: Courtney Ann Elliott | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/courtney.a.elliott
+p: Elizabeth C Ferrara | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/elizabeth.c.ferrara
+p: Gabriel Freedman | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/gabriel.freedman
+p: Hannah Fritze Moon | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/hannah.e.fritze
+p: Ajeet Singh Gary | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/ajeet.s.gary
+p: Alicia Penny | Nghiên cứu viên (Research Scientist) | https://science.gsfc.nasa.gov/astrophysics/astroparticles/bio/alicia.m.penny
+
+
 
 @inst NASA Jet Propulsion Laboratory (JPL) – Astronomy and Physics Directorate
 city: pasadena
 type: institute
-url: https://science.jpl.nasa.gov/
+url: https://science.jpl.nasa.gov/division/astrophysics-space-sciences/cosmology/people/
 research: Vũ trụ học, ngoại hành tinh, hình thành sao và hành tinh, tiến hóa thiên hà, môi trường liên sao và công nghệ kính thiên văn không gian (SPHEREx, NuSTAR, Spitzer, Roman Coronagraph, Euclid).
 coverage: partial
 structure: Ban Giám đốc Thiên văn và Vật lý (APD) cùng Khối Khoa học Vật lý thiên văn & Không gian (Section 32) gồm các nhóm vũ trụ học, ngoại hành tinh, hình thành sao/hành tinh và tiến hóa thiên hà.
@@ -98,7 +136,7 @@ parent: Astrophysics and Space Sciences Section
 topics: vũ trụ học, năng lượng tối, vật chất tối, nền vi sóng vũ trụ, thấu kính hấp dẫn yếu
 url: https://science.jpl.nasa.gov/people/
 src: https://science.jpl.nasa.gov/people/
-p: Alina Kiessling | TN | https://science.jpl.nasa.gov/people/
+p: Alina Kiessling | TN | https://science.jpl.nasa.gov/people/kiessling/
 pp: NCV | Olivier Doré; Eric Huff; Brendan Crill
 
 #unit Exoplanet Systems and Atmospheres Groups
@@ -135,6 +173,19 @@ topics: thiên văn học, tiến hóa thiên hà, khí quyển hành tinh, vũ 
 url: https://science.jpl.nasa.gov/people/
 src: https://science.jpl.nasa.gov/people/
 pp: PD | Maria Vincent; Javier Acevedo Barroso; Ashwin Braude; Giulia Cerini; Matthew Craigie; Diogo Henrique Francis De Souza; Kevin Pardede; Pranjal Rajendra Singh; Aditya Arabhavi; Mayank Narang
+p: Read Alina's Bio > | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/kiessling/
+p: Pratyusava Baral | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/pratyusava-baral/
+p: Tristan Hoellinger | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/tristan-hoelling/
+p: Vy Luu | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/vy-luu/
+p: Katarina (Dida) Markovic | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/markovic/
+p: Justin Myles | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/justin-myles/
+p: Linus Thummel | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/linus-thummel/
+p: Tiffany Kataria | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/kataria/
+p: Steven Levin | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/levin/
+p: Farisa Morales | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/morales/
+p: Klaus Pontoppidan | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/klaus-pontoppidan/
+p: Edward Rhodes | Nghiên cứu viên (Research Scientist) | https://science.jpl.nasa.gov/people/erhodes/
+
 
 @inst NASA Ames Research Center – Astrophysics Division
 city: mountain_view
@@ -156,6 +207,8 @@ p: Naseem Rangwala | GD | https://www.nasa.gov/general/astrophysics-division-at-
 pp: TN | Christine Martinez; Thomas Roellig; Jessie Dotson
 pp: NCV | Rus Belikov; Eduardo Bendek; Partha P. Bera; Christiaan Boersma; Alejandro S. Borlaff; Sean Colgan; Amanda Cook; David Dubois; Kimberly Ennico-Smith; Kevin Fogarty; Thomas Greene; Douglas Hoffman; Steve B. Howell; Xinchuan Huang; Lora Jovanovich; Alexandros Maragkoudakis; Pamela Marcum; Maggie McAdam; Scott Sandford; Dan Sirbu; Taylor James Bell; Ann Marie Cody; Christina Hedges; Sarah Nickerson
 pp: PD | Salma Bejaoui; Nushkia Chamba
+
+
 
 @inst NASA Marshall Space Flight Center (MSFC) – Astrophysics Branch
 city: huntsville
@@ -222,11 +275,176 @@ topics: ngoại hành tinh, thiên hà xa, khoa học dữ liệu thiên văn, G
 url: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows
 src: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows ; https://www.stsci.edu/stsci-research/research-directory
 pp: PD | Aishwarya Iyer; Rebecca Larson; L. Y. Aaron Yung; Kielan Hoch; Alex Malz; John Soltis; Galen Bergsten; Jayashree Behera; Adam Smercina
+p: Torsten Boeker | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/torsten-boeker
+p: Martha Boyer | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/martha-boyer
+p: Thomas M. Brown | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/who-we-are/leadership/tom-brown
+p: Annalisa Calamida | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/annalisa-calamida
+p: Joleen Carlberg | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/joleen-carlberg
+p: Stefano Casertano | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Pierre Chayer | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Marco Chiaberge | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/marco-chiaberge
+p: Gisella De Rosa | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: William Van Dyke Dixon | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/william-van-dyke-dixon
+p: Henry C. Ferguson | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/henry-c-ferguson
+p: Andrew Fox | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/andrew-fox
+p: Ori Fox | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/ori-fox
+p: Andrew Fruchter | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Alex Fullerton | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/alex-fullerton
+p: Mario Gennaro | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/mario-gennaro
+p: David Golimowski | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Karl Gordon | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/karl-gordon
+p: Paul Goudfrooij | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/paul-goudfrooij
+p: Joel D. Green | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/joel-d-green
+p: Norman Grogin | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Alaina Henry | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/alaina-henry
+p: Bryan Holler | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/bryan-holler
+p: Bethan James | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/bethan-james
+p: Susan Kassin | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/susan-kassin
+p: Charles Tony Keyes | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/charles-tony-keyes
+p: Anton Koekemoer | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/anton-koekemoer
+p: Stephanie LaMassa | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/stephanie-lamassa
+p: Steve Lubow | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/steve-lubow
+p: Macarena Garcia Marin | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Brian McLean | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/brian-mclean
+p: Amaya Moro-Martin | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/amaya-moro-martin
+p: James Muzerolle | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/james-muzerolle-page
+p: Ed Nelan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Alberto Noriega-Crespo | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/alberto-noriega-crespo
+p: Colin Norman | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Patrick Ogle | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/patrick-ogle
+p: Brian O'Sullivan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Norbert Pirzkal | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/nor-pirzkal
+p: Marc Rafelski | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/marc-rafelski
+p: Mike Regan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Neill I. Reid | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/who-we-are/leadership/iain-neill-reid
+p: Massimo Robberto | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/massimo-robberto
+p: Russell Ryan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/russell-ryan
+p: Ravi Sankrit | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/ravi-sankrit
+p: Marco Sirianni | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Anand Sivaramakrishnan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Gregory Sloan | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/gregory-sloan
+p: Linda Smith | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/linda-smith
+p: Sangmo Tony Sohn | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/sangmo-tony-sohn
+p: Paule Sonnentrucker | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/paule-sonnentrucker
+p: Remi Soummer | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: John Stansberry | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Louis-Gregory Strolger | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/louis-gregory-strolger
+p: Maurice Te Plate | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Erik J. Tollerud | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/erik-j-tollerud
+p: Kevin Volk | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/kevin-volk
+p: Rick White | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/rick-white
+p: William P. Blair | Giáo sư nghiên cứu (Research Professor) | https://www.stsci.edu/stsci-research/research-directory/william-p-blair
+p: Scott Fleming | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/scott-fleming
+p: Julien H. Girard | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/julien-h-girard
+p: Sarah Kendrew | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/sarah-kendrew
+p: Maximilian Mutchler | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/maximilian-mutchler
+p: Peter Zeidler | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/peter-zeidler
+p: Ray A. Lucas | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/ray-a-lucas
+p: David French | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/david-french
+p: Marjorie Decleir | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/marjorie-decleir
+p: Serge Dieterich | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Nimisha Kumari | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/nimisha-kumari
+p: Mitchell Revalski | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/mitchell-revalski
+p: Kate Rowlands | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Aleksandra Hamanowicz | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/aleksandra-hamanowicz
+p: Emily Rickman | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/emily-rickman
+p: Nikolay Nikolov | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/nikolay-nikolov
+p: Elena Manjavacas | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/elena-manjavacas
+p: Nick Indriolo | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/nick-indriolo
+p: Paul Bennet | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Matilde Mingozzi | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/matilde-mingozzi
+p: Michelle Ntampaka | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Andreea Petric | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Svea Hernandez | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/svea-hernandez
+p: Claire Murray | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Kirsten Larson | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Debopam Som | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/debopam-som
+p: Gagandeep Anand | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/gagandeep-anand
+p: Nicolas Flagey | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/nicolas-flagey
+p: Christian I. Johnson | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/christian-i-johnson
+p: Adrian Lucy | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Roberto Avila | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Matthew Burger | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Joe Filippazzo | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Amy Jones | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Mariarosa Marinelli | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: TalaWanda Monroe | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: David Rodriguez | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Jenna Ryon | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Ananya Sahoo | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Glenn Wahlgren | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Jinmi Yoon | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Brett Morris | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/brett-morris
+p: Christopher Evans | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Javier Sanchez | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Matthew Siebert | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/matthew-siebert
+p: Sanjib Sharma | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Amanda Pagul | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Elizabeth Tarantino | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Amelie Gressier | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Calum Hawcroft | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Melissa Shahbandeh | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Raphael Pourcelot | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Travis Berger | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Stacey Bright | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Lauren Miller | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/lauren-miller
+p: Isaac Spitzer | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Richard Swaters | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Sten Hasselquist | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Sarah Steiger | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Brittany Vanderhoof | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Sapna Mishra | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/sapna-mishra
+p: Adarsh Ranjan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Jimena Rodriguez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Aarynn Carter | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/aarynn-carter
+p: Ian Wong | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/ian-wong
+p: Chamani Gunasekera | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Massimo Griggio | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: James DerKacy | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Alejandro Crespo Gomez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Dario Fadda | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/dario-fadda
+p: Jegug Ih | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Ryan Rickards Vaught | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Farhanul Hasan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/farhanul-hasan
+p: Sebastian Biny | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Rebecca Levy | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/rebecca-levy
+p: Kristen B. Wingfield McQuinn | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/who-we-are/leadership/kristen-b-w-mcquinn
+p: Timothy Brandt | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Ilias Goovaerts | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Alexander Madurowicz | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Mans Holmberg | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Christian Soto | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/christian-soto
+p: Mercedes Lopez-Morales | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Gael Noirot | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Sedona Price | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory/sedona-price
+p: Santosh Harish | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Pierluigi Rinaldi | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/pierluigi-rinaldi
+p: Conor Larison | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Thomas Moore | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Meriem El Yajouri | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Benjamin Gibson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/benjamin-gibson
+p: Vital Guiterrez Fernandez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Maria Jimenez-Donaire | Nghiên cứu viên (Research Scientist) | https://www.stsci.edu/stsci-research/research-directory
+p: Justus Gibson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Tuila Ziliotto | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/tuila-ziliotto
+p: Jamila Taaki | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Christopher Garling | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Samantha Hasler | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Vishal Tiwari | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Zachary Lane | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Amaya Sinha | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory/amaya-sinha
+p: Mona El Morsy | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Tobin Wainer | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Alexa Morales | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Margot Courtoux | Nghiên cứu sinh (Graduate Student) | https://www.stsci.edu/stsci-research/research-directory
+p: Kelly Whalen | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.stsci.edu/stsci-research/research-directory
+p: Mathieu Willems | Nghiên cứu sinh (Graduate Student) | https://www.stsci.edu/stsci-research/research-directory
+
 
 @inst Center for Astrophysics | Harvard & Smithsonian (CfA)
 city: cambridge_ma
 type: institute
-url: https://www.cfa.harvard.edu
+url: https://hco.cfa.harvard.edu/hco-staff/post-doctoral-fellows/
 research: Liên hợp giữa Harvard College Observatory (HCO) và Smithsonian Astrophysical Observatory (SAO) với hơn 850 nhân sự, nghiên cứu từ năng lượng cao (Chandra), quang-hồng ngoại, vô tuyến/milimet (SMA, EHT), lý thuyết & tính toán (ITC) đến vật lý sao, hành tinh và nguyên tử-phân tử.
 coverage: partial
 structure: Tổ chức thành các ban khoa học chính: High Energy Astrophysics (HEA), Optical & Infrared Astronomy (OIR), Radio & Geoastronomy (RG), Theoretical Astrophysics (TA / ITC), Solar, Stellar & Planetary Sciences (SSP), Atomic & Molecular Physics (AMP).
@@ -276,6 +494,57 @@ topics: vật lý thiên văn năng lượng cao, vũ trụ học, NHFP Einstein
 url: https://www.cfa.harvard.edu/people
 src: https://www.cfa.harvard.edu/people ; https://www.stsci.edu/stsci-research/fellowships
 p: Martijn Oei | PD | https://www.cfa.harvard.edu/people
+p: Jake Bennett | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/jake-bennett/?cp-dir-id=2088
+p: Michelle Brann | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/michelle-brann/?cp-dir-id=2088
+p: Kaley Brauer | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/kaley-brauer/?cp-dir-id=2088
+p: Jenny Calahan | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/jenny-calahan/?cp-dir-id=2088
+p: Juliana Cherston | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/juliana-cherston/?cp-dir-id=2088
+p: Richard Cloete | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/richard-cloete/?cp-dir-id=2088
+p: Timothy Cunningham | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/timothy-cunningham/?cp-dir-id=2088
+p: Laura Mai Hien Domine | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/laura-mai-hien-domine/?cp-dir-id=2088
+p: Paola Dominguez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/paola-dominguez/?cp-dir-id=2088
+p: Cristhian Garcia Quintero | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/cristhian-garcua-quintero/?cp-dir-id=2088
+p: Delilah Gates | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/delilah-gates/?cp-dir-id=2088
+p: Matthew Heydeman | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/matthew-heydeman/?cp-dir-id=2088
+p: Daichi Hiramatsu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/daichi-hiramatsu/?cp-dir-id=2088
+p: Sarah Jeffreson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/sarah-jeffreson/?cp-dir-id=2088
+p: Yifei Jin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/yifei-jin/?cp-dir-id=2088
+p: Prashant Kocherlakota | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/prashant-kocherlakota/?cp-dir-id=2088
+p: Harsh Kumar | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/harsh-kumar/?cp-dir-id=2088
+p: Scott Lucchini | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/scott-lucchini/?cp-dir-id=2088
+p: Elena Meskhidze | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/elena-meskhidze/?cp-dir-id=2088
+p: Yueying Ni | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/yueying-ni/?cp-dir-id=2088
+p: Anya Nugent | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/anya-nugent/?cp-dir-id=2088
+p: Daniel Palumbo | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/daniel-palumbo/?cp-dir-id=2088
+p: Aleksandr Plavin | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/aleksandr-plavin/?cp-dir-id=2088
+p: Conor Ransome | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/conor-ransome/?cp-dir-id=2088
+p: Tingting Reid | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/tingting-reid/?cp-dir-id=2088
+p: Angelo Ricarte | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/angelo-ricarte/?cp-dir-id=2088
+p: Romy Rodriguez-Martinez | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/romy-rodriguez-martinez/?cp-dir-id=2088
+p: Atul Sharma | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/atul-sharma/?cp-dir-id=2088
+p: Kung-Yi Su | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/kung-yi-su/?cp-dir-id=2088
+p: Fengwu Sun | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/fengwu-sun/?cp-dir-id=2088
+p: Patrick Tamburo | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/patrick-tamburo/?cp-dir-id=2088
+p: Dian Triani | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/dian-triani/?cp-dir-id=2088
+p: James Trussler | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/james-trussler/?cp-dir-id=2088
+p: Yu Tsuneto | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/yu-tsuneto/?cp-dir-id=2088
+p: Clara Verges | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/clara-verges/?cp-dir-id=2088
+p: Evita Verheijden | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/evita-verheijden/?cp-dir-id=2088
+p: Rongxiu Wu | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/rongxiu-wu/?cp-dir-id=2088
+p: Oliver Zier | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/oliver-zier/?cp-dir-id=2088
+p: Phillip Cargile | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/phillip-cargile/?cp-dir-id=2091
+p: Marion Dierickx | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/marion-dierickx/?cp-dir-id=2091
+p: Jason Eastman | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/jason-eastman/?cp-dir-id=2091
+p: Razieh Emami Meibody | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/razieh-emami-meibody/?cp-dir-id=2091
+p: Jaesub Hong | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/jaesub-hong/?cp-dir-id=2091
+p: Benjamin Johnson | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/benjamin-johnson/?cp-dir-id=2091
+p: Elettra Piacentino | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/elettra-piacentino/?cp-dir-id=2091
+p: Mahesh Rajappan | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/mahesh-rajappan/?cp-dir-id=2091
+p: Vadim Semenov | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/vadim-semenov/?cp-dir-id=2091
+p: Gerhard Sonnert | Nghiên cứu viên (Research Scientist) | https://hco.cfa.harvard.edu/directory/gerhard-sonnert/?cp-dir-id=2091
+p: Patricia Udomprasert | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/patricia-udomprasert/?cp-dir-id=2091
+p: Peter Williams | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://hco.cfa.harvard.edu/directory/peter-williams/?cp-dir-id=2091
+
 
 @inst NSF NOIRLab
 city: tucson
@@ -560,7 +829,7 @@ pp: PD | James Beattie; Andrea Caputo; Nianyi Chen; Mark Ho-Yeuk Cheung; Biwei D
 @inst SETI Institute
 city: mountain_view
 type: institute
-url: https://www.seti.org/
+url: https://www.seti.org/scientists/
 research: Tìm kiếm trí tuệ ngoài Trái Đất (SETI), sinh học vũ trụ, ngoại hành tinh, thiên văn hành tinh, sao băng và khoa học dữ liệu vũ trụ; quy tụ hơn 100 nhà khoa học tại Carl Sagan Center for Research.
 coverage: partial
 structure: Gồm ban lãnh đạo viện và Carl Sagan Center for Research với các nhóm nghiên cứu đa ngành sử dụng đài vô tuyến (ATA, VLA) và kính thiên văn không gian.
@@ -585,6 +854,7 @@ topics: SETI, sinh học vũ trụ, ngoại hành tinh, đĩa tiền hành tinh,
 url: https://www.seti.org/our-experts
 src: https://www.seti.org/ ; https://www.seti.org/our-experts
 pp: PD | L. Felipe Benites; Genesis Berlanga; Dshang Deng; Isabel Angelo; Anastasia Yanchilina; Wael Farah
+
 
 @inst American Museum of Natural History (AMNH) – Dept. of Astrophysics
 city: new_york
@@ -695,8 +965,9 @@ src: https://www.jhuapl.edu/work/sec/civil-space-flight/people ; https://www.jhu
 pp: GD | Robert Braun; Jason Kalirai; Ed Reynolds
 pp: TN | Nancy Chabot; Slava Merkin
 pp: NCV | Nour Raouafi; Ralph McNutt; Andy Cheng; Elizabeth Turtle; Olivier Barnouin; Brett Denevi; Kathleen Craft; Terik Daly; Neil Dello Russo; Kevin Stevenson; Erin May; Andy Rivkin; Carolyn Ernst; Karl Hibbitts; Noam Izenberg; Carey Lisse; Reza Ashtari; Dana Hurley; Harry Arnold
-p: Connor O'Brien | PD | https://www.jhuapl.edu/
+p: Connor O'Brien | PD | https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
 x: Charles L. Bennett | LK | https://www.jhuapl.edu/
+
 
 @inst LIGO Hanford Observatory
 city: richland_wa
@@ -735,6 +1006,7 @@ url: https://www.ligo.caltech.edu/page/contact
 src: https://www.ligo.caltech.edu/page/contact
 p: Joseph Giaime | GD | https://www.ligo.caltech.edu/page/contact
 pp: NCV | Stuart Aston; James D. Barker; Joseph Betzwieser; Dripta Bhattacharjee; Vladimir Bossilkov; Josh Collins; Robert Cottingham; Anamaria Effler; Danielle Ellsworth; William Frischhertz; Valery Frolov; Michael Fyffe; Dwayne Giardina; Pricilla Godbey; Kenzel Greeves; Joe Hanson; Karla Elizabeth Ramirez; Sophia Crook; Willie Hawkins; Matthew Carl Heintze; Brent Hymel
+
 
 @inst U.S. Naval Observatory (USNO)
 city: washington_dc

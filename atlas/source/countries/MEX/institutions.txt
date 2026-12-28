@@ -3,7 +3,7 @@
 @inst UNAM – Instituto de Astronomía (IA-UNAM, Ciudad Universitaria)
 city: cdmx
 type: institute
-url: https://astronomia.unam.mx/
+url: https://astronomia.unam.mx/directorio/
 research: Thiên văn học ngoài thiên hà và vũ trụ học, vật lý thiên văn năng lượng cao, sao đặc, môi trường liên sao, dòng khí vật lý thiên văn, động lực học thiên hà, thiết bị thiên văn.
 coverage: partial
 structure: Viện Nghiên cứu Thiên văn đầu ngành thuộc Đại học Tự trị Quốc gia Mexico (UNAM), trụ sở chính tại Ciudad Universitaria; quản lý các bộ môn DAEC, DAGP, DEMI, DATA, Bộ môn Thiết bị thiên văn (DI) và các đài quan sát quốc gia (OAN-SPM, OAN-Tonantzintla).
@@ -46,40 +46,128 @@ p: Luis Alberto Garma Oehmichen | Đại diện học viên tiến sĩ (Comité 
 pp: NCS | Alan Nicolás Ortega; Ana Valeria Beltrán Sánchez; Brenda Karytza Montiel Ramírez; Dailer Rolando Fontisiella Morell; Daniel Giovanny Salazar Santiago; Diego García Aguilar; Eduardo Teofilo Salvador; Julián Esteban Becerra Bernal; Omar de Jesus Cabrera Rosas; Santiago Páez Avendaño; Yeny Garay Solis
 p: Shannon Rosslyn Escoto Navarro | Đại diện học viên thạc sĩ (Comité Académico); THS | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-miembros-del-comite-academico/
 
+
 @inst UNAM – Instituto de Ciencias Nucleares (ICN)
 city: cdmx
 type: institute
-url: https://www.nucleares.unam.mx/
+url: https://software.nucleares.unam.mx/directorio/estudiantes
 research: Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học lý thuyết và quan sát (năng lượng tối, vật chất tối), vật lý thiên văn năng lượng cao, tia tương đối tính và vật lý hạt thiên văn (neutrino, tia vũ trụ, GRB).
 coverage: partial
 structure: Ba bộ môn nghiên cứu liên quan trực tiếp: Departamento de Gravitación y Teoría de Campos, Departamento de Astrofísica, Relatividad y Plasmas và Departamento de Física de Altas Energías thuộc ICN-UNAM.
-structureUrl: https://www.nucleares.unam.mx/
+structureUrl: https://software.nucleares.unam.mx/directorio/estudiantes
 scope: Đã tổng hợp 31 nhà nghiên cứu thuộc các bộ môn Gravitación y Teoría de Campos (15), Astrofísica, Relatividad y Plasmas (10) và nhóm vật lý hạt thiên văn thuộc Física de Altas Energías (6) theo danh bạ ICN-UNAM (12/2026); chưa gồm posdoc và NCS.
 
 #unit Departamento de Gravitación y Teoría de Campos
 parent: ICN-UNAM
 topics: Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học, lý thuyết dây và hấp dẫn lượng tử.
-url: https://www.nucleares.unam.mx/
-src: https://www.nucleares.unam.mx/
-p: Wolfgang Peter Bietenholz | Phụ trách bộ môn; NCV | https://www.nucleares.unam.mx/
-p: Celia Escamilla Rivera | Trưởng bộ môn (kết nối nghiên cứu vũ trụ học); NCV | https://www.nucleares.unam.mx/
+url: https://software.nucleares.unam.mx/directorio/estudiantes
+src: https://software.nucleares.unam.mx/directorio/estudiantes
+p: Wolfgang Peter Bietenholz | Phụ trách bộ môn; NCV | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Celia Escamilla Rivera | Trưởng bộ môn (kết nối nghiên cứu vũ trụ học); NCV | https://software.nucleares.unam.mx/directorio/estudiantes
 pp: NCV | Alberto Güijosa Hidalgo; Alexandre V. Turbiner; Chryssomalis Chryssomalakos; Christopher Rhodes Stephens Stephens; Daniel Sudarsky Saionz; Darío Núñez Zúñiga; Edgar Gasperín García; Hernando Quevedo Cubillos; Lucía Gómez Córdova; Miguel Alcubierre Moya; Néstor Enrique Ortiz Madrigal; Roberto Allan Sussman Livovsky; Yuri Bonder Grimberg
 
 #unit Departamento de Astrofísica, Relatividad y Plasmas
 parent: ICN-UNAM
 topics: Vật lý thiên văn plasma, tia tương đối tính, GRB, siêu tân tinh, astrobiology và động lực học thiên hà.
-url: https://www.nucleares.unam.mx/
-src: https://www.nucleares.unam.mx/
-p: Fabio De Colle | Trưởng bộ môn Astrofísica, Relatividad y Plasmas; NCV | https://www.nucleares.unam.mx/
+url: https://software.nucleares.unam.mx/directorio/estudiantes
+src: https://software.nucleares.unam.mx/directorio/estudiantes
+p: Fabio De Colle | Trưởng bộ môn Astrofísica, Relatividad y Plasmas; NCV | https://software.nucleares.unam.mx/directorio/estudiantes
 pp: NCV | Alejandro Cristián Raga Rasmussen; Alejandro Esquivel Salazar; Antígona Segura Peralta; Ary Rodríguez González; Diego López Cámara Ramírez; Juan Claudio Toledo Roy; Pablo Velázquez Brito; Paola Domínguez Fernández; Verónica Lora Castellanos
 
 #unit Departamento de Física de Altas Energías (Astropartículas)
 parent: ICN-UNAM
 topics: Hạt thiên văn, neutrino vũ trụ, tia vũ trụ, tia gamma (GRB) và hiện tượng học năng lượng cao.
-url: https://www.nucleares.unam.mx/
-src: https://www.nucleares.unam.mx/
-p: Alexis Armando Aguilar Arévalo | Trưởng bộ môn Física de Altas Energías; NCV | https://www.nucleares.unam.mx/
+url: https://software.nucleares.unam.mx/directorio/estudiantes
+src: https://software.nucleares.unam.mx/directorio/estudiantes
+p: Alexis Armando Aguilar Arévalo | Trưởng bộ môn Física de Altas Energías; NCV | https://software.nucleares.unam.mx/directorio/estudiantes
 pp: NCV | Gustavo Adolfo Medina Tanco; Juan Carlos D'Olivo Sáez; Luis Fernando Urrutia Ríos; Lukas Nellen Filla; Sarira Sahu
+p: Adrián Lara Tlaxcala | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Aldo Zetina Lopez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Antonio Paz | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Anuar Idrissov | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Bryan Eduardo Martínez Pastor | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Carlos Andrés Velásquez Escamilla | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Claudio Alejandro Fuentes Carreón | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Daniel Alejandro Bonilla Moreno | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: David Alejandro Araiza Pérez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: David Alexander Romero Fierro | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: David Turcio Maya | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Diana Estrella Trujillo | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Diana Itzel Páez Sánchez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Diego Martínez Montiel | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Diego Uriel Real Arroyo | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Dushmanta Sahu | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Edgar Josuee Díaz Carriedo | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Eduardo Alberto Suárez Pérez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Emilio Natera Mirafuentes | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Erick Lopez Miranda | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Erika Alquicira Peláez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Gabriela Santibañez Rivero | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Hugo Alberto Jiménez Bahamón | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jesus Eduardo Muñoz Mendez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jesús Alfonso Segura Landa | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jesús David Carrillo Santamaría | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jhonnayker David Paredes Marquez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Joan Aitor Austrich Olivares | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jorge Alberto Osorio Caballero | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jorge Alberto Peralta Ángeles | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jorge Iván Castorena Gómez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jorge Yahir Mio Pacherre | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jose Carlos Joaquin Altamirano | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Jose Miguel Ladino Mendez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Joshua Barrientos Carrizal | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Josué Fabián Díaz Aguilar | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Josué Guillermo Mateos Trujillo | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: José Armando Robles Sánchez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: José Ignacio Mateos López | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: José Isaac González Carbajal | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: José Luis Camarillo Tafoya | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Juan Alberto Reyes Alcántara | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Juan Antonio Cañas Palomeque | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Juan Camilo Osorio Tascon | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Julio Armando Mojica Zarate | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Karla Guadalupe González Medina | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Karla Montserrat Vargas Rojas | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Kassandra Salguero Martínez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Laura Helena González Trueba | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Leonardo Medel Onofre | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Lucía Adriana González López | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Luis Amilli Zárate Calatayud | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Luis Carlos Parra Lara | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Luis Eduardo Sosa Arias | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Marco Antonio Ugalde Valdés | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Mario Israel Hernandez Alva | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Marisol Chávez Estrada | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Martín Alejandro Ibarra Meneses | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: María Luisa Ramírez Vázquez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Miguel Ángel Montoya Pérez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Omar Alejandro Díaz Caballero | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Oscar Adrián Ramírez Kantun | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Oscar Guzmán Juárez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Osmar Eliel López Pérez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Rodrigo Guzmán Castro | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Rodrigo Martinez Baltezar | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Rodrigo Morales Cabrera | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Samuel Corona Aquino | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Sandino Estrada Dorado | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Santiago Bernal Langarica | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Saúl Ambriz Arévalo | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Tonatiuh Tecandy Moctezuma Quistian | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Uri Carachure Gomez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Uriel Aguilar Fernandez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Valentina Rascón Barajas | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Victor Vázquez Campos | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Victoria Ledesma Basave | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Yanet González Alonso | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Yeeimi Aylin Esquivel Lozano | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Youssef Sarkis Mobarak | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Mauricio Ortega Díaz | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Cindy Mariella Castellón Salguero | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Luis Alberto Arcos Rojas | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: X Rabish | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Eduardo Calep Velázquez López | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+p: Abril Montserrath Vargas Jiménez | Nghiên cứu viên (Research Scientist) | https://software.nucleares.unam.mx/directorio/estudiantes
+
 
 @inst UNAM – Instituto de Física (IFUNAM)
 city: cdmx
@@ -280,10 +368,151 @@ pp: PD | Alejandra Lugo-Aranda; Ezequiel Manzo Martínez; Francisco David Ruiz E
 #unit Nghiên cứu sinh
 parent: IA-UNAM
 topics: Sao tiến hóa, tinh vân hành tinh và vật lý thiên văn sao (Grupo de Estudios de Estrellas Evolucionadas – G3E).
-url: https://astrosen.unam.mx/
-src: https://astrosen.unam.mx/
+url: https://astronomia.unam.mx/directorio/
+src: https://astronomia.unam.mx/directorio/
 pp: NCS | Amairani León García; Diego Osvaldo Ochoa de la Cruz; Federico Soto Badilla; Marissa Krystal Nava Botello
 pp: THS | Alexa Friederich Hidalgo; Gustavo Adolfo García Pérez; Iridian Daniela Castrejón Hernández; Luis Felipe Luna Niño
+p: Montiel Ramírez Brenda Karytza | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Páez Avendaño Santiago | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Teofilo Salvador Eduardo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Becerra Bernal Julián Esteban | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Beltrán Sánchez Ana Valeria | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Nicolás Ortega Alan | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Rodríguez Flores Emanuel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Raquel Baza Medina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Estephanie García Hernández | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Nancy Jenaro Ballesteros | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Hilario Texcahua Escobar | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Angulo Valdez Camila | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Arenas Soní Ángel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Castañeda Carlos Lesly Corina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ortiz Jiménez Juan Pablo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Rangel Anita Erick Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Velasco Castillo Omar Elías | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Andrés Jorge Bryan Alexis | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mirón Enríquez Pedro Elías | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Núñez Trigueros Daniel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Barrero González David | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Carreón González María Fernanda | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Sandoval Orozco Rodrigo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Fraija Castellanos Sara Mercedes | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mora Zamora Iván | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Salazar Santiago Daniel Giovanny | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Garay Solis Yeny | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Garcia Aguilar Diego | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Garnica Luna Karla | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Osorio Archila Joselyn Mabel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Benadalid Pacari Tania Nohely | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: García Pérez Gustavo Adolfo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: González Barrón Sergio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Hernández Aburto Itzarel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Zepeda Vargas Corina Eugenia | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Jahangiri Esfandiar | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Luna Niño Luis Felipe | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mera Valverde Daniel Felipe | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: García Parra Joel Alberto | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Márquez Méndez Inés Fabiola | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Enríquez Hernández Vanessa | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Hernández Díaz Cinthia Guadalupe | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Caballero Villegas Ramon | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Segura Piña Clemente Daniel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Villanueva Magaña Juan Carlos | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Arangure Chong Oskar Francisco | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Botello Nava Marissa Krystal | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Villa Durango Monica Alejandra | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Soto Badilla Federico | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Arcos Rojas Luis Alberto | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Joaquin Altamirano Jose Carlos | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Paredes Marquez Jhonnayker David | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mora Chaverri Alexander Andrés | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Idrissov Anuar | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ladino Mendez Jose Miguel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Alquicira Peláez Erika | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Carrillo Santamaría Jesús David | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: González Carbajal José Isaac | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Osorio Caballero Jorge Alberto | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vargas Rojas Karla Montserrat | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Lozano Torres José Agustín | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Serna Franco José Erandi | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vázquez Uribe Jimena | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Pérez Rivera Marco Antonio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Orozco Sánchez Esteban Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Aguirre Gutiérrez Cesar David | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Chury Shubham Tushar | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Reyes Cabañas Roberto | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Rivera Pérez Juan Fernando | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Quintero Ortega Valeria | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Juárez Gama Mariana | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Salinas Cornejo Javiera | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vilchis Alcantar Omar | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Cuazoson Gómez Jetzael | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vega Gutiérrez Miguel Ángel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Gallardo Acevedo Adriana | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: González Servín Mauricio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vasquez Torres Diego Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Gómez Miller Brissa | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Gutiérrez Dávila Karla Alejandra | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Chim Ramírez Karol Angélica | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Bautista Rodríguez Daniel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Navarrete Mila Metzli | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ramírez Ibáñez Diana Regina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Noriega Fernández Víctor Manuel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: López Rojas Juan José | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Melvin Brandon Gómez Yllescas | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Julio Cesar Huillca Huillca | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Víctor Ezequiel Martínez Cruz | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Rodrigo Yael Rubio Ortiz | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Jesús Fernando Ramírez Hernández | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Anaya Sánchez Rodrigo Aurelio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Blank Hernández Javier Sebastián | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Gutiérrez Cabrera Fernando | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Jurado Quiñones Dalia Lorena | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Martínez Peralta Roberto Emiliano | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mateo Gómez Samantha Carolina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Sanabria Alonso Bella Abigail | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Sánchez Méndez Zenaida Berenice | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Serrano Félix Luis Daniel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Urrutia Amaro Roberto Carlos | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Martínez Reyes Frida Lizbeth | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Tapia Alanis Daniel Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Acosta Viramontes Eusebio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: González Franco Leonardo Missael | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Montalvo Lara Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ramírez Mendoza Carolina Yeraldin | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vázquez Loreto Pablo Sebastian | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Velásquez Navar Adamary | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Yazmin Torres Montana | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: González Campista Ana Vanessa | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ledesma Ramírez Andrés | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: León García Amairani | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Martínez Rivas Lucía | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Montoya Olivo Alberto Emiliano | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ruiz Hernández Ricardo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Hernández Méndez José Luis | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Perales Aguilera Emmanuel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Pardavé Allande Pablo Sebastián | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Herrera Tinoco Valeria | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Mejía Nava Alan Roberto | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: López Lima Eduardo | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Páez Sánchez Diana Itzel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Real Arroyo Diego Uriel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Aline Pereyra Flores | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Celedón Hernández Nicolás | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Jesús Valencia Matthew | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Jorge García Corona | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Maranan García Leomar Alejandro | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Ochoa Ibarra José Antonio | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Padilla López Paulina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Vasquez Barrios Selma Adriana | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Yucra Olivera José Armando | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Cardona Ortiz Viviana Itzel | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Tubal Caín Navarro Ruiz | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Quiroz Arnez Eduardo Moyses | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Delgado Soria Ana Paola | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Muñoz Castrejón Irving | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Gallegos Rodríguez Nadia Karina | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+p: Rodríguez Ruiz Vanessa Lizbeth | Nghiên cứu sinh (Graduate Student) | https://astronomia.unam.mx/posgrado-astrofisica-cu/directorio-alumnos-cu/
+
 
 @inst Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE) – Coordinación de Astrofísica
 city: tonantzintla
@@ -456,19 +685,19 @@ p: Iván Margarito Álvarez Ríos | Tiến sĩ IFM-UMSNH (03/2025), cộng tác 
 @inst Universidad de Guanajuato – Departamento de Astronomía (DAUG)
 city: guanajuato
 type: university
-url: https://www.astro.ugto.mx/
+url: http://www.astro.ugto.mx/index.php/departamento-de-astronomia/personal-academico
 research: Thiên văn ngoài thiên hà, cụm và siêu cụm thiên hà, cấu trúc quy mô lớn của vũ trụ, AGN, vật lý thiên văn sao và đĩa bồi tụ.
 coverage: full
 structure: Khoa Thiên văn học tại cơ sở Guanajuato; đào tạo Thạc sĩ và Tiến sĩ Vật lý thiên văn, đồng thời kết nối với dự án LSST/Vera C. Rubin và DESI.
-structureUrl: https://www.astro.ugto.mx/
+structureUrl: http://www.astro.ugto.mx/index.php/departamento-de-astronomia/personal-academico
 scope: Đủ danh sách 10 giáo sư/nghiên cứu viên chính thức, 1 posdoc (từ 01/2026), 30 NCS tiến sĩ (gồm các khóa 23ª–27ª nhập học 2024–2026) và 5 học viên thạc sĩ đang theo học (khóa 28ª–31ª) (tổng 46 người) theo trang DAUG và mục Posgrado (12/2026).
 
 #unit Departamento de Astronomía (Investigadores)
 parent: Universidad de Guanajuato
 topics: Thiên văn ngoài thiên hà, cụm thiên hà, AGN, vô tuyến thiên văn, vật lý sao.
-url: https://www.astro.ugto.mx/
-src: https://www.astro.ugto.mx/
-p: Heinz Andernach | EM | https://www.astro.ugto.mx/
+url: http://www.astro.ugto.mx/index.php/departamento-de-astronomia/personal-academico
+src: http://www.astro.ugto.mx/index.php/departamento-de-astronomia/personal-academico
+p: Heinz Andernach | EM | http://www.astro.ugto.mx/index.php/departamento-de-astronomia/personal-academico
 pp: GS | Héctor Bravo Alfaro; César A. Caretta; Roger Coziol; Dennis Jack; Solai Jeyakumar; Erick Nagel Vega; Carlos A. Rodríguez-Rico; Juan Pablo Torres Papaqui; Miguel Angel Trinidad Hernández
 
 #unit Post-Docs, Estudiantes de Doctorado y Maestría
@@ -479,6 +708,7 @@ src: https://www.astro.ugto.mx/index.php/posgrado ; https://www.astro.ugto.mx/
 p: Karla Alejandra Cutiva Álvarez | PD | https://www.astro.ugto.mx/index.php/posgrado
 pp: NCS | Abdías Morales Vargas; Adrián Enrique Duarte Ponce; Aitor Carlos Robleto Orús; Andrea Rodríguez Yáñez; Azalea Esmeralda Salazar Zárate; Carlos Jared Figueroa; Clarissa Isabel Aviles Niebla; Edwin Andrés Quintero Salazar; Emmanuel Acosta Espinoza; Faiber Danilo Rosas Portilla; Fernando Jesús Romero Cruz; Harold Edinson Viveros Delgado; Holman Daniel Quintero Salazar; Iris del Carmen Santiago Bautista; Jairo Alberto Mendoza Vargas; Jennyfer Grisales Casadiegos; Jim Gerardo Acosta Angulo; Johan Manuel Zúñiga Collazos; Lauren Melissa Flor Torres; Luis Alberto Rubio Dávila; Luis Fernando Madrigal Ayala; Maria Fernanda La Rotta Wilches; Martha Margarita López Gutiérrez; Missael Alejandro Hernández Huerta; Oscar Eduardo Corzo Domínguez; Paulina Roco Avilez; Raquel Nohemy Mejía Espinoza; Sandra Judith González Enríquez; Sebastián Camilo Morales Gutiérrez; Yoganarasimhan Venkatapathy
 pp: THS | Julieta Osorio Capera; Lizette Prieto Gasca; María José Castillo Netzahual; Midiam Daniela Duarte Jacobo; Vanessa Piedrahita Castro
+
 
 @inst Universidad de Guanajuato – División de Ciencias e Ingenierías, Campus León (Cosmología y Gravitación)
 city: leon

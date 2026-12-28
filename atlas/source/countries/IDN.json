@@ -1,0 +1,135 @@
+{
+ "cities": [
+  {
+   "id": "bandung",
+   "city": "Bandung",
+   "coordinates": [
+    107.61,
+    -6.91
+   ],
+   "institutions": [
+    {
+     "name": "Institut Teknologi Bandung (ITB) — Astronomy Study Program (Bosscha Observatory)",
+     "type": "institute",
+     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+     "url": "https://as.itb.ac.id/lecturer/",
+     "coverage": "partial",
+     "structure": "Institut Teknologi Bandung (ITB) — Astronomy Study Program (Bosscha Observatory).",
+     "structureUrl": "https://as.itb.ac.id/lecturer/",
+     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+       "url": "https://as.itb.ac.id/lecturer/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anton Timur Jaelani",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Fargiza Abdan Malikul Mulki",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Ferry Mukharradi Simatupang",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Hesti Retno Tri Wulandari",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Lucky Puspitarini",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Mochamad Ikbal Arifyanto",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Premana Wardayanti Premadi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Yayan Sugianto",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Budi Dermawan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Dhani Herdiwijaya",
+          "role": "Giáo sư (Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Endang Soegiartini",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Taufiq Hidajat",
+          "role": "Giáo sư (Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Chatief Kunjaya",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Evan Irawan Akbar",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Hakim Luthfi Malasan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Kiki Vierdayanti",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         },
+         {
+          "name": "Muhamad Irfan Hakim",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://as.itb.ac.id/lecturer/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://as.itb.ac.id/lecturer/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IDN",
+ "checked": "2026-12-28",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
