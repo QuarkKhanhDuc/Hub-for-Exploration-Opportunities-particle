@@ -290,11 +290,11 @@ p: Philippe Crochet | Directeur de thèse (theses.fr) | https://lpc-clermont.in2
 city: orsay
 type: institute
 url: https://www.ijclab.in2p3.fr/
-research: Pôle vật lý thiên văn và vũ trụ học: sóng hấp dẫn (Virgo, LISA), CMB, Euclid, LSST/Rubin.
-coverage: leaders
-structure: 
-structureUrl: https://www.ijclab.in2p3.fr/
-scope: Theo bài chào năm mới 2026 của ban giám đốc và tin Đại học Paris-Saclay.
+research: Vật lý hạt thiên văn, vũ trụ học và thiên văn đa thông điệp, từ tia gamma và tia vũ trụ đến sóng hấp dẫn, CMB và LSST/Rubin.
+coverage: partial
+structure: Pôle Astroparticules, Astrophysique et Cosmologie (A2C).
+structureUrl: https://a2c.ijclab.in2p3.fr/
+scope: Danh sách công khai của A2C kết hợp với sơ đồ tổ chức ngày 23/05/2025. Vai trò tại thời điểm có nguồn được ghi theo từng nhóm.
 
 #unit Ban giám đốc và trưởng mảng
 kind: Nhóm nghiên cứu
@@ -303,9 +303,120 @@ topics: Phòng thí nghiệm "hai vô hạn" lớn nhất Pháp (gộp 5 phòng 
 url: https://www.ijclab.in2p3.fr/
 src: https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
 p: Achille Stocchi | Giám đốc | https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
-p: Bartjan Van Tent | Giám đốc khoa học phụ trách mảng (từ 06/2026, thay Mikael Urban) | https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
+p: Bartjan van Tent | Giảng viên và nhà nghiên cứu vũ trụ học | https://orcid.org/0009-0005-2319-5255
 p: David Verney | Giám đốc khoa học mảng Hạt nhân (2026–2028) | https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
 p: Louis Fayard | Giám đốc nghiên cứu danh dự CNRS; viện sĩ Viện Hàn lâm Khoa học (2026) | https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
+
+#unit Astrophysique et cosmochimie (A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Thiên văn gamma, tia vũ trụ, tổng hợp hạt nhân, hóa học thiên văn và vi thiên thạch.
+url: https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/
+src: https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/ ; https://indico.ijclab.in2p3.fr/event/12280/contributions/39525/attachments/26412/39190/VisiteM2AADC_AC_2025.pdf ; https://www.in2p3.cnrs.fr/fr/personne/vincent-tatischeff-0 ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Vincent Tatischeff | Giám đốc nghiên cứu CNRS, trưởng nhóm | https://www.in2p3.cnrs.fr/fr/personne/vincent-tatischeff-0
+p: Cécile Engrand | Giám đốc nghiên cứu CNRS, phó trưởng nhóm | https://gdr-pilse.cnrs.fr/equipe/
+p: Marin Chabot | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Alain Coc | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Lucie Delauche | Nhân sự kỹ thuật, phụ trách kỹ thuật MYRTHO | https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/
+p: Clarisse Hamadache | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Georges Slodzian | Giáo sư danh dự | https://www.academie-sciences.fr/georges-slodzian
+p: Sally Hankache | Nghiên cứu sinh (2025–2028) | https://indico.in2p3.fr/event/37758/attachments/100134/155454/Book%20of%20Abstract%20-%20Elbereth%202026.pdf#page=18
+
+#unit Astroparticules de haute énergie (APHE, A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Tia vũ trụ năng lượng siêu cao, thiên văn gamma, Pierre Auger và CTAO.
+url: https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/
+src: https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/ ; https://indico.ijclab.in2p3.fr/event/14393/contributions/ ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Olivier Deligny | Trưởng nhóm APHE, tham gia DDM | https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/
+p: Jonathan Biteau | Phó trưởng nhóm | https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/
+p: Federica Bradascio | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Coline Dubos | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Piera Luisa Ghia | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Julian Hamo | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Quentin Luce | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Anastasiia Mikhno | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Tiina Suomijärvi | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+
+#unit Fond diffus cosmologique (CMB, A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Phân cực nền vi sóng vũ trụ, LiteBIRD, Planck và Simons Observatory.
+url: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+src: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/ ; https://cmb.ijclab.in2p3.fr/index.php/Main/People ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Xavier Garrido | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+p: Sophie Henrot-Versillé | Giám đốc nghiên cứu CNRS | https://osups.universite-paris-saclay.fr/sophie-henrot-versille-medaillee-dargent-cnrs-2026/
+p: Thibaut Louis | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+p: Matthieu Tristram | Nhà nghiên cứu, trưởng nhóm | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+p: Léo Vacher | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+p: Clément Leloup | Nghiên cứu sau tiến sĩ (2025–2027) | https://db.ipmu.jp/member/personal/7013en.html
+p: Merry Duparc | Nghiên cứu sinh (2024–2027) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/
+p: Élise Goutaudier | Nghiên cứu sinh (từ 2026) | https://cmb.ijclab.in2p3.fr/index.php/Main/People
+p: Léo Werozub | Nghiên cứu sinh (từ 2026) | https://cmb.ijclab.in2p3.fr/index.php/Main/People
+
+#unit Énergie noire — Rubin/LSST (A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Năng lượng tối, hiệu chuẩn quang trắc và dịch đỏ quang trắc của thiên hà.
+url: https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/
+src: https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/ ; https://a2c.ijclab.in2p3.fr/en/category/a2c-en/ ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Sylvie Dagoret-Campagne | Nhà nghiên cứu, trưởng nhóm | https://a2c.ijclab.in2p3.fr/author/dagoret/
+p: Jean-Éric Campagne | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/
+p: Jérémy Neveu | Giảng viên (maître de conférences) | https://users.ijclab.in2p3.fr/jeremyneveu/
+p: Julien Peloton | Kỹ sư nghiên cứu khoa học dữ liệu (LSST/FINK và CMB) | https://cmb.ijclab.in2p3.fr/index.php/Main/People
+p: Marc Moniez | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Enya Van den Abeele | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+
+#unit Détection directe de matière noire (DDM, A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Tìm kiếm trực tiếp vật chất tối bằng CCD của DAMIC-M và tìm axion với MADMAX.
+url: https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/
+src: https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/ ; https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/ddm-damic-m/ ; https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/ ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Xavier Bertou | Trưởng nhóm | https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/
+p: Mohammed Abdillah | Thành viên tham gia từ khối Máy gia tốc | https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/
+p: Thibaut Houdy | Giảng viên, tham gia MADMAX | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/
+p: Yoann Kermaidic | Nhà nghiên cứu CNRS, tham gia MADMAX | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/
+p: Akira Miyazaki | Kỹ sư nghiên cứu, tham gia MADMAX | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/
+
+#unit Ondes gravitationnelles (OG, A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Virgo, LIGO, Einstein Telescope và theo dõi đa thông điệp bằng GRANDMA và SVOM.
+url: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+src: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/ ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Manuel Andia | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Sarah Antier | Nhà thiên văn CNAP | https://sarahantier.eu/index.php/cv/
+p: Tito Dal Canton | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: François Glotin | Giáo sư | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Patrice Hello | Giáo sư, trưởng nhóm | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Angélique Lartaux | Nhà nghiên cứu, phó trưởng nhóm | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Nicolas Leroy | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Vincent Loriette | Nhà nghiên cứu | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Florent Robinet | Nhà nghiên cứu CNRS | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/florent-robinet-en/
+p: Aymeric van de Walle | Thành viên tham gia từ khối Kỹ thuật | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Roman Le Montagner | Nghiên cứu sau tiến sĩ (2025–2027) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Alex Jacquesson | Nghiên cứu sinh (2025–2028) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Thomas Jacquot | Nghiên cứu sinh (2024–2027) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Noam Letocart | Nghiên cứu sinh (2025–2028) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+p: Fangfei Liu | Nghiên cứu sinh (2025–2028) | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/
+
+#unit Astroparticules — Détecteurs à l’état solide (ASSD, A2C)
+kind: Nhóm nghiên cứu
+parent: IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie
+topics: Máy dò lạnh cho vật lý neutrino và vật chất tối, CUPID và Ricochet.
+url: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/
+src: https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/ ; https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Andrea Giuliani | Trưởng nhóm | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/
+p: Stefanos Marnieros | Phó trưởng nhóm | https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/
+p: Mariia Buchynska | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Jiaxuan Cao | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Pierre de Marcillac | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Louis Dumoulin | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Claire Marrache | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Jean-Antoine Scarpaci | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Shamashis Sengupta | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
+p: Roberto Serino | Thành viên nhóm (sơ đồ A2C 05/2025) | https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf
 
 @inst ISMO — Institut des Sciences Moléculaires d'Orsay
 city: orsay

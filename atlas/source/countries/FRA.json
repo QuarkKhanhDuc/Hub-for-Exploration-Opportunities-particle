@@ -1848,12 +1848,12 @@
     {
      "name": "IJCLab — Laboratoire de Physique des 2 Infinis Irène Joliot-Curie",
      "type": "institute",
-     "research": "Pôle vật lý thiên văn và vũ trụ học: sóng hấp dẫn (Virgo, LISA), CMB, Euclid, LSST/Rubin.",
+     "research": "Vật lý hạt thiên văn, vũ trụ học và thiên văn đa thông điệp, từ tia gamma và tia vũ trụ đến sóng hấp dẫn, CMB và LSST/Rubin.",
      "url": "https://www.ijclab.in2p3.fr/",
-     "coverage": "leaders",
-     "structure": "",
-     "structureUrl": "https://www.ijclab.in2p3.fr/",
-     "scopeNote": "Theo bài chào năm mới 2026 của ban giám đốc và tin Đại học Paris-Saclay.",
+     "coverage": "partial",
+     "structure": "Pôle Astroparticules, Astrophysique et Cosmologie (A2C).",
+     "structureUrl": "https://a2c.ijclab.in2p3.fr/",
+     "scopeNote": "Danh sách công khai của A2C kết hợp với sơ đồ tổ chức ngày 23/05/2025. Vai trò tại thời điểm có nguồn được ghi theo từng nhóm.",
      "units": [
       {
        "name": "Ban giám đốc và trưởng mảng",
@@ -1869,9 +1869,9 @@
           "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
          },
          {
-          "name": "Bartjan Van Tent",
-          "role": "Giám đốc khoa học phụ trách mảng (từ 06/2026, thay Mikael Urban)",
-          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+          "name": "Bartjan van Tent",
+          "role": "Giảng viên và nhà nghiên cứu vũ trụ học",
+          "url": "https://orcid.org/0009-0005-2319-5255"
          },
          {
           "name": "David Verney",
@@ -1887,6 +1887,449 @@
         "external": [],
         "sources": [
          "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Astrophysique et cosmochimie (A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Thiên văn gamma, tia vũ trụ, tổng hợp hạt nhân, hóa học thiên văn và vi thiên thạch.",
+       "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vincent Tatischeff",
+          "role": "Giám đốc nghiên cứu CNRS, trưởng nhóm",
+          "url": "https://www.in2p3.cnrs.fr/fr/personne/vincent-tatischeff-0"
+         },
+         {
+          "name": "Cécile Engrand",
+          "role": "Giám đốc nghiên cứu CNRS, phó trưởng nhóm",
+          "url": "https://gdr-pilse.cnrs.fr/equipe/"
+         },
+         {
+          "name": "Marin Chabot",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Alain Coc",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Lucie Delauche",
+          "role": "Nhân sự kỹ thuật, phụ trách kỹ thuật MYRTHO",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/"
+         },
+         {
+          "name": "Clarisse Hamadache",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Georges Slodzian",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.academie-sciences.fr/georges-slodzian"
+         },
+         {
+          "name": "Sally Hankache",
+          "role": "Nghiên cứu sinh (2025–2028)",
+          "url": "https://indico.in2p3.fr/event/37758/attachments/100134/155454/Book%20of%20Abstract%20-%20Elbereth%202026.pdf#page=18"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ac-home-fr/",
+         "https://indico.ijclab.in2p3.fr/event/12280/contributions/39525/attachments/26412/39190/VisiteM2AADC_AC_2025.pdf",
+         "https://www.in2p3.cnrs.fr/fr/personne/vincent-tatischeff-0",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Astroparticules de haute énergie (APHE, A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Tia vũ trụ năng lượng siêu cao, thiên văn gamma, Pierre Auger và CTAO.",
+       "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olivier Deligny",
+          "role": "Trưởng nhóm APHE, tham gia DDM",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/"
+         },
+         {
+          "name": "Jonathan Biteau",
+          "role": "Phó trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/"
+         },
+         {
+          "name": "Federica Bradascio",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Coline Dubos",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Piera Luisa Ghia",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Julian Hamo",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Quentin Luce",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Anastasiia Mikhno",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Tiina Suomijärvi",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/",
+         "https://indico.ijclab.in2p3.fr/event/14393/contributions/",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Fond diffus cosmologique (CMB, A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Phân cực nền vi sóng vũ trụ, LiteBIRD, Planck và Simons Observatory.",
+       "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xavier Garrido",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/"
+         },
+         {
+          "name": "Sophie Henrot-Versillé",
+          "role": "Giám đốc nghiên cứu CNRS",
+          "url": "https://osups.universite-paris-saclay.fr/sophie-henrot-versille-medaillee-dargent-cnrs-2026/"
+         },
+         {
+          "name": "Thibaut Louis",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/"
+         },
+         {
+          "name": "Matthieu Tristram",
+          "role": "Nhà nghiên cứu, trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/"
+         },
+         {
+          "name": "Léo Vacher",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/"
+         },
+         {
+          "name": "Clément Leloup",
+          "role": "Nghiên cứu sau tiến sĩ (2025–2027)",
+          "url": "https://db.ipmu.jp/member/personal/7013en.html"
+         },
+         {
+          "name": "Merry Duparc",
+          "role": "Nghiên cứu sinh (2024–2027)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/"
+         },
+         {
+          "name": "Élise Goutaudier",
+          "role": "Nghiên cứu sinh (từ 2026)",
+          "url": "https://cmb.ijclab.in2p3.fr/index.php/Main/People"
+         },
+         {
+          "name": "Léo Werozub",
+          "role": "Nghiên cứu sinh (từ 2026)",
+          "url": "https://cmb.ijclab.in2p3.fr/index.php/Main/People"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/",
+         "https://cmb.ijclab.in2p3.fr/index.php/Main/People",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Énergie noire — Rubin/LSST (A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Năng lượng tối, hiệu chuẩn quang trắc và dịch đỏ quang trắc của thiên hà.",
+       "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sylvie Dagoret-Campagne",
+          "role": "Nhà nghiên cứu, trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/author/dagoret/"
+         },
+         {
+          "name": "Jean-Éric Campagne",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/"
+         },
+         {
+          "name": "Jérémy Neveu",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://users.ijclab.in2p3.fr/jeremyneveu/"
+         },
+         {
+          "name": "Julien Peloton",
+          "role": "Kỹ sư nghiên cứu khoa học dữ liệu (LSST/FINK và CMB)",
+          "url": "https://cmb.ijclab.in2p3.fr/index.php/Main/People"
+         },
+         {
+          "name": "Marc Moniez",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Enya Van den Abeele",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/",
+         "https://a2c.ijclab.in2p3.fr/en/category/a2c-en/",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Détection directe de matière noire (DDM, A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Tìm kiếm trực tiếp vật chất tối bằng CCD của DAMIC-M và tìm axion với MADMAX.",
+       "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xavier Bertou",
+          "role": "Trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/"
+         },
+         {
+          "name": "Mohammed Abdillah",
+          "role": "Thành viên tham gia từ khối Máy gia tốc",
+          "url": "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/"
+         },
+         {
+          "name": "Thibaut Houdy",
+          "role": "Giảng viên, tham gia MADMAX",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/"
+         },
+         {
+          "name": "Yoann Kermaidic",
+          "role": "Nhà nghiên cứu CNRS, tham gia MADMAX",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/"
+         },
+         {
+          "name": "Akira Miyazaki",
+          "role": "Kỹ sư nghiên cứu, tham gia MADMAX",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/",
+         "https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/ddm-damic-m/",
+         "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Ondes gravitationnelles (OG, A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Virgo, LIGO, Einstein Telescope và theo dõi đa thông điệp bằng GRANDMA và SVOM.",
+       "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuel Andia",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Sarah Antier",
+          "role": "Nhà thiên văn CNAP",
+          "url": "https://sarahantier.eu/index.php/cv/"
+         },
+         {
+          "name": "Tito Dal Canton",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "François Glotin",
+          "role": "Giáo sư",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Patrice Hello",
+          "role": "Giáo sư, trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Angélique Lartaux",
+          "role": "Nhà nghiên cứu, phó trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Nicolas Leroy",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Vincent Loriette",
+          "role": "Nhà nghiên cứu",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Florent Robinet",
+          "role": "Nhà nghiên cứu CNRS",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/florent-robinet-en/"
+         },
+         {
+          "name": "Aymeric van de Walle",
+          "role": "Thành viên tham gia từ khối Kỹ thuật",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Roman Le Montagner",
+          "role": "Nghiên cứu sau tiến sĩ (2025–2027)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Alex Jacquesson",
+          "role": "Nghiên cứu sinh (2025–2028)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Thomas Jacquot",
+          "role": "Nghiên cứu sinh (2024–2027)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Noam Letocart",
+          "role": "Nghiên cứu sinh (2025–2028)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         },
+         {
+          "name": "Fangfei Liu",
+          "role": "Nghiên cứu sinh (2025–2028)",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Astroparticules — Détecteurs à l’état solide (ASSD, A2C)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab — Pôle Astroparticules, Astrophysique et Cosmologie",
+       "topics": "Máy dò lạnh cho vật lý neutrino và vật chất tối, CUPID và Ricochet.",
+       "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea Giuliani",
+          "role": "Trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/"
+         },
+         {
+          "name": "Stefanos Marnieros",
+          "role": "Phó trưởng nhóm",
+          "url": "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/"
+         },
+         {
+          "name": "Mariia Buchynska",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Jiaxuan Cao",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Pierre de Marcillac",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Louis Dumoulin",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Claire Marrache",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Jean-Antoine Scarpaci",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Shamashis Sengupta",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         },
+         {
+          "name": "Roberto Serino",
+          "role": "Thành viên nhóm (sơ đồ A2C 05/2025)",
+          "url": "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/",
+         "https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf"
         ],
         "note": "",
         "checked": "2026-11-22"

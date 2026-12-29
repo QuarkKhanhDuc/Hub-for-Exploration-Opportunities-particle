@@ -614,6 +614,7 @@ const oceanAttrs = REGIONS.map(r=>`data-d-${r}="${roundD(REGION_PROJS[r][1](sphe
 const gridAttrs = REGIONS.map(r=>`data-d-${r}="${roundD(REGION_PROJS[r][1](grat))}"`).join(' ');
 const outHtml = template
  .replace('/* VIETNAM LABELS */', JSON.stringify(vietnamLabels))
+ .replace('/* DATA VERSION */', JSON.stringify(Date.now().toString(36)))
  .replace('/* SUMMARY DATA */', JSON.stringify(SUMMARY).replaceAll('<','\\u003c'))
  .replace('<!-- MAP -->', `<path id="ocean" class="ocean" d="${roundD(pathEu(sphere))}" ${oceanAttrs}/><path id="grid" class="grid" d="${roundD(pathEu(grat))}" ${gridAttrs}/>${countries}`);
 fs.writeFileSync('dist/index.html', outHtml);

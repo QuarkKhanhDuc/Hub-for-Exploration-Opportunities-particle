@@ -27,3 +27,19 @@ Phạm vi gồm các đơn vị nghiên cứu, nhóm chuyên ngành và cơ sở
 | IPhT và LLR | Sơ đồ IPhT ghi Francis Bernardeau đứng đầu viện và Grégory Soyez phụ trách khoa học. Sơ đồ LLR xác nhận Yves Sirois và Mathieu de Naurois. [IPhT](https://www.ipht.fr/organigramme/), [LLR](https://llr.in2p3.fr/-organigramme-?lang=en) |
 | LPENS, Université Paris Cité và LPTHE | Hai mục của Danièle Steer ghi riêng cơ quan giảng dạy và nơi nghiên cứu. LPTHE xác nhận nhóm astroparticules et cosmologie, và hồ sơ của Silvia Manconi ghi chức danh từ tháng 12/2024. [Danh bạ ENS](https://www.phys.ens.fr/fr/annuaire/123/daniele-steer), [hồ sơ Steer](https://orcid.org/0000-0002-8781-1273), [LPTHE](https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html), [hồ sơ Manconi](https://orcid.org/0000-0003-0268-463X) |
 | ICP | CAPRI xác nhận hoạt động hóa học thiên văn. Hồ sơ ghi Roland Thissen, Claire Romanzin và Debora Scuderi theo các trang thành viên và đề tài. [CAPRI](https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/), [phản ứng ion](https://www.icp.universite-paris-saclay.fr/capri/en/reactivity-of-ions/ionic-pathway-inducing-peptide-bond-formation/), [tương tác photon](https://www.icp.universite-paris-saclay.fr/capri/en/photon-interaction/study-of-photoionization-and-photoactivation/) |
+
+## Danh sách A2C tại IJCLab, Orsay
+
+Atlas có bốn hồ sơ IJCLab trước khi rà. Đã thêm 62 hồ sơ A2C trong bảy nhóm nghiên cứu có nguồn công khai. Hồ sơ Vincent Tatischeff được ghi dưới Astrophysique et cosmochimie. Các hồ sơ chỉ có trong sơ đồ ngày 23/05/2025 ghi rõ mốc nguồn trong vai trò. [Sơ đồ A2C](https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf)
+
+| Nhóm | Hồ sơ thêm | Nguồn đối chiếu |
+|---|---:|---|
+| Astrophysique et cosmochimie | 8 | [Danh sách nhóm tháng 10/2025](https://indico.ijclab.in2p3.fr/event/12280/contributions/39525/attachments/26412/39190/VisiteM2AADC_AC_2025.pdf#page=2), [hồ sơ Tatischeff](https://www.in2p3.cnrs.fr/fr/personne/vincent-tatischeff-0) |
+| Astroparticules de haute énergie | 9 | [Trang nhóm APHE](https://a2c.ijclab.in2p3.fr/a2c-home-fr/aphe-home-fr/), [CTAO tháng 10/2026](https://indico.ijclab.in2p3.fr/event/14393/contributions/) |
+| Fond diffus cosmologique | 9 | [Danh sách A2C CMB](https://a2c.ijclab.in2p3.fr/en/a2c-home-en/cmb-home-en/cmb-members/), [danh sách nhóm CMB](https://cmb.ijclab.in2p3.fr/index.php/Main/People) |
+| Énergie noire — Rubin/LSST | 6 | [Trang nhóm LSST](https://a2c.ijclab.in2p3.fr/a2c-home-fr/lsst-home-fr/), [cập nhật đầu mối LSST tháng 6/2026](https://a2c.ijclab.in2p3.fr/en/category/a2c-en/) |
+| Détection directe de matière noire | 5 | [Trang nhóm DDM](https://a2c.ijclab.in2p3.fr/a2c-home-fr/ddm-home-fr/), [nhân sự MADMAX tháng 7/2026](https://a2c.ijclab.in2p3.fr/en/a2c-home-en/ddm-home-en/ddm-madmax-en/) |
+| Ondes gravitationnelles | 15 | [Danh sách nhóm GW](https://a2c.ijclab.in2p3.fr/en/a2c-home-en/gw-home-en/gw-members/) |
+| Astroparticules — Détecteurs à l’état solide | 10 | [Trang nhóm ASSD](https://a2c.ijclab.in2p3.fr/en/a2c-home-en/assd-home-en/), [sơ đồ A2C](https://a2c.ijclab.in2p3.fr/wp-content/uploads/sites/36/2025/11/ijclab-orga-pole-A2C-23052025.pdf) |
+
+Danh bạ nội bộ IN2P3 giới hạn truy cập cho nhân sự CNRS. Danh sách công khai CMB và GW có mục cựu thành viên. Hồ sơ Joseph Chevalier và Thibault Nguyen Trung xác nhận giai đoạn luận án. Vai trò sau giai đoạn ghi trên danh sách cần được xác nhận đối với Nathan Franel, Joseph Mangan, Lukas Hergt và Adrien Paquis. Nicolas Arnaud xuất hiện trong sơ đồ A2C năm 2025 và có hồ sơ năm 2026 ghi IP2I Lyon, nên cần xác nhận tư cách tại IJCLab trước khi thêm. [Danh bạ nội bộ](https://annuaire.in2p3.fr/search/ijclab%2Bastroparticules), [luận án Chevalier](https://theses.fr/2025UPASP142), [bảo vệ luận án Nguyen Trung](https://indico.ijclab.in2p3.fr/event/12139/), [hồ sơ Arnaud năm 2026](https://radioactivity.eu.com/editorialboard2026)
