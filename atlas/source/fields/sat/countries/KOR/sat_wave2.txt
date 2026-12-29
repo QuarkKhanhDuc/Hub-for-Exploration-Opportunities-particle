@@ -1,0 +1,55 @@
+@city jinju | Jinju | 128.10, 35.15
+@city busan | Busan | 129.08, 35.23
+
+@inst Gyeongsang National University (GNU) — School of Aerospace Engineering
+city: jinju
+type: university
+url: https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+research: Hệ thống vệ tinh, định vị GNSS, nguồn năng lượng vũ trụ, khí động lực học, kết cấu composite và động cơ đẩy.
+coverage: full
+structure: Trường Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Gyeongsang (Jinju — trung tâm công nghiệp vũ trụ Hàn Quốc).
+structureUrl: https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+scope: Danh sách giảng viên chính thức trên gnu.ac.kr/aero/.
+
+#unit School of Aerospace Engineering Faculty
+kind: Khoa đại học
+topics: Vệ tinh, dẫn đường, khí động lực học siêu thanh, kết cấu composite và đẩy không gian.
+url: https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+src: https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+p: Gi-Bong Hur | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Jin-Hwe Kweon | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Rho Shin Myong | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Hae-Dong Kim | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Dong-Hyun Kim | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Jae Hyun Park | GS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Hakjin Lee | PGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Hyoung Jun Lim | PGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Eugene Bang | TrGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Seokteak Yun | PGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Omid Ejtehadi | TrGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Byung-Soo Kwak | PGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Sangjo Kim | TrGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Taesoon Kim | TrGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+p: Jaehyeok Doh | TrGS | https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543
+
+@inst Pusan National University (PNU) — Department of Aerospace Engineering
+city: busan
+type: university
+url: https://aerospace.pusan.ac.kr/
+research: Quỹ đạo tàu vũ trụ, động cơ đẩy plasma/tên lửa, cháy siêu thanh CFD và khí động lực học.
+coverage: partial
+structure: Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Pusan (Busan).
+structureUrl: https://aerospace.pusan.ac.kr/
+scope: Các giảng viên đang công tác xác thực từ aerospace.pusan.ac.kr (loại giáo sư danh dự).
+
+#unit Department of Aerospace Engineering Faculty
+kind: Khoa đại học
+topics: Quỹ đạo tàu vũ trụ, động cơ đẩy plasma, khí động lực học tính toán và cháy.
+url: https://aerospace.pusan.ac.kr/
+src: https://aerospace.pusan.ac.kr/
+tags: orbital_mechanics; propulsion_launch; spacecraft_systems
+p: Jeong-Yeol Choi | GS | https://aerospace.pusan.ac.kr/
+p: Dong-Hyun Cho | PGS | https://aerospace.pusan.ac.kr/
+p: Yongsu Jung | TrGS | https://aerospace.pusan.ac.kr/
+p: Holak Kim | TrGS | https://aerospace.pusan.ac.kr/

@@ -302,6 +302,647 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Korea Aerospace Research Institute (KARI) — UST School of Aerospace System Engineering",
+     "type": "institute",
+     "research": "Tên lửa đẩy Nuri/KSLV, vệ tinh quan sát Trái Đất KOMPSAT, thám hiểm Mặt Trăng, GNC, động cơ đẩy và UAV.",
+     "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65",
+     "coverage": "full",
+     "structure": "Trường Kỹ thuật Hệ thống Hàng không Vũ trụ UST-KARI (Daejeon).",
+     "structureUrl": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65",
+     "scopeNote": "Danh sách giáo sư hướng dẫn chính thức trên cổng ust.ac.kr (majorNo=65).",
+     "units": [
+      {
+       "name": "UST-KARI Supervising Faculty (Aerospace System Engineering)",
+       "kind": "Trường UST / Viện quốc gia",
+       "parent": "",
+       "topics": "Vệ tinh, tên lửa đẩy, quỹ đạo, GNC, động cơ tên lửa và thiết kế hệ thống không gian.",
+       "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65",
+       "tags": [
+        "spacecraft_systems",
+        "propulsion_launch",
+        "gnc_attitude_control",
+        "orbital_mechanics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jae Min Shin",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Insang ; Moon,",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Young Seok Kang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Dae-Kwan Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Kim Hui-Kyung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Park Jae-ik",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Seungwhan Baek",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Oh Han",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Jaehan Yoo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Dong-Ho Rhee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Sun Gu Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Daewon Chung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "Taehwan Cho",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "YEE-JIN CHEON",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "SANG HYUCK HAN",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         },
+         {
+          "name": "MOONGEUN HONG",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=65"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "seoul",
+   "city": "Seoul",
+   "coordinates": [
+    126.98,
+    37.57
+   ],
+   "institutions": [
+    {
+     "name": "Seoul National University (SNU) — Department of Aerospace Engineering",
+     "type": "university",
+     "research": "Động lực học bay, điều khiển tự hành, robot không gian, tên lửa đẩy, khí động lực học siêu thanh và kết cấu.",
+     "url": "https://aerospace.snu.ac.kr/en/about/faculty",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Seoul (SNU).",
+     "structureUrl": "https://aerospace.snu.ac.kr/en/about/faculty",
+     "scopeNote": "Danh sách giảng viên chính thức trên aerospace.snu.ac.kr/en/about/faculty (loại giáo sư danh dự).",
+     "units": [
+      {
+       "name": "Department of Aerospace Engineering Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Robot không gian, điều khiển tự hành, động cơ đẩy tên lửa, dẫn đường và kết cấu vật liệu vũ trụ.",
+       "url": "https://aerospace.snu.ac.kr/en/about/faculty",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Namhoon Cho",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Chang Don Kee",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Chong Am Kim",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Hyoun Jin Kim",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Kyu Hong Kim",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Yun Ho Kim",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Bok Jik Lee",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Chan Gook Park",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Hyeong Jun Park",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Sang Joon Shin",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Kwan Jung Yee",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Jai Ick Yoh",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Young Bin Yoon",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         },
+         {
+          "name": "Gun Jin Yun",
+          "role": "Giáo sư",
+          "url": "https://aerospace.snu.ac.kr/en/about/faculty"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aerospace.snu.ac.kr/en/about/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Konkuk University — Department of Aerospace and Mobility Engineering",
+     "type": "university",
+     "research": "Thiết kế tàu bay/vũ trụ, động cơ phản lực, kết cấu thông minh, dẫn đường và điều khiển UAV/AAM.",
+     "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ & Di chuyển, Đại học Konkuk.",
+     "structureUrl": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do",
+     "scopeNote": "Danh sách giảng viên chính thức trên aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do.",
+     "units": [
+      {
+       "name": "Department of Aerospace and Mobility Engineering Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Khí động lực học, động cơ đẩy, dẫn đường, điều khiển tự động và thiết kế hệ thống bay.",
+       "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hoon Cheol Park",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Position",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Office",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Contact",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Email",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "JaeWoo Lee",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Research Area",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Taesam Kang",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Sung Nam Jung",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Nam Seo Goo",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Chang-Joo KIM",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Sangkyung Sung",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Park Soo Hyung",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Sang Ho Kim",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Park Jungkeun",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Sang Hun Kang",
+          "role": "Giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         },
+         {
+          "name": "Kim HyeongGeun",
+          "role": "Phó giáo sư",
+          "url": "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "incheon",
+   "city": "Incheon",
+   "coordinates": [
+    126.7,
+    37.45
+   ],
+   "institutions": [
+    {
+     "name": "Inha University — Department of Aerospace Engineering",
+     "type": "university",
+     "research": "Dẫn đường và điều khiển vệ tinh, tối ưu quỹ đạo, động cơ tên lửa, CFD và kết cấu vật liệu vũ trụ.",
+     "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Inha (Incheon).",
+     "structureUrl": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do",
+     "scopeNote": "Danh sách giảng viên chính thức trên aerospace.inha.ac.kr/aerospace/9829/subview.do.",
+     "units": [
+      {
+       "name": "Department of Aerospace Engineering Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Hệ thống vệ tinh, điều khiển tối ưu, khí động lực học, kết cấu composite và động cơ đẩy.",
+       "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Cho Jin Yeon",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Ryoo Changkyung",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Jeongho Kim",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Lee Haktae",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Lee Hyoung Jin",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Chang-Yull Lee",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Jong-Han Kim",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Park Jin Seok",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Sung-Hoon Mok",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Lee Sangyoon",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Jungwoo Cho",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         },
+         {
+          "name": "Jin Ah Jeun",
+          "role": "Giáo sư",
+          "url": "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aerospace.inha.ac.kr/aerospace/9829/subview.do"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "jinju",
+   "city": "Jinju",
+   "coordinates": [
+    128.1,
+    35.15
+   ],
+   "institutions": [
+    {
+     "name": "Gyeongsang National University (GNU) — School of Aerospace Engineering",
+     "type": "university",
+     "research": "Hệ thống vệ tinh, định vị GNSS, nguồn năng lượng vũ trụ, khí động lực học, kết cấu composite và động cơ đẩy.",
+     "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543",
+     "coverage": "full",
+     "structure": "Trường Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Gyeongsang (Jinju — trung tâm công nghiệp vũ trụ Hàn Quốc).",
+     "structureUrl": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543",
+     "scopeNote": "Danh sách giảng viên chính thức trên gnu.ac.kr/aero/.",
+     "units": [
+      {
+       "name": "School of Aerospace Engineering Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Vệ tinh, dẫn đường, khí động lực học siêu thanh, kết cấu composite và đẩy không gian.",
+       "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Gi-Bong Hur",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Jin-Hwe Kweon",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Rho Shin Myong",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Hae-Dong Kim",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Dong-Hyun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Jae Hyun Park",
+          "role": "Giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Hakjin Lee",
+          "role": "Phó giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Hyoung Jun Lim",
+          "role": "Phó giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Eugene Bang",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Seokteak Yun",
+          "role": "Phó giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Omid Ejtehadi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Byung-Soo Kwak",
+          "role": "Phó giáo sư",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Sangjo Kim",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Taesoon Kim",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         },
+         {
+          "name": "Jaehyeok Doh",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gnu.ac.kr/aero/na/nt/selectBbsList.do?mi=14324&bbsId=1543"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "busan",
+   "city": "Busan",
+   "coordinates": [
+    129.08,
+    35.23
+   ],
+   "institutions": [
+    {
+     "name": "Pusan National University (PNU) — Department of Aerospace Engineering",
+     "type": "university",
+     "research": "Quỹ đạo tàu vũ trụ, động cơ đẩy plasma/tên lửa, cháy siêu thanh CFD và khí động lực học.",
+     "url": "https://aerospace.pusan.ac.kr/",
+     "coverage": "partial",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Pusan (Busan).",
+     "structureUrl": "https://aerospace.pusan.ac.kr/",
+     "scopeNote": "Các giảng viên đang công tác xác thực từ aerospace.pusan.ac.kr (loại giáo sư danh dự).",
+     "units": [
+      {
+       "name": "Department of Aerospace Engineering Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Quỹ đạo tàu vũ trụ, động cơ đẩy plasma, khí động lực học tính toán và cháy.",
+       "url": "https://aerospace.pusan.ac.kr/",
+       "tags": [
+        "orbital_mechanics",
+        "propulsion_launch",
+        "spacecraft_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jeong-Yeol Choi",
+          "role": "Giáo sư",
+          "url": "https://aerospace.pusan.ac.kr/"
+         },
+         {
+          "name": "Dong-Hyun Cho",
+          "role": "Phó giáo sư",
+          "url": "https://aerospace.pusan.ac.kr/"
+         },
+         {
+          "name": "Yongsu Jung",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aerospace.pusan.ac.kr/"
+         },
+         {
+          "name": "Holak Kim",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aerospace.pusan.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aerospace.pusan.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }

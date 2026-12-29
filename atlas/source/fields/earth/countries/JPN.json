@@ -1,6 +1,2641 @@
 {
  "cities": [
   {
+   "id": "kashiwa",
+   "city": "Kashiwa",
+   "coordinates": [
+    139.95,
+    35.9
+   ],
+   "institutions": [
+    {
+     "name": "The University of Tokyo — Atmosphere and Ocean Research Institute (AORI)",
+     "type": "institute",
+     "research": "Mô hình hóa khí hậu, biến đổi khí hậu, hải dương học vật lý/hóa học, cổ khí hậu và địa vật lý đại dương.",
+     "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Khí quyển và Đại dương (AORI), Đại học Tokyo (Kashiwa).",
+     "structureUrl": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+     "scopeNote": "Trích xuất từ aori.u-tokyo.ac.jp/english/staff/ (giữ Climate System Research, Ocean-Earth System Science & Earth Surface System Dynamics; loại sinh học thủy sản, emeritus và hành chính).",
+     "units": [
+      {
+       "name": "Department of Climate System Modeling",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Department of Climate System Modeling",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroyasu Hasumi",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001532.html"
+         },
+         {
+          "name": "Ryoichi Imasu",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001576.html"
+         },
+         {
+          "name": "Kentaro Suzuki",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people100462.html"
+         },
+         {
+          "name": "Akira Oka",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001575.html"
+         },
+         {
+          "name": "Tomoki Miyakawa",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_01718.html"
+         },
+         {
+          "name": "Yuhi Nakamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Haruma Ishida",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Kiminori Sugino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Yutaka Arai",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Hideaki Nomura",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Kaoru Ito",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Climate Variability Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Department of Climate Variability Research",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "climate_atmosphere",
+        "paleoclimate"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Ayako Abe-Ouchi",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001572.html"
+         },
+         {
+          "name": "Masahiro Watanabe",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001543.html"
+         },
+         {
+          "name": "Kei Yoshimura",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people003038.html"
+         },
+         {
+          "name": "Masakazu Yoshimori",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02130.html"
+         },
+         {
+          "name": "Yukiko Imada",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_05076.html"
+         },
+         {
+          "name": "Chie Yokoyama",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02592.html"
+         },
+         {
+          "name": "Chiharu Takahashi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_05685.html"
+         },
+         {
+          "name": "Masatake Hori",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Akira Hasegawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Wing-Le Chan",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Shuhei Matsugishi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Morio Nakayama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Miki Nonaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Masahide Kimoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Chisato Otsuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Physical Oceanography",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Department of Physical Oceanography",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "oceanography_marine",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Masaki Satoh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001548.html"
+         },
+         {
+          "name": "Eitarou Oka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001534.html"
+         },
+         {
+          "name": "Shinzou Fujio",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001565.html"
+         },
+         {
+          "name": "Keita Iga",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001566.html"
+         },
+         {
+          "name": "Ryohei Yamaguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_06955.html"
+         },
+         {
+          "name": "Daigo Yanagimoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001556.html"
+         },
+         {
+          "name": "Tomoki Ohno",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_05097.html"
+         },
+         {
+          "name": "Marguerite Beverly-Anne Eunice Lee",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Mayumi Yoshioka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Kazuo Saito",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Chemical Oceanography",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Department of Chemical Oceanography",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "oceanography_marine",
+        "geochemistry_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hajime Obata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001553.html"
+         },
+         {
+          "name": "Hiroshi Ogawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001559.html"
+         },
+         {
+          "name": "Shigeyoshi Otosaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02324.html"
+         },
+         {
+          "name": "Kotaro Shirai",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people002500.html"
+         },
+         {
+          "name": "Fuminori Hashihama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_06651.html"
+         },
+         {
+          "name": "Minako Kurisu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_05687.html"
+         },
+         {
+          "name": "Toshihiro Miyajima",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001574.html"
+         },
+         {
+          "name": "Naoto Takahata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people003361.html"
+         },
+         {
+          "name": "Mitsuhide Sato",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_06877.html"
+         },
+         {
+          "name": "Kohei Sasaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Yuki Inoue",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Yukiko Higuchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Narumi Oshizawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Yoko Kusaba",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Ocean Frontier Geoscience",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Department of Ocean Frontier Geoscience",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "solid_earth_geophysics",
+        "oceanography_marine"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyoko Okino",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001551.html"
+         },
+         {
+          "name": "Yusuke Yokoyama",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001560.html"
+         },
+         {
+          "name": "Junichiro Kuroda",
+          "role": "Giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_00161.html"
+         },
+         {
+          "name": "Juichiro Ashi",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001729.html"
+         },
+         {
+          "name": "Jin-Oh Park",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001562.html"
+         },
+         {
+          "name": "Asuka Yamaguchi",
+          "role": "Phó giáo sư",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people003298.html"
+         },
+         {
+          "name": "Kenji Marc Raymond Matsuzaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02140.html"
+         },
+         {
+          "name": "Satoshi Matsuno",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_06956.html"
+         },
+         {
+          "name": "Yue Sun",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         },
+         {
+          "name": "Makoto Yamano",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Center for Earth Surface System Dynamics",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Center for Earth Surface System Dynamics",
+       "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine",
+        "solid_earth_geophysics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroyasu Hasumi",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001532.html"
+         },
+         {
+          "name": "Masaki Satoh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001548.html"
+         },
+         {
+          "name": "Masahiro Watanabe",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001543.html"
+         },
+         {
+          "name": "Kentaro Suzuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people100462.html"
+         },
+         {
+          "name": "Yusuke Yokoyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001560.html"
+         },
+         {
+          "name": "Ayako Abe-Ouchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001572.html"
+         },
+         {
+          "name": "Junichiro Kuroda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_00161.html"
+         },
+         {
+          "name": "Susumu Hyodo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001564.html"
+         },
+         {
+          "name": "Koji Hamasaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001530.html"
+         },
+         {
+          "name": "Mitsutaku Makino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02278.html"
+         },
+         {
+          "name": "Sachihiko Itoh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001545.html"
+         },
+         {
+          "name": "Akira Oka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people001575.html"
+         },
+         {
+          "name": "Masakazu Yoshimori",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_02130.html"
+         },
+         {
+          "name": "Susumu Yoshizawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/people100372.html"
+         },
+         {
+          "name": "Chuya Shinzato",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_00168.html"
+         },
+         {
+          "name": "Yuki Minegishi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_00421.html"
+         },
+         {
+          "name": "Jun Inoue",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_03348.html"
+         },
+         {
+          "name": "Junya Hirai",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/people/k0001_00964.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aori.u-tokyo.ac.jp/english/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sapporo",
+   "city": "Sapporo",
+   "coordinates": [
+    141.35,
+    43.06
+   ],
+   "institutions": [
+    {
+     "name": "Hokkaido University — Institute of Low Temperature Science (ILTS)",
+     "type": "institute",
+     "research": "Khoa học băng quyển, tương tác khí quyển–đại dương, hóa học khí quyển, băng biển và cổ khí hậu.",
+     "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html",
+     "coverage": "full",
+     "structure": "Viện Khoa học Nhiệt độ thấp (ILTS), Đại học Hokkaido (Sapporo).",
+     "structureUrl": "https://www2.lowtem.hokudai.ac.jp/en/org.html",
+     "scopeNote": "Trích xuất các bộ phận Water & Material Cycles, Frontier Ice & Snow Science và Pan-Okhotsk Research Center từ lowtem.hokudai.ac.jp/en/org.html.",
+     "units": [
+      {
+       "name": "Climate, Cryosphere & Atmosphere-Ocean Divisions",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Băng quyển, tương tác khí quyển–đại dương, viễn thám vi ba mặt biển, hóa học khí quyển và cổ khí hậu.",
+       "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html",
+       "tags": [
+        "cryosphere_glaciology",
+        "climate_atmosphere",
+        "oceanography_marine"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Naoto Ebuchi",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Shigeru Aoki",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Daisuke Hirano",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Osamu Seki",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yuzo Miyazaki",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Tsutomu Watanabe",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Masayuki Kawashima",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Kou Shimoyama",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yoshito Chikaraishi",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yuko Takizawa",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Hyuntae Choi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Ralf Greve",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Shin Sugiyama",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yoshinori Iizuka",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Masahiro Minowa",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Gen Sazaki",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Ken-ichiro Murata",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Ken Nagashima",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Naoki Watanabe",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yuki Kimura",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yasuhiro Oba",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Tomoya Yamazaki",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Hiroshi Hidaka",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Atsuki Ishibashi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Ryouichi Tanaka",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Kiyomi Ono",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Hisashi Ito",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Atsushi Takabayashi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Tomohiro Watanabe",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Kazumori Mise",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yasuhiro Kasahara",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Satoshi Ohdachi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Yoshifumi Yamaguchi",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Masamitsu Sone",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Akari Yamauchi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Jun Nishioka",
+          "role": "Giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Takayuki Shiraiwa",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Hiroshi Kuroda",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Tomohiro Nakamura",
+          "role": "Phó giáo sư",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         },
+         {
+          "name": "Sumito Matoba",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www2.lowtem.hokudai.ac.jp/en/org.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toyonaka",
+   "city": "Toyonaka",
+   "coordinates": [
+    135.46,
+    34.8
+   ],
+   "institutions": [
+    {
+     "name": "Osaka University — Department of Earth and Space Science (Earth & Planetary)",
+     "type": "university",
+     "research": "Khoa học hành tinh, vật lý khoáng vật, nội địa Trái Đất/hành tinh, tiến hóa sự sống và vật chất mềm địa cầu.",
+     "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất và Vũ trụ, Đại học Osaka (Toyonaka).",
+     "structureUrl": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html",
+     "scopeNote": "Trích xuất 5 nhóm nghiên cứu Trái Đất & Hành tinh trên ess.sci.osaka-u.ac.jp/en/about/intro.html.",
+     "units": [
+      {
+       "name": "Earth & Planetary Science Groups",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý khoáng vật, nội địa hành tinh, tiến hóa hệ Trái Đất–sự sống và khoa học hành tinh.",
+       "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html",
+       "tags": [
+        "planetary_science",
+        "solid_earth_geophysics",
+        "geochemistry_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroaki Katsuragi",
+          "role": "Giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Hiroyuki Ebata",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Makoto Katsura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Fumiaki Nakai",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Taro Matsuo",
+          "role": "Giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Jun Kimura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Minoru Kumazawa",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Kumiko Itou",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Satoshi Itou",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Jun Tsuchiya",
+          "role": "Giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Takahiro Ishikawa",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Tadashi Kondo",
+          "role": "Giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Osamu Ohtaka",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Masayuki Nishi",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Tatsuhiro Sakaiya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Kentaro Terada",
+          "role": "Giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Chihiro Yamanaka",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Shoichiro Yokota",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Yosuke Kawai",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         },
+         {
+          "name": "Kohei Fukuda",
+          "role": "Phó giáo sư",
+          "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kobe",
+   "city": "Kobe",
+   "coordinates": [
+    135.23,
+    34.73
+   ],
+   "institutions": [
+    {
+     "name": "Kobe University — Department of Planetology",
+     "type": "university",
+     "research": "Địa vật lý rắn, khoáng vật/thạch học, khoa học khí quyển, thiên thể nguyên thủy và hành tinh học tính toán.",
+     "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
+     "coverage": "full",
+     "structure": "Khoa Hành tinh học, Trường Sau đại học Khoa học, Đại học Kobe.",
+     "structureUrl": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
+     "scopeNote": "Danh sách giảng viên chính thức trên sci.kobe-u.ac.jp/english/staff/planetology.htm (loại kỹ thuật viên & thư ký).",
+     "units": [
+      {
+       "name": "Division of Fundamental Planetology",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Địa vật lý rắn, địa chấn, khí quyển hành tinh và địa chất học.",
+       "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
+       "tags": [
+        "solid_earth_geophysics",
+        "climate_atmosphere",
+        "planetary_science"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "George Hashimoto",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Katsuya Kaneko",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Wataru Ohfuchi",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Keiji Ohtsuki",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Yuzuru Yamamoto",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Shoichi Yoshioka",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Hiroki Kashimura",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Koji Kiyosugi",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Kazuhito Yamasaki",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Naoyuki Hirata",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Yasumaro Kakehi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Ken Yamaoka",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Toshiki Matsushima",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Reina Nakaoka",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Division of Frontier Planetology",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Thiên thể nguyên thủy, va chạm hành tinh, địa vật lý đại dương và hành tinh học tính toán.",
+       "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
+       "tags": [
+        "planetary_science",
+        "solid_earth_geophysics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Akiko Nakamura",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Hiroko Sugioka",
+          "role": "Giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Hitoshi Hirose",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Takayuki Saitoh",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Takuto Minami",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Minami Yasui",
+          "role": "Phó giáo sư",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Yuji Matsumoto",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         },
+         {
+          "name": "Naomichi Yutani",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tachikawa",
+   "city": "Tachikawa",
+   "coordinates": [
+    139.41,
+    35.71
+   ],
+   "institutions": [
+    {
+     "name": "National Institute of Polar Research (NIPR)",
+     "type": "institute",
+     "research": "Vật lý khí quyển trên cao/cực quang, khí tượng cực, băng hà học, lõi băng cổ khí hậu và địa chất Nam Cực.",
+     "url": "https://www.nipr.ac.jp/soken-e/teacher/",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Địa cực Quốc gia Nhật Bản (NIPR / SOKENDAI), Tachikawa.",
+     "structureUrl": "https://www.nipr.ac.jp/soken-e/teacher/",
+     "scopeNote": "Danh sách giảng viên chính thức trên nipr.ac.jp/soken-e/teacher/ (loại Polar Bioscience).",
+     "units": [
+      {
+       "name": "Polar Space and Upper Atmospheric Sciences",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Polar Space and Upper Atmospheric Sciences",
+       "url": "https://www.nipr.ac.jp/soken-e/teacher/",
+       "tags": [
+        "solar_space_physics",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Takuji Nakamura",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Masaki Tsutsumi",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Yasunobu Ogawa",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Akira Sessai Yukimatu",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nipr.ac.jp/soken-e/teacher/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Polar Meteorology and Glaciology",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Polar Meteorology and Glaciology",
+       "url": "https://www.nipr.ac.jp/soken-e/teacher/",
+       "tags": [
+        "cryosphere_glaciology",
+        "climate_atmosphere",
+        "paleoclimate"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shuji Fujita",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Shuki Ushio",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Kenji Kawamura",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Jun Inoue",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Takeshi Tamura",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Shigeto Nishino",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Yutaka Tobo",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Fumio Nakazawa",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Jun Ono",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nipr.ac.jp/soken-e/teacher/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Polar Geoscience",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Polar Geoscience",
+       "url": "https://www.nipr.ac.jp/soken-e/teacher/",
+       "tags": [
+        "solid_earth_geophysics",
+        "geochemistry_biogeochem",
+        "planetary_science"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoshifumi Nogi",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Tomokazu Hokada",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Yusuke Suganuma",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Masaki Kanao",
+          "role": "Giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Akira Yamaguchi",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         },
+         {
+          "name": "Yuichi Aoyama",
+          "role": "Phó giáo sư",
+          "url": "https://www.nipr.ac.jp/soken-e/teacher/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nipr.ac.jp/soken-e/teacher/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tsukuba",
+   "city": "Tsukuba",
+   "coordinates": [
+    140.12,
+    36.06
+   ],
+   "institutions": [
+    {
+     "name": "NIED — National Research Institute for Earth Science and Disaster Resilience",
+     "type": "institute",
+     "research": "Địa chấn, sóng thần, núi lửa, quan trắc mạng cảm biến toàn quốc, băng tuyết và thiên tai khí tượng thủy văn.",
+     "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Quốc gia về Khoa học Trái Đất & Giảm nhẹ Thiên tai (NIED), Tsukuba.",
+     "structureUrl": "https://www.bosai.go.jp/e/research/researchers/index.html",
+     "scopeNote": "Trích xuất từ 6 ban nghiên cứu chính thức trên bosai.go.jp (gắn trực tiếp link researchmap.jp của từng nhà nghiên cứu).",
+     "units": [
+      {
+       "name": "Earthquake, Tsunami and Multi-disasters Division",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Earthquake, Tsunami and Multi-disasters Division",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "solid_earth_geophysics",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiromitsu Nakamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/h.nakamura?lang=en"
+         },
+         {
+          "name": "Takashi Kunugi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kunugi?lang=en"
+         },
+         {
+          "name": "Shin Aoi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ShinAoi?lang=en"
+         },
+         {
+          "name": "Youichi Asano",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yoiasano?lang=en"
+         },
+         {
+          "name": "Ryuta Imai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/atuyr101?lang=en"
+         },
+         {
+          "name": "Asako Iwaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/asakoiwaki?lang=en"
+         },
+         {
+          "name": "Taku Ueda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/uetaku?lang=en"
+         },
+         {
+          "name": "Shoichiro Uchiyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/uchiyama_s?lang=en"
+         },
+         {
+          "name": "Masahiro Ooi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mooi?lang=en"
+         },
+         {
+          "name": "Kazuaki Ohta",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ohta_k?lang=en"
+         },
+         {
+          "name": "Shinichi Kawai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0003712?lang=en"
+         },
+         {
+          "name": "Takeshi Kimura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tkimura03?lang=en"
+         },
+         {
+          "name": "Hisanori Kimura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0007166?lang=en"
+         },
+         {
+          "name": "Hisahiko Kubo",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/hkubo?lang=en"
+         },
+         {
+          "name": "Kaoru Sawazaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ksawazaki?lang=en"
+         },
+         {
+          "name": "Ritsuya Shibata",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ritsuyashibata?lang=en"
+         },
+         {
+          "name": "Wataru Suzuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/suzukiwataru?lang=en"
+         },
+         {
+          "name": "Shigeki Senna",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/senna?lang=en"
+         },
+         {
+          "name": "Tetsuya Takeda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takedatetsuya?lang=en"
+         },
+         {
+          "name": "Yadab Dhakal",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yadab?lang=en"
+         },
+         {
+          "name": "Yoshihiro Chiba",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/chiba_yoshihiro?lang=en"
+         },
+         {
+          "name": "Yuji Dohi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Y.Dohi?lang=en"
+         },
+         {
+          "name": "Shohei Naito",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/shoheinaito?lang=en"
+         },
+         {
+          "name": "Kenji Hirata",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/sna67753?lang=en"
+         },
+         {
+          "name": "Hiroyuki Fujiwara",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Hiroyuki_Fujiwara?lang=en"
+         },
+         {
+          "name": "Takahiro Maeda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tm74?lang=en"
+         },
+         {
+          "name": "Takanori Matsuzawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Takanori-Matsuzawa?lang=en"
+         },
+         {
+          "name": "Makoto Matsubara",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/qwert?lang=en"
+         },
+         {
+          "name": "Yuma Matsumoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yuma-matsumoto?lang=en"
+         },
+         {
+          "name": "Takayuki Miyoshi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takmiyoshi?lang=en"
+         },
+         {
+          "name": "Masashi Mochizuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mochiz?lang=en"
+         },
+         {
+          "name": "Nobuyuki Morikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/MorikawaNobuyuki?lang=en"
+         },
+         {
+          "name": "Takuzo Yamashita",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takuzo1028?lang=en"
+         },
+         {
+          "name": "Ryuji Yamada",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0166195?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Earthquake and Tsunami Generation Mechanisms Division",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Earthquake and Tsunami Generation Mechanisms Division",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "solid_earth_geophysics",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Katsuhiko Shiomi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0124913?lang=en"
+         },
+         {
+          "name": "Futoshi Yamashita",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yamafuto?lang=en"
+         },
+         {
+          "name": "Tomotake Ueno",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tAruwo-4-Ru?lang=en"
+         },
+         {
+          "name": "Kurama Okubo",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kura-okubo?lang=en"
+         },
+         {
+          "name": "Tatsuya Kubota",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kubotatsu?lang=en"
+         },
+         {
+          "name": "Tatsuhiko Saito",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/saito_tatsuhiko?lang=en"
+         },
+         {
+          "name": "Sachiko Tanaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0075883?lang=en"
+         },
+         {
+          "name": "CHIKASADA YAMAMOTO Naotaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/naotaka?lang=en"
+         },
+         {
+          "name": "Eiichi Fukuyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0003705?lang=en"
+         },
+         {
+          "name": "Nelson Pulido",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/nelsonpulido?lang=en"
+         },
+         {
+          "name": "Yoshiaki Matsumoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yoshiaki-matsumoto?lang=en"
+         },
+         {
+          "name": "Angela Meneses-Gutierrez",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/angelamg?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Volcanic Disasters Research Division",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Volcanic Disasters Research Division",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "solid_earth_geophysics",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Eisuke Fujita",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/eisuke_fujita?lang=en"
+         },
+         {
+          "name": "Taku Ozawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/taku-ozawa?lang=en"
+         },
+         {
+          "name": "Hideki Ueda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/niedueda?lang=en"
+         },
+         {
+          "name": "Genki Oikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/goikawa"
+         },
+         {
+          "name": "Koichi Kajiwara",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0079238?lang=en"
+         },
+         {
+          "name": "Tomofumi Kozono",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/7000009989?lang=en"
+         },
+         {
+          "name": "Tetsuya Jitsufuchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read2021?lang=en"
+         },
+         {
+          "name": "Masashi Nagai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mnagaiVGP?lang=en"
+         },
+         {
+          "name": "Takafumi Maruishi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takafumi_maruishi?lang=en"
+         },
+         {
+          "name": "Yousuke Miyagi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/m_yousuke?lang=en"
+         },
+         {
+          "name": "Takahiro Miwa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takahiromiwa?lang=en"
+         },
+         {
+          "name": "Azusa Mori",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mr-az?lang=en"
+         },
+         {
+          "name": "Mare Yamamoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0121228?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Earthquake, Tsunami and Volcano Observation Center",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Earthquake, Tsunami and Volcano Observation Center",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "solid_earth_geophysics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shin Aoi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ShinAoi?lang=en"
+         },
+         {
+          "name": "Hideki Ueda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/niedueda?lang=en"
+         },
+         {
+          "name": "Tsuneo Tsuchida",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ttsuchida?lang=en"
+         },
+         {
+          "name": "Youichi Asano",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yoiasano?lang=en"
+         },
+         {
+          "name": "Taku Ueda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/uetaku?lang=en"
+         },
+         {
+          "name": "Tomotake Ueno",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tAruwo-4-Ru?lang=en"
+         },
+         {
+          "name": "Kenji Uehira",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0095922?lang=en"
+         },
+         {
+          "name": "Genki Oikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/goikawa"
+         },
+         {
+          "name": "Kazuaki Ohta",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ohta_k?lang=en"
+         },
+         {
+          "name": "Takeshi Kimura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tkimura03?lang=en"
+         },
+         {
+          "name": "Hisanori Kimura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0007166?lang=en"
+         },
+         {
+          "name": "Takashi Kunugi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kunugi?lang=en"
+         },
+         {
+          "name": "Hisahiko Kubo",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/hkubo?lang=en"
+         },
+         {
+          "name": "Kaoru Sawazaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ksawazaki?lang=en"
+         },
+         {
+          "name": "Ritsuya Shibata",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ritsuyashibata?lang=en"
+         },
+         {
+          "name": "Wataru Suzuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/suzukiwataru?lang=en"
+         },
+         {
+          "name": "Tetsuya Takeda",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takedatetsuya?lang=en"
+         },
+         {
+          "name": "Sachiko Tanaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0075883?lang=en"
+         },
+         {
+          "name": "Yadab Dhakal",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yadab?lang=en"
+         },
+         {
+          "name": "Hiromitsu Nakamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/h.nakamura?lang=en"
+         },
+         {
+          "name": "Masashi Nagai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mnagaiVGP?lang=en"
+         },
+         {
+          "name": "Shigeru Nagata",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Nagata-Shigeru?lang=en"
+         },
+         {
+          "name": "Takanori Matsuzawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Takanori-Matsuzawa?lang=en"
+         },
+         {
+          "name": "Makoto Matsubara",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/qwert?lang=en"
+         },
+         {
+          "name": "Yuma Matsumoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yuma-matsumoto?lang=en"
+         },
+         {
+          "name": "Takayuki Miyoshi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/takmiyoshi?lang=en"
+         },
+         {
+          "name": "Masashi Mochizuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mochiz?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Snow and Ice Research Center",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Snow and Ice Research Center",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "cryosphere_glaciology",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kazuki Nakamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kazuki.snow?lang=en"
+         },
+         {
+          "name": "Masaki Nemoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/778294?lang=en"
+         },
+         {
+          "name": "Satoru Adachi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/str_adc_mri?lang=en"
+         },
+         {
+          "name": "Hayato Arakawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/otrax?lang=en"
+         },
+         {
+          "name": "Yoichi Ito",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/slayer?lang=en"
+         },
+         {
+          "name": "Kengo Sato",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kg-sato?lang=en"
+         },
+         {
+          "name": "Sojiro Sunako",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ssunako?lang=en"
+         },
+         {
+          "name": "Takahiro Tanabe",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tnabe3?lang=en"
+         },
+         {
+          "name": "Kenta Tamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tamura_kenta_eoas10?lang=en"
+         },
+         {
+          "name": "Kazuma Togashi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kazuma.togashi?lang=en"
+         },
+         {
+          "name": "Sento Nakai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ameyukiarare?lang=en"
+         },
+         {
+          "name": "Hiroyuki Hirashima",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/piras4?lang=en"
+         },
+         {
+          "name": "Akiko Miyajima",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/6071?lang=en"
+         },
+         {
+          "name": "Hiroki Motoyoshi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/himotoyoshi?lang=en"
+         },
+         {
+          "name": "Satoru Yamaguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yamasan?lang=en"
+         },
+         {
+          "name": "Katsuya Yamashita",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yamakatsu351?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Storm, Flood and Landslide Disasters Division",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Storm, Flood and Landslide Disasters Division",
+       "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
+       "tags": [
+        "hydrology_water",
+        "climate_atmosphere",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Satoshi Iizuka",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/iizuka.satoshi?lang=en"
+         },
+         {
+          "name": "Naoki Sakai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/nsakai0505?lang=en"
+         },
+         {
+          "name": "Tomohiro Ishizawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ishizawat?lang=en"
+         },
+         {
+          "name": "Koyuru Iwanami",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/iwanami?lang=en"
+         },
+         {
+          "name": "Tadayasu Ohigashi",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/ohigashi.tadayasu?lang=en"
+         },
+         {
+          "name": "Ryohei Kato",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/rkatornado?lang=en"
+         },
+         {
+          "name": "Hideyuki Kamimera",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kamimera?lang=en"
+         },
+         {
+          "name": "Takahiro Kayahara",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0003713?lang=en"
+         },
+         {
+          "name": "Namiko Sakurai",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/sakurain?lang=en"
+         },
+         {
+          "name": "Shingo Shimizu",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/sshimizu4n5?lang=en"
+         },
+         {
+          "name": "Shinya Shimokawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0003742?lang=en"
+         },
+         {
+          "name": "Ken-ichi Shimose",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/kshimose?lang=en"
+         },
+         {
+          "name": "Yukari Shusse",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yshusse?lang=en"
+         },
+         {
+          "name": "Toru Danjo",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/danjo?lang=en"
+         },
+         {
+          "name": "Kohin Hirano",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/khirano?lang=en"
+         },
+         {
+          "name": "Shakti P. C.",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/shakti?lang=en"
+         },
+         {
+          "name": "Takeshi Maesaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/TakeshiMaesaka?lang=en"
+         },
+         {
+          "name": "Akiko Miyajima",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/6071?lang=en"
+         },
+         {
+          "name": "Tomokazu Murakami",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/tomokazu_murakami?lang=en"
+         },
+         {
+          "name": "Hitoshi Yokoyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0114186?lang=en"
+         },
+         {
+          "name": "Tsuyoshi Wakatsuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/t_waka?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bosai.go.jp/e/research/researchers/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Meteorological Research Institute (MRI / JMA)",
+     "type": "institute",
+     "research": "Mô hình hóa hệ Trái Đất, khí tượng bão, đồng hóa dữ liệu, biến đổi khí hậu, địa chấn–sóng thần và núi lửa học.",
+     "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Khí tượng (MRI), Cơ quan Khí tượng Nhật Bản (JMA), Tsukuba.",
+     "structureUrl": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+     "scopeNote": "Danh sách nhà nghiên cứu chính thức trên mri-jma.go.jp/Member/researcher_en.html (gắn link hồ sơ cá nhân MRI).",
+     "units": [
+      {
+       "name": "Atmosphere, Ocean, and Earth System Modeling Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Atmosphere, Ocean, and Earth System Modeling Research",
+       "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroyuki Tsujino",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/glb/kitsujinohiroyu_en.html"
+         },
+         {
+          "name": "Makoto Deushi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/todeushimakotod_en.html"
+         },
+         {
+          "name": "Naga Oshima",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/gaoshimanagaosh_en.html"
+         },
+         {
+          "name": "Kohei Yoshida",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/eiyoshidakoheiy_en.html"
+         },
+         {
+          "name": "Tatsuro Karaki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/rokarakitatsuro_en.html"
+         },
+         {
+          "name": "Hiromasa Yoshimura",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/glb/sayoshimurahiro_en.html"
+         },
+         {
+          "name": "Yuhei Takaya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/eitakayayuheita_en.html"
+         },
+         {
+          "name": "Yukimasa Adachi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/saadachiyukimas_en.html"
+         },
+         {
+          "name": "Yukihiko Onuma",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/koonumayukihiko_en.html"
+         },
+         {
+          "name": "Takashi Maki",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/glb/himakitakashima_en.html"
+         },
+         {
+          "name": "Kouji Adachi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/jiadachikoujiad_en.html"
+         },
+         {
+          "name": "Mizuo Kajino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/uokajinomizuoka_en.html"
+         },
+         {
+          "name": "Kei Kawai",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/eikawaikeikawai_en.html"
+         },
+         {
+          "name": "Hideyuki Nakano",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/glb/kinakanohideyuk_en.html"
+         },
+         {
+          "name": "Shogo Urakawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/gourakawashogou_en.html"
+         },
+         {
+          "name": "Goro Yamanaka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/royamanakagoroy_en.html"
+         },
+         {
+          "name": "Kunihiro Aoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/roaokikunihiroa_en.html"
+         },
+         {
+          "name": "Yuma Kawakami",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/makawakamiyumak_en.html"
+         },
+         {
+          "name": "Ichiro Ishikawa",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/glb/roishikawaichir_en.html"
+         },
+         {
+          "name": "Yosuke Fujii",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/kefujiiyosukefu_en.html"
+         },
+         {
+          "name": "Norihisa Usui",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/sausuinorihisau_en.html"
+         },
+         {
+          "name": "Nariaki Hirose",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/glb/kihirosenariaki_en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mri-jma.go.jp/Member/researcher_en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Physical Meteorology Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Physical Meteorology Research",
+       "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+       "tags": [
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Syugo Hayashi",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/phy/gohayashisyugoh_en.html"
+         },
+         {
+          "name": "Yoshinori Mizuno",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/rimizunoyoshino_en.html"
+         },
+         {
+          "name": "Tsutao Oizumi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/aooizumitsutaoo_en.html"
+         },
+         {
+          "name": "Yasunori Matsui",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/rimatsuiyasunor_en.html"
+         },
+         {
+          "name": "Tatsuro Kishi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/oukishitatsurou_en.html"
+         },
+         {
+          "name": "Takumi Tsukijihara",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/mitsukijiharata_en.html"
+         },
+         {
+          "name": "Tsuyoshi Sekiyama",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/phy/hisekiyamatsuyo_en.html"
+         },
+         {
+          "name": "Ryoji Nagasawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/jinagasawaryoji_en.html"
+         },
+         {
+          "name": "Tsuyoshi Koshiro",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/hikoshirotsuyos_en.html"
+         },
+         {
+          "name": "Nozomu Ohkawara",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/phy/muohkawaranozom_en.html"
+         },
+         {
+          "name": "Tomonori Tanikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/ritanikawatomon_en.html"
+         },
+         {
+          "name": "Masashi Niwano",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/hiniwanomasashi_en.html"
+         },
+         {
+          "name": "Kazuhiko Masuda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/komasudakazuhi_en.html"
+         },
+         {
+          "name": "Teruo Aoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/oaokiteru_en.html"
+         },
+         {
+          "name": "Narihiro Orikasa",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/phy/roorikasanarihi_en.html"
+         },
+         {
+          "name": "Takuya Tajiri",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/yatajiritakuyat_en.html"
+         },
+         {
+          "name": "Ayumi Iwata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/phy/miiwataayumiiwa_en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mri-jma.go.jp/Member/researcher_en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Observation and Data Assimilation Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Observation and Data Assimilation Research",
+       "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+       "tags": [
+        "climate_atmosphere",
+        "atmosphere_weather"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Akihiro Yamazaki",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/obs/royamazakiakihi_en.html"
+         },
+         {
+          "name": "Toshiyuki Ishibashi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/kiishibashitosh_en.html"
+         },
+         {
+          "name": "Rei Kudo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/eikudoreikudore_en.html"
+         },
+         {
+          "name": "Izumi Okabe",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/miokabeizumio_en.html"
+         },
+         {
+          "name": "Masahiro Tanoue",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/rotanouemasahir_en.html"
+         },
+         {
+          "name": "Tetsu Sakai",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/obs/susakaitetsusak_en.html"
+         },
+         {
+          "name": "Masahide Nishihashi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/denishihashimas_en.html"
+         },
+         {
+          "name": "Takashi Nagao",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/hinagaotakashin_en.html"
+         },
+         {
+          "name": "Eiji Oikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/jioikawaeijioik_en.html"
+         },
+         {
+          "name": "Hiromu Seko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/hisekohiroshise_en.html"
+         },
+         {
+          "name": "Takuya Kawabata",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/obs/yakawabatatakuy_en.html"
+         },
+         {
+          "name": "Daisuke (on Leave) Hotta",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/kehottadaisukeh_en.html"
+         },
+         {
+          "name": "Yasutaka Ikuta",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/kaikutayasuta_en.html"
+         },
+         {
+          "name": "Yoshifumi Ota",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/miotayoshifumio_en.html"
+         },
+         {
+          "name": "Kousuke Ono",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/keonokousukeo_en.html"
+         },
+         {
+          "name": "Keiichi Kondo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/hikondokeiichik_en.html"
+         },
+         {
+          "name": "Shunsuke Hoshino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/kehoshinoshunsu_en.html"
+         },
+         {
+          "name": "Rie Seto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/iesetoriesetori_en.html"
+         },
+         {
+          "name": "Takuya Inoue",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/yainouetakuyain_en.html"
+         },
+         {
+          "name": "Arata Amemiya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/taamemiyaarataa_en.html"
+         },
+         {
+          "name": "Shota Yamashita",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/tayamashitashot_en.html"
+         },
+         {
+          "name": "Tadashi Tsuyuki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/hitsuyukitadash_en.html"
+         },
+         {
+          "name": "Yuki Takano",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/obs/kitakanoyukitak_en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mri-jma.go.jp/Member/researcher_en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Typhoon and Severe Weather Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Typhoon and Severe Weather Research",
+       "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+       "tags": [
+        "climate_atmosphere",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroshi Yamauchi",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/typ/koyamaguchimune_en.html"
+         },
+         {
+          "name": "Wataru Yanase",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/anyanasewataruy_en.html"
+         },
+         {
+          "name": "Yasuhiro Kawabata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/rokawabatayasuh_en.html"
+         },
+         {
+          "name": "Satoki Tsujino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/kitsujinosato_en.html"
+         },
+         {
+          "name": "Takuya Takahashi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/yatakahashitaku_en.html"
+         },
+         {
+          "name": "Wataru Mashiko",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/typ/rumashikowataru_en.html"
+         },
+         {
+          "name": "Yasutaka Hirokawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/kahirokawayasutakah_en.html"
+         },
+         {
+          "name": "Udai Shimada",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/aisimadaudaisim_en.html"
+         },
+         {
+          "name": "Kentaro Araki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/roarakikentaroa_en.html"
+         },
+         {
+          "name": "Eigo Tochimoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/gotochimotoeigo_en.html"
+         },
+         {
+          "name": "Takanari Muramatsu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/rimuramatsuta_en.html"
+         },
+         {
+          "name": "Akihito Umehara",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/toumeharaakihitou_en.html"
+         },
+         {
+          "name": "Takashi Unuma",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/hiunumatakashiu_en.html"
+         },
+         {
+          "name": "Toru Adachi",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/typ/ruadachitoruada_en.html"
+         },
+         {
+          "name": "Kenichi Kusunoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/hikusunokikenic_en.html"
+         },
+         {
+          "name": "Tomofumi Kitamura",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/typ/mikitamuratomof_en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mri-jma.go.jp/Member/researcher_en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Volcanology Research",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Volcanology Research",
+       "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
+       "tags": [
+        "solid_earth_geophysics",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shin'ya Onizawa",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/vol/yaonizawasinyao_en.html"
+         },
+         {
+          "name": "Ryohei Kawaguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/eikawaguchiryou_en.html"
+         },
+         {
+          "name": "Saeri Narita",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/aerinaritas_en.html"
+         },
+         {
+          "name": "Takuma Ikegaya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/maikegayataku_en.html"
+         },
+         {
+          "name": "Satoshi Okuyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/hiokuyamasatosh_en.html"
+         },
+         {
+          "name": "Jun Okada",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/unokadajunokada_en.html"
+         },
+         {
+          "name": "Takehiko Mori",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/komoritakehikom_en.html"
+         },
+         {
+          "name": "Yu Iriyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/ayuiriyam_en.html"
+         },
+         {
+          "name": "Toshiki Shimbori",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/vol/kishimboritoshi_en.html"
+         },
+         {
+          "name": "Kensuke Ishii",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/keishiikensukei_en.html"
+         },
+         {
+          "name": "Kaori Seki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/risekikao_en.html"
+         },
+         {
+          "name": "Hiroshi Ishimoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/hiishimotohiros_en.html"
+         },
+         {
+          "name": "Takayuki Sakai",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.mri-jma.go.jp/Member/vol/kisakaitakayu_en.html"
+         },
+         {
+          "name": "Muga Yaguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/gayaguchimugaya_en.html"
+         },
+         {
+          "name": "Keika Horiguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mri-jma.go.jp/Member/vol/kahoriguchikeik_en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mri-jma.go.jp/Member/researcher_en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "tokyo",
    "city": "Tokyo",
    "coordinates": [

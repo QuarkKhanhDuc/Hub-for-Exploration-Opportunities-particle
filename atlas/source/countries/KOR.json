@@ -1,6 +1,176 @@
 {
  "cities": [
   {
+   "id": "cheongju",
+   "city": "Cheongju",
+   "coordinates": [
+    127.46,
+    36.63
+   ],
+   "institutions": [
+    {
+     "name": "Chungbuk National University (CBNU) — Department of Astronomy and Space Science",
+     "type": "university",
+     "research": "Vật lý thiên văn năng lượng cao, lỗ đen, từ quyển không gian, thiên văn vô tuyến và động lực học plasma.",
+     "url": "https://ast.chungbuk.ac.kr/?pg_idx=126",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn & Khoa học Vũ trụ, Đại học Quốc gia Chungbuk (Cheongju).",
+     "structureUrl": "https://ast.chungbuk.ac.kr/?pg_idx=126",
+     "scopeNote": "Danh sách giảng viên chính thức trên ast.chungbuk.ac.kr/?pg_idx=126.",
+     "units": [
+      {
+       "name": "Department of Astronomy and Space Science Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Thiên văn năng lượng cao, lỗ đen, vật lý plasma không gian và thiên văn vô tuyến.",
+       "url": "https://ast.chungbuk.ac.kr/?pg_idx=126",
+       "tags": [
+        "high_energy_astro",
+        "solar_space_physics",
+        "galaxies_agn"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Dae Young Lee",
+          "role": "Giáo sư",
+          "url": "https://ast.chungbuk.ac.kr/?pg_idx=126"
+         },
+         {
+          "name": "Kimitake Hayasaki",
+          "role": "Giáo sư",
+          "url": "https://ast.chungbuk.ac.kr/?pg_idx=126"
+         },
+         {
+          "name": "Hong Jun An",
+          "role": "Giáo sư",
+          "url": "https://ast.chungbuk.ac.kr/?pg_idx=126"
+         },
+         {
+          "name": "Kyung Chan Kim",
+          "role": "Giáo sư",
+          "url": "https://ast.chungbuk.ac.kr/?pg_idx=126"
+         },
+         {
+          "name": "Intae Jung",
+          "role": "Giáo sư",
+          "url": "https://ast.chungbuk.ac.kr/?pg_idx=126"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ast.chungbuk.ac.kr/?pg_idx=126"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "yongin",
+   "city": "Yongin",
+   "coordinates": [
+    127.08,
+    37.24
+   ],
+   "institutions": [
+    {
+     "name": "Kyung Hee University (KHU) — Department of Astronomy and Space Science",
+     "type": "university",
+     "research": "Vật lý Mặt Trời, thời tiết không gian, từ quyển, thiết bị thiên văn hồng ngoại, tải trọng vũ trụ và EHT.",
+     "url": "https://space.khu.ac.kr/",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn & Khoa học Vũ trụ / Trường Nghiên cứu Vũ trụ, Đại học Kyung Hee (Global Campus, Yongin).",
+     "structureUrl": "https://space.khu.ac.kr/",
+     "scopeNote": "Danh sách giảng viên chính thức trên space.khu.ac.kr (loại giáo sư danh dự).",
+     "units": [
+      {
+       "name": "Department of Astronomy and Space Science Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Vật lý Mặt Trời, thời tiết không gian, plasma từ quyển, thiết bị thiên văn và lỗ đen (EHT).",
+       "url": "https://space.khu.ac.kr/",
+       "tags": [
+        "solar_space_physics",
+        "space_instrumentation",
+        "galaxies_agn"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Dong-Hun Lee",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Yong-Jae Moon",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Gwang-Son Choe",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Tetsuya Magara",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Sung-Soo Kim",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Soo-Jong Pak",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Ho Jin",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Jong-Ho Seon",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Khan-Hyuk Kim",
+          "role": "Giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "En-Sang Lee",
+          "role": "Phó giáo sư",
+          "url": "https://space.khu.ac.kr/"
+         },
+         {
+          "name": "Jongho Park",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://space.khu.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.khu.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "seoul",
    "city": "Seoul",
    "coordinates": [
@@ -8,6 +178,252 @@
     37.46
    ],
    "institutions": [
+    {
+     "name": "Korea Institute for Advanced Study (KIAS) — Astrophysics & Cosmology",
+     "type": "institute",
+     "research": "Vũ trụ học lý thuyết, cấu trúc lớn của vũ trụ, hình thành thiên hà, lỗ đen và vật lý thiên văn.",
+     "url": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Cao cấp Hàn Quốc (KIAS), Trường Vật lý, Seoul.",
+     "structureUrl": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002",
+     "scopeNote": "Trích xuất nhóm thiên văn & vũ trụ học từ danh bạ chính thức Faculty và Research Fellows của KIAS.",
+     "units": [
+      {
+       "name": "Astrophysics & Cosmology Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vũ trụ học, thiên văn học và vật lý thiên văn lý thuyết.",
+       "url": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002",
+       "tags": [
+        "cosmology_lss",
+        "theoretical_comp_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Donghui Jeong",
+          "role": "Giáo sư",
+          "url": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002"
+         },
+         {
+          "name": "Atsushi Taruya",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002"
+         },
+         {
+          "name": "Jeong-Gyu Kim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Astrophysics & Cosmology Research Fellows",
+       "kind": "Nghiên cứu sau tiến sĩ",
+       "parent": "",
+       "topics": "Vũ trụ học, tiến hóa thiên hà, mô phỏng số và hố đen.",
+       "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004",
+       "tags": [
+        "cosmology_lss",
+        "galaxies_agn",
+        "theoretical_comp_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Da Bi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Jie Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Martha Lopez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Preetish Mishra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Suvedha Suresh Naik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Trupti Patil",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         },
+         {
+          "name": "Michael Christopher Shamma",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sejong University — Department of Physics and Astronomy (Astrophysics)",
+     "type": "university",
+     "research": "Thiên văn quan sát, động lực học thiên hà, thiên văn vô tuyến, lực hấp dẫn và vũ trụ học.",
+     "url": "https://www.sejong.ac.kr/",
+     "coverage": "partial",
+     "structure": "Khoa Vật lý & Thiên văn học, Đại học Sejong (Seoul).",
+     "structureUrl": "https://www.sejong.ac.kr/",
+     "scopeNote": "Các giảng viên chuyên ngành thiên văn học xác thực từ sejong.ac.kr.",
+     "units": [
+      {
+       "name": "Astronomy & Astrophysics Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn quan sát, thiên văn vô tuyến, động lực học thiên hà và vũ trụ học.",
+       "url": "https://www.sejong.ac.kr/",
+       "tags": [
+        "galaxies_agn",
+        "cosmology_lss",
+        "radio_instrumentation"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hee-Won Lee",
+          "role": "Giáo sư",
+          "url": "https://www.sejong.ac.kr/"
+         },
+         {
+          "name": "Kyu-Hyun Chae",
+          "role": "Giáo sư",
+          "url": "https://www.sejong.ac.kr/"
+         },
+         {
+          "name": "Sungeun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.sejong.ac.kr/"
+         },
+         {
+          "name": "Se-Heon Oh",
+          "role": "Giáo sư",
+          "url": "https://www.sejong.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sejong.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Seoul National University (SNU) — Astronomy Program (Research Professors & Postdocs)",
+     "type": "university",
+     "research": "Tiến hóa thiên hà, hình thành sao, đĩa tiền hành tinh, vật lý Mặt Trời và thiên văn thống kê.",
+     "url": "https://astron.snu.ac.kr/",
+     "coverage": "partial",
+     "structure": "Nhóm giảng viên nghiên cứu & sau tiến sĩ, Chương trình Thiên văn, Đại học Quốc gia Seoul (SNU).",
+     "structureUrl": "https://astron.snu.ac.kr/",
+     "scopeNote": "Xác thực trên astron.snu.ac.kr (bổ sung cho 11 giáo sư có sẵn).",
+     "units": [
+      {
+       "name": "Research Professors & Postdoctoral Researchers",
+       "kind": "Nghiên cứu sau tiến sĩ",
+       "parent": "",
+       "topics": "Tiến hóa thiên hà, hình thành sao, vật lý Mặt Trời và quang phổ học.",
+       "url": "https://astron.snu.ac.kr/",
+       "tags": [
+        "galaxies_agn",
+        "stellar_ism",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyung Sun Lee",
+          "role": "Phó giáo sư",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Seo-Won Chang",
+          "role": "Phó giáo sư",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Minje Beom",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Dongkok Kim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Yun Hee Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Ryunosuke Maeda",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Hyeong-Sik Yun",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Han-Gyeol Yun",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Ayan Bhattacharjee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         },
+         {
+          "name": "Jeong Hwan Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astron.snu.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astron.snu.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Seoul National University (SNU) — Astronomy Program",
      "type": "university",
@@ -293,6 +709,316 @@
     36.35
    ],
    "institutions": [
+    {
+     "name": "Chungnam National University (CNU) — Department of Astronomy and Space Science",
+     "type": "university",
+     "research": "Vật lý thiên văn, động lực học chất lưu/plasma vũ trụ, thiên văn Mặt Trời và khí quyển hành tinh.",
+     "url": "https://astro1.cnu.ac.kr/astro/people/faculty01.do",
+     "coverage": "partial",
+     "structure": "Khoa Thiên văn & Khoa học Vũ trụ, Đại học Quốc gia Chungnam (Daejeon).",
+     "structureUrl": "https://astro1.cnu.ac.kr/astro/people/faculty01.do",
+     "scopeNote": "Giảng viên đã xác thực trên astro1.cnu.ac.kr/astro/people/faculty01.do và cnu.elsevierpure.com cùng postdoc trên pd.do.",
+     "units": [
+      {
+       "name": "Department Faculty & Postdocs",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Vật lý thiên văn, từ trường Mặt Trời và khoa học không gian.",
+       "url": "https://astro1.cnu.ac.kr/astro/people/faculty01.do",
+       "tags": [
+        "solar_space_physics",
+        "theoretical_comp_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Yu Yi",
+          "role": "Giáo sư",
+          "url": "https://astro1.cnu.ac.kr/astro/people/faculty01.do"
+         },
+         {
+          "name": "Yun Gon Lee",
+          "role": "Phó giáo sư",
+          "url": "https://astro1.cnu.ac.kr/astro/people/faculty01.do"
+         },
+         {
+          "name": "Jungyeon Cho",
+          "role": "Giáo sư",
+          "url": "https://astro1.cnu.ac.kr/astro/people/faculty01.do"
+         },
+         {
+          "name": "Krushna Barik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro1.cnu.ac.kr/astro/people/pd.do"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro1.cnu.ac.kr/astro/people/faculty01.do"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Astronomy and Space Science Institute (KASI) — UST School Faculty",
+     "type": "institute",
+     "research": "Thiên văn quang học, thiên văn vô tuyến (KVN/ALMA), vũ trụ học, vật lý Mặt Trời, khoa học không gian và nhận thức tình huống vũ trụ.",
+     "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2",
+     "coverage": "full",
+     "structure": "Trường Thiên văn & Khoa học Vũ trụ UST-KASI (Daejeon).",
+     "structureUrl": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2",
+     "scopeNote": "Danh sách giáo sư hướng dẫn chính thức trên cổng ust.ac.kr (majorNo=2, đã loại trùng với mục KASI có sẵn).",
+     "units": [
+      {
+       "name": "UST-KASI Supervising Faculty (Astronomy & Space Science)",
+       "kind": "Trường UST / Viện quốc gia",
+       "parent": "",
+       "topics": "Thiên văn quang học/hồng ngoại, thiên văn vô tuyến VLBI, vũ trụ học, vật lý Mặt Trời và thiết bị vũ trụ.",
+       "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2",
+       "tags": [
+        "galaxies_agn",
+        "cosmology_lss",
+        "radio_instrumentation",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Sang-Sung Lee",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Kwang-Il Seon",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "David Robert Parkinson",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Hoang Thiem",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jongwan Ko",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Young-Sil Kwak,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Kim Kee-Tae",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Chul KIM Sang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Kim Young-Min",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Yunjong Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jaeheon KIM",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Heon Kim Jeong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jihun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Hyosun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Kyoungmin Roh",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Bongkon Moon",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Byeong-Hee Mihn",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Park Sung-Hong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jaeheung PARK",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Soo Park Hong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Ji Hye Baek",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Shafieloo Arman",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Bong Won Sohn",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jongdae Sohn",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jihye Shin",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Chae Kyung SIM",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Ahn Kyohoon",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Yang Hong-Jin",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Heesu Yang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Youngjoo Yun",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Yoon Hyein",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Lee Dae-Hee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Lee Dukhang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Min-Young Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Woo Kyoung Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jung-Won Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Chang Won Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Lim Eun-Kyung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jeong Minsup",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Yeon Kil Jung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Woong-Seob Jeong,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Kyungsuk Cho",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Eun Jung Choi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         },
+         {
+          "name": "Jeong-Yeol Han",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "KAIST — Department of Physics (Astrophysics & Cosmology)",
      "type": "institute",

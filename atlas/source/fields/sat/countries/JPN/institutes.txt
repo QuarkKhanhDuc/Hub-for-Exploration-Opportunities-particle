@@ -1,0 +1,239 @@
+@city tokyo | Tokyo | 139.76, 35.69
+@city kyoto | Kyoto | 135.77, 35.01
+@city sapporo | Sapporo | 141.35, 43.06
+@city sagamihara | Sagamihara | 139.39, 35.56
+
+@inst The University of Tokyo — Department of Aeronautics and Astronautics
+city: tokyo
+type: university
+url: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
+research: Khí động lực học, kết cấu vũ trụ, động lực học bay, điều khiển, vệ tinh nhỏ và động cơ điện/tên lửa.
+coverage: full
+structure: Khoa Hàng không & Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Tokyo (Hongo, Komaba & ISAS).
+structureUrl: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
+scope: Danh sách giảng viên chính thức trên aerospace.t.u-tokyo.ac.jp/en/faculty/.
+
+#unit Department of Aeronautics and Astronautics Faculty
+kind: Khoa đại học
+topics: Khí động lực học, kết cấu vật liệu composite, điều khiển bay, dẫn đường vệ tinh, động cơ đẩy không gian.
+url: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
+src: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
+tags: gnc_attitude_control; spacecraft_systems; propulsion_launch
+p: Taro Imamura | GS | https://aircraftdesign.t.u-tokyo.ac.jp/en_US/
+p: Akira Iwasaki | GS | https://www.sal.t.u-tokyo.ac.jp/sal/
+p: Hiroyuki Koizumi | GS | http://www.al.t.u-tokyo.ac.jp/
+p: Kimiya Komurasaki | GS | http://www.al.t.u-tokyo.ac.jp/
+p: Mitsuhiro Tsue | GS | https://webpark1397.sakura.ne.jp/
+p: Takeshi Tsuchiya | GS | https://www.flight.t.u-tokyo.ac.jp/
+p: Susumu Teramoto | GS | http://www.thermo.t.u-tokyo.ac.jp/
+p: Shinji Nakaya | GS | https://webpark1397.sakura.ne.jp/
+p: Katsuhiro Nishinari | GS | http://park.itc.u-tokyo.ac.jp/tknishi/
+p: Takehiro Himeno | GS | https://webpark1362.sakura.ne.jp/
+p: Tomohiro Yokozeki | GS | https://www.aastr.t.u-tokyo.ac.jp/index.html
+p: Satoshi Ikari | PGS | https://www.space.t.u-tokyo.ac.jp/
+p: Hokuto Sekine | PGS | https://sppd.t.u-tokyo.ac.jp/en.html
+p: Ryo Higuchi | PGS | https://www.aastr.t.u-tokyo.ac.jp/index.html
+p: Takahiro Fujikawa | PGS | https://www.flight.t.u-tokyo.ac.jp/
+p: Ryu Funase | PGS | https://www.space.t.u-tokyo.ac.jp
+p: Shu Minakuchi | PGS | https://sites.google.com/edu.k.u-tokyo.ac.jp/minakuchilab
+p: Daichi Yanagisawa | PGS | https://sites.google.com/g.ecc.u-tokyo.ac.jp/yana
+p: Rei Yamashita | PGS | https://researchmap.jp/reiyamashita/?lang=Japanese
+p: Sota Oshima | PGS | https://www.aastr.t.u-tokyo.ac.jp/index.html
+p: Natsuki Tsushima | PGS | https://researchmap.jp/tsushima-natsuki
+p: Xin Lu | PGS | https://www.aastr.t.u-tokyo.ac.jp/e_index.html
+p: Masahito Akamine | PGS | http://www.thermo.t.u-tokyo.ac.jp/
+p: Koji Uenishi | GS | https://www.dyn.t.u-tokyo.ac.jp/home.html
+p: Takeharu Sakai | GS | https://daedalus.k.u-tokyo.ac.jp/sakai-lab/
+p: Takehisa Yairi | GS | https://ailab.t.u-tokyo.ac.jp/
+p: Naoya Takeishi | PGS | https://ntake.jp/ja/
+p: Hiroyuki Ogawa | GS | https://stage.tksc.jaxa.jp/ogawa/
+p: Hiroaki Kobayashi | GS | https://researchmap.jp/read0087706
+p: Yuichi Tsuda | GS | https://assl.isas.jaxa.jp/
+p: Kazutaka Nishiyama | GS | https://stage.tksc.jaxa.jp/wp-eplab/
+p: Satoshi Nonaka | GS | https://researchmap.jp/nonakasatoshi
+p: Kenji Minesugi | GS | https://www.isas.jaxa.jp/home/o_lab/index.html
+p: Yasutaka Satou | PGS | https://stage.tksc.jaxa.jp/taurus/e/index.html
+
+@inst Kyoto University — Department of Aeronautics and Astronautics
+city: kyoto
+type: university
+url: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
+research: Động lực học hàng không vũ trụ, cơ học chất lỏng, động cơ đẩy, điều khiển hệ thống và kết cấu rắn.
+coverage: full
+structure: Khoa Hàng không & Vũ trụ, Đại học Kyoto.
+structureUrl: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
+scope: Danh sách giảng viên chính thức trên aa.t.kyoto-u.ac.jp/en/information/labo.
+
+#unit Department of Aeronautics and Astronautics Faculty
+kind: Khoa đại học
+topics: Động lực học bay, cơ học chất lưu, động cơ đẩy, điều khiển hệ thống và kết cấu vũ trụ.
+url: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
+src: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
+tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+p: Kei SENDA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/dynamics
+p: Taku OHWADA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid
+p: Hiroshi SUGIMOTO | PGS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid
+p: Shigeru TAKATA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/math_fluid
+p: Masanari HATTORI | TrGS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/math_fluid
+p: Koji ERIGUCHI | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/propulsion
+p: Keiichiro URABE | PGS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/propulsion
+p: Kenji FUJIMOTO | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/system
+p: Ichiro MARUTA | PGS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/system
+p: Shiro BIWA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/structure
+
+@inst Hokkaido University — Division of Mechanical and Aerospace Engineering
+city: sapporo
+type: university
+url: https://www.eng.hokudai.ac.jp/english/staff/
+research: Hệ thống vũ trụ, tên lửa hybrid, vi vệ tinh, truyền nhiệt không gian và khí động lực học tính toán.
+coverage: full
+structure: Khoa Kỹ thuật Cơ khí & Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Hokkaido.
+structureUrl: https://www.eng.hokudai.ac.jp/english/staff/
+scope: Danh sách giảng viên chính thức trên eng.hokudai.ac.jp/english/staff/ (cập nhật 12/2026).
+
+#unit Aerospace Systems Research Group
+kind: Nhóm nghiên cứu
+topics: Tên lửa đẩy, hệ thống vũ trụ, khí động lực học tái nhập khí quyển và kiểm soát nhiệt vệ tinh.
+url: https://www.eng.hokudai.ac.jp/english/staff/
+src: https://www.eng.hokudai.ac.jp/english/staff/
+tags: spacecraft_systems; propulsion_launch; thermal_power_structures
+p: Harunori Nagata | GS | https://lss.eng.hokudai.ac.jp/
+p: Keita Nishii | PGS | https://lss.eng.hokudai.ac.jp/
+p: Masashi Wakita | TrGS | https://lss.eng.hokudai.ac.jp/
+p: Nozomu Hashimoto | GS | https://lsu-eng-hokudai.main.jp
+p: Yusuke Konno | PGS | https://lsu-eng-hokudai.main.jp
+p: Yu Xia | TrGS | https://lsu-eng-hokudai.main.jp
+p: Nobuyuki Oshima | GS | https://cfml.eng.hokudai.ac.jp/?lang=en
+p: Yusuke Takahashi | PGS | https://cfml.eng.hokudai.ac.jp/?lang=en
+p: Hiroshi Terashima | PGS | https://cfml.eng.hokudai.ac.jp/?lang=en
+p: Tsuyoshi Totani | GS | https://microenergysystem.eng.hokudai.ac.jp/
+p: Masaharu Uchiumi | GS | https://microenergysystem.eng.hokudai.ac.jp/
+p: Daisuke Noto | TrGS | https://microenergysystem.eng.hokudai.ac.jp/
+
+@inst ISAS / JAXA — Institute of Space and Astronautical Science (Space Engineering)
+city: sagamihara
+type: institute
+url: https://www-cv01.ufinity.jp/isas/?lang=en
+research: Tàu vũ trụ khoa học, tên lửa đẩy Epsilon/ sounding rocket, động cơ ion, GNC và khí cầu khoa học.
+coverage: full
+structure: Viện Khoa học Vũ trụ và Du hành vũ trụ (ISAS/JAXA), Sagamihara.
+structureUrl: https://www-cv01.ufinity.jp/isas/?lang=en
+scope: Trích xuất từ danh bạ chính thức ISASmap (researchmap.jp) cho các khoa Space Flight Systems, Spacecraft Engineering, Interdisciplinary Space Science, Sounding Rocket và Scientific Ballooning.
+
+#unit Department of Space Flight Systems
+kind: Bộ phận nghiên cứu
+topics: Tên lửa đẩy, động cơ đẩy điện/ion, quỹ đạo tàu vũ trụ và khí động lực học siêu thanh.
+url: https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en
+src: https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en
+tags: propulsion_launch; orbital_mechanics; spacecraft_systems
+p: Ikkoh Funaki | GS | https://researchmap.jp/i_funaki
+p: Yuichi Tsuda | GS | https://researchmap.jp/read0115767
+p: Kazutaka Nishiyama | GS | https://researchmap.jp/KazutakaNishiyama
+p: Akira Oyama | GS | https://researchmap.jp/akiraoyama
+p: Yasuhiro KAWAKATSU | GS | https://researchmap.jp/Kawakatsu_Yasuhiro
+p: Hiroaki Kobayashi | GS | https://researchmap.jp/read0087706
+p: Yasuyuki Miyazaki | GS | https://researchmap.jp/read0044669
+p: Hiroyuki Ogawa | GS | https://researchmap.jp/read0056464
+p: Toshiya Nakamura | Giáo sư đặc biệt (Project/Specially Appointed Professor) | https://researchmap.jp/toshiya.nakamura
+p: Satoshi Nonaka | GS | https://researchmap.jp/nonakasatoshi
+p: Takashi Aoyama | Giáo sư đặc biệt (Project/Specially Appointed Professor) | https://researchmap.jp/read0003368
+p: Minesugi Kenji | GS | https://researchmap.jp/mmv1997
+p: Shingo Obara | Giáo sư đặc biệt (Project/Specially Appointed Professor) | https://researchmap.jp/sobara
+p: Ken Goto | GS | https://researchmap.jp/read0190755
+p: Isao Kawano | Giáo sư đặc biệt (Project/Specially Appointed Professor) | https://researchmap.jp/kawano1304
+p: Yusuke Maru | PGS | https://researchmap.jp/maru_yusuke
+p: Kazuhiko Yamada | PGS | https://researchmap.jp/Kzyamada
+p: Ryudo Tsukizaki | PGS | https://researchmap.jp/rtsukizaki
+p: Shinichiro Tokudome | PGS | https://researchmap.jp/tome
+p: Yasutaka Satou | PGS | https://researchmap.jp/yasutakasatou
+p: Tetsuya Matsunaga | PGS | https://researchmap.jp/read0155091
+p: Kimihide Odagiri | PGS | https://researchmap.jp/kimihideodagiri
+p: Masashi Miura | PGS | https://researchmap.jp/miuramasashi
+p: Shinsuke Takeuchi | PGS | https://researchmap.jp/read0087587
+p: Tetsuya Yamada | PGS | https://researchmap.jp/Tetsuya.Yamada
+p: Takahiro Ito | TrGS | https://researchmap.jp/ito-takahiro
+p: Yusuke Yamashita | TrGS | https://researchmap.jp/yusukeyamashita
+p: Yuki SAKAMOTO | TrGS | https://researchmap.jp/sakamoto_yuki
+p: Hiromi Yasuda | TrGS | https://researchmap.jp/HiromiYasuda
+p: Hisashi Matsumiya | TrGS | https://researchmap.jp/hisashi_matsumiya
+p: Ryoma Aoki | TrGS | https://researchmap.jp/ryoma-aoki
+p: Tomoaki Usuki | TrGS | https://researchmap.jp/usuki_tomoaki
+p: Hideto Takasawa | NCV | https://researchmap.jp/Hdtakasawa
+p: Tetsuya Kusumoto | NCV | https://researchmap.jp/TetsuyaKusumoto
+p: Sawai Shujiro | NCV | https://researchmap.jp/sawai_shujiro
+
+#unit Department of Spacecraft Engineering
+kind: Bộ phận nghiên cứu
+topics: Thiết kế vệ tinh, robot thám hiểm hành tinh, điều khiển thái độ, điện tử và năng lượng không gian.
+url: https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en
+src: https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en
+tags: spacecraft_systems; gnc_attitude_control; thermal_power_structures
+p: Tatsuaki Hashimoto | GS | https://researchmap.jp/read0179404
+p: Tetsuo YOSHIMITSU | GS | https://researchmap.jp/tetsuo_yoshimitsu
+p: Hiroshi TAKEUCHI | GS | https://researchmap.jp/h-t
+p: Takeshi Takashima | Professer | https://researchmap.jp/read0069121
+p: Shin-ichiro Sakai | GS | https://researchmap.jp/shinichiro_sakai
+p: Seisuke Fukuda | GS | https://researchmap.jp/fukuda-seisuke-isas
+p: Takahide Mizuno | GS | https://researchmap.jp/mzn0613
+p: Makoto YOSHIKAWA | PGS | https://researchmap.jp/ast6093
+p: Sone Yoshitsugu | PGS | https://researchmap.jp/1401
+p: Masatsugu Otsuki | PGS | https://researchmap.jp/read0211479
+p: Hiroyuki Toyota | NCV | https://researchmap.jp/toyotahiroyuki
+p: Makoto Mita | NCV | https://researchmap.jp/mmita
+p: Daisuke KOBAYASHI | PGS | https://researchmap.jp/dkobayashi
+p: Tomoaki Toda | PGS | https://researchmap.jp/TT_005603
+p: Koji Tanaka | PGS | https://researchmap.jp/ktanaka510
+p: Tomiki Atsushi | PGS | https://researchmap.jp/read0136130
+p: Naoya Ozaki | PGS | https://researchmap.jp/naoya_ozaki
+p: Keiichi Matsuzaki | PGS | https://researchmap.jp/matsuzaki_keiichi
+p: Takahiro Sasaki | TrGS | https://researchmap.jp/jaxasaki
+p: Naoto Usami | TrGS | https://researchmap.jp/noumin17
+p: Ken-ichiro MAKI | NCV | https://researchmap.jp/read0077071
+p: HIroaki Jinno | TrGS | https://researchmap.jp/hiroaki_jinno
+p: Yosuke FUKUSHIMA | TrGS | https://researchmap.jp/Y.Fukushima
+p: Nobutaka Bando | NCV | https://researchmap.jp/bando_nobutaka
+
+#unit Department of Interdisciplinary Space Science
+kind: Bộ phận nghiên cứu
+topics: Kỹ thuật liên ngành vũ trụ, thiết bị đo đạc và ứng dụng thám hiểm không gian.
+url: https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en
+src: https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en
+tags: spacecraft_systems; space_instrumentation
+p: Osamu Mori | GS | https://researchmap.jp/OsamuMori
+p: Yuko Inatomi | GS | https://researchmap.jp/read0179397
+p: Hideyuki Fuke | GS | https://researchmap.jp/fuke_hideyuki
+p: Takanao Saiki | GS | https://researchmap.jp/read0124876
+p: Takehiko Ishikawa | GS | https://researchmap.jp/takehikoishikawa
+p: Tetsuya Yoshida | GS | https://researchmap.jp/read0007841
+p: Ryu Funase | GS | https://researchmap.jp/ryufunase
+p: Hiroto HABU | GS | https://researchmap.jp/read0087708
+p: Tomokatsu MOROTA | GS | https://researchmap.jp/moromoro
+p: Takashi Yamazaki | GS | https://researchmap.jp/yamazaki_takashi
+p: Yoshitaka Saito | PGS | https://researchmap.jp/read0190756
+p: Hirofumi Hashimoto | PGS | https://researchmap.jp/read0185286
+p: Noboru Itoyama (Itouyama) | PGS | https://researchmap.jp/itouyama.noboru
+p: Ryoji Takaki | PGS | https://researchmap.jp/read0001593
+p: Shintaro Nakajima | PGS | https://researchmap.jp/nakajima.shintaro
+p: Chisato Ikuta | NCV | https://researchmap.jp/read0212358
+p: Hajime Yano | TrGS | https://researchmap.jp/HajimeYano
+p: Yoshitaka Mizumura | TrGS | https://researchmap.jp/7000009684
+p: Shunta Kimura | TrGS | https://researchmap.jp/shuntakimura
+p: Akira Miura | TrGS | https://researchmap.jp/miura.akira
+p: Kazutaka Aoyama | NCV | https://researchmap.jp/KazutakaAoyama
+
+#unit Sounding Rocket & Scientific Ballooning Groups
+kind: Nhóm nghiên cứu
+topics: Tên lửa thăm dò và khí cầu khoa học tầm cao phục vụ thí nghiệm vũ trụ.
+url: https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en
+src: https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en
+tags: propulsion_launch; spacecraft_systems
+p: Takumi ABE | GS | https://researchmap.jp/read0056461
+p: Noboru Itoyama (Itouyama) | PGS | https://researchmap.jp/itouyama.noboru
+p: Takahiro Ito | TrGS | https://researchmap.jp/ito-takahiro
+p: Tomoaki Usuki | TrGS | https://researchmap.jp/usuki_tomoaki
+p: Takayuki Yamamoto | NCV | https://researchmap.jp/yamamoto.takayuki
+p: Sumitaka Tachikawa | NCV | https://researchmap.jp/sumitaka.tachikawa
+p: Hideyuki Fuke | GS | https://researchmap.jp/fuke_hideyuki
+p: Tetsuya Yoshida | GS | https://researchmap.jp/read0007841
+p: Yoshitaka Saito | PGS | https://researchmap.jp/read0190756
+p: Yoshitaka Mizumura | TrGS | https://researchmap.jp/7000009684

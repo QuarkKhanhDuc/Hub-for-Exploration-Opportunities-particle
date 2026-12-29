@@ -1,6 +1,954 @@
 {
  "cities": [
   {
+   "id": "busan",
+   "city": "Busan",
+   "coordinates": [
+    129.08,
+    35.23
+   ],
+   "institutions": [
+    {
+     "name": "IBS Center for Climate Physics (ICCP) — Pusan National University",
+     "type": "institute",
+     "research": "Động lực học khí hậu, mô hình hóa hệ Trái Đất siêu phân giải, cổ khí hậu, El Niño và biến đổi mực nước biển.",
+     "url": "https://ibsclimate.org/people/",
+     "coverage": "full",
+     "structure": "Trung tâm Vật lý Khí hậu (ICCP), Viện Khoa học Cơ bản (IBS), Đại học Quốc gia Pusan.",
+     "structureUrl": "https://ibsclimate.org/people/",
+     "scopeNote": "Trích xuất đầy đủ Director, Professors và Researchers từ ibsclimate.org (loại Emeritus, sinh viên và hành chính/kỹ thuật).",
+     "units": [
+      {
+       "name": "Director & Professors",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Động lực học khí hậu, mô phỏng hệ Trái Đất và cổ khí hậu.",
+       "url": "https://ibsclimate.org/professors/",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine",
+        "paleoclimate"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Axel Timmermann",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://ibsclimate.org/director/"
+         },
+         {
+          "name": "Wonsun Park",
+          "role": "Phó giáo sư",
+          "url": "https://ibsclimate.org/people/%eb%b0%95%ec%9b%90%ec%84%a0-wonsun-park/"
+         },
+         {
+          "name": "June-Yi Lee",
+          "role": "Giáo sư",
+          "url": "https://ibsclimate.org/people/%ec%9d%b4%ec%a4%80%ec%9d%b4-june-yi-lee/"
+         },
+         {
+          "name": "Eun Young Kwon",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://ibsclimate.org/people/%ea%b6%8c%ec%9d%80%ec%98%81-eun-young-kwon/"
+         },
+         {
+          "name": "Christian Franzke",
+          "role": "Giáo sư",
+          "url": "https://ibsclimate.org/people/%ed%81%ac%eb%a6%ac%ec%8a%a4%ed%8b%b0%ec%95%88-%ed%94%84%eb%9e%80%ec%b8%a0%ec%bc%80-christian-franzke/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ibsclimate.org/professors/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Climate Physics Researchers & Fellows",
+       "kind": "Nghiên cứu viên",
+       "parent": "",
+       "topics": "Mô hình khí hậu phân giải cao, chu trình cacbon, đại dương và biến đổi khí hậu cực đoan.",
+       "url": "https://ibsclimate.org/researchers/",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine",
+        "cryosphere_glaciology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Miho Ishizu",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%eb%af%b8%ed%98%b8-%ec%9d%b4%ec%8b%9c%ea%b0%80%ed%82%a4-miho-ishizu/"
+         },
+         {
+          "name": "Sun-Seon Lee",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ec%9d%b4%ec%88%9c%ec%84%a0-sun-seon-lee/"
+         },
+         {
+          "name": "Ja Yeon Moon",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%eb%ac%b8%ec%9e%90%ec%97%b0-ja-yeon-moon/"
+         },
+         {
+          "name": "Jasper Wassenburg",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ec%95%bc%ec%8a%a4%ed%8d%bc-%ec%99%80%ec%84%bc%eb%b2%84%ea%b7%b8-jasper-wassenburg/"
+         },
+         {
+          "name": "Kyung-Sook Yun",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ec%9c%a4%ea%b2%bd%ec%88%99-kyung-sook-yun/"
+         },
+         {
+          "name": "In-Won Kim",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ea%b9%80%ec%9d%b8%ec%9b%90-in-won-kim/"
+         },
+         {
+          "name": "Who Myung Kim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ea%b9%80%ed%9b%84%eb%aa%85-who-myung-kim/"
+         },
+         {
+          "name": "Hyoeun Oh",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ec%98%a4%ed%9a%a8%ec%9d%80-hyoeun-oh/"
+         },
+         {
+          "name": "Muhammad Abdul Wasay",
+          "role": "Nghiên cứu viên",
+          "url": "https://ibsclimate.org/people/%ec%95%95%eb%91%98-%ec%99%80%ec%82%ac%ec%9d%b4-muhammad-abdul-wasay/"
+         },
+         {
+          "name": "Sayak Basu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%82%ac%ec%95%bc%ed%81%ac-%eb%b0%94%ec%88%98-sayak-basu/"
+         },
+         {
+          "name": "Eun-Byeol Cho",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%a1%b0%ec%9d%80%eb%b3%84-eun-byeol-cho/"
+         },
+         {
+          "name": "Hwan-Young Choi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%b5%9c%ed%99%98%ec%98%81-hwan-young-choi/"
+         },
+         {
+          "name": "Lan Dai",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%eb%9e%80-%eb%8b%a4%ec%9d%b4-lan-dai/"
+         },
+         {
+          "name": "Jiwoo Han",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ed%95%9c%ec%a7%80%ec%9a%b0-jiwoo-han/"
+         },
+         {
+          "name": "Gopinadh Konda",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ea%b3%a0%ed%94%bc%eb%82%98%eb%93%9c-%ec%bd%98%eb%8b%a4-gopinadh-konda/"
+         },
+         {
+          "name": "Praise-God Madueme",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ed%94%84%eb%a0%88%ec%9d%b4%ec%a6%88-%ea%b0%93-%eb%a7%88%eb%93%90-praise-god-madueme/"
+         },
+         {
+          "name": "Jieun Min",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%eb%af%bc%ec%a7%80%ec%9d%80-jieun-min/"
+         },
+         {
+          "name": "Sarthak Mohanty",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%82%ac%eb%8b%a5-%eb%aa%a8%ed%95%9c%ed%8b%b0-sarthak-mohanty/"
+         },
+         {
+          "name": "Sanjit Kumar Mondal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%82%b0%ec%a7%93-%ec%bf%a0%eb%a7%88-%eb%aa%ac%eb%8b%ac-sanjit-kumar-mondal/"
+         },
+         {
+          "name": "Debashis Paul",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%eb%8d%b0%eb%b0%94%ec%8b%9c%ec%8a%a4-%ed%8f%b4-debashis-paul/"
+         },
+         {
+          "name": "Anupam Samanta",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%95%84%eb%89%b4%ed%8c%9c-%ec%82%ac%eb%a7%8c%ed%83%80-anupam-samanta/"
+         },
+         {
+          "name": "Nitesh Sinha",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%eb%8b%88%ed%85%8c%ec%89%ac-%ec%8b%9c%eb%82%98-nitesh-sinha/"
+         },
+         {
+          "name": "Aneesh Sundaresan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%95%84%eb%8b%88%ec%89%ac-%ec%84%a0%eb%8d%b0%eb%a0%88%ec%82%b0-aneesh-sundaresan/"
+         },
+         {
+          "name": "Thushara Venugopal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%eb%8d%94%ec%83%a4%eb%9d%bc-%eb%b2%a0%eb%88%84%ea%b3%a0%ed%8c%94-thushara-venugopal/"
+         },
+         {
+          "name": "Zijian Zhang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ibsclimate.org/people/%ec%a7%80%ec%a7%80%ec%95%88-%ec%9e%a5-zijian-zhang/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ibsclimate.org/researchers/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Institute of Ocean Science & Technology (KIOST) — UST School of Ocean Science",
+     "type": "institute",
+     "research": "Hải dương học vật lý/hóa học, khí hậu đại dương, địa chất biển và viễn thám đại dương.",
+     "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14",
+     "coverage": "full",
+     "structure": "Trường Khoa học Đại dương UST-KIOST (Busan).",
+     "structureUrl": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14",
+     "scopeNote": "Danh sách giáo sư hướng dẫn chính thức trên cổng ust.ac.kr (majorNo=14, lọc nhóm hải dương vật lý/hóa/địa chất).",
+     "units": [
+      {
+       "name": "UST-KIOST Ocean Science Faculty",
+       "kind": "Trường UST / Viện quốc gia",
+       "parent": "",
+       "topics": "Hải dương học vật lý, hóa sinh biển, tuần hoàn đại dương và địa chất biển.",
+       "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14",
+       "tags": [
+        "oceanography_marine",
+        "climate_atmosphere",
+        "solid_earth_geophysics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "KONGTAE RA",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Dong-Jin Kang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Jung Hoon Kang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Bon Joo Koo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "JAE IL KWON",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sang Lyeol Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sung Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sung-Han Kim,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Yong Sun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Kim Intae",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Kim Jung-Il,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "TAIHUN KIM",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Haryun Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Hyung Jeek Kim,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Soo Rho Hyun",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Young-Gyu Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Joon Sang Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "HO BAEKSEUNG",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Seongbong Seo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Seo Junhyeong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Chan Yang Eun",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "HYUN-SUNG YANG",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Hwan Yu Ok",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Lee Yeonjung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Seong Lee Jae",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Taek Kyun Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Dhongil Lim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sook-Jin Jang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Jung Jaewoo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Se-Jong Ju",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Kyeong Choi Sun",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Moonkoo Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Chang Hwan Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Kim Hansoo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Myungsook Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "SON, Young Baek SON, Young Baek",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Joohyung RYU",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Kyun-Woo Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Un Hyuk Yim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Mi Jang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sungho Cho,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Jong Kuk Choi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Jin Young Choi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         },
+         {
+          "name": "Sang ee Hong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=14"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pohang",
+   "city": "Pohang",
+   "coordinates": [
+    129.32,
+    36.01
+   ],
+   "institutions": [
+    {
+     "name": "POSTECH — Division of Environmental Science and Engineering (DESE)",
+     "type": "university",
+     "research": "Động lực học hệ khí hậu, biến đổi khí hậu, thủy khí hậu, hóa học đại dương–khí quyển và ô nhiễm không khí.",
+     "url": "https://dese.postech.ac.kr/",
+     "coverage": "full",
+     "structure": "Phân khoa Khoa học & Kỹ thuật Môi trường (DESE), POSTECH (Pohang).",
+     "structureUrl": "https://dese.postech.ac.kr/",
+     "scopeNote": "Danh sách giảng viên chính thức và giảng viên nghiên cứu trên dese.postech.ac.kr (loại hành chính).",
+     "units": [
+      {
+       "name": "Full-Time Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Biến đổi khí hậu, thủy khí hậu, động lực học đại dương–khí quyển và hóa học môi trường.",
+       "url": "https://dese.postech.ac.kr/",
+       "tags": [
+        "climate_atmosphere",
+        "oceanography_marine",
+        "hydrology_water"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kitack Lee",
+          "role": "Giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Jonghun Kam",
+          "role": "Phó giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Sae Yun Kwon",
+          "role": "Phó giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Soong-Ki Kim",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Seung-Ki Min",
+          "role": "Giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Woochul Song",
+          "role": "Phó giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Wooyong Um",
+          "role": "Giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Hyung Joo Lee",
+          "role": "Phó giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Kangwoo Cho",
+          "role": "Phó giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Dong Soo Hwang",
+          "role": "Giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Seokhwan Hwang",
+          "role": "Giáo sư",
+          "url": "https://dese.postech.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dese.postech.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Research Faculty",
+       "kind": "Nghiên cứu viên",
+       "parent": "",
+       "topics": "Nghiên cứu khí hậu, môi trường và hóa học khí quyển.",
+       "url": "https://dese.postech.ac.kr/",
+       "tags": [
+        "climate_atmosphere",
+        "geochemistry_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Kemp",
+          "role": "Nghiên cứu viên",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Yeon-Hee Kim",
+          "role": "Nghiên cứu viên",
+          "url": "https://dese.postech.ac.kr/"
+         },
+         {
+          "name": "Heejeong Jeong",
+          "role": "Nghiên cứu viên",
+          "url": "https://dese.postech.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dese.postech.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "incheon",
+   "city": "Incheon",
+   "coordinates": [
+    126.65,
+    37.38
+   ],
+   "institutions": [
+    {
+     "name": "Korea Polar Research Institute (KOPRI) — UST School of Polar Science",
+     "type": "institute",
+     "research": "Khoa học địa cực Bắc/Nam Cực, băng hà, khí hậu cực, địa chất cực, thiên thạch Nam Cực và viễn thám băng.",
+     "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7",
+     "coverage": "full",
+     "structure": "Trường Khoa học Địa cực UST-KOPRI (Songdo, Incheon).",
+     "structureUrl": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7",
+     "scopeNote": "Danh sách giáo sư hướng dẫn chính thức trên cổng ust.ac.kr (majorNo=7, lọc nhóm địa cầu/băng quyển/khí hậu).",
+     "units": [
+      {
+       "name": "UST-KOPRI Polar Climate, Cryosphere & Geoscience Faculty",
+       "kind": "Trường UST / Viện quốc gia",
+       "parent": "",
+       "topics": "Băng quyển, biến đổi khí hậu cực, địa chất cực và viễn thám cực.",
+       "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7",
+       "tags": [
+        "cryosphere_glaciology",
+        "climate_atmosphere",
+        "solid_earth_geophysics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Lee Hyoungseok",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Kimseong-joong",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Dockyu Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Joungyoun Ui",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sung Gu Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Yung Mi Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Kyung Lee Yoo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Ji Young Jung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sung Mi Cho",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Jong HANSe",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sung-Ho Kang,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Seung-Goo Kang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Shin Kwon Young",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "KITAE KIM",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sunghan Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Kim Tae-Wan",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Hyun-Cheol Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sul La Hyoung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Sung-Hyun Park SUNG-HYUN PARK",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Jiyeon Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Changkun Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Tae-Yoon Park",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Eun Jin Yang",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Youngju Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Joohan Lee,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Changsup Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Eui-Seok Chung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Changhyun Chung",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Geonhwa Jee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         },
+         {
+          "name": "Kyung Jin Emilia",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=7"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "daejeon",
+   "city": "Daejeon",
+   "coordinates": [
+    127.36,
+    36.38
+   ],
+   "institutions": [
+    {
+     "name": "Korea Institute of Geoscience and Mineral Resources (KIGAM) — UST School",
+     "type": "institute",
+     "research": "Địa chất học Đệ tứ, địa chấn học, địa vật lý thăm dò, địa hóa học và tai biến địa chất.",
+     "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78",
+     "coverage": "full",
+     "structure": "Trường Khoa học Địa chất UST-KIGAM (Daejeon).",
+     "structureUrl": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78",
+     "scopeNote": "Danh sách giáo sư hướng dẫn chính thức trên cổng ust.ac.kr (majorNo=78).",
+     "units": [
+      {
+       "name": "UST-KIGAM Geological Science Faculty",
+       "kind": "Trường UST / Viện quốc gia",
+       "parent": "",
+       "topics": "Địa chất Đệ tứ, địa chấn, địa vật lý vỏ Trái Đất và địa hóa học.",
+       "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78",
+       "tags": [
+        "solid_earth_geophysics",
+        "geochemistry_biogeochem",
+        "paleoclimate"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Cheul Kim Jin",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Kang Il-mo Kang Il Mo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Kyung-Seok Ko",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Dong-Chan Koh",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Mun Gi Kim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Yongcheol Kim,",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Kim Kim Jaehwan",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Hee Sun Moon",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Pak Sang-Joon",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Dong-Geun Yoo",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Chul Yoo Bong",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Bumhan Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Yi Sangheon",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Lee Seungjun",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Seung Hwan Lee",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Jaesoo Lim",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Jin-Hyuck Choi Jinhyuck Choi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Hanna Choi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Kyoochul Ha",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         },
+         {
+          "name": "Hong Seokhwi",
+          "role": "Giáo sư",
+          "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/all/professor.do?majorNo=78"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "seoul",
    "city": "Seoul",
    "coordinates": [
@@ -8,6 +956,91 @@
     37.57
    ],
    "institutions": [
+    {
+     "name": "Korea University — Department of Earth and Environmental Sciences",
+     "type": "university",
+     "research": "Địa chấn học, địa hóa học môi trường, hóa học khí quyển, thạch luận, thủy địa chất và khoa học hành tinh.",
+     "url": "https://ees.korea.edu/ees_en/about/faculty.do",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Trái Đất & Môi trường, Đại học Korea (Seoul).",
+     "structureUrl": "https://ees.korea.edu/ees_en/about/faculty.do",
+     "scopeNote": "Danh sách giảng viên chính thức trên ees.korea.edu/ees_en/about/faculty.do.",
+     "units": [
+      {
+       "name": "Department of Earth and Environmental Sciences Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Địa chấn, hóa học khí quyển, địa hóa môi trường, địa chất trầm tích và vật liệu hành tinh.",
+       "url": "https://ees.korea.edu/ees_en/about/faculty.do",
+       "tags": [
+        "solid_earth_geophysics",
+        "climate_atmosphere",
+        "geochemistry_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Man-Jae Kwon",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Seong-ryong Kim",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Dong-hoon Kim",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Hyeong-Soo Kim",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Seong-Taek Yun",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Mee-Hye Lee",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Soon-Jae Lee",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Young-Jae Lee",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Suk-Joo Choh",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         },
+         {
+          "name": "Ho-Young Jo",
+          "role": "Giáo sư",
+          "url": "https://ees.korea.edu/ees_en/about/faculty.do"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ees.korea.edu/ees_en/about/faculty.do"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Seoul National University — School of Earth and Environmental Sciences (SEES)",
      "type": "university",

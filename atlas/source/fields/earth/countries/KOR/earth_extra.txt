@@ -1,0 +1,82 @@
+@city busan | Busan | 129.08, 35.23
+
+@inst IBS Center for Climate Physics (ICCP) — Pusan National University
+city: busan
+type: institute
+url: https://ibsclimate.org/people/
+research: Động lực học khí hậu, mô hình hóa hệ Trái Đất siêu phân giải, cổ khí hậu, El Niño và biến đổi mực nước biển.
+coverage: full
+structure: Trung tâm Vật lý Khí hậu (ICCP), Viện Khoa học Cơ bản (IBS), Đại học Quốc gia Pusan.
+structureUrl: https://ibsclimate.org/people/
+scope: Trích xuất đầy đủ Director, Professors và Researchers từ ibsclimate.org (loại Emeritus, sinh viên và hành chính/kỹ thuật).
+
+#unit Director & Professors
+kind: Nhóm nghiên cứu
+topics: Động lực học khí hậu, mô phỏng hệ Trái Đất và cổ khí hậu.
+url: https://ibsclimate.org/professors/
+src: https://ibsclimate.org/professors/
+tags: climate_atmosphere; oceanography_marine; paleoclimate
+p: Axel Timmermann | GSTN | https://ibsclimate.org/director/
+p: Wonsun Park | PGS | https://ibsclimate.org/people/%eb%b0%95%ec%9b%90%ec%84%a0-wonsun-park/
+p: June-Yi Lee | GS | https://ibsclimate.org/people/%ec%9d%b4%ec%a4%80%ec%9d%b4-june-yi-lee/
+p: Eun Young Kwon | TrGS | https://ibsclimate.org/people/%ea%b6%8c%ec%9d%80%ec%98%81-eun-young-kwon/
+p: Christian Franzke | GS | https://ibsclimate.org/people/%ed%81%ac%eb%a6%ac%ec%8a%a4%ed%8b%b0%ec%95%88-%ed%94%84%eb%9e%80%ec%b8%a0%ec%bc%80-christian-franzke/
+
+#unit Climate Physics Researchers & Fellows
+kind: Nghiên cứu viên
+topics: Mô hình khí hậu phân giải cao, chu trình cacbon, đại dương và biến đổi khí hậu cực đoan.
+url: https://ibsclimate.org/researchers/
+src: https://ibsclimate.org/researchers/
+tags: climate_atmosphere; oceanography_marine; cryosphere_glaciology
+p: Miho Ishizu | NCV | https://ibsclimate.org/people/%eb%af%b8%ed%98%b8-%ec%9d%b4%ec%8b%9c%ea%b0%80%ed%82%a4-miho-ishizu/
+p: Sun-Seon Lee | NCV | https://ibsclimate.org/people/%ec%9d%b4%ec%88%9c%ec%84%a0-sun-seon-lee/
+p: Ja Yeon Moon | NCV | https://ibsclimate.org/people/%eb%ac%b8%ec%9e%90%ec%97%b0-ja-yeon-moon/
+p: Jasper Wassenburg | NCV | https://ibsclimate.org/people/%ec%95%bc%ec%8a%a4%ed%8d%bc-%ec%99%80%ec%84%bc%eb%b2%84%ea%b7%b8-jasper-wassenburg/
+p: Kyung-Sook Yun | NCV | https://ibsclimate.org/people/%ec%9c%a4%ea%b2%bd%ec%88%99-kyung-sook-yun/
+p: In-Won Kim | NCV | https://ibsclimate.org/people/%ea%b9%80%ec%9d%b8%ec%9b%90-in-won-kim/
+p: Who Myung Kim | PD | https://ibsclimate.org/people/%ea%b9%80%ed%9b%84%eb%aa%85-who-myung-kim/
+p: Hyoeun Oh | NCV | https://ibsclimate.org/people/%ec%98%a4%ed%9a%a8%ec%9d%80-hyoeun-oh/
+p: Muhammad Abdul Wasay | NCV | https://ibsclimate.org/people/%ec%95%95%eb%91%98-%ec%99%80%ec%82%ac%ec%9d%b4-muhammad-abdul-wasay/
+p: Sayak Basu | PD | https://ibsclimate.org/people/%ec%82%ac%ec%95%bc%ed%81%ac-%eb%b0%94%ec%88%98-sayak-basu/
+p: Eun-Byeol Cho | PD | https://ibsclimate.org/people/%ec%a1%b0%ec%9d%80%eb%b3%84-eun-byeol-cho/
+p: Hwan-Young Choi | PD | https://ibsclimate.org/people/%ec%b5%9c%ed%99%98%ec%98%81-hwan-young-choi/
+p: Lan Dai | PD | https://ibsclimate.org/people/%eb%9e%80-%eb%8b%a4%ec%9d%b4-lan-dai/
+p: Jiwoo Han | PD | https://ibsclimate.org/people/%ed%95%9c%ec%a7%80%ec%9a%b0-jiwoo-han/
+p: Gopinadh Konda | PD | https://ibsclimate.org/people/%ea%b3%a0%ed%94%bc%eb%82%98%eb%93%9c-%ec%bd%98%eb%8b%a4-gopinadh-konda/
+p: Praise-God Madueme | PD | https://ibsclimate.org/people/%ed%94%84%eb%a0%88%ec%9d%b4%ec%a6%88-%ea%b0%93-%eb%a7%88%eb%93%90-praise-god-madueme/
+p: Jieun Min | PD | https://ibsclimate.org/people/%eb%af%bc%ec%a7%80%ec%9d%80-jieun-min/
+p: Sarthak Mohanty | PD | https://ibsclimate.org/people/%ec%82%ac%eb%8b%a5-%eb%aa%a8%ed%95%9c%ed%8b%b0-sarthak-mohanty/
+p: Sanjit Kumar Mondal | PD | https://ibsclimate.org/people/%ec%82%b0%ec%a7%93-%ec%bf%a0%eb%a7%88-%eb%aa%ac%eb%8b%ac-sanjit-kumar-mondal/
+p: Debashis Paul | PD | https://ibsclimate.org/people/%eb%8d%b0%eb%b0%94%ec%8b%9c%ec%8a%a4-%ed%8f%b4-debashis-paul/
+p: Anupam Samanta | PD | https://ibsclimate.org/people/%ec%95%84%eb%89%b4%ed%8c%9c-%ec%82%ac%eb%a7%8c%ed%83%80-anupam-samanta/
+p: Nitesh Sinha | PD | https://ibsclimate.org/people/%eb%8b%88%ed%85%8c%ec%89%ac-%ec%8b%9c%eb%82%98-nitesh-sinha/
+p: Aneesh Sundaresan | PD | https://ibsclimate.org/people/%ec%95%84%eb%8b%88%ec%89%ac-%ec%84%a0%eb%8d%b0%eb%a0%88%ec%82%b0-aneesh-sundaresan/
+p: Thushara Venugopal | PD | https://ibsclimate.org/people/%eb%8d%94%ec%83%a4%eb%9d%bc-%eb%b2%a0%eb%88%84%ea%b3%a0%ed%8c%94-thushara-venugopal/
+p: Zijian Zhang | PD | https://ibsclimate.org/people/%ec%a7%80%ec%a7%80%ec%95%88-%ec%9e%a5-zijian-zhang/
+
+@inst Korea University — Department of Earth and Environmental Sciences
+city: seoul
+type: university
+url: https://ees.korea.edu/ees_en/about/faculty.do
+research: Địa chấn học, địa hóa học môi trường, hóa học khí quyển, thạch luận, thủy địa chất và khoa học hành tinh.
+coverage: full
+structure: Khoa Khoa học Trái Đất & Môi trường, Đại học Korea (Seoul).
+structureUrl: https://ees.korea.edu/ees_en/about/faculty.do
+scope: Danh sách giảng viên chính thức trên ees.korea.edu/ees_en/about/faculty.do.
+
+#unit Department of Earth and Environmental Sciences Faculty
+kind: Khoa đại học
+topics: Địa chấn, hóa học khí quyển, địa hóa môi trường, địa chất trầm tích và vật liệu hành tinh.
+url: https://ees.korea.edu/ees_en/about/faculty.do
+src: https://ees.korea.edu/ees_en/about/faculty.do
+tags: solid_earth_geophysics; climate_atmosphere; geochemistry_biogeochem
+p: Man-Jae Kwon | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Seong-ryong Kim | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Dong-hoon Kim | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Hyeong-Soo Kim | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Seong-Taek Yun | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Mee-Hye Lee | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Soon-Jae Lee | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Young-Jae Lee | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Suk-Joo Choh | GS | https://ees.korea.edu/ees_en/about/faculty.do
+p: Ho-Young Jo | GS | https://ees.korea.edu/ees_en/about/faculty.do

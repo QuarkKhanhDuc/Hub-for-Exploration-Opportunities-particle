@@ -371,6 +371,582 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "uji",
+   "city": "Uji",
+   "coordinates": [
+    135.8,
+    34.91
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Research Institute for Sustainable Humanosphere (RISH)",
+     "type": "institute",
+     "research": "Radar khí quyển MU/EAR, lidar, viễn thám khí quyển–điện ly, vi ba không gian và quan trắc môi trường Trái Đất.",
+     "url": "https://www.rish.kyoto-u.ac.jp/members/members_field/?lang=en",
+     "coverage": "partial",
+     "structure": "Viện Nghiên cứu Sinh quyển Nhân loại Bền vững (RISH), Đại học Kyoto (Uji).",
+     "structureUrl": "https://www.rish.kyoto-u.ac.jp/members/members_field/?lang=en",
+     "scopeNote": "Trích lọc nhóm radar, khí quyển, tầng điện ly, môi trường không gian và viễn thám từ rish.kyoto-u.ac.jp/members/members_field/?lang=en (loại nhóm vật liệu gỗ/sinh học thuần túy).",
+     "units": [
+      {
+       "name": "Atmospheric Radar, Space Environment & Remote Sensing Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Radar khí quyển MU/EAR, quan trắc viễn thám khí quyển, tầng điện ly và truyền năng lượng vi ba không gian.",
+       "url": "https://www.rish.kyoto-u.ac.jp/members/members_field/?lang=en",
+       "tags": [
+        "radar_sar",
+        "atmosphere_weather",
+        "gnss_geodesy"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hiroyuki Hashiguchi",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.70c7a5973fa73129.html"
+         },
+         {
+          "name": "Masayuki Ito",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.3f6abc74e67aeebe.html"
+         },
+         {
+          "name": "Satoshi Kurita",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.37a7d804afdc7cfd.html"
+         },
+         {
+          "name": "Shuichiro Kuwajima",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.7ebbdbb4f5d7b857.html"
+         },
+         {
+          "name": "Hubert Luce",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.773087199991e609.html"
+         },
+         {
+          "name": "Misako Matsuba",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.7fb657b806567248.html"
+         },
+         {
+          "name": "Tomohiko Mitani",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.eb0fc1ee66c2dc55.html"
+         },
+         {
+          "name": "Ryosuke Munakata",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.95c127ecad97e209.html"
+         },
+         {
+          "name": "Yuto Nakagami",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.6c0f0974150cf5c0.html"
+         },
+         {
+          "name": "Koji Nishimura",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.d70880bc593b37c5.html"
+         },
+         {
+          "name": "Yoshiharu Omura",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.f2938bba905a53cc.html"
+         },
+         {
+          "name": "Naoki Shinohara",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.635e4bf4750cc2f5.html"
+         },
+         {
+          "name": "Akifumi Sugiyama",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.ed188c7feb0334d6.html"
+         },
+         {
+          "name": "Kenshi Takahashi",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.0a2abbf31a2e8af0.html"
+         },
+         {
+          "name": "Hiroyuki Takasaki",
+          "role": "Phó giáo sư",
+          "url": "https://www.rish.kyoto-u.ac.jp/center_future/en/"
+         },
+         {
+          "name": "Masayoshi Watanabe",
+          "role": "Giáo sư",
+          "url": "https://www.rish.kyoto-u.ac.jp/center_future/en/"
+         },
+         {
+          "name": "Mamoru Yamamoto",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.5fb97e9efff82e21.html"
+         },
+         {
+          "name": "Yikai Hsieh",
+          "role": "Phó giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.1630d136e86ca103.html"
+         },
+         {
+          "name": "Tatsuhiro Yokoyama",
+          "role": "Giáo sư",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.babb7c929d2042d0.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.rish.kyoto-u.ac.jp/members/members_field/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "city": "Tokyo",
+   "coordinates": [
+    139.68,
+    35.66
+   ],
+   "institutions": [
+    {
+     "name": "The University of Tokyo — Institute of Industrial Science (Takeuchi Lab)",
+     "type": "university",
+     "research": "Viễn thám môi trường và thiên tai, SAR, giám sát hạ tầng, độ ẩm đất và chu trình cacbon toàn cầu.",
+     "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html",
+     "coverage": "full",
+     "structure": "Phòng thí nghiệm Viễn thám Môi trường & Thiên tai (Takeuchi Lab), Viện Khoa học Công nghiệp (IIS), Đại học Tokyo.",
+     "structureUrl": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html",
+     "scopeNote": "Danh sách nghiên cứu viên chính thức trên wtlab.iis.u-tokyo.ac.jp/en/member_e.html (loại thư ký, kỹ thuật viên và sinh viên).",
+     "units": [
+      {
+       "name": "Remote Sensing of Environment and Disaster Laboratory",
+       "kind": "Phòng thí nghiệm",
+       "parent": "",
+       "topics": "SAR thiên tai, viễn thám quang học/vi ba môi trường và giám sát hạ tầng.",
+       "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html",
+       "tags": [
+        "radar_sar",
+        "land_ecosystem",
+        "hazards_disaster"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Wataru Takeuchi",
+          "role": "Giáo sư",
+          "url": "http://wtlab.iis.u-tokyo.ac.jp/wataru/"
+         },
+         {
+          "name": "Khin Myat Kyaw",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Chihiro Naito",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Yasmin Bhattacharya",
+          "role": "Nghiên cứu viên",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Yifan Yang",
+          "role": "Nghiên cứu viên",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Soni Darmawan",
+          "role": "Phó giáo sư",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Rishi Jain",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         },
+         {
+          "name": "Oraphan Tatha",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "koganei",
+   "city": "Koganei",
+   "coordinates": [
+    139.49,
+    35.71
+   ],
+   "institutions": [
+    {
+     "name": "NICT — Radio Research Institute & Terahertz Remote Sensing Lab",
+     "type": "institute",
+     "research": "Radar khí tượng mảng pha (PAWR), SAR hàng không/vũ trụ (Pi-SAR), thời tiết không gian, điện ly và viễn thám terahertz.",
+     "url": "https://rri.nict.go.jp/",
+     "coverage": "partial",
+     "structure": "Viện Nghiên cứu Vô tuyến (RRI) và Trung tâm Công nghệ Terahertz, NICT (Koganei, Tokyo).",
+     "structureUrl": "https://rri.nict.go.jp/",
+     "scopeNote": "Trích xuất lãnh đạo phòng và các nhà nghiên cứu công khai trên rri.nict.go.jp và nict.go.jp.",
+     "units": [
+      {
+       "name": "Remote Sensing Laboratory (RRI)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "",
+       "topics": "SAR Pi-SAR, radar thời tiết mảng pha và dự báo thiên tai khí tượng.",
+       "url": "https://rri.nict.go.jp/labo/res.html",
+       "tags": [
+        "radar_sar",
+        "atmosphere_weather"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Seiji Kawamura",
+          "role": "Giám đốc",
+          "url": "https://rri.nict.go.jp/labo/res.html"
+         },
+         {
+          "name": "Makoto Aoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/res.html"
+         },
+         {
+          "name": "Philippe Baron",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/res.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rri.nict.go.jp/labo/res.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Space Environment Laboratory (RRI)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "",
+       "topics": "Quan trắc tầng điện ly, thời tiết không gian và cực quang.",
+       "url": "https://rri.nict.go.jp/labo/spe.html",
+       "tags": [
+        "atmosphere_weather",
+        "gnss_geodesy"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Aoi Nakamizo",
+          "role": "Giám đốc",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Takuya Tsugawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Kaori Sakaguchi",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Mamoru Ishii",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Daikou Shiota",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Michi Nishioka",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         },
+         {
+          "name": "Kornyanat Hozumi",
+          "role": "Nghiên cứu viên",
+          "url": "https://rri.nict.go.jp/labo/spe.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rri.nict.go.jp/labo/spe.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Terahertz Remote Sensing Laboratory",
+       "kind": "Phòng thí nghiệm",
+       "parent": "",
+       "topics": "Viễn thám khí quyển Trái Đất và hành tinh bằng sóng terahertz/hạ milimet từ vệ tinh.",
+       "url": "https://www.nict.go.jp/en/about/organization.html",
+       "tags": [
+        "atmosphere_weather",
+        "optical_multispectral"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Takeshi Kuroda",
+          "role": "Giám đốc",
+          "url": "https://www.nict.go.jp/en/about/organization.html"
+         },
+         {
+          "name": "Yasuko Kasai",
+          "role": "Giám đốc",
+          "url": "https://www.nict.go.jp/en/about/organization.html"
+         },
+         {
+          "name": "Tomohiro Sato",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nict.go.jp/en/about/organization.html"
+         },
+         {
+          "name": "Yutaka Hasegawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nict.go.jp/en/about/organization.html"
+         },
+         {
+          "name": "Takayoshi Yamada",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nict.go.jp/en/about/organization.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nict.go.jp/en/about/organization.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tsukuba",
+   "city": "Tsukuba",
+   "coordinates": [
+    140.12,
+    36.05
+   ],
+   "institutions": [
+    {
+     "name": "NIES — Satellite Observation Center (GOSAT / GOSAT-2 / GOSAT-GW)",
+     "type": "institute",
+     "research": "Viễn thám khí nhà kính từ vệ tinh (GOSAT, GOSAT-2, GOSAT-GW), chu trình cacbon, lidar khí quyển và kiểm định sản phẩm vệ tinh.",
+     "url": "https://www.nies.go.jp/soc/en/about/",
+     "coverage": "full",
+     "structure": "Trung tâm Quan trắc Vệ tinh (SOC), Viện Nghiên cứu Môi trường Quốc gia Nhật Bản (NIES), Tsukuba.",
+     "structureUrl": "https://www.nies.go.jp/soc/en/about/",
+     "scopeNote": "Danh sách nhà nghiên cứu chính thức trên nies.go.jp/soc/en/about/ (gắn link hồ sơ cá nhân NIES).",
+     "units": [
+      {
+       "name": "Satellite Observation Center (SOC) Researchers",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám khí nhà kính GOSAT, hiệu chuẩn/kiểm định dữ liệu vệ tinh và chu trình cacbon.",
+       "url": "https://www.nies.go.jp/soc/en/about/",
+       "tags": [
+        "atmosphere_weather",
+        "optical_multispectral",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Tsuneo Matsunaga",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100068.html"
+         },
+         {
+          "name": "Hiroshi Tanimoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100116.html"
+         },
+         {
+          "name": "Tatsuya Nagashima",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100290.html"
+         },
+         {
+          "name": "Isamu Morino",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100121.html"
+         },
+         {
+          "name": "Yukio Yoshida",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/201584.html"
+         },
+         {
+          "name": "Hirofumi Oyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301061.html"
+         },
+         {
+          "name": "Hisashi Yashiro",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301558.html"
+         },
+         {
+          "name": "Yu Someya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301273.html"
+         },
+         {
+          "name": "Tazu Saeki",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301020.html"
+         },
+         {
+          "name": "Yosuke Niwa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301352.html"
+         },
+         {
+          "name": "Makoto Saito",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/203676.html"
+         },
+         {
+          "name": "Yukio Terao",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/203811.html"
+         },
+         {
+          "name": "Takafumi Sugita",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100154.html"
+         },
+         {
+          "name": "Satoshi Inomata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100100.html"
+         },
+         {
+          "name": "Kohei Ikeda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/300518.html"
+         },
+         {
+          "name": "Tamaki Fujinawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301551.html"
+         },
+         {
+          "name": "Astrid Mueller",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301533.html"
+         },
+         {
+          "name": "Ryuichi Hirata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/300173.html"
+         },
+         {
+          "name": "Tomoaki Nishizawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/203759.html"
+         },
+         {
+          "name": "Yoshitaka Jin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/300557.html"
+         },
+         {
+          "name": "Tomoki Morozumi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301909.html"
+         },
+         {
+          "name": "Sachiko Okamoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/302658.html"
+         },
+         {
+          "name": "Shinichirou Nakaoka",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/204855.html"
+         },
+         {
+          "name": "Lim Hyunkwang",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/301857.html"
+         },
+         {
+          "name": "RAJWAR Mahendar Chand",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/302632.html"
+         },
+         {
+          "name": "Hideharu Akiyoshi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100153.html"
+         },
+         {
+          "name": "Reza Safabakhsh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/302650.html"
+         },
+         {
+          "name": "Toshinobu Machida",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/100115.html"
+         },
+         {
+          "name": "Sojung Sim",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nies.go.jp/en/research/researchers/302777.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nies.go.jp/soc/en/about/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

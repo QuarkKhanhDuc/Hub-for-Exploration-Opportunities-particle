@@ -1,0 +1,133 @@
+@city nagoya | Nagoya | 136.97, 35.15
+@city kitakyushu | Kitakyushu | 130.84, 33.89
+@city hino | Hino | 139.37, 35.66
+@city sendai | Sendai | 140.84, 38.26
+
+@inst Nagoya University — Department of Aerospace Engineering
+city: nagoya
+type: university
+url: https://www.mae.nagoya-u.ac.jp/ja/graduate/nuae/nuae_staff
+research: Động cơ đẩy detonation/tên lửa, vệ tinh nano/CubeSat, điều khiển bay và kết cấu hàng không vũ trụ.
+coverage: partial
+structure: Khoa Kỹ thuật Hàng không Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Nagoya.
+structureUrl: https://www.mae.nagoya-u.ac.jp/ja/graduate/nuae/nuae_staff
+scope: Trích xuất từ các trang thành viên tiếng Anh/song ngữ của Prop, Nanosat, Jupiter và Structures lab.
+
+#unit Propulsion and Energy Systems Group
+kind: Nhóm nghiên cứu
+topics: Động cơ đẩy vũ trụ, cháy siêu thanh và động cơ detonation quay.
+url: https://www.prop.nuae.nagoya-u.ac.jp/member.html
+src: https://www.prop.nuae.nagoya-u.ac.jp/member.html
+tags: propulsion_launch
+p: Jiro Kasahara | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Masaaki Yasui | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Tatsuo Namikawa | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Ken Matsuoka | PGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Yoshihiro Kawamata | PGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Yuichiro Ide | TrGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Camille Cottenot | TrGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Yusuke Nakamura | TrGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+p: Mhedine Alicherif | TrGS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
+
+#unit Aerospace Vehicle Dynamics & Nanosatellite Group
+kind: Nhóm nghiên cứu
+topics: CubeSat, vệ tinh nano và động lực học phương tiện bay.
+url: http://nanosat.nuae.nagoya-u.ac.jp/member.html
+src: http://nanosat.nuae.nagoya-u.ac.jp/member.html
+tags: spacecraft_systems; gnc_attitude_control
+p: Shigeru Sunada | GS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
+p: Takaya Inamori | PGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
+p: Yukihisa Otani | TrGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
+p: Yosuke Kawabata | TrGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
+p: Keita Tanaka | TrGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
+
+#unit Control Systems & Structures Groups
+kind: Nhóm nghiên cứu
+topics: Hệ thống điều khiển bay và cơ học kết cấu vật liệu vũ trụ.
+url: https://jupiter.nuae.nagoya-u.ac.jp/people.html
+src: https://jupiter.nuae.nagoya-u.ac.jp/people.html
+tags: gnc_attitude_control; thermal_power_structures
+p: Susumu Hara | GS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
+p: Daisuke Tsubakino | PGS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
+p: Yasuo Sasaki | TrGS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
+p: Masahiro Arai | GS | http://str.nuae.nagoya-u.ac.jp/member/
+p: Keita Goto | PGS | http://str.nuae.nagoya-u.ac.jp/member/
+p: Mikiyasu Hashimoto | TrGS | http://str.nuae.nagoya-u.ac.jp/member/
+
+@inst Kyushu Institute of Technology (Kyutech) — LaSEINE / LaPlace
+city: kitakyushu
+type: university
+url: https://kyutech-laseine.net/member/
+research: Vệ tinh siêu nhỏ/CubeSat (chương trình BIRDS), thử nghiệm môi trường không gian và tương tác plasma–tàu vũ trụ.
+coverage: partial
+structure: Phòng thí nghiệm Vệ tinh nhỏ & Môi trường Không gian (LaSEINE / LaPlace), Kyutech.
+structureUrl: https://kyutech-laseine.net/member/
+scope: Giảng viên và nghiên cứu viên đã xác thực tên tiếng Anh từ kyutech-laseine.net và kyutech-laplace.net (loại thư ký/nhân viên hành chính).
+
+#unit LaSEINE / LaPlace Space Systems Faculty
+kind: Trung tâm nghiên cứu
+topics: Thiết kế, tích hợp, thử nghiệm vệ tinh nhỏ và tương tác điện/plasma tàu vũ trụ.
+url: https://kyutech-laseine.net/member/
+src: https://kyutech-laseine.net/member/
+tags: spacecraft_systems; thermal_power_structures
+p: Kentaro Kitamura | GS | https://kyutech-laseine.net/member/
+p: Mengu Cho | GS | https://kyutech-laseine.net/member/
+p: Kazuhiro Toyoda | GS | https://kyutech-laseine.net/member/
+p: Kenichi Asami | GS | https://kyutech-laseine.net/member/
+p: Tohru Kamiya | GS | https://kyutech-laseine.net/member/
+p: Takashi Yamauchi | GS | https://kyutech-laseine.net/member/
+p: Tetsuhito Fuse | PGS | https://kyutech-laseine.net/member/
+p: Hirokazu Masui | TrGS | https://kyutech-laseine.net/member/
+p: Necmi Cihan Orger | TrGS | https://kyutech-laseine.net/member/
+p: Jose Rodrigo Cordova Alarcon | PGS | https://kyutech-laseine.net/member/
+p: Victor Hugo Schulz | PGS | https://kyutech-laseine.net/member/
+
+@inst Tokyo Metropolitan University (TMU) — Department of Aeronautics and Astronautics
+city: hino
+type: university
+url: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+research: Động cơ đẩy, vật liệu kết cấu, dẫn đường/điều khiển (GNC), thiết kế hệ thống và ứng dụng không gian.
+coverage: full
+structure: Khoa Hàng không & Vũ trụ, Trường Thiết kế Hệ thống, Đại học Đô thị Tokyo (TMU).
+structureUrl: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+scope: Danh sách giảng viên chính thức trên aeroastro.sd.tmu.ac.jp/en/researcher.html.
+
+#unit Department of Aeronautics and Astronautics Faculty
+kind: Khoa đại học
+topics: Động cơ đẩy điện/hóa học, kết cấu vũ trụ, GNC và thiết kế hệ thống vệ tinh.
+url: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+src: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+tags: propulsion_launch; gnc_attitude_control; spacecraft_systems
+p: Akira Kakami | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Kohei Shimamura | PGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Koichi Kitazono | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Takashi Sakurai | PGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Ayako Torisaka | PGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Hirohisa Kojima | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Noboru Takeichi | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Sajjad Keshtkar | TrGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Masahiro Kanazaki | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Hironori Sahara | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Hideki Takenaka | TrGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+p: Shoken Ishii | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
+
+@inst Tohoku University — Department of Aerospace Engineering & Space Robotics
+city: sendai
+type: university
+url: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+research: Robot không gian, khí động lực học siêu thanh, kết cấu vũ trụ thông minh và tối ưu thiết kế phương tiện bay.
+coverage: leaders
+structure: Khoa Kỹ thuật Hàng không Vũ trụ & Viện Khoa học Chất lỏng (IFS), Đại học Tohoku.
+structureUrl: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+scope: Các giáo sư chủ chốt đã xác thực trên tohoku.ac.jp.
+
+#unit Key Aerospace Engineering & Space Robotics PIs
+kind: Nhóm nghiên cứu
+topics: Robot không gian, khí động lực học nén được, kết cấu tensegrity và tối ưu thiết kế.
+url: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+src: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+tags: spacecraft_systems; gnc_attitude_control; thermal_power_structures
+p: Shigeru Obayashi | GS | https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+p: Kazuya Yoshida | GS | https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
+p: Soshi Kawai | GS | https://www.klab.mech.tohoku.ac.jp/
+p: Kanjuro Makihara | GS | https://web.tohoku.ac.jp/makihara/

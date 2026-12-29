@@ -1,0 +1,96 @@
+@city seoul | Seoul | 126.98, 37.57
+@city incheon | Incheon | 126.70, 37.45
+
+@inst Seoul National University (SNU) — Department of Aerospace Engineering
+city: seoul
+type: university
+url: https://aerospace.snu.ac.kr/en/about/faculty
+research: Động lực học bay, điều khiển tự hành, robot không gian, tên lửa đẩy, khí động lực học siêu thanh và kết cấu.
+coverage: full
+structure: Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Quốc gia Seoul (SNU).
+structureUrl: https://aerospace.snu.ac.kr/en/about/faculty
+scope: Danh sách giảng viên chính thức trên aerospace.snu.ac.kr/en/about/faculty (loại giáo sư danh dự).
+
+#unit Department of Aerospace Engineering Faculty
+kind: Khoa đại học
+topics: Robot không gian, điều khiển tự hành, động cơ đẩy tên lửa, dẫn đường và kết cấu vật liệu vũ trụ.
+url: https://aerospace.snu.ac.kr/en/about/faculty
+src: https://aerospace.snu.ac.kr/en/about/faculty
+tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+p: Namhoon Cho | TrGS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Chang Don Kee | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Chong Am Kim | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Hyoun Jin Kim | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Kyu Hong Kim | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Yun Ho Kim | TrGS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Bok Jik Lee | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Chan Gook Park | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Hyeong Jun Park | TrGS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Sang Joon Shin | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Kwan Jung Yee | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Jai Ick Yoh | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Young Bin Yoon | GS | https://aerospace.snu.ac.kr/en/about/faculty
+p: Gun Jin Yun | GS | https://aerospace.snu.ac.kr/en/about/faculty
+
+@inst Konkuk University — Department of Aerospace and Mobility Engineering
+city: seoul
+type: university
+url: https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+research: Thiết kế tàu bay/vũ trụ, động cơ phản lực, kết cấu thông minh, dẫn đường và điều khiển UAV/AAM.
+coverage: full
+structure: Khoa Kỹ thuật Hàng không Vũ trụ & Di chuyển, Đại học Konkuk.
+structureUrl: https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+scope: Danh sách giảng viên chính thức trên aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do.
+
+#unit Department of Aerospace and Mobility Engineering Faculty
+kind: Khoa đại học
+topics: Khí động lực học, động cơ đẩy, dẫn đường, điều khiển tự động và thiết kế hệ thống bay.
+url: https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+src: https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+p: Hoon Cheol Park | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Position | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Office | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Contact | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Email | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: JaeWoo Lee | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Research Area | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Taesam Kang | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Sung Nam Jung | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Nam Seo Goo | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Chang-Joo KIM | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Sangkyung Sung | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Park Soo Hyung | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Sang Ho Kim | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Park Jungkeun | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Sang Hun Kang | GS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+p: Kim HyeongGeun | PGS | https://aeroeng.konkuk.ac.kr/aeroeng/11837/subview.do
+
+@inst Inha University — Department of Aerospace Engineering
+city: incheon
+type: university
+url: https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+research: Dẫn đường và điều khiển vệ tinh, tối ưu quỹ đạo, động cơ tên lửa, CFD và kết cấu vật liệu vũ trụ.
+coverage: full
+structure: Khoa Kỹ thuật Hàng không Vũ trụ, Đại học Inha (Incheon).
+structureUrl: https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+scope: Danh sách giảng viên chính thức trên aerospace.inha.ac.kr/aerospace/9829/subview.do.
+
+#unit Department of Aerospace Engineering Faculty
+kind: Khoa đại học
+topics: Hệ thống vệ tinh, điều khiển tối ưu, khí động lực học, kết cấu composite và động cơ đẩy.
+url: https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+src: https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+p: Cho Jin Yeon | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Ryoo Changkyung | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Jeongho Kim | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Lee Haktae | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Lee Hyoung Jin | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Chang-Yull Lee | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Jong-Han Kim | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Park Jin Seok | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Sung-Hoon Mok | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Lee Sangyoon | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Jungwoo Cho | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do
+p: Jin Ah Jeun | GS | https://aerospace.inha.ac.kr/aerospace/9829/subview.do

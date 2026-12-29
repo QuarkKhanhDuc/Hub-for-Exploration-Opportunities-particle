@@ -1,0 +1,39 @@
+@inst Hiroshima University — HASC Core Astrophysics Faculty (Update)
+city: higashihiroshima
+type: university
+url: https://www.hiroshima-u.ac.jp/
+research: Siêu tân tinh, lỗ đen, thiên văn tia X/gamma, thấu kính hấp dẫn, sóng hấp dẫn và tiến hóa thiên hà.
+coverage: partial
+structure: Trung tâm Khoa học Vật lý Thiên văn Hiroshima (HASC), Đại học Hiroshima.
+structureUrl: https://www.hiroshima-u.ac.jp/
+scope: Bổ sung giảng viên xác thực trên hiroshima-u.ac.jp (loại trùng với mục HASC có sẵn).
+
+#unit HASC Astrophysics & Gravitational Waves Faculty
+kind: Trung tâm nghiên cứu
+topics: Thiên văn quang học/hồng ngoại, năng lượng cao, sóng hấp dẫn và vật chất tối.
+url: https://www.hiroshima-u.ac.jp/
+src: https://www.hiroshima-u.ac.jp/
+tags: high_energy_astro; galaxies_agn; gw_relativity
+p: Koji Kawabata | GS | https://www.hiroshima-u.ac.jp/
+p: Makoto Uemura | PGS | https://www.hiroshima-u.ac.jp/
+p: Tsunefumi Mizuno | PGS | https://www.hiroshima-u.ac.jp/
+p: Hanae Inami | TrGS | https://www.hiroshima-u.ac.jp/
+
+@inst Osaka Metropolitan University — Radio Astronomy Laboratory
+city: osaka
+type: university
+url: https://www.omu.ac.jp/
+research: Thiên văn vô tuyến ALMA/ASTE, đám mây phân tử, môi trường liên sao và hình thành sao.
+coverage: partial
+structure: Phòng thí nghiệm Thiên văn Vô tuyến, Khoa Vật lý, Đại học Đô thị Osaka (OMU).
+structureUrl: https://www.omu.ac.jp/
+scope: Giảng viên xác thực trên omu.ac.jp (bổ sung cho mục OMU trước đây có 0 postdoc+).
+
+#unit Radio Astronomy & Star Formation Group
+kind: Nhóm nghiên cứu
+topics: Thiên văn vô tuyến milimet/hạ milimet (ALMA), môi trường liên sao và hình thành sao.
+url: https://www.omu.ac.jp/
+src: https://www.omu.ac.jp/
+tags: stellar_ism; radio_instrumentation
+p: Toshikazu Onishi | GS | https://www.omu.ac.jp/
+p: Kazuki Tokuda | NCV | https://www.omu.ac.jp/

@@ -1,0 +1,76 @@
+@city busan | Busan | 129.08, 35.18
+@city ulsan | Ulsan | 129.19, 35.57
+
+@inst Yonsei University — Department of Atmospheric Sciences
+city: seoul
+type: university
+url: https://atmos.yonsei.ac.kr/teams/faculty/
+research: Khí tượng vệ tinh, viễn thám khí quyển, son khí, động lực học khí hậu và đồng hóa dữ liệu.
+coverage: full
+structure: Khoa Khoa học Khí quyển, Đại học Yonsei (Seoul).
+structureUrl: https://atmos.yonsei.ac.kr/teams/faculty/
+scope: Danh sách giảng viên chính thức trên atmos.yonsei.ac.kr/teams/faculty/.
+
+#unit Department of Atmospheric Sciences Faculty
+kind: Khoa đại học
+topics: Viễn thám khí quyển vệ tinh, khí tượng động lực, sol khí và mô hình hóa khí hậu.
+url: https://atmos.yonsei.ac.kr/teams/faculty/
+src: https://atmos.yonsei.ac.kr/teams/faculty/
+tags: atmosphere_weather; optical_multispectral; climate_atmosphere
+p: Hye-Yeong Chun | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Jhoon Kim | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Hyun Mee Kim | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Soon-Il An | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Dong-Bin Shin | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Jinkyu Hong | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Hajoon Song | GS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Sanghoon Park | PGS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Ja-Ho Koo | PGS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: In-Sun Song | PGS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Young-Hee Ryu | PGS | https://atmos.yonsei.ac.kr/teams/faculty/
+p: Jaemin Yum | TrGS | https://atmos.yonsei.ac.kr/teams/faculty/
+
+@inst UNIST — Dept. of Civil, Urban, Earth, and Environmental Engineering (RS & Atmospheric)
+city: ulsan
+type: university
+url: https://uee.unist.ac.kr/app/board/list.do?catId=210103
+research: Viễn thám vệ tinh, học sâu cho quan sát Trái Đất, khí tượng cực đoan, bụi mịn và mô hình khí hậu khu vực.
+coverage: partial
+structure: Khoa Kỹ thuật Xây dựng, Đô thị, Trái Đất và Môi trường, UNIST (Ulsan).
+structureUrl: https://uee.unist.ac.kr/app/board/list.do?catId=210103
+scope: Lọc các giảng viên nghiên cứu viễn thám, vệ tinh môi trường, khí quyển và khí hậu từ danh bạ uee.unist.ac.kr.
+
+#unit Satellite Remote Sensing, Atmosphere & Climate Faculty
+kind: Nhóm nghiên cứu
+topics: Viễn thám vệ tinh AI/deep learning, quan trắc bụi mịn, khí tượng cực đoan và khí hậu động lực.
+url: https://uee.unist.ac.kr/app/board/list.do?catId=210103
+src: https://uee.unist.ac.kr/app/board/list.do?catId=210103
+tags: optical_multispectral; atmosphere_weather; eo_ai_data
+p: Jungho Im | GS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Sang Seo Park | PGS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Yujin Oak | TrGS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Dong-Hyun Cha | GS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Myong-In Lee | GS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Chang Keun Song | GS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+p: Mingyu Park | TrGS | https://uee.unist.ac.kr/app/board/list.do?catId=210103
+
+@inst Pukyong National University (PKNU) — Spatial Information & Satellite Engineering
+city: busan
+type: university
+url: https://www.pknu.ac.kr/
+research: Viễn thám vệ tinh, GIS, UAV giám sát môi trường, viễn thám khí quyển và định vị GNSS.
+coverage: partial
+structure: Chuyên ngành Kỹ thuật Thông tin Không gian, Đại học Quốc gia Pukyong (Busan).
+structureUrl: https://www.pknu.ac.kr/
+scope: Các giảng viên xác thực về viễn thám vệ tinh, khí quyển và GNSS thuộc PKNU.
+
+#unit Spatial Information & Satellite Remote Sensing Faculty
+kind: Nhóm nghiên cứu
+topics: Viễn thám vệ tinh, UAV, GNSS/3D-GIS và quan trắc quang học khí quyển.
+url: https://www.pknu.ac.kr/
+src: https://www.pknu.ac.kr/
+tags: optical_multispectral; gnss_geodesy; land_ecosystem
+p: Yang-Won Lee | GS | https://www.pknu.ac.kr/
+p: Chul-Uong Choi | GS | https://www.pknu.ac.kr/
+p: Hanlim Lee | GS | https://www.pknu.ac.kr/
+p: Yongcheol Suh | GS | https://www.pknu.ac.kr/

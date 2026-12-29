@@ -77,6 +77,101 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Yonsei University — Department of Atmospheric Sciences",
+     "type": "university",
+     "research": "Khí tượng vệ tinh, viễn thám khí quyển, son khí, động lực học khí hậu và đồng hóa dữ liệu.",
+     "url": "https://atmos.yonsei.ac.kr/teams/faculty/",
+     "coverage": "full",
+     "structure": "Khoa Khoa học Khí quyển, Đại học Yonsei (Seoul).",
+     "structureUrl": "https://atmos.yonsei.ac.kr/teams/faculty/",
+     "scopeNote": "Danh sách giảng viên chính thức trên atmos.yonsei.ac.kr/teams/faculty/.",
+     "units": [
+      {
+       "name": "Department of Atmospheric Sciences Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Viễn thám khí quyển vệ tinh, khí tượng động lực, sol khí và mô hình hóa khí hậu.",
+       "url": "https://atmos.yonsei.ac.kr/teams/faculty/",
+       "tags": [
+        "atmosphere_weather",
+        "optical_multispectral",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hye-Yeong Chun",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Jhoon Kim",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Hyun Mee Kim",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Soon-Il An",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Dong-Bin Shin",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Jinkyu Hong",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Hajoon Song",
+          "role": "Giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Sanghoon Park",
+          "role": "Phó giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Ja-Ho Koo",
+          "role": "Phó giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "In-Sun Song",
+          "role": "Phó giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Young-Hee Ryu",
+          "role": "Phó giáo sư",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         },
+         {
+          "name": "Jaemin Yum",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://atmos.yonsei.ac.kr/teams/faculty/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://atmos.yonsei.ac.kr/teams/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -145,6 +240,151 @@
         "external": [],
         "sources": [
          "https://eng.inha.ac.kr/eng/3590/subview.do?enc=Zm5jdDF8QEB8JTJGZGVwYXJ0bWVudEludHJvJTJGZW5nJTJGNjMlMkYxNzElMkZjb2xsZWdlUHJvZkxpc3QuZG8lM0ZmbGFnJTNEJTI2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "busan",
+   "city": "Busan",
+   "coordinates": [
+    129.08,
+    35.18
+   ],
+   "institutions": [
+    {
+     "name": "Pukyong National University (PKNU) — Spatial Information & Satellite Engineering",
+     "type": "university",
+     "research": "Viễn thám vệ tinh, GIS, UAV giám sát môi trường, viễn thám khí quyển và định vị GNSS.",
+     "url": "https://www.pknu.ac.kr/",
+     "coverage": "partial",
+     "structure": "Chuyên ngành Kỹ thuật Thông tin Không gian, Đại học Quốc gia Pukyong (Busan).",
+     "structureUrl": "https://www.pknu.ac.kr/",
+     "scopeNote": "Các giảng viên xác thực về viễn thám vệ tinh, khí quyển và GNSS thuộc PKNU.",
+     "units": [
+      {
+       "name": "Spatial Information & Satellite Remote Sensing Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám vệ tinh, UAV, GNSS/3D-GIS và quan trắc quang học khí quyển.",
+       "url": "https://www.pknu.ac.kr/",
+       "tags": [
+        "optical_multispectral",
+        "gnss_geodesy",
+        "land_ecosystem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Yang-Won Lee",
+          "role": "Giáo sư",
+          "url": "https://www.pknu.ac.kr/"
+         },
+         {
+          "name": "Chul-Uong Choi",
+          "role": "Giáo sư",
+          "url": "https://www.pknu.ac.kr/"
+         },
+         {
+          "name": "Hanlim Lee",
+          "role": "Giáo sư",
+          "url": "https://www.pknu.ac.kr/"
+         },
+         {
+          "name": "Yongcheol Suh",
+          "role": "Giáo sư",
+          "url": "https://www.pknu.ac.kr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pknu.ac.kr/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ulsan",
+   "city": "Ulsan",
+   "coordinates": [
+    129.19,
+    35.57
+   ],
+   "institutions": [
+    {
+     "name": "UNIST — Dept. of Civil, Urban, Earth, and Environmental Engineering (RS & Atmospheric)",
+     "type": "university",
+     "research": "Viễn thám vệ tinh, học sâu cho quan sát Trái Đất, khí tượng cực đoan, bụi mịn và mô hình khí hậu khu vực.",
+     "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103",
+     "coverage": "partial",
+     "structure": "Khoa Kỹ thuật Xây dựng, Đô thị, Trái Đất và Môi trường, UNIST (Ulsan).",
+     "structureUrl": "https://uee.unist.ac.kr/app/board/list.do?catId=210103",
+     "scopeNote": "Lọc các giảng viên nghiên cứu viễn thám, vệ tinh môi trường, khí quyển và khí hậu từ danh bạ uee.unist.ac.kr.",
+     "units": [
+      {
+       "name": "Satellite Remote Sensing, Atmosphere & Climate Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám vệ tinh AI/deep learning, quan trắc bụi mịn, khí tượng cực đoan và khí hậu động lực.",
+       "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103",
+       "tags": [
+        "optical_multispectral",
+        "atmosphere_weather",
+        "eo_ai_data"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jungho Im",
+          "role": "Giáo sư",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Sang Seo Park",
+          "role": "Phó giáo sư",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Yujin Oak",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Dong-Hyun Cha",
+          "role": "Giáo sư",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Myong-In Lee",
+          "role": "Giáo sư",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Chang Keun Song",
+          "role": "Giáo sư",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         },
+         {
+          "name": "Mingyu Park",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uee.unist.ac.kr/app/board/list.do?catId=210103"
         ],
         "note": "",
         "checked": "2026-12-28"

@@ -1,0 +1,1438 @@
+{
+ "cities": [
+  {
+   "id": "tokyo",
+   "city": "Tokyo",
+   "coordinates": [
+    139.76,
+    35.69
+   ],
+   "institutions": [
+    {
+     "name": "The University of Tokyo — Department of Aeronautics and Astronautics",
+     "type": "university",
+     "research": "Khí động lực học, kết cấu vũ trụ, động lực học bay, điều khiển, vệ tinh nhỏ và động cơ điện/tên lửa.",
+     "url": "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/",
+     "coverage": "full",
+     "structure": "Khoa Hàng không & Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Tokyo (Hongo, Komaba & ISAS).",
+     "structureUrl": "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/",
+     "scopeNote": "Danh sách giảng viên chính thức trên aerospace.t.u-tokyo.ac.jp/en/faculty/.",
+     "units": [
+      {
+       "name": "Department of Aeronautics and Astronautics Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Khí động lực học, kết cấu vật liệu composite, điều khiển bay, dẫn đường vệ tinh, động cơ đẩy không gian.",
+       "url": "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/",
+       "tags": [
+        "gnc_attitude_control",
+        "spacecraft_systems",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Taro Imamura",
+          "role": "Giáo sư",
+          "url": "https://aircraftdesign.t.u-tokyo.ac.jp/en_US/"
+         },
+         {
+          "name": "Akira Iwasaki",
+          "role": "Giáo sư",
+          "url": "https://www.sal.t.u-tokyo.ac.jp/sal/"
+         },
+         {
+          "name": "Hiroyuki Koizumi",
+          "role": "Giáo sư",
+          "url": "http://www.al.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Kimiya Komurasaki",
+          "role": "Giáo sư",
+          "url": "http://www.al.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Mitsuhiro Tsue",
+          "role": "Giáo sư",
+          "url": "https://webpark1397.sakura.ne.jp/"
+         },
+         {
+          "name": "Takeshi Tsuchiya",
+          "role": "Giáo sư",
+          "url": "https://www.flight.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Susumu Teramoto",
+          "role": "Giáo sư",
+          "url": "http://www.thermo.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Shinji Nakaya",
+          "role": "Giáo sư",
+          "url": "https://webpark1397.sakura.ne.jp/"
+         },
+         {
+          "name": "Katsuhiro Nishinari",
+          "role": "Giáo sư",
+          "url": "http://park.itc.u-tokyo.ac.jp/tknishi/"
+         },
+         {
+          "name": "Takehiro Himeno",
+          "role": "Giáo sư",
+          "url": "https://webpark1362.sakura.ne.jp/"
+         },
+         {
+          "name": "Tomohiro Yokozeki",
+          "role": "Giáo sư",
+          "url": "https://www.aastr.t.u-tokyo.ac.jp/index.html"
+         },
+         {
+          "name": "Satoshi Ikari",
+          "role": "Phó giáo sư",
+          "url": "https://www.space.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Hokuto Sekine",
+          "role": "Phó giáo sư",
+          "url": "https://sppd.t.u-tokyo.ac.jp/en.html"
+         },
+         {
+          "name": "Ryo Higuchi",
+          "role": "Phó giáo sư",
+          "url": "https://www.aastr.t.u-tokyo.ac.jp/index.html"
+         },
+         {
+          "name": "Takahiro Fujikawa",
+          "role": "Phó giáo sư",
+          "url": "https://www.flight.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Ryu Funase",
+          "role": "Phó giáo sư",
+          "url": "https://www.space.t.u-tokyo.ac.jp"
+         },
+         {
+          "name": "Shu Minakuchi",
+          "role": "Phó giáo sư",
+          "url": "https://sites.google.com/edu.k.u-tokyo.ac.jp/minakuchilab"
+         },
+         {
+          "name": "Daichi Yanagisawa",
+          "role": "Phó giáo sư",
+          "url": "https://sites.google.com/g.ecc.u-tokyo.ac.jp/yana"
+         },
+         {
+          "name": "Rei Yamashita",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/reiyamashita/?lang=Japanese"
+         },
+         {
+          "name": "Sota Oshima",
+          "role": "Phó giáo sư",
+          "url": "https://www.aastr.t.u-tokyo.ac.jp/index.html"
+         },
+         {
+          "name": "Natsuki Tsushima",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/tsushima-natsuki"
+         },
+         {
+          "name": "Xin Lu",
+          "role": "Phó giáo sư",
+          "url": "https://www.aastr.t.u-tokyo.ac.jp/e_index.html"
+         },
+         {
+          "name": "Masahito Akamine",
+          "role": "Phó giáo sư",
+          "url": "http://www.thermo.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Koji Uenishi",
+          "role": "Giáo sư",
+          "url": "https://www.dyn.t.u-tokyo.ac.jp/home.html"
+         },
+         {
+          "name": "Takeharu Sakai",
+          "role": "Giáo sư",
+          "url": "https://daedalus.k.u-tokyo.ac.jp/sakai-lab/"
+         },
+         {
+          "name": "Takehisa Yairi",
+          "role": "Giáo sư",
+          "url": "https://ailab.t.u-tokyo.ac.jp/"
+         },
+         {
+          "name": "Naoya Takeishi",
+          "role": "Phó giáo sư",
+          "url": "https://ntake.jp/ja/"
+         },
+         {
+          "name": "Hiroyuki Ogawa",
+          "role": "Giáo sư",
+          "url": "https://stage.tksc.jaxa.jp/ogawa/"
+         },
+         {
+          "name": "Hiroaki Kobayashi",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0087706"
+         },
+         {
+          "name": "Yuichi Tsuda",
+          "role": "Giáo sư",
+          "url": "https://assl.isas.jaxa.jp/"
+         },
+         {
+          "name": "Kazutaka Nishiyama",
+          "role": "Giáo sư",
+          "url": "https://stage.tksc.jaxa.jp/wp-eplab/"
+         },
+         {
+          "name": "Satoshi Nonaka",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/nonakasatoshi"
+         },
+         {
+          "name": "Kenji Minesugi",
+          "role": "Giáo sư",
+          "url": "https://www.isas.jaxa.jp/home/o_lab/index.html"
+         },
+         {
+          "name": "Yasutaka Satou",
+          "role": "Phó giáo sư",
+          "url": "https://stage.tksc.jaxa.jp/taurus/e/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kyoto",
+   "city": "Kyoto",
+   "coordinates": [
+    135.77,
+    35.01
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Department of Aeronautics and Astronautics",
+     "type": "university",
+     "research": "Động lực học hàng không vũ trụ, cơ học chất lỏng, động cơ đẩy, điều khiển hệ thống và kết cấu rắn.",
+     "url": "https://www.aa.t.kyoto-u.ac.jp/en/information/labo",
+     "coverage": "full",
+     "structure": "Khoa Hàng không & Vũ trụ, Đại học Kyoto.",
+     "structureUrl": "https://www.aa.t.kyoto-u.ac.jp/en/information/labo",
+     "scopeNote": "Danh sách giảng viên chính thức trên aa.t.kyoto-u.ac.jp/en/information/labo.",
+     "units": [
+      {
+       "name": "Department of Aeronautics and Astronautics Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Động lực học bay, cơ học chất lưu, động cơ đẩy, điều khiển hệ thống và kết cấu vũ trụ.",
+       "url": "https://www.aa.t.kyoto-u.ac.jp/en/information/labo",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kei SENDA",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/dynamics"
+         },
+         {
+          "name": "Taku OHWADA",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid"
+         },
+         {
+          "name": "Hiroshi SUGIMOTO",
+          "role": "Phó giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid"
+         },
+         {
+          "name": "Shigeru TAKATA",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/math_fluid"
+         },
+         {
+          "name": "Masanari HATTORI",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/math_fluid"
+         },
+         {
+          "name": "Koji ERIGUCHI",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/propulsion"
+         },
+         {
+          "name": "Keiichiro URABE",
+          "role": "Phó giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/propulsion"
+         },
+         {
+          "name": "Kenji FUJIMOTO",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/system"
+         },
+         {
+          "name": "Ichiro MARUTA",
+          "role": "Phó giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/system"
+         },
+         {
+          "name": "Shiro BIWA",
+          "role": "Giáo sư",
+          "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/structure"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aa.t.kyoto-u.ac.jp/en/information/labo"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sapporo",
+   "city": "Sapporo",
+   "coordinates": [
+    141.35,
+    43.06
+   ],
+   "institutions": [
+    {
+     "name": "Hokkaido University — Division of Mechanical and Aerospace Engineering",
+     "type": "university",
+     "research": "Hệ thống vũ trụ, tên lửa hybrid, vi vệ tinh, truyền nhiệt không gian và khí động lực học tính toán.",
+     "url": "https://www.eng.hokudai.ac.jp/english/staff/",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Cơ khí & Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Hokkaido.",
+     "structureUrl": "https://www.eng.hokudai.ac.jp/english/staff/",
+     "scopeNote": "Danh sách giảng viên chính thức trên eng.hokudai.ac.jp/english/staff/ (cập nhật 12/2026).",
+     "units": [
+      {
+       "name": "Aerospace Systems Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Tên lửa đẩy, hệ thống vũ trụ, khí động lực học tái nhập khí quyển và kiểm soát nhiệt vệ tinh.",
+       "url": "https://www.eng.hokudai.ac.jp/english/staff/",
+       "tags": [
+        "spacecraft_systems",
+        "propulsion_launch",
+        "thermal_power_structures"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Harunori Nagata",
+          "role": "Giáo sư",
+          "url": "https://lss.eng.hokudai.ac.jp/"
+         },
+         {
+          "name": "Keita Nishii",
+          "role": "Phó giáo sư",
+          "url": "https://lss.eng.hokudai.ac.jp/"
+         },
+         {
+          "name": "Masashi Wakita",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://lss.eng.hokudai.ac.jp/"
+         },
+         {
+          "name": "Nozomu Hashimoto",
+          "role": "Giáo sư",
+          "url": "https://lsu-eng-hokudai.main.jp"
+         },
+         {
+          "name": "Yusuke Konno",
+          "role": "Phó giáo sư",
+          "url": "https://lsu-eng-hokudai.main.jp"
+         },
+         {
+          "name": "Yu Xia",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://lsu-eng-hokudai.main.jp"
+         },
+         {
+          "name": "Nobuyuki Oshima",
+          "role": "Giáo sư",
+          "url": "https://cfml.eng.hokudai.ac.jp/?lang=en"
+         },
+         {
+          "name": "Yusuke Takahashi",
+          "role": "Phó giáo sư",
+          "url": "https://cfml.eng.hokudai.ac.jp/?lang=en"
+         },
+         {
+          "name": "Hiroshi Terashima",
+          "role": "Phó giáo sư",
+          "url": "https://cfml.eng.hokudai.ac.jp/?lang=en"
+         },
+         {
+          "name": "Tsuyoshi Totani",
+          "role": "Giáo sư",
+          "url": "https://microenergysystem.eng.hokudai.ac.jp/"
+         },
+         {
+          "name": "Masaharu Uchiumi",
+          "role": "Giáo sư",
+          "url": "https://microenergysystem.eng.hokudai.ac.jp/"
+         },
+         {
+          "name": "Daisuke Noto",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://microenergysystem.eng.hokudai.ac.jp/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.eng.hokudai.ac.jp/english/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sagamihara",
+   "city": "Sagamihara",
+   "coordinates": [
+    139.39,
+    35.56
+   ],
+   "institutions": [
+    {
+     "name": "ISAS / JAXA — Institute of Space and Astronautical Science (Space Engineering)",
+     "type": "institute",
+     "research": "Tàu vũ trụ khoa học, tên lửa đẩy Epsilon/ sounding rocket, động cơ ion, GNC và khí cầu khoa học.",
+     "url": "https://www-cv01.ufinity.jp/isas/?lang=en",
+     "coverage": "full",
+     "structure": "Viện Khoa học Vũ trụ và Du hành vũ trụ (ISAS/JAXA), Sagamihara.",
+     "structureUrl": "https://www-cv01.ufinity.jp/isas/?lang=en",
+     "scopeNote": "Trích xuất từ danh bạ chính thức ISASmap (researchmap.jp) cho các khoa Space Flight Systems, Spacecraft Engineering, Interdisciplinary Space Science, Sounding Rocket và Scientific Ballooning.",
+     "units": [
+      {
+       "name": "Department of Space Flight Systems",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Tên lửa đẩy, động cơ đẩy điện/ion, quỹ đạo tàu vũ trụ và khí động lực học siêu thanh.",
+       "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en",
+       "tags": [
+        "propulsion_launch",
+        "orbital_mechanics",
+        "spacecraft_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Ikkoh Funaki",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/i_funaki"
+         },
+         {
+          "name": "Yuichi Tsuda",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0115767"
+         },
+         {
+          "name": "Kazutaka Nishiyama",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/KazutakaNishiyama"
+         },
+         {
+          "name": "Akira Oyama",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/akiraoyama"
+         },
+         {
+          "name": "Yasuhiro KAWAKATSU",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/Kawakatsu_Yasuhiro"
+         },
+         {
+          "name": "Hiroaki Kobayashi",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0087706"
+         },
+         {
+          "name": "Yasuyuki Miyazaki",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0044669"
+         },
+         {
+          "name": "Hiroyuki Ogawa",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0056464"
+         },
+         {
+          "name": "Toshiya Nakamura",
+          "role": "Giáo sư đặc biệt (Project/Specially Appointed Professor)",
+          "url": "https://researchmap.jp/toshiya.nakamura"
+         },
+         {
+          "name": "Satoshi Nonaka",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/nonakasatoshi"
+         },
+         {
+          "name": "Takashi Aoyama",
+          "role": "Giáo sư đặc biệt (Project/Specially Appointed Professor)",
+          "url": "https://researchmap.jp/read0003368"
+         },
+         {
+          "name": "Minesugi Kenji",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/mmv1997"
+         },
+         {
+          "name": "Shingo Obara",
+          "role": "Giáo sư đặc biệt (Project/Specially Appointed Professor)",
+          "url": "https://researchmap.jp/sobara"
+         },
+         {
+          "name": "Ken Goto",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0190755"
+         },
+         {
+          "name": "Isao Kawano",
+          "role": "Giáo sư đặc biệt (Project/Specially Appointed Professor)",
+          "url": "https://researchmap.jp/kawano1304"
+         },
+         {
+          "name": "Yusuke Maru",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/maru_yusuke"
+         },
+         {
+          "name": "Kazuhiko Yamada",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/Kzyamada"
+         },
+         {
+          "name": "Ryudo Tsukizaki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/rtsukizaki"
+         },
+         {
+          "name": "Shinichiro Tokudome",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/tome"
+         },
+         {
+          "name": "Yasutaka Satou",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/yasutakasatou"
+         },
+         {
+          "name": "Tetsuya Matsunaga",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0155091"
+         },
+         {
+          "name": "Kimihide Odagiri",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/kimihideodagiri"
+         },
+         {
+          "name": "Masashi Miura",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/miuramasashi"
+         },
+         {
+          "name": "Shinsuke Takeuchi",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0087587"
+         },
+         {
+          "name": "Tetsuya Yamada",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/Tetsuya.Yamada"
+         },
+         {
+          "name": "Takahiro Ito",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/ito-takahiro"
+         },
+         {
+          "name": "Yusuke Yamashita",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/yusukeyamashita"
+         },
+         {
+          "name": "Yuki SAKAMOTO",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/sakamoto_yuki"
+         },
+         {
+          "name": "Hiromi Yasuda",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/HiromiYasuda"
+         },
+         {
+          "name": "Hisashi Matsumiya",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/hisashi_matsumiya"
+         },
+         {
+          "name": "Ryoma Aoki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/ryoma-aoki"
+         },
+         {
+          "name": "Tomoaki Usuki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/usuki_tomoaki"
+         },
+         {
+          "name": "Hideto Takasawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/Hdtakasawa"
+         },
+         {
+          "name": "Tetsuya Kusumoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/TetsuyaKusumoto"
+         },
+         {
+          "name": "Sawai Shujiro",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/sawai_shujiro"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Department of Spacecraft Engineering",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế vệ tinh, robot thám hiểm hành tinh, điều khiển thái độ, điện tử và năng lượng không gian.",
+       "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "thermal_power_structures"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Tatsuaki Hashimoto",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0179404"
+         },
+         {
+          "name": "Tetsuo YOSHIMITSU",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/tetsuo_yoshimitsu"
+         },
+         {
+          "name": "Hiroshi TAKEUCHI",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/h-t"
+         },
+         {
+          "name": "Takeshi Takashima",
+          "role": "Professer",
+          "url": "https://researchmap.jp/read0069121"
+         },
+         {
+          "name": "Shin-ichiro Sakai",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/shinichiro_sakai"
+         },
+         {
+          "name": "Seisuke Fukuda",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/fukuda-seisuke-isas"
+         },
+         {
+          "name": "Takahide Mizuno",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/mzn0613"
+         },
+         {
+          "name": "Makoto YOSHIKAWA",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/ast6093"
+         },
+         {
+          "name": "Sone Yoshitsugu",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/1401"
+         },
+         {
+          "name": "Masatsugu Otsuki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0211479"
+         },
+         {
+          "name": "Hiroyuki Toyota",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/toyotahiroyuki"
+         },
+         {
+          "name": "Makoto Mita",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/mmita"
+         },
+         {
+          "name": "Daisuke KOBAYASHI",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/dkobayashi"
+         },
+         {
+          "name": "Tomoaki Toda",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/TT_005603"
+         },
+         {
+          "name": "Koji Tanaka",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/ktanaka510"
+         },
+         {
+          "name": "Tomiki Atsushi",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0136130"
+         },
+         {
+          "name": "Naoya Ozaki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/naoya_ozaki"
+         },
+         {
+          "name": "Keiichi Matsuzaki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/matsuzaki_keiichi"
+         },
+         {
+          "name": "Takahiro Sasaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/jaxasaki"
+         },
+         {
+          "name": "Naoto Usami",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/noumin17"
+         },
+         {
+          "name": "Ken-ichiro MAKI",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0077071"
+         },
+         {
+          "name": "HIroaki Jinno",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/hiroaki_jinno"
+         },
+         {
+          "name": "Yosuke FUKUSHIMA",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/Y.Fukushima"
+         },
+         {
+          "name": "Nobutaka Bando",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/bando_nobutaka"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Department of Interdisciplinary Space Science",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Kỹ thuật liên ngành vũ trụ, thiết bị đo đạc và ứng dụng thám hiểm không gian.",
+       "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en",
+       "tags": [
+        "spacecraft_systems",
+        "space_instrumentation"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Osamu Mori",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/OsamuMori"
+         },
+         {
+          "name": "Yuko Inatomi",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0179397"
+         },
+         {
+          "name": "Hideyuki Fuke",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/fuke_hideyuki"
+         },
+         {
+          "name": "Takanao Saiki",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0124876"
+         },
+         {
+          "name": "Takehiko Ishikawa",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/takehikoishikawa"
+         },
+         {
+          "name": "Tetsuya Yoshida",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0007841"
+         },
+         {
+          "name": "Ryu Funase",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/ryufunase"
+         },
+         {
+          "name": "Hiroto HABU",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0087708"
+         },
+         {
+          "name": "Tomokatsu MOROTA",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/moromoro"
+         },
+         {
+          "name": "Takashi Yamazaki",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/yamazaki_takashi"
+         },
+         {
+          "name": "Yoshitaka Saito",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0190756"
+         },
+         {
+          "name": "Hirofumi Hashimoto",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0185286"
+         },
+         {
+          "name": "Noboru Itoyama (Itouyama)",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/itouyama.noboru"
+         },
+         {
+          "name": "Ryoji Takaki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0001593"
+         },
+         {
+          "name": "Shintaro Nakajima",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/nakajima.shintaro"
+         },
+         {
+          "name": "Chisato Ikuta",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/read0212358"
+         },
+         {
+          "name": "Hajime Yano",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/HajimeYano"
+         },
+         {
+          "name": "Yoshitaka Mizumura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/7000009684"
+         },
+         {
+          "name": "Shunta Kimura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/shuntakimura"
+         },
+         {
+          "name": "Akira Miura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/miura.akira"
+         },
+         {
+          "name": "Kazutaka Aoyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/KazutakaAoyama"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Sounding Rocket & Scientific Ballooning Groups",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Tên lửa thăm dò và khí cầu khoa học tầm cao phục vụ thí nghiệm vũ trụ.",
+       "url": "https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en",
+       "tags": [
+        "propulsion_launch",
+        "spacecraft_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Takumi ABE",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0056461"
+         },
+         {
+          "name": "Noboru Itoyama (Itouyama)",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/itouyama.noboru"
+         },
+         {
+          "name": "Takahiro Ito",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/ito-takahiro"
+         },
+         {
+          "name": "Tomoaki Usuki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/usuki_tomoaki"
+         },
+         {
+          "name": "Takayuki Yamamoto",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/yamamoto.takayuki"
+         },
+         {
+          "name": "Sumitaka Tachikawa",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/sumitaka.tachikawa"
+         },
+         {
+          "name": "Hideyuki Fuke",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/fuke_hideyuki"
+         },
+         {
+          "name": "Tetsuya Yoshida",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0007841"
+         },
+         {
+          "name": "Yoshitaka Saito",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0190756"
+         },
+         {
+          "name": "Yoshitaka Mizumura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/7000009684"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "nagoya",
+   "city": "Nagoya",
+   "coordinates": [
+    136.97,
+    35.15
+   ],
+   "institutions": [
+    {
+     "name": "Nagoya University — Department of Aerospace Engineering",
+     "type": "university",
+     "research": "Động cơ đẩy detonation/tên lửa, vệ tinh nano/CubeSat, điều khiển bay và kết cấu hàng không vũ trụ.",
+     "url": "https://www.mae.nagoya-u.ac.jp/ja/graduate/nuae/nuae_staff",
+     "coverage": "partial",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ, Trường Sau đại học Kỹ thuật, Đại học Nagoya.",
+     "structureUrl": "https://www.mae.nagoya-u.ac.jp/ja/graduate/nuae/nuae_staff",
+     "scopeNote": "Trích xuất từ các trang thành viên tiếng Anh/song ngữ của Prop, Nanosat, Jupiter và Structures lab.",
+     "units": [
+      {
+       "name": "Propulsion and Energy Systems Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Động cơ đẩy vũ trụ, cháy siêu thanh và động cơ detonation quay.",
+       "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html",
+       "tags": [
+        "propulsion_launch"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jiro Kasahara",
+          "role": "Giáo sư",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Masaaki Yasui",
+          "role": "Giáo sư",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Tatsuo Namikawa",
+          "role": "Giáo sư",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Ken Matsuoka",
+          "role": "Phó giáo sư",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Yoshihiro Kawamata",
+          "role": "Phó giáo sư",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Yuichiro Ide",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Camille Cottenot",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Yusuke Nakamura",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Mhedine Alicherif",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.prop.nuae.nagoya-u.ac.jp/member.html"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Aerospace Vehicle Dynamics & Nanosatellite Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "CubeSat, vệ tinh nano và động lực học phương tiện bay.",
+       "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shigeru Sunada",
+          "role": "Giáo sư",
+          "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Takaya Inamori",
+          "role": "Phó giáo sư",
+          "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Yukihisa Otani",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Yosuke Kawabata",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+         },
+         {
+          "name": "Keita Tanaka",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "http://nanosat.nuae.nagoya-u.ac.jp/member.html"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Control Systems & Structures Groups",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hệ thống điều khiển bay và cơ học kết cấu vật liệu vũ trụ.",
+       "url": "https://jupiter.nuae.nagoya-u.ac.jp/people.html",
+       "tags": [
+        "gnc_attitude_control",
+        "thermal_power_structures"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Susumu Hara",
+          "role": "Giáo sư",
+          "url": "https://jupiter.nuae.nagoya-u.ac.jp/people.html"
+         },
+         {
+          "name": "Daisuke Tsubakino",
+          "role": "Phó giáo sư",
+          "url": "https://jupiter.nuae.nagoya-u.ac.jp/people.html"
+         },
+         {
+          "name": "Yasuo Sasaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://jupiter.nuae.nagoya-u.ac.jp/people.html"
+         },
+         {
+          "name": "Masahiro Arai",
+          "role": "Giáo sư",
+          "url": "http://str.nuae.nagoya-u.ac.jp/member/"
+         },
+         {
+          "name": "Keita Goto",
+          "role": "Phó giáo sư",
+          "url": "http://str.nuae.nagoya-u.ac.jp/member/"
+         },
+         {
+          "name": "Mikiyasu Hashimoto",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "http://str.nuae.nagoya-u.ac.jp/member/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://jupiter.nuae.nagoya-u.ac.jp/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kitakyushu",
+   "city": "Kitakyushu",
+   "coordinates": [
+    130.84,
+    33.89
+   ],
+   "institutions": [
+    {
+     "name": "Kyushu Institute of Technology (Kyutech) — LaSEINE / LaPlace",
+     "type": "university",
+     "research": "Vệ tinh siêu nhỏ/CubeSat (chương trình BIRDS), thử nghiệm môi trường không gian và tương tác plasma–tàu vũ trụ.",
+     "url": "https://kyutech-laseine.net/member/",
+     "coverage": "partial",
+     "structure": "Phòng thí nghiệm Vệ tinh nhỏ & Môi trường Không gian (LaSEINE / LaPlace), Kyutech.",
+     "structureUrl": "https://kyutech-laseine.net/member/",
+     "scopeNote": "Giảng viên và nghiên cứu viên đã xác thực tên tiếng Anh từ kyutech-laseine.net và kyutech-laplace.net (loại thư ký/nhân viên hành chính).",
+     "units": [
+      {
+       "name": "LaSEINE / LaPlace Space Systems Faculty",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế, tích hợp, thử nghiệm vệ tinh nhỏ và tương tác điện/plasma tàu vũ trụ.",
+       "url": "https://kyutech-laseine.net/member/",
+       "tags": [
+        "spacecraft_systems",
+        "thermal_power_structures"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kentaro Kitamura",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Mengu Cho",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Kazuhiro Toyoda",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Kenichi Asami",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Tohru Kamiya",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Takashi Yamauchi",
+          "role": "Giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Tetsuhito Fuse",
+          "role": "Phó giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Hirokazu Masui",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Necmi Cihan Orger",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Jose Rodrigo Cordova Alarcon",
+          "role": "Phó giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         },
+         {
+          "name": "Victor Hugo Schulz",
+          "role": "Phó giáo sư",
+          "url": "https://kyutech-laseine.net/member/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kyutech-laseine.net/member/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hino",
+   "city": "Hino",
+   "coordinates": [
+    139.37,
+    35.66
+   ],
+   "institutions": [
+    {
+     "name": "Tokyo Metropolitan University (TMU) — Department of Aeronautics and Astronautics",
+     "type": "university",
+     "research": "Động cơ đẩy, vật liệu kết cấu, dẫn đường/điều khiển (GNC), thiết kế hệ thống và ứng dụng không gian.",
+     "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html",
+     "coverage": "full",
+     "structure": "Khoa Hàng không & Vũ trụ, Trường Thiết kế Hệ thống, Đại học Đô thị Tokyo (TMU).",
+     "structureUrl": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html",
+     "scopeNote": "Danh sách giảng viên chính thức trên aeroastro.sd.tmu.ac.jp/en/researcher.html.",
+     "units": [
+      {
+       "name": "Department of Aeronautics and Astronautics Faculty",
+       "kind": "Khoa đại học",
+       "parent": "",
+       "topics": "Động cơ đẩy điện/hóa học, kết cấu vũ trụ, GNC và thiết kế hệ thống vệ tinh.",
+       "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html",
+       "tags": [
+        "propulsion_launch",
+        "gnc_attitude_control",
+        "spacecraft_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Akira Kakami",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Kohei Shimamura",
+          "role": "Phó giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Koichi Kitazono",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Takashi Sakurai",
+          "role": "Phó giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Ayako Torisaka",
+          "role": "Phó giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Hirohisa Kojima",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Noboru Takeichi",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Sajjad Keshtkar",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Masahiro Kanazaki",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Hironori Sahara",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Hideki Takenaka",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         },
+         {
+          "name": "Shoken Ishii",
+          "role": "Giáo sư",
+          "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aeroastro.sd.tmu.ac.jp/en/researcher.html"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sendai",
+   "city": "Sendai",
+   "coordinates": [
+    140.84,
+    38.26
+   ],
+   "institutions": [
+    {
+     "name": "Tohoku University — Department of Aerospace Engineering & Space Robotics",
+     "type": "university",
+     "research": "Robot không gian, khí động lực học siêu thanh, kết cấu vũ trụ thông minh và tối ưu thiết kế phương tiện bay.",
+     "url": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/",
+     "coverage": "leaders",
+     "structure": "Khoa Kỹ thuật Hàng không Vũ trụ & Viện Khoa học Chất lỏng (IFS), Đại học Tohoku.",
+     "structureUrl": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/",
+     "scopeNote": "Các giáo sư chủ chốt đã xác thực trên tohoku.ac.jp.",
+     "units": [
+      {
+       "name": "Key Aerospace Engineering & Space Robotics PIs",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Robot không gian, khí động lực học nén được, kết cấu tensegrity và tối ưu thiết kế.",
+       "url": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/",
+       "tags": [
+        "spacecraft_systems",
+        "gnc_attitude_control",
+        "thermal_power_structures"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shigeru Obayashi",
+          "role": "Giáo sư",
+          "url": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/"
+         },
+         {
+          "name": "Kazuya Yoshida",
+          "role": "Giáo sư",
+          "url": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/"
+         },
+         {
+          "name": "Soshi Kawai",
+          "role": "Giáo sư",
+          "url": "https://www.klab.mech.tohoku.ac.jp/"
+         },
+         {
+          "name": "Kanjuro Makihara",
+          "role": "Giáo sư",
+          "url": "https://web.tohoku.ac.jp/makihara/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "JPN",
+ "checked": "2026-12-29",
+ "pin": 3,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/"
+}

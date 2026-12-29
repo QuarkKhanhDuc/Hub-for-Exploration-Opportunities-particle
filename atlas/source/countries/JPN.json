@@ -1,6 +1,263 @@
 {
  "cities": [
   {
+   "id": "wako",
+   "city": "Wako",
+   "coordinates": [
+    139.61,
+    35.78
+   ],
+   "institutions": [
+    {
+     "name": "RIKEN — iTHEMS & Astrophysical Big Bang Laboratory (ABBL)",
+     "type": "institute",
+     "research": "Vật lý thiên văn lý thuyết, vũ trụ học tính toán, siêu tân tinh, lỗ đen, sao neutron và vật lý thiên văn hạt nhân.",
+     "url": "https://ithems.riken.jp/en/members",
+     "coverage": "partial",
+     "structure": "Trung tâm Khoa học Lý thuyết & Toán học Liên ngành (iTHEMS) và Phòng thí nghiệm Big Bang Vật lý thiên văn (ABBL), RIKEN Wako.",
+     "structureUrl": "https://ithems.riken.jp/en/members",
+     "scopeNote": "Trích lọc thành viên nghiên cứu thiên văn/vũ trụ học (từ postdoc trở lên) từ ithems.riken.jp/en/members và riken.jp/en/research/labs/chief/astro_big_bang/.",
+     "units": [
+      {
+       "name": "iTHEMS Astrophysics & Cosmology Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vũ trụ học tính toán, hình thành thiên hà, vật lý thiên văn năng lượng cao, sao neutron và hấp dẫn.",
+       "url": "https://ithems.riken.jp/en/members",
+       "tags": [
+        "cosmology_lss",
+        "theoretical_comp_astro",
+        "high_energy_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Derek Beattie Inman",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/derek-beattie-inman"
+         },
+         {
+          "name": "Camilia Demidem",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/camilia-demidem"
+         },
+         {
+          "name": "Shuntaro Aoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/shuntaro-aoki"
+         },
+         {
+          "name": "Keiya Hirashima",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ithems.riken.jp/en/members/keiya-hirashima"
+         },
+         {
+          "name": "Ryo Sawada",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ithems.riken.jp/en/members/ryo-sawada"
+         },
+         {
+          "name": "Akira Dohi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ithems.riken.jp/en/members/akira-dohi"
+         },
+         {
+          "name": "Yasunori Nomura",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/yasunori-nomura"
+         },
+         {
+          "name": "Wick C. Haxton",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/wick-c-haxton"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ithems.riken.jp/en/members"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Astrophysical Big Bang Laboratory (ABBL)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "",
+       "topics": "Vật lý thiên văn năng lượng cao, siêu tân tinh, chớp gamma và vật lý thiên văn hạt nhân.",
+       "url": "https://www.riken.jp/en/research/labs/chief/astro_big_bang/",
+       "tags": [
+        "high_energy_astro",
+        "stellar_ism",
+        "theoretical_comp_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Shigehiro Nagataki",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.riken.jp/en/research/labs/chief/astro_big_bang/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.riken.jp/en/research/labs/chief/astro_big_bang/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "matsuyama",
+   "city": "Matsuyama",
+   "coordinates": [
+    132.77,
+    33.85
+   ],
+   "institutions": [
+    {
+     "name": "Ehime University — Research Center for Space and Cosmic Evolution (RCSCE)",
+     "type": "institute",
+     "research": "Tiến hóa thiên hà, quasar vũ trụ sơ khai (SHELLQs), plasma không gian và khoa học hành tinh.",
+     "url": "https://www.ehime-u.ac.jp/",
+     "coverage": "partial",
+     "structure": "Trung tâm Nghiên cứu Không gian & Tiến hóa Vũ trụ (RCSCE), Đại học Ehime (Matsuyama).",
+     "structureUrl": "https://www.ehime-u.ac.jp/",
+     "scopeNote": "Danh sách giảng viên chính thức xác thực từ ehime-u.ac.jp.",
+     "units": [
+      {
+       "name": "RCSCE Faculty & Researchers",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Quasar sơ khai, tiến hóa thiên hà và vật lý plasma không gian.",
+       "url": "https://www.ehime-u.ac.jp/",
+       "tags": [
+        "galaxies_agn",
+        "cosmology_lss",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Tohru Nagao",
+          "role": "Giáo sư",
+          "url": "https://www.ehime-u.ac.jp/"
+         },
+         {
+          "name": "Yoshiki Matsuoka",
+          "role": "Phó giáo sư",
+          "url": "https://www.ehime-u.ac.jp/"
+         },
+         {
+          "name": "Tohru Shimizu",
+          "role": "Phó giáo sư",
+          "url": "https://www.ehime-u.ac.jp/"
+         },
+         {
+          "name": "Koji Kondo",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.ehime-u.ac.jp/"
+         },
+         {
+          "name": "Mitsushi Koji",
+          "role": "Phó giáo sư",
+          "url": "https://www.ehime-u.ac.jp/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ehime-u.ac.jp/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hachioji",
+   "city": "Hachioji",
+   "coordinates": [
+    139.38,
+    35.62
+   ],
+   "institutions": [
+    {
+     "name": "Tokyo Metropolitan University (TMU) — Department of Physics (Astrophysics)",
+     "type": "university",
+     "research": "Vật lý thiên văn năng lượng cao (tia X / XRISM), vũ trụ học lý thuyết và quang phổ sao.",
+     "url": "https://www.phys.se.tmu.ac.jp/",
+     "coverage": "full",
+     "structure": "Nhóm Vật lý Thiên văn Lý thuyết & Thực nghiệm, Khoa Vật lý, Đại học Đô thị Tokyo (Hachioji).",
+     "structureUrl": "https://www.phys.se.tmu.ac.jp/",
+     "scopeNote": "Danh sách giảng viên thiên văn chính thức từ phys.se.tmu.ac.jp.",
+     "units": [
+      {
+       "name": "Theoretical & Experimental Astrophysics Groups",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn tia X (XRISM), vũ trụ học lý thuyết, cụm thiên hà và quang phổ sao.",
+       "url": "https://www.phys.se.tmu.ac.jp/",
+       "tags": [
+        "high_energy_astro",
+        "cosmology_lss",
+        "theoretical_comp_astro"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Yutaka Fujita",
+          "role": "Giáo sư",
+          "url": "https://tap-phys.fpark.tmu.ac.jp/"
+         },
+         {
+          "name": "Shin Sasaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.phys.se.tmu.ac.jp/"
+         },
+         {
+          "name": "Yuichiro Ezoe",
+          "role": "Giáo sư",
+          "url": "https://www.phys.se.tmu.ac.jp/"
+         },
+         {
+          "name": "Yoshitaka Ishisaki",
+          "role": "Phó giáo sư",
+          "url": "https://www.phys.se.tmu.ac.jp/"
+         },
+         {
+          "name": "Kumi Ishikawa",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.phys.se.tmu.ac.jp/"
+         },
+         {
+          "name": "Daisuke Taniguchi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.phys.se.tmu.ac.jp/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.phys.se.tmu.ac.jp/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "kashiwa",
    "city": "Kashiwa",
    "coordinates": [
@@ -4930,6 +5187,240 @@
    ],
    "institutions": [
     {
+     "name": "ISAS / JAXA — Dept. of Solar System Sciences & Astromaterials Group",
+     "type": "institute",
+     "research": "Khoa học Hệ Mặt Trời, tiểu hành tinh (Hayabusa2), từ quyển hành tinh, vật lý Mặt Trời và phân tích mẫu thiên thạch.",
+     "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en",
+     "coverage": "full",
+     "structure": "Viện Khoa học Vũ trụ và Du hành vũ trụ (ISAS/JAXA), Sagamihara.",
+     "structureUrl": "https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en",
+     "scopeNote": "Trích xuất từ danh bạ chính thức ISASmap (researchmap.jp) cho Dept. of Solar System Sciences và Astromaterials Science Research Group (bổ sung cho khoa Space Astronomy & Astrophysics đã có).",
+     "units": [
+      {
+       "name": "Department of Solar System Sciences",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Hành tinh học, từ quyển, gió Mặt Trời, thám hiểm Mặt Trăng và tiểu hành tinh.",
+       "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en",
+       "tags": [
+        "planetary_science",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoshifumi Saito",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0182646"
+         },
+         {
+          "name": "Iku Shinohara",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0198261"
+         },
+         {
+          "name": "Toshifumi Shimizu",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0166223"
+         },
+         {
+          "name": "Takehiko Satoh",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/tsatoh_isas"
+         },
+         {
+          "name": "Usui Tomohiro",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/tomohirousui"
+         },
+         {
+          "name": "Satoshi Tanaka",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/stanaka-isas"
+         },
+         {
+          "name": "Tatsuaki Okada",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/okada91"
+         },
+         {
+          "name": "Kazushi Asamura",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0060961"
+         },
+         {
+          "name": "Masanao Abe",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0106429"
+         },
+         {
+          "name": "Taro Sakao",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/sakao.taro"
+         },
+         {
+          "name": "Shin Toriumi",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/shin_toriumi"
+         },
+         {
+          "name": "Takumi Abe",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/read0056461"
+         },
+         {
+          "name": "Takahiro Iwata",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/Iwata-Takahiro"
+         },
+         {
+          "name": "Keigo Enya",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/20191126"
+         },
+         {
+          "name": "Atsushi Yamazaki",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/yamazakiatsushi"
+         },
+         {
+          "name": "Yukio Yamamoto",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/yamamo-to"
+         },
+         {
+          "name": "Haruna Sugahara",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/haruna-sugahara"
+         },
+         {
+          "name": "Elizabeth Tasker",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/eltk"
+         },
+         {
+          "name": "Hiroshi Hasegawa",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/hiroshihasegawa"
+         },
+         {
+          "name": "Go Murakami",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/go_murakami"
+         },
+         {
+          "name": "Takefumi Mitani",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/mitani.takefumi"
+         },
+         {
+          "name": "Naoya Sakatani",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/sakatani_naoya"
+         },
+         {
+          "name": "Daiki Yamasaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/daikiyamasaki"
+         },
+         {
+          "name": "Takuya Ishizaki",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/takuya_ishizaki"
+         },
+         {
+          "name": "Hiroaki Shiraishi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://researchmap.jp/read0087615"
+         },
+         {
+          "name": "Yudai Suzuki",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://researchmap.jp/yudai_suzuki_planets"
+         },
+         {
+          "name": "Antonin Wargnier",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/antonin.wargnier"
+         },
+         {
+          "name": "Umi Enokidani",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/umi"
+         },
+         {
+          "name": "Junichi Haruyama",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/jharuyama"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Astromaterials Science Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Bảo quản và phân tích mẫu vật vũ trụ từ Hayabusa/Hayabusa2 và thiên thạch.",
+       "url": "https://www-cv01.ufinity.jp/isas/Groups/Astromaterials-Science-Research-Grp-?lang=en",
+       "tags": [
+        "planetary_science"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Usui Tomohiro",
+          "role": "Giáo sư",
+          "url": "https://researchmap.jp/tomohirousui"
+         },
+         {
+          "name": "Tatsuaki Okada",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/okada91"
+         },
+         {
+          "name": "Masanao Abe",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/read0106429"
+         },
+         {
+          "name": "Haruna Sugahara",
+          "role": "Phó giáo sư",
+          "url": "https://researchmap.jp/haruna-sugahara"
+         },
+         {
+          "name": "Sohei Wada",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/soheiwada"
+         },
+         {
+          "name": "Shunpei Abe",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/shunpeiabe"
+         },
+         {
+          "name": "Karina López García",
+          "role": "Nghiên cứu viên",
+          "url": "https://researchmap.jp/lopezgarcia_karina"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cv01.ufinity.jp/isas/Groups/Astromaterials-Science-Research-Grp-?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
      "name": "ISAS / JAXA — Institute of Space and Astronautical Science (Space Astronomy & Astrophysics)",
      "type": "institute",
      "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
@@ -5329,6 +5820,50 @@
     34.69
    ],
    "institutions": [
+    {
+     "name": "Osaka Metropolitan University — Radio Astronomy Laboratory",
+     "type": "university",
+     "research": "Thiên văn vô tuyến ALMA/ASTE, đám mây phân tử, môi trường liên sao và hình thành sao.",
+     "url": "https://www.omu.ac.jp/",
+     "coverage": "partial",
+     "structure": "Phòng thí nghiệm Thiên văn Vô tuyến, Khoa Vật lý, Đại học Đô thị Osaka (OMU).",
+     "structureUrl": "https://www.omu.ac.jp/",
+     "scopeNote": "Giảng viên xác thực trên omu.ac.jp (bổ sung cho mục OMU trước đây có 0 postdoc+).",
+     "units": [
+      {
+       "name": "Radio Astronomy & Star Formation Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn vô tuyến milimet/hạ milimet (ALMA), môi trường liên sao và hình thành sao.",
+       "url": "https://www.omu.ac.jp/",
+       "tags": [
+        "stellar_ism",
+        "radio_instrumentation"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Toshikazu Onishi",
+          "role": "Giáo sư",
+          "url": "https://www.omu.ac.jp/"
+         },
+         {
+          "name": "Kazuki Tokuda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.omu.ac.jp/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.omu.ac.jp/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Osaka Metropolitan University — Department of Physics (Astrophysics & Gravity)",
      "type": "university",
@@ -5819,6 +6354,61 @@
     34.43
    ],
    "institutions": [
+    {
+     "name": "Hiroshima University — HASC Core Astrophysics Faculty (Update)",
+     "type": "university",
+     "research": "Siêu tân tinh, lỗ đen, thiên văn tia X/gamma, thấu kính hấp dẫn, sóng hấp dẫn và tiến hóa thiên hà.",
+     "url": "https://www.hiroshima-u.ac.jp/",
+     "coverage": "partial",
+     "structure": "Trung tâm Khoa học Vật lý Thiên văn Hiroshima (HASC), Đại học Hiroshima.",
+     "structureUrl": "https://www.hiroshima-u.ac.jp/",
+     "scopeNote": "Bổ sung giảng viên xác thực trên hiroshima-u.ac.jp (loại trùng với mục HASC có sẵn).",
+     "units": [
+      {
+       "name": "HASC Astrophysics & Gravitational Waves Faculty",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn quang học/hồng ngoại, năng lượng cao, sóng hấp dẫn và vật chất tối.",
+       "url": "https://www.hiroshima-u.ac.jp/",
+       "tags": [
+        "high_energy_astro",
+        "galaxies_agn",
+        "gw_relativity"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Koji Kawabata",
+          "role": "Giáo sư",
+          "url": "https://www.hiroshima-u.ac.jp/"
+         },
+         {
+          "name": "Makoto Uemura",
+          "role": "Phó giáo sư",
+          "url": "https://www.hiroshima-u.ac.jp/"
+         },
+         {
+          "name": "Tsunefumi Mizuno",
+          "role": "Phó giáo sư",
+          "url": "https://www.hiroshima-u.ac.jp/"
+         },
+         {
+          "name": "Hanae Inami",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.hiroshima-u.ac.jp/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hiroshima-u.ac.jp/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Hiroshima University — Hiroshima Astrophysical Science Center (HASC)",
      "type": "university",

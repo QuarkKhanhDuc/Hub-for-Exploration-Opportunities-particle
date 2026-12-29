@@ -1,0 +1,73 @@
+@city tokyo | Tokyo | 139.68, 35.66
+@city koganei | Koganei | 139.49, 35.71
+
+@inst The University of Tokyo — Institute of Industrial Science (Takeuchi Lab)
+city: tokyo
+type: university
+url: https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+research: Viễn thám môi trường và thiên tai, SAR, giám sát hạ tầng, độ ẩm đất và chu trình cacbon toàn cầu.
+coverage: full
+structure: Phòng thí nghiệm Viễn thám Môi trường & Thiên tai (Takeuchi Lab), Viện Khoa học Công nghiệp (IIS), Đại học Tokyo.
+structureUrl: https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+scope: Danh sách nghiên cứu viên chính thức trên wtlab.iis.u-tokyo.ac.jp/en/member_e.html (loại thư ký, kỹ thuật viên và sinh viên).
+
+#unit Remote Sensing of Environment and Disaster Laboratory
+kind: Phòng thí nghiệm
+topics: SAR thiên tai, viễn thám quang học/vi ba môi trường và giám sát hạ tầng.
+url: https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+src: https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+tags: radar_sar; land_ecosystem; hazards_disaster
+p: Wataru Takeuchi | GS | http://wtlab.iis.u-tokyo.ac.jp/wataru/
+p: Khin Myat Kyaw | TrGS | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Chihiro Naito | TrGS | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Yasmin Bhattacharya | NCV | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Yifan Yang | NCV | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Soni Darmawan | PGS | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Rishi Jain | TrGS | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+p: Oraphan Tatha | TrGS | https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html
+
+@inst NICT — Radio Research Institute & Terahertz Remote Sensing Lab
+city: koganei
+type: institute
+url: https://rri.nict.go.jp/
+research: Radar khí tượng mảng pha (PAWR), SAR hàng không/vũ trụ (Pi-SAR), thời tiết không gian, điện ly và viễn thám terahertz.
+coverage: partial
+structure: Viện Nghiên cứu Vô tuyến (RRI) và Trung tâm Công nghệ Terahertz, NICT (Koganei, Tokyo).
+structureUrl: https://rri.nict.go.jp/
+scope: Trích xuất lãnh đạo phòng và các nhà nghiên cứu công khai trên rri.nict.go.jp và nict.go.jp.
+
+#unit Remote Sensing Laboratory (RRI)
+kind: Phòng thí nghiệm
+topics: SAR Pi-SAR, radar thời tiết mảng pha và dự báo thiên tai khí tượng.
+url: https://rri.nict.go.jp/labo/res.html
+src: https://rri.nict.go.jp/labo/res.html
+tags: radar_sar; atmosphere_weather
+p: Seiji Kawamura | GD | https://rri.nict.go.jp/labo/res.html
+p: Makoto Aoki | NCV | https://rri.nict.go.jp/labo/res.html
+p: Philippe Baron | NCV | https://rri.nict.go.jp/labo/res.html
+
+#unit Space Environment Laboratory (RRI)
+kind: Phòng thí nghiệm
+topics: Quan trắc tầng điện ly, thời tiết không gian và cực quang.
+url: https://rri.nict.go.jp/labo/spe.html
+src: https://rri.nict.go.jp/labo/spe.html
+tags: atmosphere_weather; gnss_geodesy
+p: Aoi Nakamizo | GD | https://rri.nict.go.jp/labo/spe.html
+p: Takuya Tsugawa | NCV | https://rri.nict.go.jp/labo/spe.html
+p: Kaori Sakaguchi | NCV | https://rri.nict.go.jp/labo/spe.html
+p: Mamoru Ishii | NCV | https://rri.nict.go.jp/labo/spe.html
+p: Daikou Shiota | NCV | https://rri.nict.go.jp/labo/spe.html
+p: Michi Nishioka | NCV | https://rri.nict.go.jp/labo/spe.html
+p: Kornyanat Hozumi | NCV | https://rri.nict.go.jp/labo/spe.html
+
+#unit Terahertz Remote Sensing Laboratory
+kind: Phòng thí nghiệm
+topics: Viễn thám khí quyển Trái Đất và hành tinh bằng sóng terahertz/hạ milimet từ vệ tinh.
+url: https://www.nict.go.jp/en/about/organization.html
+src: https://www.nict.go.jp/en/about/organization.html
+tags: atmosphere_weather; optical_multispectral
+p: Takeshi Kuroda | GD | https://www.nict.go.jp/en/about/organization.html
+p: Yasuko Kasai | GD | https://www.nict.go.jp/en/about/organization.html
+p: Tomohiro Sato | NCV | https://www.nict.go.jp/en/about/organization.html
+p: Yutaka Hasegawa | NCV | https://www.nict.go.jp/en/about/organization.html
+p: Takayoshi Yamada | NCV | https://www.nict.go.jp/en/about/organization.html
