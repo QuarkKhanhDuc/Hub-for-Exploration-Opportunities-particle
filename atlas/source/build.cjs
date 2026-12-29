@@ -199,6 +199,24 @@ for(const fld of fs.existsSync('fields')?fs.readdirSync('fields'):[]){const d={}
 // Country-aware role classification + institution kind tagging (institution vs registry_bucket).
 const {roleClass}=require('./tools/roles.cjs');
 const {auditAtlas,BUCKET_RE}=require('./tools/audit.cjs');
+const {getFieldTopics,classifyUnitTopics}=require('./tools/topics.cjs');
+const topicOverrides=fs.existsSync('topic-overrides.json')?JSON.parse(fs.readFileSync('topic-overrides.json','utf8')):{};
+{const tcov={};
+ for(const [fld,countries] of Object.entries(FIELDS)){
+  let tot=0,hit=0;
+  for(const c of Object.values(countries)){
+   for(const city of c.cities||[]) for(const inst of city.institutions||[]) for(const u of inst.units||[]){
+    u.tags=classifyUnitTopics(fld,u,inst,topicOverrides);
+    tot++;if(u.tags.length)hit++;
+   }
+   for(const net of Object.values(c.networks||{})){
+    net.tags=classifyUnitTopics(fld,net,{name:net.name,research:net.topics},topicOverrides);
+   }
+  }
+  tcov[fld]=`${hit}/${tot} (${tot?((100*hit)/tot).toFixed(1):'0.0'}%)`;
+ }
+ console.log('Topics:',JSON.stringify(tcov));
+}
 {const cnt={};
  for(const countries of Object.values(FIELDS)){
   for(const [code,c] of Object.entries(countries)){
@@ -372,6 +390,9 @@ const SUMMARY = {
  countryReg,
  hasData: {},
  stats: {},
+ topics: Object.fromEntries(Object.keys(FIELDS).map(f=>[f,getFieldTopics(f)])),
+ topicHasData: {},
+ topicStats: {},
  prog: { checked: progData.checked, hasProg: {}, stats: {} }
 };
 for(const [fld, countriesObj] of Object.entries(FIELDS)){
@@ -425,6 +446,65 @@ for(const [fld, countriesObj] of Object.entries(FIELDS)){
    if(cHasP) nc++;
   }
   SUMMARY.stats[fld][reg] = {c:nc, i:ni, iEmpty, p:people.size, s:sup.size, r:res.size};
+ }
+ const fldTopics = getFieldTopics(fld);
+ SUMMARY.topicHasData[fld] = {};
+ SUMMARY.topicStats[fld] = {};
+ for(const tp of fldTopics){
+  const tid = tp.id;
+  const tCountries = [];
+  for(const [code, c] of Object.entries(countriesObj)){
+   let hasP = false;
+   for(const city of c.cities||[]) for(const inst of city.institutions||[]) for(const u of inst.units||[]){
+    if(!(u.tags||[]).includes(tid)) continue;
+    const r = u.researchers||{};
+    if((r.people?.length||0)+(r.external?.length||0)>0){ hasP = true; break; }
+   }
+   if(hasP) tCountries.push(code);
+  }
+  SUMMARY.topicHasData[fld][tid] = tCountries.sort();
+  SUMMARY.topicStats[fld][tid] = {};
+  for(const reg of REGIONS){
+   let nc=0, ni=0, iEmpty=0;
+   const people=new Set(), sup=new Set(), res=new Set();
+   for(const [code, c] of Object.entries(countriesObj)){
+    if(reg!=='world' && (countryReg[code]||'other')!==reg) continue;
+    let cHasP=false;
+    for(const city of c.cities||[]){
+     for(const inst of city.institutions||[]){
+      const matchUnits=(inst.units||[]).filter(u=>(u.tags||[]).includes(tid));
+      if(!matchUnits.length) continue;
+      const urlsByNk=new Map();
+      for(const u of matchUnits){
+       const r=u.researchers||{};
+       for(const x of [...(r.people||[]),...(r.external||[])]){
+        if(x?.name && x.profile && x.url){
+         const nk=nameKey(x.name);
+         if(!urlsByNk.has(nk)) urlsByNk.set(nk,new Set());
+         urlsByNk.get(nk).add(x.url);
+        }
+       }
+      }
+      let instP=0;
+      for(const u of matchUnits){
+       const r=u.researchers||{};
+       for(const x of [...(r.people||[]),...(r.external||[])]){
+        if(!x?.name) continue;
+        instP++; cHasP=true;
+        const nk=nameKey(x.name);
+        const pk=(x.profile && x.url && (urlsByNk.get(nk)?.size||0)>1) ? `${nk}|${x.url}` : nk;
+        if(x.k!=='student'&&x.k!=='tech') people.add(pk);
+        if(x.k==='staff') sup.add(pk);
+        if(x.k==='researcher') res.add(pk);
+       }
+      }
+      if(instP>0) ni++; else iEmpty++;
+     }
+    }
+    if(cHasP) nc++;
+   }
+   SUMMARY.topicStats[fld][tid][reg] = {c:nc, i:ni, iEmpty, p:people.size, s:sup.size, r:res.size};
+  }
  }
 }
 const normUni = s => s.replace(/\s*\(.*\)$/,'').replace(/[–—]/g,'—').trim();

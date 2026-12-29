@@ -71,6 +71,8 @@ def parse(folder):
                 unit["u"][k] = v
             elif k == "src":
                 unit["src"] = [s.strip() for s in v.split(" ; ") if s.strip()]
+            elif k == "tags":
+                unit["u"]["tags"] = [s.strip() for s in v.split(";") if s.strip()]
             elif k in ("pp", "xx"):
                 role, _, ns = v.partition("|")
                 for nm in [s.strip() for s in ns.split(";") if s.strip()]:

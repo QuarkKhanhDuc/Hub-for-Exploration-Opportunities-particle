@@ -141,7 +141,7 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://cnes.fr",
-     "scopeNote": "Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES. Thêm nhóm Nanolab Academy.",
+     "scopeNote": "Ban lãnh đạo, Nanolab Academy và các thành viên CNES trong nhóm thiết bị X-IFU.",
      "units": [
       {
        "name": "Ban lãnh đạo CNES",
@@ -211,6 +211,84 @@
         "note": "",
         "checked": "2026-12-29"
        }
+      },
+      {
+       "name": "Athena X-IFU — CNES",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CNES — Centre spatial de Toulouse",
+       "topics": "Quản lý thiết bị, hiệu chuẩn và đánh giá chuỗi phát hiện photon tia X.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vincent Albouys",
+          "role": "Quản lý dự án X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Élise Bellouard",
+          "role": "Quản lý dự án X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Céline Cenac-Morthe",
+          "role": "Quản lý dự án X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Denis Schwander",
+          "role": "Quản lý dự án X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Sophie Beaumont",
+          "role": "Thành viên kỹ thuật hiệu chuẩn và chuỗi phát hiện",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Edoardo Cucchetti",
+          "role": "Thành viên kỹ thuật hiệu chuẩn và chuỗi phát hiện",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Frank Brachet",
+          "role": "Thành viên kỹ thuật chuỗi phát hiện X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Hervé Geoffray",
+          "role": "Thành viên kỹ thuật chuỗi phát hiện X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Philippe Peille",
+          "role": "Quản lý dự án và hiệu chuẩn X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Sabine Julien",
+          "role": "Phụ trách kỹ thuật bảo đảm chất lượng",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Laurence Chaoul",
+          "role": "Thành viên Instrument Science Center",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Dylan Budowski",
+          "role": "Thành viên hội đồng tư vấn Instrument Science Center",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://cnes.fr/projets/athena/instruments"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
       }
      ],
      "networks": []
@@ -223,7 +301,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.isae-supaero.fr",
-     "scopeNote": "Năm thành viên cố định theo bài phỏng vấn của trường; nhóm còn 3 nghiên cứu sau tiến sĩ và 15 nghiên cứu sinh nhưng bài không nêu tên.",
+     "scopeNote": "SaCLaB, người hướng dẫn luận án và các nhóm SSPA, CIMI thuộc khoa điện tử, quang điện tử và tín hiệu.",
      "units": [
       {
        "name": "SaCLaB — Space Systems Design (DCAS)",
@@ -444,6 +522,36 @@
         "external": [],
         "sources": [
          "https://theses.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "DEOS — SSPA / CIMI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISAE-SUPAERO — Département d'Ingénierie des Systèmes Complexes / Systèmes spatiaux",
+       "topics": "Thiết kế nhiệm vụ và thiết bị hành tinh, cảm biến ảnh CMOS chịu bức xạ không gian.",
+       "url": "https://www.isae-supaero.fr/mot-cle/annuaire/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Mimoun",
+          "role": "Giáo sư, trưởng nhóm SSPA",
+          "url": "https://www.isae-supaero.fr/mot-cle/annuaire/"
+         },
+         {
+          "name": "Vincent Goiffon",
+          "role": "Giáo sư, trưởng nhóm CIMI",
+          "url": "https://www.isae-supaero.fr/mot-cle/disctinction/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isae-supaero.fr/mot-cle/annuaire/",
+         "https://www.isae-supaero.fr/mot-cle/disctinction/",
+         "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/groupe-de-recherche-capteurs-dimages-integres-cimi/",
+         "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -687,7 +795,7 @@
          },
          {
           "name": "Olivier Godet",
-          "role": "Directeur de thèse",
+          "role": "Directeur de thèse — IRAP, SVOM/ECLAIRs",
           "url": "https://theses.fr/092641237"
          },
          {
@@ -937,8 +1045,8 @@
          },
          {
           "name": "Pierre Devoto",
-          "role": "Thành viên kỹ thuật thường trực",
-          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+          "role": "Directeur de thèse — GEDI",
+          "url": "https://theses.fr/103210164"
          },
          {
           "name": "Christian Jarnot",
@@ -977,8 +1085,8 @@
          },
          {
           "name": "Laurent Ravera",
-          "role": "Thành viên kỹ thuật thường trực",
-          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+          "role": "Directeur de thèse — GEDI / X-IFU Co-I",
+          "url": "https://theses.fr/18248856X"
          },
          {
           "name": "Rituparna Baruah",
@@ -1248,8 +1356,8 @@
          },
          {
           "name": "Laurent Bouchet",
-          "role": "Thành viên kỹ thuật thường trực",
-          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+          "role": "Directeur de thèse — SIPI",
+          "url": "https://theses.fr/255902395"
          },
          {
           "name": "Odile Coeur-Joly",
@@ -1273,8 +1381,8 @@
          },
          {
           "name": "Ludovic Montier",
-          "role": "Thành viên kỹ thuật thường trực",
-          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+          "role": "Directeur de thèse — SIPI",
+          "url": "https://theses.fr/096311452"
          },
          {
           "name": "Etienne Pallier",
@@ -1334,6 +1442,157 @@
         "note": "",
         "checked": "2026-12-29"
        }
+      },
+      {
+       "name": "Athena X-IFU — IRAP",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Phổ kế vi nhiệt lượng tia X, hiệu chuẩn, đánh giá hiệu năng và trung tâm khoa học thiết bị. Laurent Ravera và Yann Parot đã có trong GEDI.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Didier Barret",
+          "role": "PI X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "François Pajot",
+          "role": "Nghiên cứu viên danh dự, hiệu chuẩn X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Alexeï Molin",
+          "role": "Nghiên cứu sau tiến sĩ, hiệu chuẩn X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Étienne Pointecouteau",
+          "role": "Nghiên cứu viên, hiệu chuẩn X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "François Mernier",
+          "role": "Nghiên cứu viên, hiệu chuẩn X-IFU",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Nicolas Clerc",
+          "role": "Directeur de thèse — X-IFU / Instrument Science Center",
+          "url": "https://theses.fr/161266142"
+         },
+         {
+          "name": "Sébastien Guillot",
+          "role": "Nghiên cứu viên, Instrument Science Center",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         },
+         {
+          "name": "Natalie Webb",
+          "role": "Directeur de thèse — X-IFU / Instrument Science Center",
+          "url": "https://theses.fr/144484331"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://www.irap.omp.eu/project/athena_x-ifu/",
+         "https://www.irap.omp.eu/research-team/galaxies-astrophysique-hautes-energies-cosmologie-gahec/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "PEPS / GAHEC — Instrumentation spatiale",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Đầu mối khoa học của IRAP cho từng thiết bị, gồm cả nhiệm vụ đã kết thúc. Nicolas André làm việc biệt phái tại ISAE-SUPAERO.",
+       "url": "https://www.irap.omp.eu/sedoo-project-tag/projets_instrumentaux/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Iannis Dandouras",
+          "role": "Nghiên cứu viên CNRS — BepiColombo / ELENA",
+          "url": "https://www.irap.omp.eu/project/bepicolombo-elena/"
+         },
+         {
+          "name": "Philippe Louarn",
+          "role": "Directeur de thèse — Solar Orbiter / PAS",
+          "url": "https://theses.fr/167546058"
+         },
+         {
+          "name": "Pierre-Louis Blelly",
+          "role": "Directeur de thèse — TARANIS / IDEE, XGRE",
+          "url": "https://theses.fr/052596230"
+         },
+         {
+          "name": "Christian Mazelle",
+          "role": "Directeur de thèse — MAVEN / SWEA",
+          "url": "https://theses.fr/079133797"
+         },
+         {
+          "name": "Alexis Rouillard",
+          "role": "Directeur de thèse — STEREO / SWEA",
+          "url": "https://theses.fr/257885269"
+         },
+         {
+          "name": "Jérémie Lasue",
+          "role": "Astronome CNAP — EnVision",
+          "url": "https://www.irap.omp.eu/project/envision/"
+         },
+         {
+          "name": "Pierre-Yves Meslin",
+          "role": "Directeur de thèse — DORN",
+          "url": "https://theses.fr/132431114"
+         },
+         {
+          "name": "Michel Blanc",
+          "role": "Astronome émérite — Cassini / MAPS",
+          "url": "https://www.irap.omp.eu/project/cassini-maps/"
+         },
+         {
+          "name": "Jean-André Sauvaud",
+          "role": "Nghiên cứu viên danh dự — DEMETER / IDP",
+          "url": "https://www.irap.omp.eu/project/demeter-idp/"
+         },
+         {
+          "name": "Henri Rème",
+          "role": "Nghiên cứu viên danh dự — Rosetta / ROSINA",
+          "url": "https://www.irap.omp.eu/project/rosetta/"
+         },
+         {
+          "name": "Nicolas André",
+          "role": "Directeur de recherche CNRS — JUICE / JENI, JDC",
+          "url": "https://www.irap.omp.eu/project/juice-jeni/"
+         },
+         {
+          "name": "Pierre Jean",
+          "role": "Nghiên cứu viên — COSI",
+          "url": "https://www.irap.omp.eu/project/cosi/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/sedoo-project-tag/projets_instrumentaux/",
+         "https://www.irap.omp.eu/research-team/planetes-environnements-plasmas-spatiaux-peps/",
+         "https://www.irap.omp.eu/research-team/galaxies-astrophysique-hautes-energies-cosmologie-gahec/",
+         "https://www.isae-supaero.fr/mot-cle/exploration/",
+         "https://www.irap.omp.eu/project/bepicolombo-elena/",
+         "https://www.irap.omp.eu/project/solar-orbiter-pas/",
+         "https://www.irap.omp.eu/project/taranis-idee-et-xgre/",
+         "https://www.irap.omp.eu/project/maven-swea/",
+         "https://www.irap.omp.eu/project/stereo-swea/",
+         "https://www.irap.omp.eu/project/envision/",
+         "https://www.irap.omp.eu/project/dorn/",
+         "https://www.irap.omp.eu/project/cassini-maps/",
+         "https://www.irap.omp.eu/project/demeter-idp/",
+         "https://www.irap.omp.eu/project/rosetta/",
+         "https://www.irap.omp.eu/project/juice-jeni/",
+         "https://www.irap.omp.eu/project/cosi/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
       }
      ],
      "networks": []
@@ -1359,8 +1618,8 @@
         "people": [
          {
           "name": "Anne-Christine Escher",
-          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
-          "url": "https://signav.recherche.enac.fr/people/"
+          "role": "Directeur de thèse — SIGNAV",
+          "url": "https://theses.fr/079165397"
          },
          {
           "name": "Anais Martineau",
@@ -1605,8 +1864,8 @@
          },
          {
           "name": "Nicolas Nolhier",
-          "role": "Hướng dẫn thực tập kỹ thuật phần mềm bay NIMPH",
-          "url": "https://csut.org/fr/interviews/"
+          "role": "Directeur de thèse — NIMPH / CSUT",
+          "url": "https://theses.fr/060801905"
          }
         ],
         "external": [],
@@ -1643,8 +1902,8 @@
         "people": [
          {
           "name": "Olivier Llopis",
-          "role": "Thành viên nghiên cứu và kỹ thuật LAAS–CSUT",
-          "url": "https://csut.org/fr/interviews/"
+          "role": "Directeur de thèse — LAAS / CSUT",
+          "url": "https://theses.fr/063052660"
          },
          {
           "name": "Frédéric Camps",
@@ -1662,6 +1921,47 @@
          "https://csut.org/fr/interviews/",
          "https://csut.org/fr/nimph/",
          "https://www.laas.fr/fr/annuaire/323"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de Recherche Technologique Saint Exupéry",
+     "type": "institute",
+     "research": "Mạng phi mặt đất, mô phỏng đường truyền quang và thử tải trọng vệ tinh.",
+     "url": "https://www.irt-saintexupery.com/plateforme-communications/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.irt-saintexupery.com/plateforme-communications/",
+     "scopeNote": "Vai trò tại hội thảo về mạng phi mặt đất năm 2022.",
+     "units": [
+      {
+       "name": "Super-G / NTN Lab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche Technologique Saint Exupéry",
+       "topics": "Tích hợp vệ tinh vào mạng 5G và 6G.",
+       "url": "https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olivier Gremillet",
+          "role": "Chef de projet Super-G",
+          "url": "https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/"
+         },
+         {
+          "name": "Jacques Decroix",
+          "role": "Phụ trách kỹ thuật Smart Connectivity and Sensing",
+          "url": "https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/",
+         "https://www.irt-saintexupery.com/plateforme-communications/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -2507,6 +2807,76 @@
         "note": "",
         "checked": "2026-12-29"
        }
+      },
+      {
+       "name": "JuRa — Hera / Juventas",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Planétologie et d’Astrophysique de Grenoble (IPAG)",
+       "topics": "Radar trên vệ tinh CubeSat Juventas của sứ mệnh Hera.",
+       "url": "https://www.esa.int/media/space-team-europe-for-hera-alain-herique",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alain Hérique",
+          "role": "Directeur de thèse — PI JuRa",
+          "url": "https://theses.fr/139429816"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/media/space-team-europe-for-hera-alain-herique",
+         "https://www.univ-grenoble-alpes.fr/actualites/agenda/sciences-et-innovation/journee-scientifique-pole-de-recherche-page-1862678.kjsp?RH=1769439042289"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CEA Grenoble — Département des Systèmes Basses Températures (DSBT)",
+     "type": "institute",
+     "research": "Kỹ thuật lạnh sâu cho thiết bị không gian.",
+     "url": "https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx",
+     "scopeNote": "Thành viên có tên trong danh sách công khai của liên danh X-IFU, chọn theo đơn vị và vai trò thiết bị.",
+     "units": [
+      {
+       "name": "Athena X-IFU — DSBT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CEA Grenoble — Département des Systèmes Basses Températures (DSBT)",
+       "topics": "Hệ thống nhiệt độ thấp của phổ kế tia X.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ivan Charles",
+          "role": "Directeur de thèse — X-IFU / Co-I",
+          "url": "https://theses.fr/19040258X"
+         },
+         {
+          "name": "Jean-Marc Duval",
+          "role": "Directeur de thèse — X-IFU / Co-I",
+          "url": "https://theses.fr/066640024"
+         },
+         {
+          "name": "Sylvain Martin",
+          "role": "Nghiên cứu viên thiết bị X-IFU (Co-I)",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx",
+         "https://cnes.fr/projets/athena/instruments"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
       }
      ],
      "networks": []
@@ -2809,7 +3179,7 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
-     "scopeNote": "Vai trò trong dự án theo CEA khi phóng SVOM năm 2024 và thông báo về MXT năm 2021.",
+     "scopeNote": "Vai trò dự án SVOM theo thông báo CEA năm 2021 và 2024, cùng nhóm DAp-AIM của X-IFU tại Gif-sur-Yvette thuộc CEA Paris-Saclay.",
      "units": [
       {
        "name": "SVOM — MXT, ECLAIRs, French Science Center",
@@ -2846,8 +3216,8 @@
          },
          {
           "name": "Stéphane Schanne",
-          "role": "Nghiên cứu viên, đảm nhiệm khoa học phần mềm bay ECLAIRs",
-          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+          "role": "Directeur de thèse — SVOM / ECLAIRs",
+          "url": "https://theses.fr/198064748"
          },
          {
           "name": "Francois Daly",
@@ -2865,6 +3235,34 @@
          "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
          "https://irfu.cea.fr/2021/12/mxt-bon-pour-le-service/",
          "https://www.svom.eu/telescope-eclairs/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Athena X-IFU — DAp-AIM",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CEA Paris-Saclay — Institut de recherche sur les lois fondamentales de l’Univers (Irfu)",
+       "topics": "Trung tâm khoa học thiết bị và bảo đảm chất lượng. Frederic Pinsard đã có trong nhóm SVOM.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabio Acero",
+          "role": "Directeur de thèse — X-IFU / Instrument Science Center",
+          "url": "https://theses.fr/130558656"
+         },
+         {
+          "name": "Isabelle Le Mer",
+          "role": "Phụ trách kỹ thuật bảo đảm chất lượng",
+          "url": "https://x-ifu.irap.omp.eu/consortium/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://irfu.cea.fr/en/dap/join-us-aim/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -2992,11 +3390,6 @@
           "url": "https://theses.fr/104616881"
          },
          {
-          "name": "Stéphane Mazouffre",
-          "role": "Directeur de thèse — ICARE",
-          "url": "https://theses.fr/127209999"
-         },
-         {
           "name": "Laurent Garrigues",
           "role": "Directeur de thèse",
           "url": "https://theses.fr/132260832"
@@ -3044,7 +3437,6 @@
        "parent": "Institut de Combustion, Aérothermique, Réactivité et Environnement (ICARE)",
        "topics": "Thử nghiệm hệ đẩy plasma cho tàu vũ trụ.",
        "url": "https://icare.cnrs.fr/laboratoire/equipes/",
-       "note": "Đã có hồ sơ trong ngành tại Pháp — Stéphane Mazouffre",
        "researchers": {
         "people": [
          {
@@ -3061,6 +3453,11 @@
           "name": "Sylvain Vallance",
           "role": "Thành viên kỹ thuật (CDD)",
           "url": "https://icare.cnrs.fr/laboratoire/equipes/"
+         },
+         {
+          "name": "Stéphane Mazouffre",
+          "role": "Directeur de thèse (Orléans) — ICARE / NExET",
+          "url": "https://theses.fr/127209999"
          }
         ],
         "external": [],
@@ -3098,13 +3495,13 @@
         "people": [
          {
           "name": "Sébastien Célestin",
-          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
-          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+          "role": "Directeur de thèse — LPC2E",
+          "url": "https://theses.fr/144229544"
          },
          {
           "name": "Thierry Dudok de Wit",
-          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
-          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+          "role": "Directeur de thèse — LPC2E",
+          "url": "https://theses.fr/080014100"
          },
          {
           "name": "Youssef Kebbati",
@@ -3113,8 +3510,8 @@
          },
          {
           "name": "Matthieu Kretzschmar",
-          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
-          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+          "role": "Directeur de thèse — LPC2E",
+          "url": "https://theses.fr/070177910"
          },
          {
           "name": "Clara Froment",
@@ -3612,6 +4009,129 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire AstroParticule et Cosmologie (APC)",
+     "type": "institute",
+     "research": "Điện tử đọc tín hiệu và chuỗi phát hiện của thiết bị không gian.",
+     "url": "https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire",
+     "scopeNote": "Thành viên có tên trong danh sách công khai của liên danh X-IFU, chọn theo đơn vị và vai trò thiết bị.",
+     "units": [
+      {
+       "name": "Athena X-IFU — APC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire AstroParticule et Cosmologie (APC)",
+       "topics": "Điện tử đọc tín hiệu WFEE và trung tâm khoa học thiết bị.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Damien Prêle",
+          "role": "Directeur de thèse — X-IFU / Co-I WFEE",
+          "url": "https://theses.fr/115307907"
+         },
+         {
+          "name": "Manuel Gonzalez",
+          "role": "Nghiên cứu viên thiết bị X-IFU (Co-I)",
+          "url": "https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire"
+         },
+         {
+          "name": "Alexis Coleiro",
+          "role": "Trưởng nhóm Astrophysique des Hautes Energies, Instrument Science Center",
+          "url": "https://apc.u-paris.fr/index.php/fr/organigramme"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire",
+         "https://apc.u-paris.fr/index.php/fr/organigramme"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Observatoire de Paris – PSL — LIRA, site de Paris",
+     "type": "institute",
+     "research": "Máy thu dị tần terahertz và thiết bị quang phổ không gian.",
+     "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique",
+     "scopeNote": "Nhóm THERA tại Paris. Đối chiếu danh sách viết tắt với danh bạ LIRA. Jeanne Treuttel đã có hồ sơ hướng dẫn luận án.",
+     "units": [
+      {
+       "name": "THERA",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — LIRA, site de Paris",
+       "topics": "Thiết bị thu sóng terahertz, băng thử JUICE–SWI và phát triển máy thu cho thiên văn không gian.",
+       "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martina Wiedner",
+          "role": "Directeur de thèse — Direction scientifique THERA",
+          "url": "https://theses.fr/192897012"
+         },
+         {
+          "name": "Alain Maestrini",
+          "role": "Directeur de thèse — THERA",
+          "url": "https://theses.fr/142323659"
+         },
+         {
+          "name": "Yan Delorme",
+          "role": "Directeur de thèse — THERA",
+          "url": "https://theses.fr/14921202X"
+         },
+         {
+          "name": "Jean-Michel Krieg",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         },
+         {
+          "name": "Lina Gatilova",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         },
+         {
+          "name": "Jérôme Valentin",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         },
+         {
+          "name": "Gregory Gay",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         },
+         {
+          "name": "Alexandre Feret",
+          "role": "Ingénieur d’études",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         },
+         {
+          "name": "Thibaut Vacelet",
+          "role": "Ingénieur d’études",
+          "url": "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -3847,6 +4367,29 @@
          "https://irispace.fr/gouvernance-et-equipe/#equipe",
          "https://irispace.fr/plateformes/centre-spatial-irispace/",
          "https://irispace.fr/publication/irispace-senvole-avec-la-mission-spatiale-fosm-1/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "IRISPACE — Conseil scientifique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centre Spatial IRISPACE",
+       "topics": "Cố vấn khoa học của viện chủ quản trung tâm vũ trụ vùng Bretagne.",
+       "url": "https://irispace.fr/gouvernance-et-equipe/#equipe",
+       "researchers": {
+        "people": [
+         {
+          "name": "Matthieu Arzel",
+          "role": "Directeur de thèse — Conseiller scientifique IRISPACE",
+          "url": "https://theses.fr/112376606"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irispace.fr/gouvernance-et-equipe/#equipe",
+         "https://irispace.fr/plateformes/centre-spatial-irispace/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -4139,11 +4682,6 @@
           "url": "https://theses.fr/262792540"
          },
          {
-          "name": "Julien Cervelle",
-          "role": "Directeur de thèse — LACL",
-          "url": "https://theses.fr/075134470"
-         },
-         {
           "name": "Catalin Dima",
           "role": "Directeur de thèse — LACL",
           "url": "https://theses.fr/060908580"
@@ -4176,7 +4714,6 @@
        "parent": "Université Paris-Est Créteil — Campus Spatial UPEC",
        "topics": "Điều hành trung tâm, thiết bị đo và trạm mặt đất.",
        "url": "https://www.csu.u-pec.fr/presentation/organisation/",
-       "note": "Đã có hồ sơ trong ngành tại Pháp — Julien Cervelle",
        "researchers": {
         "people": [
          {
@@ -4188,6 +4725,11 @@
           "name": "Mathéo Jouannaud",
           "role": "Kỹ sư thiết bị không gian",
           "url": "https://www.csu.u-pec.fr/presentation/organisation/"
+         },
+         {
+          "name": "Julien Cervelle",
+          "role": "Directeur de thèse (Paris 12) — LACL / Campus Spatial UPEC",
+          "url": "https://theses.fr/075134470"
          }
         ],
         "external": [],
@@ -4354,8 +4896,8 @@
          },
          {
           "name": "Lucie Rolland",
-          "role": "Hỗ trợ bảo đảm chất lượng",
-          "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+          "role": "Directeur de thèse — Nice Cube / assurance qualité",
+          "url": "https://theses.fr/163366284"
          },
          {
           "name": "Ali Elkerm",
@@ -4937,8 +5479,8 @@
          },
          {
           "name": "Kjetil Dohlen",
-          "role": "Phụ trách kỹ thuật",
-          "url": "https://www.lam.fr/author/kdohlen/"
+          "role": "Directeur de thèse — Service Optique",
+          "url": "https://theses.fr/084647604"
          },
          {
           "name": "Kacem El Hadi",
@@ -4979,7 +5521,8 @@
         "external": [],
         "sources": [
          "https://www.lam.fr/service/optique/membres-2/",
-         "https://www.lam.fr/service/optique/presentation/"
+         "https://www.lam.fr/service/optique/presentation/",
+         "https://www.lam.fr/author/kdohlen/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -5018,6 +5561,35 @@
         "sources": [
          "https://www.lam.fr/service/qualite/membres/",
          "https://www.lam.fr/service/qualite/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Athena X-IFU — LAM",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’Astrophysique de Marseille (LAM)",
+       "topics": "Trung tâm khoa học thiết bị X-IFU của vệ tinh Athena.",
+       "url": "https://x-ifu.irap.omp.eu/consortium/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolas Grosso",
+          "role": "Directeur de thèse — X-IFU / Instrument Science Center",
+          "url": "https://theses.fr/201323060"
+         },
+         {
+          "name": "Christian Surace",
+          "role": "Giám đốc kỹ thuật LAM, Instrument Science Center",
+          "url": "https://www.lam.fr/laboratoire/organigramme/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://x-ifu.irap.omp.eu/consortium/members/",
+         "https://cnes.fr/projets/athena/instruments",
+         "https://www.lam.fr/laboratoire/organigramme/"
         ],
         "note": "",
         "checked": "2026-12-29"
@@ -5544,7 +6116,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://latmos.ipsl.fr/fr/departements-techniques/",
-     "scopeNote": "Năm bộ phận kỹ thuật thiết bị của hai cơ sở Guyancourt và Paris. Bản đồ đặt tại Guyancourt.",
+     "scopeNote": "Năm bộ phận kỹ thuật và chương trình vệ tinh nano UVSQ. LATMOS có cơ sở ở Guyancourt và Paris.",
      "units": [
       {
        "name": "Départements techniques",
@@ -5585,6 +6157,29 @@
          "https://latmos.ipsl.fr/fr/departements-techniques/",
          "https://latmos.ipsl.fr/fr/filieres-technologiques/",
          "https://latmos.ipsl.fr/fr/contact/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "UVSQ-Sat NG",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire Atmosphères, Observations Spatiales (LATMOS)",
+       "topics": "Phát triển vệ tinh nano của UVSQ và thiết bị đo trên quỹ đạo.",
+       "url": "https://www.uvsq.fr/uvsq-sat-ng-plus-dun-an-deja",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mustapha Meftah",
+          "role": "Directeur de thèse — UVSQ-Sat NG",
+          "url": "https://theses.fr/204271673"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uvsq.fr/uvsq-sat-ng-plus-dun-an-deja",
+         "https://www.fondation.uvsq.fr/uvsq-sat-ng/"
         ],
         "note": "",
         "checked": "2026-12-29"

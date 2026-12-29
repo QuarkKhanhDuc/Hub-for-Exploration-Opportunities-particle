@@ -530,7 +530,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://llr.in2p3.fr",
-     "scopeNote": "Theo hồ sơ RNSR (cập nhật 01/2025); chưa xác nhận ban giám đốc 2026.",
+     "scopeNote": "Theo sơ đồ tổ chức hiện hành của LLR.",
      "units": [
       {
        "name": "Ban giám đốc",
@@ -542,18 +542,399 @@
         "people": [
          {
           "name": "Yves Sirois",
-          "role": "Giám đốc (từ 01/2020)",
-          "url": "https://llr.in2p3.fr/archives?lang=fr"
+          "role": "Giám đốc",
+          "url": "https://llr.in2p3.fr/-organigramme-?lang=en"
          },
          {
           "name": "Mathieu de Naurois",
-          "role": "Phó giám đốc (từ 01/2020); huy chương bạc CNRS 2018",
-          "url": "https://llr.in2p3.fr/archives?lang=fr"
+          "role": "Phó giám đốc",
+          "url": "https://llr.in2p3.fr/-organigramme-?lang=en"
          }
         ],
         "external": [],
         "sources": [
-         "https://llr.in2p3.fr/archives?lang=fr"
+         "https://llr.in2p3.fr/-organigramme-?lang=en",
+         "https://llr.in2p3.fr/-cta-/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire de Physique des Plasmas (LPP) — École polytechnique / CNRS / Sorbonne Université / Université Paris-Saclay / Observatoire de Paris",
+     "type": "institute",
+     "research": "Plasma không gian trong Hệ Mặt Trời: từ quyển Trái Đất và hành tinh, gió Mặt Trời và môi trường liên hành tinh, rối loạn và tái kết nối từ; chế tạo cảm biến sóng và hạt cho các sứ mệnh MMS, Solar Orbiter, BepiColombo, JUICE; mô phỏng số plasma. (Phòng thí nghiệm còn có các nhóm plasma nhiệt hạch và plasma lạnh, không đưa vào đây.)",
+     "url": "https://lpp.ip-paris.fr/",
+     "coverage": "full",
+     "structure": "UMR 7648, trụ sở Palaiseau (cơ sở phụ ở Jussieu); ba nhóm: Plasmas de fusion, Plasmas froids, Plasmas spatiaux. Giám đốc Anne Bourdon, phó giám đốc Fouad Sahraoui.",
+     "structureUrl": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf",
+     "scopeNote": "Đủ thành viên nhóm Plasmas spatiaux theo trang nhóm (11/2026), phân loại theo trang; bỏ cựu thành viên và hai nhóm không thuộc vật lý thiên văn.",
+     "units": [
+      {
+       "name": "Plasmas spatiaux",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPP",
+       "topics": "Từ quyển và tái kết nối từ (MMS), gió Mặt Trời và rối loạn plasma (Solar Orbiter, Parker Solar Probe), môi trường plasma quanh sao Thủy, sao Mộc và các vệ tinh (BepiColombo, JUICE), vật lý Mặt Trời, mô phỏng lai và động học.",
+       "url": "https://lpp.ip-paris.fr/en/node/112",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolas Aunai",
+          "role": "Trưởng nhóm, nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sae Aizawa",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Matthieu Berthomier",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thomas Chust",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Alexandre Chuvatin",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Lina Hadid",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Olivier Le Contel",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Alessandro Retinò",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Fouad Sahraoui",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sébastien Galtier",
+          "role": "Giảng viên – nghiên cứu viên",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Catherine Krafft",
+          "role": "Giảng viên – nghiên cứu viên",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Philippe Savoini",
+          "role": "Giảng viên – nghiên cứu viên",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Pauline Simon",
+          "role": "Giảng viên – nghiên cứu viên",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Roch Smets",
+          "role": "Giảng viên – nghiên cứu viên",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Guillaume Aulanier",
+          "role": "Astronome",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sophie Masson",
+          "role": "Astronome",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Yvon Alata",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Alison",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Frédéric Leblanc",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Laurent Mirioni",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Fatima Mehrez",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jean-Denis Techer",
+          "role": "Kỹ sư",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Soboh Alqeeq",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Giulio Ballerini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Mohammed Baraka",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jérémy Dargent",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ivan Girault",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sébastien Verkercke",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jesse Coburn",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Xue Wang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ambre Ghisalberti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Francisco Polanco Rodriguez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Léa d'Herbomez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Pierre Raynal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jorge Romero Castañeda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thershi Seebaruth",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ulysse Caromel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ewan Bataille",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thomas Faure",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Camille Coustillet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Hassirou Ba",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gwendal Henaff",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Théo Stassen",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Philip Deegan",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Khanh Le",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Corentin Le Bomin",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gabriel Poggia",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Evan Seneret",
+          "role": "Kỹ sư hợp đồng",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gérard Belmont",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Patrick Canu",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gérard Chanteur",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Delcourt",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Fontaine",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Laurence Rezeau",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Roland Grappin",
+          "role": "Danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Christine Amory-Mazaudier",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Nahuel Andrés",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jean-Jacques Berthelier",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Hugo Breuillard",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Francesco Califano",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Nicolas Dorville",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gaëtan Gauthier",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Benjamin Grison",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ronan Modolo",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Victor Montagud Camps",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Joël Moutoussamy",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Etienne Pariat",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Raymond Pottelette",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Chien Thang Nguyen",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Patrick Robert",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lpp.ip-paris.fr/en/node/112"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -956,107 +1337,12 @@
   },
   {
    "id": "saclay",
-   "city": "Saclay (Orsay)",
+   "city": "CEA Paris-Saclay",
    "coordinates": [
-    2.17,
-    48.71
+    2.15,
+    48.73
    ],
    "institutions": [
-    {
-     "name": "IJCLab — Laboratoire de Physique des 2 Infinis Irène Joliot-Curie",
-     "type": "institute",
-     "research": "Pôle vật lý thiên văn và vũ trụ học: sóng hấp dẫn (Virgo, LISA), CMB, Euclid, LSST/Rubin.",
-     "url": "https://www.ijclab.in2p3.fr/",
-     "coverage": "leaders",
-     "structure": "",
-     "structureUrl": "https://www.ijclab.in2p3.fr/",
-     "scopeNote": "Theo bài chào năm mới 2026 của ban giám đốc và tin Đại học Paris-Saclay.",
-     "units": [
-      {
-       "name": "Ban giám đốc và trưởng mảng",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "IJCLab",
-       "topics": "Phòng thí nghiệm \"hai vô hạn\" lớn nhất Pháp (gộp 5 phòng thí nghiệm Orsay): hạt, hạt nhân, vật lý hạt thiên văn, vật lý thiên văn và vũ trụ học, máy gia tốc.",
-       "url": "https://www.ijclab.in2p3.fr/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Achille Stocchi",
-          "role": "Giám đốc",
-          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
-         },
-         {
-          "name": "Bartjan Van Tent",
-          "role": "Giám đốc khoa học phụ trách mảng (từ 06/2026, thay Mikael Urban)",
-          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
-         },
-         {
-          "name": "David Verney",
-          "role": "Giám đốc khoa học mảng Hạt nhân (2026–2028)",
-          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
-         },
-         {
-          "name": "Louis Fayard",
-          "role": "Giám đốc nghiên cứu danh dự CNRS; viện sĩ Viện Hàn lâm Khoa học (2026)",
-          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
-        ],
-        "note": "",
-        "checked": "2026-11-22"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "ISMO — Institut des Sciences Moléculaires d'Orsay",
-     "type": "institute",
-     "research": "Phổ học và hoá học thiên văn trong phòng thí nghiệm: băng liên sao, PAH, phân tử ở môi trường liên sao.",
-     "url": "https://www.ismo.universite-paris-saclay.fr",
-     "coverage": "leaders",
-     "structure": "",
-     "structureUrl": "https://www.ismo.universite-paris-saclay.fr",
-     "scopeNote": "Theo báo cáo đánh giá Hcéres 2026.",
-     "units": [
-      {
-       "name": "Ban giám đốc",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "ISMO",
-       "topics": "Khoa học phân tử: hệ phức tạp kích thích quang, bề mặt và vật liệu 2D, nhóm \"Hệ phân tử, Vật lý thiên văn và Môi trường\" (SYSTEMAE); khoảng 170 người.",
-       "url": "https://www.ismo.universite-paris-saclay.fr",
-       "researchers": {
-        "people": [
-         {
-          "name": "Thomas Pino",
-          "role": "Giám đốc",
-          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
-         },
-         {
-          "name": "Anne Zehnacker",
-          "role": "Phó giám đốc",
-          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
-         },
-         {
-          "name": "Anne Lafosse",
-          "role": "Phó giám đốc",
-          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
-        ],
-        "note": "",
-        "checked": "2026-11-22"
-       }
-      }
-     ],
-     "networks": []
-    },
     {
      "name": "IPhT — Institut de Physique Théorique (CEA Paris-Saclay)",
      "type": "institute",
@@ -1064,8 +1350,8 @@
      "url": "https://www.ipht.fr",
      "coverage": "leaders",
      "structure": "",
-     "structureUrl": "https://www.ipht.fr",
-     "scopeNote": "Theo hồ sơ RNSR (cập nhật 07/2023).",
+     "structureUrl": "https://www.ipht.fr/organigramme/",
+     "scopeNote": "Theo sơ đồ tổ chức hiện hành của IPhT.",
      "units": [
       {
        "name": "Ban giám đốc",
@@ -1076,19 +1362,20 @@
        "researchers": {
         "people": [
          {
-          "name": "Catherine Pépin",
-          "role": "Giám đốc (từ 01/2022)",
-          "url": "https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht"
+          "name": "Francis Bernardeau",
+          "role": "Giám đốc IPhT, nghiên cứu vũ trụ học lý thuyết",
+          "url": "https://www.ipht.fr/pisp/francis-bernardeau/"
          },
          {
-          "name": "Grégoire Misguich",
-          "role": "Phó giám đốc (từ 09/2020)",
-          "url": "https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht"
+          "name": "Grégory Soyez",
+          "role": "Phó giám đốc khoa học",
+          "url": "https://www.ipht.fr/organigramme/"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht"
+         "https://www.ipht.fr/organigramme/",
+         "https://www.ipht.fr/2026/01/francis-bernardeau-nouveau-chef-de-l-ipht/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -1484,6 +1771,167 @@
         "external": [],
         "sources": [
          "https://irfu.cea.fr/dap/modelisation-des-plasmas-astrophysiques/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CEA Paris-Saclay — Département de physique des particules (DPhP, Irfu)",
+     "type": "institute",
+     "research": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
+     "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://irfu.cea.fr/dphp/cosmologie-2/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
+       "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christophe Yèche",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
+         },
+         {
+          "name": "Étienne Burtin",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         },
+         {
+          "name": "Vanina Ruhlmann-Kleider",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         },
+         {
+          "name": "Arnaud de Mattia",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irfu.cea.fr/dphp/cosmologie-2/",
+         "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926",
+         "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    20.0,
+    15.0
+   ]
+  },
+  {
+   "id": "orsay",
+   "city": "Orsay",
+   "coordinates": [
+    2.18,
+    48.7
+   ],
+   "institutions": [
+    {
+     "name": "IJCLab — Laboratoire de Physique des 2 Infinis Irène Joliot-Curie",
+     "type": "institute",
+     "research": "Pôle vật lý thiên văn và vũ trụ học: sóng hấp dẫn (Virgo, LISA), CMB, Euclid, LSST/Rubin.",
+     "url": "https://www.ijclab.in2p3.fr/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ijclab.in2p3.fr/",
+     "scopeNote": "Theo bài chào năm mới 2026 của ban giám đốc và tin Đại học Paris-Saclay.",
+     "units": [
+      {
+       "name": "Ban giám đốc và trưởng mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IJCLab",
+       "topics": "Phòng thí nghiệm \"hai vô hạn\" lớn nhất Pháp (gộp 5 phòng thí nghiệm Orsay): hạt, hạt nhân, vật lý hạt thiên văn, vật lý thiên văn và vũ trụ học, máy gia tốc.",
+       "url": "https://www.ijclab.in2p3.fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Achille Stocchi",
+          "role": "Giám đốc",
+          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+         },
+         {
+          "name": "Bartjan Van Tent",
+          "role": "Giám đốc khoa học phụ trách mảng (từ 06/2026, thay Mikael Urban)",
+          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+         },
+         {
+          "name": "David Verney",
+          "role": "Giám đốc khoa học mảng Hạt nhân (2026–2028)",
+          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+         },
+         {
+          "name": "Louis Fayard",
+          "role": "Giám đốc nghiên cứu danh dự CNRS; viện sĩ Viện Hàn lâm Khoa học (2026)",
+          "url": "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ISMO — Institut des Sciences Moléculaires d'Orsay",
+     "type": "institute",
+     "research": "Phổ học và hoá học thiên văn trong phòng thí nghiệm: băng liên sao, PAH, phân tử ở môi trường liên sao.",
+     "url": "https://www.ismo.universite-paris-saclay.fr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ismo.universite-paris-saclay.fr",
+     "scopeNote": "Theo báo cáo đánh giá Hcéres 2026.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISMO",
+       "topics": "Khoa học phân tử: hệ phức tạp kích thích quang, bề mặt và vật liệu 2D, nhóm \"Hệ phân tử, Vật lý thiên văn và Môi trường\" (SYSTEMAE); khoảng 170 người.",
+       "url": "https://www.ismo.universite-paris-saclay.fr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Pino",
+          "role": "Giám đốc",
+          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
+         },
+         {
+          "name": "Anne Zehnacker",
+          "role": "Phó giám đốc",
+          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
+         },
+         {
+          "name": "Anne Lafosse",
+          "role": "Phó giám đốc",
+          "url": "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universite-paris-saclay.fr/luniversite/les-campus/grands-projets-immobiliers/linstitut-des-sciences-moleculaires-dorsay"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -2093,438 +2541,6 @@
      "networks": []
     },
     {
-     "name": "Laboratoire de Physique des Plasmas (LPP) — École polytechnique / CNRS / Sorbonne Université / Université Paris-Saclay / Observatoire de Paris",
-     "type": "institute",
-     "research": "Plasma không gian trong Hệ Mặt Trời: từ quyển Trái Đất và hành tinh, gió Mặt Trời và môi trường liên hành tinh, rối loạn và tái kết nối từ; chế tạo cảm biến sóng và hạt cho các sứ mệnh MMS, Solar Orbiter, BepiColombo, JUICE; mô phỏng số plasma. (Phòng thí nghiệm còn có các nhóm plasma nhiệt hạch và plasma lạnh, không đưa vào đây.)",
-     "url": "https://lpp.ip-paris.fr/",
-     "coverage": "full",
-     "structure": "UMR 7648, trụ sở Palaiseau (cơ sở phụ ở Jussieu); ba nhóm: Plasmas de fusion, Plasmas froids, Plasmas spatiaux. Giám đốc Anne Bourdon, phó giám đốc Fouad Sahraoui.",
-     "structureUrl": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf",
-     "scopeNote": "Đủ thành viên nhóm Plasmas spatiaux theo trang nhóm (11/2026), phân loại theo trang; bỏ cựu thành viên và hai nhóm không thuộc vật lý thiên văn.",
-     "units": [
-      {
-       "name": "Plasmas spatiaux",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "LPP",
-       "topics": "Từ quyển và tái kết nối từ (MMS), gió Mặt Trời và rối loạn plasma (Solar Orbiter, Parker Solar Probe), môi trường plasma quanh sao Thủy, sao Mộc và các vệ tinh (BepiColombo, JUICE), vật lý Mặt Trời, mô phỏng lai và động học.",
-       "url": "https://lpp.ip-paris.fr/en/node/112",
-       "researchers": {
-        "people": [
-         {
-          "name": "Nicolas Aunai",
-          "role": "Trưởng nhóm, nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Sae Aizawa",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Matthieu Berthomier",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Thomas Chust",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Alexandre Chuvatin",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Lina Hadid",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Olivier Le Contel",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Alessandro Retinò",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Fouad Sahraoui",
-          "role": "Nghiên cứu viên CNRS",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Sébastien Galtier",
-          "role": "Giảng viên – nghiên cứu viên",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Catherine Krafft",
-          "role": "Giảng viên – nghiên cứu viên",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Philippe Savoini",
-          "role": "Giảng viên – nghiên cứu viên",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Pauline Simon",
-          "role": "Giảng viên – nghiên cứu viên",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Roch Smets",
-          "role": "Giảng viên – nghiên cứu viên",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Guillaume Aulanier",
-          "role": "Astronome",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Sophie Masson",
-          "role": "Astronome",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Yvon Alata",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Dominique Alison",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Frédéric Leblanc",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Laurent Mirioni",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Fatima Mehrez",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Jean-Denis Techer",
-          "role": "Kỹ sư",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Soboh Alqeeq",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Giulio Ballerini",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Mohammed Baraka",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Jérémy Dargent",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Ivan Girault",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Sébastien Verkercke",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Jesse Coburn",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Xue Wang",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Ambre Ghisalberti",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Francisco Polanco Rodriguez",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Léa d'Herbomez",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Pierre Raynal",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Jorge Romero Castañeda",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Thershi Seebaruth",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Ulysse Caromel",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Ewan Bataille",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Thomas Faure",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Camille Coustillet",
-          "role": "Nghiên cứu sinh",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Hassirou Ba",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Gwendal Henaff",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Théo Stassen",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Philip Deegan",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Khanh Le",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Corentin Le Bomin",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Gabriel Poggia",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Evan Seneret",
-          "role": "Kỹ sư hợp đồng",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Gérard Belmont",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Patrick Canu",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Gérard Chanteur",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Dominique Delcourt",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Dominique Fontaine",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Laurence Rezeau",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Roland Grappin",
-          "role": "Danh dự (émérite)",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Christine Amory-Mazaudier",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Nahuel Andrés",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Jean-Jacques Berthelier",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Hugo Breuillard",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Francesco Califano",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Nicolas Dorville",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Gaëtan Gauthier",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Benjamin Grison",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Ronan Modolo",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Victor Montagud Camps",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Joël Moutoussamy",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Etienne Pariat",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Raymond Pottelette",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Chien Thang Nguyen",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         },
-         {
-          "name": "Patrick Robert",
-          "role": "Nghiên cứu viên liên kết",
-          "url": "https://lpp.ip-paris.fr/en/node/112"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://lpp.ip-paris.fr/en/node/112"
-        ],
-        "note": "",
-        "checked": "2026-11-22"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
-     "name": "CEA Paris-Saclay — Département de physique des particules (DPhP, Irfu)",
-     "type": "institute",
-     "research": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
-     "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://irfu.cea.fr/dphp/cosmologie-2/",
-     "scopeNote": "",
-     "units": [
-      {
-       "name": "Cosmologie",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
-       "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Christophe Yèche",
-          "role": "Nhà nghiên cứu",
-          "url": "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
-         },
-         {
-          "name": "Étienne Burtin",
-          "role": "Nhà nghiên cứu",
-          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
-         },
-         {
-          "name": "Vanina Ruhlmann-Kleider",
-          "role": "Nhà nghiên cứu",
-          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
-         },
-         {
-          "name": "Arnaud de Mattia",
-          "role": "Nhà nghiên cứu",
-          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://irfu.cea.fr/dphp/cosmologie-2/",
-         "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926",
-         "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
-        ],
-        "note": "",
-        "checked": "2026-11-22"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
      "name": "Géosciences Paris-Saclay (GEOPS) — Université Paris-Saclay / CNRS",
      "type": "institute",
      "research": "Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.",
@@ -2605,11 +2621,130 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire Aimé Cotton (LAC) — Université Paris-Saclay / CNRS",
+     "type": "institute",
+     "research": "Va chạm và tính chất của nguyên tử, phân tử trong môi trường vật lý thiên văn.",
+     "url": "https://quantip.org/equipes/theomol/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://quantip.org/equipes/theomol/",
+     "scopeNote": "Nhóm đã xác nhận. Danh sách nhân sự theo hướng này đang được bổ sung.",
+     "units": [
+      {
+       "name": "Théomol — Processus microscopiques en astrophysique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Va chạm và tính chất của nguyên tử, phân tử trong môi trường vật lý thiên văn.",
+       "url": "https://quantip.org/equipes/theomol/",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://quantip.org/equipes/theomol/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de chimie physique (ICP) — Université Paris-Saclay / CNRS",
+     "type": "institute",
+     "research": "Các quá trình hóa học của phân tử trong môi trường liên sao.",
+     "url": "https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/",
+     "scopeNote": "Nhân sự CAPRI được ICP liệt kê cho nghiên cứu phản ứng ion và tương tác với photon.",
+     "units": [
+      {
+       "name": "CAPRI — Astrochimie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Các quá trình hóa học của phân tử trong môi trường liên sao.",
+       "url": "https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roland Thissen",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/"
+         },
+         {
+          "name": "Claire Romanzin",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.icp.universite-paris-saclay.fr/capri/en/reactivity-of-ions/ionic-pathway-inducing-peptide-bond-formation/"
+         },
+         {
+          "name": "Debora Scuderi",
+          "role": "Giáo sư",
+          "url": "https://www.icp.universite-paris-saclay.fr/capri/en/photon-interaction/study-of-photoionization-and-photoactivation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icp.universite-paris-saclay.fr/capri/en/the-capri-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
-    14.0,
-    12.0
+    4.0,
+    38.0
+   ]
+  },
+  {
+   "id": "gif",
+   "city": "Gif-sur-Yvette",
+   "coordinates": [
+    2.13,
+    48.7
+   ],
+   "institutions": [
+    {
+     "name": "Division technique de l’INSU (DT-INSU) — CNRS",
+     "type": "institute",
+     "research": "Thiết kế và tích hợp thiết bị chụp ảnh và quang phổ cho ELT.",
+     "url": "https://www.dt.insu.cnrs.fr/projets/astronomie-astrophysique/micado/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dt.insu.cnrs.fr/le-laboratoire/infos-pratiques/",
+     "scopeNote": "Gif-sur-Yvette là cơ sở của DT-INSU tại Île-de-France. Danh sách nhân sự của hai dự án đang được bổ sung.",
+     "units": [
+      {
+       "name": "Instrumentation astronomique — MICADO et MOSAIC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế và tích hợp thiết bị chụp ảnh và quang phổ cho ELT.",
+       "url": "https://www.dt.insu.cnrs.fr/projets/astronomie-astrophysique/micado/",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.dt.insu.cnrs.fr/projets/astronomie-astrophysique/micado/",
+         "https://www.dt.insu.cnrs.fr/projets/atmosphere/mosaic/",
+         "https://www.dt.insu.cnrs.fr/le-laboratoire/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -27.0,
+    35.0
    ]
   },
   {
@@ -3239,6 +3374,47 @@
         "sources": [
          "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1",
          "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut Lumière Matière (iLM) — Université Claude Bernard Lyon 1 / CNRS",
+     "type": "institute",
+     "research": "Quang phổ và động lực học của các ion hữu cơ trong vòng tích trữ tĩnh điện.",
+     "url": "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Mini-Ring — Spectrométrie de molécules d’intérêt astrophysique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Quang phổ và động lực học của các ion hữu cơ trong vòng tích trữ tĩnh điện.",
+       "url": "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106",
+       "researchers": {
+        "people": [
+         {
+          "name": "Serge Martin",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106"
+         },
+         {
+          "name": "Jérôme Bernard",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pcmi.cnrs.fr/wp-content/uploads/2024/09/Prospective-PCMI-2025-2030.pdf#page=106",
+         "https://ilm.univ-lyon1.fr/index.php?id=249&lang=1&option=com_annuaire&page=2&task=agent&wait="
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -5496,6 +5672,88 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire de chimie et physique quantiques (LCPQ) — Université de Toulouse / CNRS",
+     "type": "institute",
+     "research": "Mô hình hóa phân tử thơm và các cụm phân tử trong môi trường liên sao.",
+     "url": "https://www.lcpq.ups-tlse.fr/spip.php?article1130=",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lcpq.ups-tlse.fr/spip.php?article1130=",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Astrochimie moléculaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô hình hóa phân tử thơm và các cụm phân tử trong môi trường liên sao.",
+       "url": "https://www.lcpq.ups-tlse.fr/spip.php?article1130=",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aude Simon",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.lcpq.ups-tlse.fr/spip.php?article1130="
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lcpq.ups-tlse.fr/spip.php?article1130=",
+         "https://www.pcmi.cnrs.fr/membres_du_cs/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ISAE-SUPAERO — Systèmes spatiaux pour la planétologie et ses applications (SSPA)",
+     "type": "institute",
+     "research": "Địa chấn hành tinh, thiết bị InSight và camera quan sát Phobos trên MMX.",
+     "url": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Systèmes spatiaux pour la planétologie et ses applications (SSPA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chấn hành tinh, thiết bị InSight và camera quan sát Phobos trên MMX.",
+       "url": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Mimoun",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/"
+         },
+         {
+          "name": "Raphaël Garcia",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/"
+         },
+         {
+          "name": "Naomi Murdoch",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/",
+         "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/mmx-les-cameras-de-lisae-supaero-pour-mieux-comprendre-le-sol-de-phobos/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -7442,7 +7700,7 @@
      "url": "https://lira.obspm.fr/",
      "coverage": "full",
      "structure": "Một trong ba khoa học bộ của Observatoire de Paris-PSL, lập ngày 1/1/2025 từ việc hợp nhất các đội của LESIA, LERMA và GEPI; khoảng 300 thành viên tại Meudon và Paris. Sáu pôle: Sao & Thiên hà, Độ phân giải góc cao, Nhật quyển & Plasma, Hành tinh học, Hệ ngoại hành tinh, Kỹ thuật.",
-     "structureUrl": "https://lesia.obspm.fr/Le-LESIA-est-devenu-le-LIRA-au-1er.html",
+     "structureUrl": "https://lira.observatoiredeparis.psl.eu/Who-are-we",
      "scopeNote": "Đủ danh sách theo Annuaire LIRA lọc theo từng pôle (11/2026); người thuộc nhiều pôle chỉ ghi ở pôle đầu tiên. Trang không ghi chức danh nên vai trò để chung; một số người có trang cá nhân. Bỏ pôle Hành chính.",
      "units": [
       {
@@ -9349,7 +9607,7 @@
      "coverage": "partial",
      "structure": "Hồ sơ giảng viên theo cơ quan công tác.",
      "structureUrl": "https://u-paris.fr/",
-     "scopeNote": "Giảng viên nghiên cứu tại LPENS.",
+     "scopeNote": "Đại học giảng dạy của Danièle Steer. Nhóm nghiên cứu của bà đặt tại LPENS.",
      "units": [
       {
        "name": "Cosmologie et ondes gravitationnelles",
@@ -10174,66 +10432,6 @@
      "networks": []
     },
     {
-     "name": "LERMA — Laboratoire d'Études du Rayonnement et de la Matière en Astrophysique et Atmosphères",
-     "type": "institute",
-     "research": "Vật lý phân tử thiên văn, môi trường liên sao, thiết bị vô tuyến milimet, khí quyển.",
-     "url": "https://lerma.obspm.fr",
-     "coverage": "leaders",
-     "structure": "",
-     "structureUrl": "https://lerma.obspm.fr",
-     "scopeNote": "LERMA đã hợp nhất vào LUX (Observatoire de Paris/CNRS/Sorbonne); sơ đồ LUX 11/2025 chỉ ghi chữ cái đầu tên.",
-     "units": [
-      {
-       "name": "Ban giám đốc (nay thuộc phòng thí nghiệm LUX)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "LERMA",
-       "topics": "Từ phân tử đến vũ trụ học: thiết bị, thí nghiệm phòng lab, quan sát; vật lý khí quyển. LERMA đã gộp vào phòng thí nghiệm mới LUX (khoảng 120 người).",
-       "url": "https://lerma.obspm.fr",
-       "researchers": {
-        "people": [
-         {
-          "name": "Philippe Salomé",
-          "role": "Giám đốc LERMA (12/2024); phó giám đốc LUX (11/2025)",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         },
-         {
-          "name": "S. Vergani",
-          "role": "Phó giám đốc LUX",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         },
-         {
-          "name": "E. Bron",
-          "role": "Phụ trách nhóm nghiên cứu (theo sơ đồ LUX)",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         },
-         {
-          "name": "A. Ciardi",
-          "role": "Phụ trách nhóm nghiên cứu (theo sơ đồ LUX)",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         },
-         {
-          "name": "C. Balança",
-          "role": "Chưa rõ — nhà nghiên cứu theo sơ đồ LUX",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         },
-         {
-          "name": "S. Cabrit",
-          "role": "Chưa rõ — nhà nghiên cứu theo sơ đồ LUX",
-          "url": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf"
-        ],
-        "note": "",
-        "checked": "2026-11-22"
-       }
-      }
-     ],
-     "networks": []
-    },
-    {
      "name": "LMD — Laboratoire de Météorologie Dynamique (IPSL)",
      "type": "institute",
      "research": "Mô hình khí hậu hành tinh (Sao Hoả, Sao Kim, Titan) và khí quyển ngoại hành tinh.",
@@ -10529,7 +10727,7 @@
           "url": "https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies"
          },
          {
-          "name": "Sylvia Manconi",
+          "name": "Silvia Manconi",
           "role": "PD / NCS / cộng tác (chưa tách được theo trang)",
           "url": "https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies"
          },
@@ -11627,14 +11825,14 @@
      "networks": []
     },
     {
-     "name": "Observatoire de Paris-PSL — LUX (Centre de recherche en astronomie et astrophysique)",
+     "name": "Observatoire de Paris-PSL — LUX (Laboratoire d’étude de l’Univers et des phénomènes eXtrêmes)",
      "type": "institute",
      "research": "Vật lý thiên văn tương đối tính và năng lượng cao (sao neutron, lỗ đen, sóng hấp dẫn, CTAO, SVOM), vũ trụ học và tiến hóa thiên hà (Euclid, SKA, ALMA), môi trường liên sao và plasma, detector MKID.",
      "url": "https://lux.observatoiredeparis.psl.eu/",
      "coverage": "full",
      "structure": "Một trong ba khoa học bộ của Observatoire de Paris-PSL (hình thành 2025 từ các đội LUTH, LERMA, GEPI); giám đốc Philippe Grandclement, phó giám đốc Philippe Salomé và Susanna Vergani. Ba đội khoa học ASTRE, COSGAL, MIS-PLASMAS và đội R&D Detector.",
      "structureUrl": "https://lux.observatoiredeparis.psl.eu/-Organisation-",
-     "scopeNote": "Đủ thành viên theo trang của từng đội (11/2026), có phân loại nhà nghiên cứu, kỹ sư, postdoc, NCS và danh dự. Trang không có hồ sơ cá nhân; danh bạ Observatoire cần đăng nhập.",
+     "scopeNote": "Đơn vị hoạt động tại các cơ sở Paris và Meudon của Observatoire de Paris và tại Jussieu. LERMA cũ đóng góp các nhóm vào LUX và LIRA.",
      "units": [
       {
        "name": "ASTRE — Vật lý thiên văn tương đối tính và năng lượng cao",
@@ -12505,13 +12703,104 @@
          },
          {
           "name": "Silvia Manconi",
-          "role": "Nghiên cứu viên (tiến sĩ 2026; hội đồng luận án, theses.fr)",
-          "url": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html"
+          "role": "Giáo sư trẻ (chaire de professeur junior)",
+          "url": "https://orcid.org/0000-0003-0268-463X"
          }
         ],
         "external": [],
         "sources": [
          "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire de chimie théorique (LCT) — Sorbonne Université / CNRS",
+     "type": "institute",
+     "research": "Hóa học lượng tử của phân tử và hạt bụi trong môi trường liên sao.",
+     "url": "https://www.lct.jussieu.fr/?page_id=495",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lct.jussieu.fr/?page_id=495",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Astrophysique de laboratoire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hóa học lượng tử của phân tử và hạt bụi trong môi trường liên sao.",
+       "url": "https://www.lct.jussieu.fr/?page_id=495",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexis Markovits",
+          "role": "Giáo sư, trưởng nhóm",
+          "url": "https://www.lct.jussieu.fr/?page_id=495"
+         },
+         {
+          "name": "Isabelle Fourré",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.lct.jussieu.fr/?page_id=495"
+         },
+         {
+          "name": "Olivier Parisel",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://www.lct.jussieu.fr/?page_id=495"
+         },
+         {
+          "name": "François Volatron",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://www.lct.jussieu.fr/?page_id=495"
+         },
+         {
+          "name": "Flavio Siro Brigiano",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.lct.jussieu.fr/?page_id=495"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lct.jussieu.fr/?page_id=495"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "MONARIS — De la molécule aux nano-objets : réactivité, interactions et spectroscopies",
+     "type": "institute",
+     "research": "Quang phổ phân tử và phản ứng hóa học trong băng mô phỏng môi trường liên sao.",
+     "url": "https://www.sorbonne-universite.fr/sites/default/files/media/2026-02/KRIM_SU.pdf",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.sorbonne-universite.fr/sites/default/files/media/2026-02/KRIM_SU.pdf",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "CIRS — Astrophysique de laboratoire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Quang phổ phân tử và phản ứng hóa học trong băng mô phỏng môi trường liên sao.",
+       "url": "https://www.sorbonne-universite.fr/sites/default/files/media/2026-02/KRIM_SU.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lahouari Krim",
+          "role": "Nhà nghiên cứu",
+          "url": "https://cv.hal.science/lahouari-krim"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sorbonne-universite.fr/sites/default/files/media/2026-02/KRIM_SU.pdf",
+         "https://www.pcmi.cnrs.fr/wp-content/uploads/2026/01/Newsletter-PCMI-du-23-Janvier-2026.pdf"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -14105,6 +14394,41 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Institut de physique de Nice (INPHYNI) — Université Côte d’Azur / CNRS",
+     "type": "institute",
+     "research": "Giao thoa cường độ đếm photon để đo đường kính góc của sao.",
+     "url": "https://comptes-rendus.academie-sciences.fr/physique/item/CRPHYS_2025__26_G1_659_0/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://comptes-rendus.academie-sciences.fr/physique/item/CRPHYS_2025__26_G1_659_0/",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Interférométrie d’intensité stellaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giao thoa cường độ đếm photon để đo đường kính góc của sao.",
+       "url": "https://comptes-rendus.academie-sciences.fr/physique/item/CRPHYS_2025__26_G1_659_0/",
+       "researchers": {
+        "people": [
+         {
+          "name": "William Guérin",
+          "role": "Nhà nghiên cứu",
+          "url": "https://inphyni.univ-cotedazur.fr/a-propos-dinphyni/annuaire/william-guerin"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://comptes-rendus.academie-sciences.fr/physique/item/CRPHYS_2025__26_G1_659_0/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -14552,6 +14876,47 @@
         "sources": [
          "https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/",
          "https://indico.in2p3.fr/event/40130/contributions/174976/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre de recherche sur les ions, les matériaux et la photonique (CIMAP)",
+     "type": "institute",
+     "research": "Biến đổi hóa học và quang phổ của băng liên sao và băng trong Hệ Mặt Trời khi bị chiếu xạ.",
+     "url": "https://cimap.ensicaen.fr/equipes/madir/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://cimap.ensicaen.fr/equipes/madir/",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "MADIR / CIRIL — Glaces d’intérêt astrophysique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Biến đổi hóa học và quang phổ của băng liên sao và băng trong Hệ Mặt Trời khi bị chiếu xạ.",
+       "url": "https://cimap.ensicaen.fr/equipes/madir/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alicja Domaracka",
+          "role": "Nhà nghiên cứu",
+          "url": "https://cimap.ensicaen.fr/equipes/madir/"
+         },
+         {
+          "name": "Philippe Boduch",
+          "role": "Nhà nghiên cứu",
+          "url": "https://cimap.ensicaen.fr/equipes/madir/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cimap.ensicaen.fr/equipes/madir/",
+         "https://cimap.ensicaen.fr/recherche/plateforme-ciril/zones-experimentales/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -15040,6 +15405,101 @@
      ],
      "networks": []
     }
+   ]
+  },
+  {
+   "id": "lehavre",
+   "city": "Le Havre",
+   "coordinates": [
+    0.11,
+    49.49
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire ondes et milieux complexes (LOMC) — Université Le Havre Normandie / CNRS",
+     "type": "institute",
+     "research": "Va chạm điện tử và tái hợp phân ly ion phân tử phục vụ các mô hình hóa học thiên văn.",
+     "url": "https://mona.cnrs.fr/members/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://mona.cnrs.fr/members/",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Collisions et recombinaison moléculaires",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Va chạm điện tử và tái hợp phân ly ion phân tử phục vụ các mô hình hóa học thiên văn.",
+       "url": "https://mona.cnrs.fr/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ioan F. Schneider",
+          "role": "Đầu mối khoa học của LOMC trong dự án MONA",
+          "url": "https://mona.cnrs.fr/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mona.cnrs.fr/members/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "champs",
+   "city": "Champs-sur-Marne",
+   "coordinates": [
+    2.59,
+    48.85
+   ],
+   "institutions": [
+    {
+     "name": "Université Gustave Eiffel — COSYS / Instrumentation, Modélisation, Simulation et Expérimentation (IMSE)",
+     "type": "institute",
+     "research": "Va chạm ở nhiệt độ thấp và mô hình quang phổ phân tử trong môi trường liên sao.",
+     "url": "https://imse.univ-gustave-eiffel.fr/poles/conpaqt",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://imse.univ-gustave-eiffel.fr/poles/conpaqt",
+     "scopeNote": "Danh sách một phần theo nguồn của nhóm.",
+     "units": [
+      {
+       "name": "Physico-chimie computationnelle — Astrochimie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Va chạm ở nhiệt độ thấp và mô hình quang phổ phân tử trong môi trường liên sao.",
+       "url": "https://imse.univ-gustave-eiffel.fr/poles/conpaqt",
+       "researchers": {
+        "people": [
+         {
+          "name": "Majdi Hochlaf",
+          "role": "Nhà nghiên cứu",
+          "url": "https://imse.univ-gustave-eiffel.fr/poles/conpaqt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://imse.univ-gustave-eiffel.fr/poles/conpaqt",
+         "https://fourth-general-meeting.cost-cosy.eu/wp-content/uploads/2026/03/COSYGM2026_Majdi-Hochlaf.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    23.0,
+    -12.0
    ]
   }
  ],

@@ -1,0 +1,55 @@
+{
+ "cities": [
+  {
+   "id": "la-foa",
+   "city": "La Foa (Ouatom)",
+   "coordinates": [
+    165.86083,
+    -21.81972
+   ],
+   "institutions": [
+    {
+     "name": "TAROT Nouvelle-Calédonie — CNES / CNRS",
+     "type": "institute",
+     "research": "Kính thiên văn robot theo dõi phát xạ sau chớp gamma và quan sát vật thể trong quỹ đạo.",
+     "url": "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/",
+     "scopeNote": "Kính được lắp tại sân bay Ouatom. Tọa độ trên bản đồ là điểm tham chiếu của sân bay.",
+     "units": [
+      {
+       "name": "TAROT NC",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Quan sát quang học nhanh sau cảnh báo chớp gamma và giám sát mảnh vỡ không gian.",
+       "url": "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guillaume Chavanas",
+          "role": "Kỹ sư CNES, phụ trách kỹ thuật TAROT NC",
+          "url": "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/",
+         "https://www.irap.omp.eu/2025/02/le-sursaut-gamma-du-29-janvier-2025-observe-par-les-telescopes-tarot/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NCL",
+ "checked": "2026-12-29",
+ "pin": 4,
+ "listSource": "https://innovation.nc/rencontre-avec-guillaume-chavanas-tarot-nc-cnes/"
+}

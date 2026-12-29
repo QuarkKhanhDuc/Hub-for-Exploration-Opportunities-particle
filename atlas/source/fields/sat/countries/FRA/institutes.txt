@@ -84,7 +84,7 @@ research: Cơ quan vũ trụ Pháp: thiết kế và vận hành vệ tinh, hệ
 coverage: partial
 structure: 
 structureUrl: https://cnes.fr
-scope: Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES. Thêm nhóm Nanolab Academy.
+scope: Ban lãnh đạo, Nanolab Academy và các thành viên CNES trong nhóm thiết bị X-IFU.
 
 #unit Ban lãnh đạo CNES
 kind: Nhóm nghiên cứu
@@ -107,6 +107,25 @@ p: Nicolas Verdier | Quản lý dự án | https://cnes.fr/projets/nanolab-acade
 p: Stéphane Fredon | Phụ trách kỹ thuật hệ thống | https://cnes.fr/projets/nanolab-academy
 p: Rémi Lapeyre | Điều phối với các trung tâm vũ trụ đại học | https://cnes.fr/projets/nanolab-academy
 
+#unit Athena X-IFU — CNES
+kind: Nhóm nghiên cứu
+parent: CNES — Centre spatial de Toulouse
+topics: Quản lý thiết bị, hiệu chuẩn và đánh giá chuỗi phát hiện photon tia X.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://cnes.fr/projets/athena/instruments
+p: Vincent Albouys | Quản lý dự án X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Élise Bellouard | Quản lý dự án X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Céline Cenac-Morthe | Quản lý dự án X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Denis Schwander | Quản lý dự án X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Sophie Beaumont | Thành viên kỹ thuật hiệu chuẩn và chuỗi phát hiện | https://x-ifu.irap.omp.eu/consortium/members/
+p: Edoardo Cucchetti | Thành viên kỹ thuật hiệu chuẩn và chuỗi phát hiện | https://x-ifu.irap.omp.eu/consortium/members/
+p: Frank Brachet | Thành viên kỹ thuật chuỗi phát hiện X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Hervé Geoffray | Thành viên kỹ thuật chuỗi phát hiện X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Philippe Peille | Quản lý dự án và hiệu chuẩn X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Sabine Julien | Phụ trách kỹ thuật bảo đảm chất lượng | https://x-ifu.irap.omp.eu/consortium/members/
+p: Laurence Chaoul | Thành viên Instrument Science Center | https://x-ifu.irap.omp.eu/consortium/members/
+p: Dylan Budowski | Thành viên hội đồng tư vấn Instrument Science Center | https://x-ifu.irap.omp.eu/consortium/members/
+
 @inst ISAE-SUPAERO — Département d'Ingénierie des Systèmes Complexes / Systèmes spatiaux
 city: toulouse
 type: university
@@ -115,7 +134,7 @@ research: Hệ thống vệ tinh, vệ tinh nano (EntrySat), điện tử và th
 coverage: leaders
 structure: 
 structureUrl: https://www.isae-supaero.fr
-scope: Năm thành viên cố định theo bài phỏng vấn của trường; nhóm còn 3 nghiên cứu sau tiến sĩ và 15 nghiên cứu sinh nhưng bài không nêu tên.
+scope: SaCLaB, người hướng dẫn luận án và các nhóm SSPA, CIMI thuộc khoa điện tử, quang điện tử và tín hiệu.
 
 #unit SaCLaB — Space Systems Design (DCAS)
 kind: Nhóm nghiên cứu
@@ -167,6 +186,15 @@ p: Daniela Dragomirescu | Directeur de thèse | https://theses.fr/07029674X
 p: Nathalie Bartoli | Directeur de thèse | https://theses.fr/059362855
 p: Jean-Luc Battaglia | Directeur de thèse | https://theses.fr/084712562
 p: Marianne Balat-Pichelin | Directeur de thèse | https://theses.fr/093842473
+
+#unit DEOS — SSPA / CIMI
+kind: Nhóm nghiên cứu
+parent: ISAE-SUPAERO — Département d'Ingénierie des Systèmes Complexes / Systèmes spatiaux
+topics: Thiết kế nhiệm vụ và thiết bị hành tinh, cảm biến ảnh CMOS chịu bức xạ không gian.
+url: https://www.isae-supaero.fr/mot-cle/annuaire/
+src: https://www.isae-supaero.fr/mot-cle/annuaire/ ; https://www.isae-supaero.fr/mot-cle/disctinction/ ; https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/groupe-de-recherche-capteurs-dimages-integres-cimi/ ; https://www.isae-supaero.fr/departement-electronique-optronique-et-signal/departement-electronique-optronique-et-signal-sspa/
+p: David Mimoun | Giáo sư, trưởng nhóm SSPA | https://www.isae-supaero.fr/mot-cle/annuaire/
+p: Vincent Goiffon | Giáo sư, trưởng nhóm CIMI | https://www.isae-supaero.fr/mot-cle/disctinction/
 
 @inst ONERA — The French Aerospace Lab (Toulouse)
 city: toulouse
@@ -496,7 +524,6 @@ topics: Công nghệ vệ tinh
 url: 
 src: https://theses.fr/
 p: Nicolas Mazellier | Directeur de thèse | https://theses.fr/104616881
-p: Stéphane Mazouffre | Directeur de thèse — ICARE | https://theses.fr/127209999
 p: Laurent Garrigues | Directeur de thèse | https://theses.fr/132260832
 p: Viviana Lago | Directeur de thèse | https://theses.fr/132519895
 p: Pierre Henri | Directeur de thèse | https://theses.fr/147919185
@@ -770,7 +797,7 @@ p: Julien Lesouple | Directeur de thèse | https://theses.fr/237926245
 p: Emmanuel Lochin | Directeur de thèse | https://theses.fr/08943174X
 p: Jean-Yves Tourneret | Directeur de thèse — Laboratoire de recherche ENAC | https://theses.fr/058595643
 p: Daniel Alazard | Directeur de thèse | https://theses.fr/070150192
-p: Olivier Godet | Directeur de thèse | https://theses.fr/092641237
+p: Olivier Godet | Directeur de thèse — IRAP, SVOM/ECLAIRs | https://theses.fr/092641237
 p: Freddy Gaboriau | Directeur de thèse — Laboratoire Plasma et Conversion d'Energie | https://theses.fr/060602872
 p: André-Luc Beylot | Directeur de thèse — IRIT | https://theses.fr/074234870
 p: Riadh Dhaou | Directeur de thèse — IRIT | https://theses.fr/075075067
@@ -1070,7 +1097,6 @@ url:
 src: https://theses.fr/
 p: Régine Laleau | Directeur de thèse — LACL | https://theses.fr/150895194
 p: Tarek Madani | Directeur de thèse — LISSI | https://theses.fr/262792540
-p: Julien Cervelle | Directeur de thèse — LACL | https://theses.fr/075134470
 p: Catalin Dima | Directeur de thèse — LACL | https://theses.fr/060908580
 
 @inst Paris, HESAM — người hướng dẫn luận án tiến sĩ về công nghệ vệ tinh (theses.fr)
@@ -1234,7 +1260,7 @@ src: https://www.irap.omp.eu/homepage/organisation/services-techniques/electroni
 p: Damien Rambaud | Phụ trách kỹ thuật | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Bernard Bertrand | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Olivier Chassela | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
-p: Pierre Devoto | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
+p: Pierre Devoto | Directeur de thèse — GEDI | https://theses.fr/103210164
 p: Christian Jarnot | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Stéphan Maestre | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: David Murat | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
@@ -1242,7 +1268,7 @@ p: Guillaume Orttner | Thành viên kỹ thuật thường trực | https://www.
 p: Christophe Oziol | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Yann Parot | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Thierry Ravel | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
-p: Laurent Ravera | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
+p: Laurent Ravera | Directeur de thèse — GEDI / X-IFU Co-I | https://theses.fr/18248856X
 p: Rituparna Baruah | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Henri-Claude Seran | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
 p: Vincent Waegebaert | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/
@@ -1307,12 +1333,12 @@ p: Jean-Michel Glorian | Phụ trách kỹ thuật | https://www.irap.omp.eu/hom
 p: Nathalie Baby | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Mickaël Boiziot | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Myriam Bouchemit | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
-p: Laurent Bouchet | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
+p: Laurent Bouchet | Directeur de thèse — SIPI | https://theses.fr/255902395
 p: Odile Coeur-Joly | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Ivan Gonçalves | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Guillaume Faury | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Marie Larrieu | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
-p: Ludovic Montier | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
+p: Ludovic Montier | Directeur de thèse — SIPI | https://theses.fr/096311452
 p: Etienne Pallier | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Emmanuel Penou | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Paolo Pilleri | Thành viên kỹ thuật thường trực | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
@@ -1323,6 +1349,40 @@ p: Maxime Devigny | Thành viên kỹ thuật tạm thời | https://www.irap.om
 p: Alexis Koralewski | Thành viên kỹ thuật tạm thời | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Gaël Meheust | Thành viên kỹ thuật tạm thời | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
 p: Adellain Tsiahina | Thành viên kỹ thuật tạm thời | https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/
+
+#unit Athena X-IFU — IRAP
+kind: Nhóm nghiên cứu
+parent: Institut de Recherche en Astrophysique et Planétologie (IRAP)
+topics: Phổ kế vi nhiệt lượng tia X, hiệu chuẩn, đánh giá hiệu năng và trung tâm khoa học thiết bị. Laurent Ravera và Yann Parot đã có trong GEDI.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://www.irap.omp.eu/project/athena_x-ifu/ ; https://www.irap.omp.eu/research-team/galaxies-astrophysique-hautes-energies-cosmologie-gahec/
+p: Didier Barret | PI X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: François Pajot | Nghiên cứu viên danh dự, hiệu chuẩn X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Alexeï Molin | Nghiên cứu sau tiến sĩ, hiệu chuẩn X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Étienne Pointecouteau | Nghiên cứu viên, hiệu chuẩn X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: François Mernier | Nghiên cứu viên, hiệu chuẩn X-IFU | https://x-ifu.irap.omp.eu/consortium/members/
+p: Nicolas Clerc | Directeur de thèse — X-IFU / Instrument Science Center | https://theses.fr/161266142
+p: Sébastien Guillot | Nghiên cứu viên, Instrument Science Center | https://x-ifu.irap.omp.eu/consortium/members/
+p: Natalie Webb | Directeur de thèse — X-IFU / Instrument Science Center | https://theses.fr/144484331
+
+#unit PEPS / GAHEC — Instrumentation spatiale
+kind: Nhóm nghiên cứu
+parent: Institut de Recherche en Astrophysique et Planétologie (IRAP)
+topics: Đầu mối khoa học của IRAP cho từng thiết bị, gồm cả nhiệm vụ đã kết thúc. Nicolas André làm việc biệt phái tại ISAE-SUPAERO.
+url: https://www.irap.omp.eu/sedoo-project-tag/projets_instrumentaux/
+src: https://www.irap.omp.eu/sedoo-project-tag/projets_instrumentaux/ ; https://www.irap.omp.eu/research-team/planetes-environnements-plasmas-spatiaux-peps/ ; https://www.irap.omp.eu/research-team/galaxies-astrophysique-hautes-energies-cosmologie-gahec/ ; https://www.isae-supaero.fr/mot-cle/exploration/ ; https://www.irap.omp.eu/project/bepicolombo-elena/ ; https://www.irap.omp.eu/project/solar-orbiter-pas/ ; https://www.irap.omp.eu/project/taranis-idee-et-xgre/ ; https://www.irap.omp.eu/project/maven-swea/ ; https://www.irap.omp.eu/project/stereo-swea/ ; https://www.irap.omp.eu/project/envision/ ; https://www.irap.omp.eu/project/dorn/ ; https://www.irap.omp.eu/project/cassini-maps/ ; https://www.irap.omp.eu/project/demeter-idp/ ; https://www.irap.omp.eu/project/rosetta/ ; https://www.irap.omp.eu/project/juice-jeni/ ; https://www.irap.omp.eu/project/cosi/
+p: Iannis Dandouras | Nghiên cứu viên CNRS — BepiColombo / ELENA | https://www.irap.omp.eu/project/bepicolombo-elena/
+p: Philippe Louarn | Directeur de thèse — Solar Orbiter / PAS | https://theses.fr/167546058
+p: Pierre-Louis Blelly | Directeur de thèse — TARANIS / IDEE, XGRE | https://theses.fr/052596230
+p: Christian Mazelle | Directeur de thèse — MAVEN / SWEA | https://theses.fr/079133797
+p: Alexis Rouillard | Directeur de thèse — STEREO / SWEA | https://theses.fr/257885269
+p: Jérémie Lasue | Astronome CNAP — EnVision | https://www.irap.omp.eu/project/envision/
+p: Pierre-Yves Meslin | Directeur de thèse — DORN | https://theses.fr/132431114
+p: Michel Blanc | Astronome émérite — Cassini / MAPS | https://www.irap.omp.eu/project/cassini-maps/
+p: Jean-André Sauvaud | Nghiên cứu viên danh dự — DEMETER / IDP | https://www.irap.omp.eu/project/demeter-idp/
+p: Henri Rème | Nghiên cứu viên danh dự — Rosetta / ROSINA | https://www.irap.omp.eu/project/rosetta/
+p: Nicolas André | Directeur de recherche CNRS — JUICE / JENI, JDC | https://www.irap.omp.eu/project/juice-jeni/
+p: Pierre Jean | Nghiên cứu viên — COSI | https://www.irap.omp.eu/project/cosi/
 
 @inst Laboratoire d’Astrophysique de Marseille (LAM)
 city: marseille
@@ -1377,12 +1437,12 @@ kind: Nhóm nghiên cứu
 parent: Laboratoire d’Astrophysique de Marseille (LAM)
 topics: Quang học cho thiết bị thiên văn trên vệ tinh và dưới mặt đất.
 url: https://www.lam.fr/service/optique/membres-2/
-src: https://www.lam.fr/service/optique/membres-2/ ; https://www.lam.fr/service/optique/presentation/
+src: https://www.lam.fr/service/optique/membres-2/ ; https://www.lam.fr/service/optique/presentation/ ; https://www.lam.fr/author/kdohlen/
 p: Léonard Beddouk-Ginesy | Thành viên kỹ thuật (CDD) | https://www.lam.fr/author/lbeddouk-ginesy/
 p: Dimitri Buffat | Thành viên kỹ thuật (CDD) | https://www.lam.fr/author/dbuffat/
 p: Zalpha Challita | Thành viên kỹ thuật | https://www.lam.fr/author/zchallita/
 p: Anne Costille | Thành viên kỹ thuật | https://www.lam.fr/author/acostille/
-p: Kjetil Dohlen | Phụ trách kỹ thuật | https://www.lam.fr/author/kdohlen/
+p: Kjetil Dohlen | Directeur de thèse — Service Optique | https://theses.fr/084647604
 p: Kacem El Hadi | Thành viên kỹ thuật | https://www.lam.fr/author/kelhadi/
 p: Basile Fayol | Thành viên kỹ thuật (CDD) | https://www.lam.fr/author/bfayol/
 p: Johan Floriot | Thành viên kỹ thuật | https://www.lam.fr/author/jfloriot/
@@ -1401,6 +1461,15 @@ p: Franck Ducret | Phụ trách kỹ thuật chất lượng | https://www.lam.f
 p: Florence Roman | Trợ lý kỹ thuật chất lượng | https://www.lam.fr/service/qualite/membres/
 p: Céline Paries | Kỹ sư chất lượng | https://www.lam.fr/service/qualite/membres/
 p: Benjamin Foulon | Kỹ sư chất lượng | https://www.lam.fr/service/qualite/membres/
+
+#unit Athena X-IFU — LAM
+kind: Nhóm nghiên cứu
+parent: Laboratoire d’Astrophysique de Marseille (LAM)
+topics: Trung tâm khoa học thiết bị X-IFU của vệ tinh Athena.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://cnes.fr/projets/athena/instruments ; https://www.lam.fr/laboratoire/organigramme/
+p: Nicolas Grosso | Directeur de thèse — X-IFU / Instrument Science Center | https://theses.fr/201323060
+p: Christian Surace | Giám đốc kỹ thuật LAM, Instrument Science Center | https://www.lam.fr/laboratoire/organigramme/
 
 @inst Institut de Planétologie et d’Astrophysique de Grenoble (IPAG)
 city: grenoble
@@ -1428,6 +1497,14 @@ p: Fabrice Pancher | Thành viên kỹ thuật | https://ipag.osug.fr/french/rec
 p: Jules Recolin | Thành viên kỹ thuật | https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html
 p: Sylvain Rochat | Phụ trách kỹ thuật | https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html
 p: Aweyi Mariam Tchatchedre | Thành viên kỹ thuật | https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html
+
+#unit JuRa — Hera / Juventas
+kind: Nhóm nghiên cứu
+parent: Institut de Planétologie et d’Astrophysique de Grenoble (IPAG)
+topics: Radar trên vệ tinh CubeSat Juventas của sứ mệnh Hera.
+url: https://www.esa.int/media/space-team-europe-for-hera-alain-herique
+src: https://www.esa.int/media/space-team-europe-for-hera-alain-herique ; https://www.univ-grenoble-alpes.fr/actualites/agenda/sciences-et-innovation/journee-scientifique-pole-de-recherche-page-1862678.kjsp?RH=1769439042289
+p: Alain Hérique | Directeur de thèse — PI JuRa | https://theses.fr/139429816
 
 @inst Laboratoire d’astrophysique de Bordeaux (LAB)
 city: pessac
@@ -1519,7 +1596,7 @@ url: https://latmos.ipsl.fr/fr/departements-techniques/
 research: Thiết bị đo quang học và vi ba, điện tử và phần mềm nhúng.
 coverage: leaders
 structureUrl: https://latmos.ipsl.fr/fr/departements-techniques/
-scope: Năm bộ phận kỹ thuật thiết bị của hai cơ sở Guyancourt và Paris. Bản đồ đặt tại Guyancourt.
+scope: Năm bộ phận kỹ thuật và chương trình vệ tinh nano UVSQ. LATMOS có cơ sở ở Guyancourt và Paris.
 
 #unit Départements techniques
 kind: Nhóm nghiên cứu
@@ -1532,6 +1609,14 @@ p: Aurélie Vontrat | Phụ trách kỹ thuật — Informatique instrumentale |
 p: Frédéric Ferreira | Phụ trách kỹ thuật — Mécanique | https://latmos.ipsl.fr/fr/departements-techniques/
 p: Vincent Mariage | Phụ trách kỹ thuật — Optique | https://latmos.ipsl.fr/fr/departements-techniques/
 p: Charlotte Corbel | Phụ trách kỹ thuật — Projet, système, qualité | https://latmos.ipsl.fr/fr/departements-techniques/
+
+#unit UVSQ-Sat NG
+kind: Nhóm nghiên cứu
+parent: Laboratoire Atmosphères, Observations Spatiales (LATMOS)
+topics: Phát triển vệ tinh nano của UVSQ và thiết bị đo trên quỹ đạo.
+url: https://www.uvsq.fr/uvsq-sat-ng-plus-dun-an-deja
+src: https://www.uvsq.fr/uvsq-sat-ng-plus-dun-an-deja ; https://www.fondation.uvsq.fr/uvsq-sat-ng/
+p: Mustapha Meftah | Directeur de thèse — UVSQ-Sat NG | https://theses.fr/204271673
 
 @inst Institut de Combustion, Aérothermique, Réactivité et Environnement (ICARE)
 city: orleans
@@ -1551,7 +1636,7 @@ src: https://icare.cnrs.fr/laboratoire/equipes/ ; https://icare.cnrs.fr/recherch
 p: Pascal Lasgorceix | Kỹ sư nghiên cứu | https://icare.cnrs.fr/laboratoire/equipes/
 p: Guillaume Largeau | Ingénieur d’études | https://icare.cnrs.fr/laboratoire/equipes/
 p: Sylvain Vallance | Thành viên kỹ thuật (CDD) | https://icare.cnrs.fr/laboratoire/equipes/
-note: Đã có hồ sơ trong ngành tại Pháp — Stéphane Mazouffre
+p: Stéphane Mazouffre | Directeur de thèse (Orléans) — ICARE / NExET | https://theses.fr/127209999
 
 @inst Laboratoire de Physique et Chimie de l’Environnement et de l’Espace (LPC2E)
 city: orleans
@@ -1568,10 +1653,10 @@ parent: Laboratoire de Physique et Chimie de l’Environnement et de l’Espace 
 topics: Cảm biến điện và từ cho JUICE, Solar Orbiter và các sứ mệnh plasma.
 url: https://www.lpc2e.cnrs.fr/plasmas-spatiaux
 src: https://www.lpc2e.cnrs.fr/plasmas-spatiaux ; https://www.lpc2e.cnrs.fr/instrumentations/caisson-pepso ; https://www.lpc2e.cnrs.fr/instrumentations/calculateur-embarque
-p: Sébastien Célestin | Nghiên cứu viên có nhiệm vụ giảng dạy | https://www.lpc2e.cnrs.fr/plasmas-spatiaux
-p: Thierry Dudok de Wit | Nghiên cứu viên có nhiệm vụ giảng dạy | https://www.lpc2e.cnrs.fr/plasmas-spatiaux
+p: Sébastien Célestin | Directeur de thèse — LPC2E | https://theses.fr/144229544
+p: Thierry Dudok de Wit | Directeur de thèse — LPC2E | https://theses.fr/080014100
 p: Youssef Kebbati | Nghiên cứu viên có nhiệm vụ giảng dạy | https://www.lpc2e.cnrs.fr/plasmas-spatiaux
-p: Matthieu Kretzschmar | Nghiên cứu viên có nhiệm vụ giảng dạy | https://www.lpc2e.cnrs.fr/plasmas-spatiaux
+p: Matthieu Kretzschmar | Directeur de thèse — LPC2E | https://theses.fr/070177910
 p: Clara Froment | Nghiên cứu viên CNRS | https://www.lpc2e.cnrs.fr/plasmas-spatiaux
 note: Đã có hồ sơ trong ngành tại Pháp — Pierre Henri
 
@@ -1618,7 +1703,7 @@ parent: École nationale de l’aviation civile (ENAC) — SIGNAV
 topics: Định vị và dẫn đường bằng tín hiệu vệ tinh.
 url: https://signav.recherche.enac.fr/people/
 src: https://signav.recherche.enac.fr/people/
-p: Anne-Christine Escher | Nghiên cứu viên có nhiệm vụ giảng dạy | https://signav.recherche.enac.fr/people/
+p: Anne-Christine Escher | Directeur de thèse — SIGNAV | https://theses.fr/079165397
 p: Anais Martineau | Nghiên cứu viên có nhiệm vụ giảng dạy | https://signav.recherche.enac.fr/people/
 p: Jérémy Vezinet | Nghiên cứu viên | https://signav.recherche.enac.fr/people/
 p: Gabriel Thys | Nghiên cứu sinh | https://signav.recherche.enac.fr/people/
@@ -1694,7 +1779,7 @@ url: https://www.oca.eu/fr/accueil-csu/csu-infospratiques
 src: https://www.oca.eu/fr/accueil-csu/csu-infospratiques ; https://www.oca.eu/images/Organigramme_NiceCube_2025-2026.jpeg ; https://www.oca.eu/fr/accueil-csu/csu-contact
 p: Florentin Millour | Chủ nhiệm khoa học (PI) | https://www.oca.eu/fr/accueil-csu/csu-infospratiques
 p: Daniel Lecron | Quản lý dự án và trạm mặt đất | https://www.oca.eu/fr/accueil-csu/csu-infospratiques
-p: Lucie Rolland | Hỗ trợ bảo đảm chất lượng | https://www.oca.eu/fr/accueil-csu/csu-infospratiques
+p: Lucie Rolland | Directeur de thèse — Nice Cube / assurance qualité | https://theses.fr/163366284
 p: Ali Elkerm | Phụ trách kỹ thuật tải trọng | https://www.oca.eu/fr/accueil-csu/csu-infospratiques
 
 @inst Université Paris-Est Créteil — Campus Spatial UPEC
@@ -1714,7 +1799,7 @@ url: https://www.csu.u-pec.fr/presentation/organisation/
 src: https://www.csu.u-pec.fr/presentation/organisation/ ; https://sites-lira.obspm.fr/federation-nanosats/membres/
 p: Philippe Bunel | Phụ trách kỹ thuật trạm mặt đất | https://www.csu.u-pec.fr/presentation/organisation/
 p: Mathéo Jouannaud | Kỹ sư thiết bị không gian | https://www.csu.u-pec.fr/presentation/organisation/
-note: Đã có hồ sơ trong ngành tại Pháp — Julien Cervelle
+p: Julien Cervelle | Directeur de thèse (Paris 12) — LACL / Campus Spatial UPEC | https://theses.fr/075134470
 
 @inst Observatoire de Paris – PSL — CENSUS
 city: meudon
@@ -1785,7 +1870,7 @@ topics: Vệ tinh sinh viên và hợp tác phát triển công nghệ vệ tinh
 url: https://csut.org/fr/interviews/
 src: https://csut.org/fr/interviews/ ; https://csut.org/fr/nimph/ ; https://sites-lira.obspm.fr/federation-nanosats/la-federation/ ; https://www.laas.fr/fr/offres/cesure-ing%C3%A9nieure-logiciel-de-vol-pour-le-projet-%C3%A9tudiant-de-nanosatellite-nimph-hf/
 p: Raphaël Garcia | Giáo sư, giám đốc CSUT | https://csut.org/fr/interviews/
-p: Nicolas Nolhier | Hướng dẫn thực tập kỹ thuật phần mềm bay NIMPH | https://csut.org/fr/interviews/
+p: Nicolas Nolhier | Directeur de thèse — NIMPH / CSUT | https://theses.fr/060801905
 
 @inst Laboratoire d’analyse et d’architecture des systèmes (LAAS-CNRS)
 city: toulouse
@@ -1802,7 +1887,7 @@ parent: Laboratoire d’analyse et d’architecture des systèmes (LAAS-CNRS)
 topics: Hợp tác phát triển vệ tinh nano, bao gồm NIMPH.
 url: https://csut.org/fr/interviews/
 src: https://csut.org/fr/interviews/ ; https://csut.org/fr/nimph/ ; https://www.laas.fr/fr/annuaire/323
-p: Olivier Llopis | Thành viên nghiên cứu và kỹ thuật LAAS–CSUT | https://csut.org/fr/interviews/
+p: Olivier Llopis | Directeur de thèse — LAAS / CSUT | https://theses.fr/063052660
 p: Frédéric Camps | Thành viên nghiên cứu và kỹ thuật LAAS–CSUT | https://csut.org/fr/interviews/
 p: Romain Boyer | Thành viên nghiên cứu và kỹ thuật LAAS–CSUT | https://csut.org/fr/interviews/
 
@@ -1813,7 +1898,7 @@ url: https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-sv
 research: Thiết bị tia X, phần mềm bay và phân đoạn mặt đất của vệ tinh SVOM.
 coverage: partial
 structureUrl: https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
-scope: Vai trò trong dự án theo CEA khi phóng SVOM năm 2024 và thông báo về MXT năm 2021.
+scope: Vai trò dự án SVOM theo thông báo CEA năm 2021 và 2024, cùng nhóm DAp-AIM của X-IFU tại Gif-sur-Yvette thuộc CEA Paris-Saclay.
 
 #unit SVOM — MXT, ECLAIRs, French Science Center
 kind: Nhóm nghiên cứu
@@ -1826,9 +1911,18 @@ p: Diego Götz | PI MXT | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lanc
 p: Frederic Pinsard | Chef de projet MXT | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
 p: Arnaud Claret | PI French Science Center | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
 p: Henri Louvin | Chef de projet French Science Center | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
-p: Stéphane Schanne | Nghiên cứu viên, đảm nhiệm khoa học phần mềm bay ECLAIRs | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
+p: Stéphane Schanne | Directeur de thèse — SVOM / ECLAIRs | https://theses.fr/198064748
 p: Francois Daly | Chef de projet ECLAIRs | https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/
 p: Aline Meuris | Đầu mối kỹ thuật MXT tại CEA | https://irfu.cea.fr/2021/12/mxt-bon-pour-le-service/
+
+#unit Athena X-IFU — DAp-AIM
+kind: Nhóm nghiên cứu
+parent: CEA Paris-Saclay — Institut de recherche sur les lois fondamentales de l’Univers (Irfu)
+topics: Trung tâm khoa học thiết bị và bảo đảm chất lượng. Frederic Pinsard đã có trong nhóm SVOM.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://irfu.cea.fr/en/dap/join-us-aim/
+p: Fabio Acero | Directeur de thèse — X-IFU / Instrument Science Center | https://theses.fr/130558656
+p: Isabelle Le Mer | Phụ trách kỹ thuật bảo đảm chất lượng | https://x-ifu.irap.omp.eu/consortium/members/
 
 @inst Laboratoire Interuniversitaire des Systèmes Atmosphériques (LISA)
 city: creteil
@@ -1868,3 +1962,92 @@ topics: Phát triển phần mềm và liên lạc vô tuyến cho tải trọng
 url: https://irispace.fr/gouvernance-et-equipe/#equipe
 src: https://irispace.fr/gouvernance-et-equipe/#equipe ; https://irispace.fr/plateformes/centre-spatial-irispace/ ; https://irispace.fr/publication/irispace-senvole-avec-la-mission-spatiale-fosm-1/
 p: Thomas Boutéraon | Quản lý dự án Centre Spatial IRISPACE | https://irispace.fr/gouvernance-et-equipe/#equipe
+
+#unit IRISPACE — Conseil scientifique
+kind: Nhóm nghiên cứu
+parent: Centre Spatial IRISPACE
+topics: Cố vấn khoa học của viện chủ quản trung tâm vũ trụ vùng Bretagne.
+url: https://irispace.fr/gouvernance-et-equipe/#equipe
+src: https://irispace.fr/gouvernance-et-equipe/#equipe ; https://irispace.fr/plateformes/centre-spatial-irispace/
+p: Matthieu Arzel | Directeur de thèse — Conseiller scientifique IRISPACE | https://theses.fr/112376606
+
+@inst CEA Grenoble — Département des Systèmes Basses Températures (DSBT)
+city: grenoble
+type: institute
+url: https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx
+research: Kỹ thuật lạnh sâu cho thiết bị không gian.
+coverage: partial
+structureUrl: https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx
+scope: Thành viên có tên trong danh sách công khai của liên danh X-IFU, chọn theo đơn vị và vai trò thiết bị.
+
+#unit Athena X-IFU — DSBT
+kind: Nhóm nghiên cứu
+parent: CEA Grenoble — Département des Systèmes Basses Températures (DSBT)
+topics: Hệ thống nhiệt độ thấp của phổ kế tia X.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://www.cea.fr/drf/irig/Pages/Departements/DSBT.aspx ; https://cnes.fr/projets/athena/instruments
+p: Ivan Charles | Directeur de thèse — X-IFU / Co-I | https://theses.fr/19040258X
+p: Jean-Marc Duval | Directeur de thèse — X-IFU / Co-I | https://theses.fr/066640024
+p: Sylvain Martin | Nghiên cứu viên thiết bị X-IFU (Co-I) | https://x-ifu.irap.omp.eu/consortium/members/
+
+@inst Laboratoire AstroParticule et Cosmologie (APC)
+city: paris
+type: institute
+url: https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire
+research: Điện tử đọc tín hiệu và chuỗi phát hiện của thiết bị không gian.
+coverage: partial
+structureUrl: https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire
+scope: Thành viên có tên trong danh sách công khai của liên danh X-IFU, chọn theo đơn vị và vai trò thiết bị.
+
+#unit Athena X-IFU — APC
+kind: Nhóm nghiên cứu
+parent: Laboratoire AstroParticule et Cosmologie (APC)
+topics: Điện tử đọc tín hiệu WFEE và trung tâm khoa học thiết bị.
+url: https://x-ifu.irap.omp.eu/consortium/members/
+src: https://x-ifu.irap.omp.eu/consortium/members/ ; https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire ; https://apc.u-paris.fr/index.php/fr/organigramme
+p: Damien Prêle | Directeur de thèse — X-IFU / Co-I WFEE | https://theses.fr/115307907
+p: Manuel Gonzalez | Nghiên cứu viên thiết bị X-IFU (Co-I) | https://apc.u-paris.fr/index.php/fr/livraison-au-cnes-du-modele-de-demonstration-du-wfee-pour-linstrument-x-ifu-de-lobservatoire
+p: Alexis Coleiro | Trưởng nhóm Astrophysique des Hautes Energies, Instrument Science Center | https://apc.u-paris.fr/index.php/fr/organigramme
+
+@inst Institut de Recherche Technologique Saint Exupéry
+city: toulouse
+type: institute
+url: https://www.irt-saintexupery.com/plateforme-communications/
+research: Mạng phi mặt đất, mô phỏng đường truyền quang và thử tải trọng vệ tinh.
+coverage: partial
+structureUrl: https://www.irt-saintexupery.com/plateforme-communications/
+scope: Vai trò tại hội thảo về mạng phi mặt đất năm 2022.
+
+#unit Super-G / NTN Lab
+kind: Nhóm nghiên cứu
+parent: Institut de Recherche Technologique Saint Exupéry
+topics: Tích hợp vệ tinh vào mạng 5G và 6G.
+url: https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/
+src: https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/ ; https://www.irt-saintexupery.com/plateforme-communications/
+p: Olivier Gremillet | Chef de projet Super-G | https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/
+p: Jacques Decroix | Phụ trách kỹ thuật Smart Connectivity and Sensing | https://www.irt-saintexupery.com/fr/workshop-reseaux-5g/
+
+@inst Observatoire de Paris – PSL — LIRA, site de Paris
+city: paris
+type: institute
+url: https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+research: Máy thu dị tần terahertz và thiết bị quang phổ không gian.
+coverage: partial
+structureUrl: https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+scope: Nhóm THERA tại Paris. Đối chiếu danh sách viết tắt với danh bạ LIRA. Jeanne Treuttel đã có hồ sơ hướng dẫn luận án.
+
+#unit THERA
+kind: Nhóm nghiên cứu
+parent: Observatoire de Paris – PSL — LIRA, site de Paris
+topics: Thiết bị thu sóng terahertz, băng thử JUICE–SWI và phát triển máy thu cho thiên văn không gian.
+url: https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+src: https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique ; https://lira.obspm.fr/-Annuaire-
+p: Martina Wiedner | Directeur de thèse — Direction scientifique THERA | https://theses.fr/192897012
+p: Alain Maestrini | Directeur de thèse — THERA | https://theses.fr/142323659
+p: Yan Delorme | Directeur de thèse — THERA | https://theses.fr/14921202X
+p: Jean-Michel Krieg | Kỹ sư nghiên cứu | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+p: Lina Gatilova | Kỹ sư nghiên cứu | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+p: Jérôme Valentin | Kỹ sư nghiên cứu | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+p: Gregory Gay | Kỹ sư nghiên cứu | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+p: Alexandre Feret | Ingénieur d’études | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique
+p: Thibaut Vacelet | Ingénieur d’études | https://lira.obspm.fr/THERA-Terahertz-pour-l-Etude-et-la-Recherche-en-Astrophysique

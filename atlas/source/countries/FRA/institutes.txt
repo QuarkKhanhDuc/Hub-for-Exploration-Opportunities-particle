@@ -8,7 +8,9 @@
 @city nantes | Nantes | -1.55, 47.22
 @city nancay | Nançay | 2.2, 47.38
 @city clermont | Clermont-Ferrand | 3.08, 45.78
-@city saclay | Saclay (Orsay) | 2.17, 48.71 | 14.0, 12.0
+@city saclay | CEA Paris-Saclay | 2.15, 48.73 | 20, 15
+@city orsay | Orsay | 2.18, 48.70 | 4, 38
+@city gif | Gif-sur-Yvette | 2.13, 48.70 | -27, 35
 @city lyon | Lyon | 4.83, 45.76
 @city grenoble | Grenoble | 5.72, 45.19
 @city toulouse | Toulouse | 1.44, 43.6
@@ -187,16 +189,16 @@ research: Thiên văn gamma (H.E.S.S., CTAO), sóng hấp dẫn.
 coverage: leaders
 structure: 
 structureUrl: https://llr.in2p3.fr
-scope: Theo hồ sơ RNSR (cập nhật 01/2025); chưa xác nhận ban giám đốc 2026.
+scope: Theo sơ đồ tổ chức hiện hành của LLR.
 
 #unit Ban giám đốc
 kind: Nhóm nghiên cứu
 parent: LLR
 topics: Phòng thí nghiệm CNRS–École polytechnique: vật lý hạt (LHCb, CMS), neutrino (Super-Kamiokande, JUNO).
 url: https://llr.in2p3.fr
-src: https://llr.in2p3.fr/archives?lang=fr
-p: Yves Sirois | Giám đốc (từ 01/2020) | https://llr.in2p3.fr/archives?lang=fr
-p: Mathieu de Naurois | Phó giám đốc (từ 01/2020); huy chương bạc CNRS 2018 | https://llr.in2p3.fr/archives?lang=fr
+src: https://llr.in2p3.fr/-organigramme-?lang=en ; https://llr.in2p3.fr/-cta-/
+p: Yves Sirois | Giám đốc | https://llr.in2p3.fr/-organigramme-?lang=en
+p: Mathieu de Naurois | Phó giám đốc | https://llr.in2p3.fr/-organigramme-?lang=en
 
 @inst Subatech (IMT Atlantique / Nantes Université / CNRS)
 city: nantes
@@ -285,7 +287,7 @@ p: Emille Ishida | Phụ trách dự án FINK | https://lpc-clermont.in2p3.fr/IM
 p: Philippe Crochet | Directeur de thèse (theses.fr) | https://lpc-clermont.in2p3.fr/IMG/pdf/organigramme-2026-06.pdf
 
 @inst IJCLab — Laboratoire de Physique des 2 Infinis Irène Joliot-Curie
-city: saclay
+city: orsay
 type: institute
 url: https://www.ijclab.in2p3.fr/
 research: Pôle vật lý thiên văn và vũ trụ học: sóng hấp dẫn (Virgo, LISA), CMB, Euclid, LSST/Rubin.
@@ -306,7 +308,7 @@ p: David Verney | Giám đốc khoa học mảng Hạt nhân (2026–2028) | htt
 p: Louis Fayard | Giám đốc nghiên cứu danh dự CNRS; viện sĩ Viện Hàn lâm Khoa học (2026) | https://www.universite-paris-saclay.fr/en/news/academie-des-sciences-announces-its-new-members-2026
 
 @inst ISMO — Institut des Sciences Moléculaires d'Orsay
-city: saclay
+city: orsay
 type: institute
 url: https://www.ismo.universite-paris-saclay.fr
 research: Phổ học và hoá học thiên văn trong phòng thí nghiệm: băng liên sao, PAH, phân tử ở môi trường liên sao.
@@ -332,17 +334,17 @@ url: https://www.ipht.fr
 research: Vũ trụ học lý thuyết, hấp dẫn và sóng hấp dẫn, vật lý thiên văn hạt.
 coverage: leaders
 structure: 
-structureUrl: https://www.ipht.fr
-scope: Theo hồ sơ RNSR (cập nhật 07/2023).
+structureUrl: https://www.ipht.fr/organigramme/
+scope: Theo sơ đồ tổ chức hiện hành của IPhT.
 
 #unit Ban giám đốc
 kind: Nhóm nghiên cứu
 parent: IPhT
 topics: Viện Vật lý lý thuyết CEA–CNRS: vật lý năng lượng cao, vũ trụ học, hấp dẫn lượng tử, lý thuyết dây, vật lý toán.
 url: https://www.ipht.fr
-src: https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht
-p: Catherine Pépin | Giám đốc (từ 01/2022) | https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht
-p: Grégoire Misguich | Phó giám đốc (từ 09/2020) | https://www.universite-paris-saclay.fr/laboratoires/institut-de-physique-theorique-drf-ipht
+src: https://www.ipht.fr/organigramme/ ; https://www.ipht.fr/2026/01/francis-bernardeau-nouveau-chef-de-l-ipht/
+p: Francis Bernardeau | Giám đốc IPhT, nghiên cứu vũ trụ học lý thuyết | https://www.ipht.fr/pisp/francis-bernardeau/
+p: Grégory Soyez | Phó giám đốc khoa học | https://www.ipht.fr/organigramme/
 
 @inst CEA Paris-Saclay — Département d'Astrophysique (DAp, Irfu) / UMR AIM
 city: saclay
@@ -453,7 +455,7 @@ p: Ugo Lebreuilly | Nhà nghiên cứu biên chế | https://irfu.cea.fr/dap/mod
 p: Raphaël Raynaud | Nhà nghiên cứu biên chế | https://irfu.cea.fr/dap/modelisation-des-plasmas-astrophysiques/
 
 @inst Institut d'Astrophysique Spatiale (IAS) — Université Paris-Saclay / CNRS
-city: saclay
+city: orsay
 type: institute
 url: https://www.ias.universite-paris-saclay.fr/
 research: Vũ trụ học (Planck/HFI, nền vi sóng vũ trụ, bolometer), môi trường liên sao và bụi (Herschel, JWST), vật lý Mặt Trời và sao (Solar Orbiter, SOHO), hành tinh và thiên thể nhỏ (Mars, Mercury, sao chổi, ngoại hành tinh), hoá học thiên văn thực nghiệm; chế tạo thiết bị không gian.
@@ -602,7 +604,7 @@ p: Antoine Maillot | Nghiên cứu sinh | https://www.ias.u-psud.fr/en/research-
 p: Laura Nardelli | Nghiên cứu sinh | https://www.ias.u-psud.fr/en/research-activities/solar-and-planetary-systems/team
 
 @inst Laboratoire de Physique des Plasmas (LPP) — École polytechnique / CNRS / Sorbonne Université / Université Paris-Saclay / Observatoire de Paris
-city: saclay
+city: palaiseau
 type: institute
 url: https://lpp.ip-paris.fr/
 research: Plasma không gian trong Hệ Mặt Trời: từ quyển Trái Đất và hành tinh, gió Mặt Trời và môi trường liên hành tinh, rối loạn và tái kết nối từ; chế tạo cảm biến sóng và hạt cho các sứ mệnh MMS, Solar Orbiter, BepiColombo, JUICE; mô phỏng số plasma. (Phòng thí nghiệm còn có các nhóm plasma nhiệt hạch và plasma lạnh, không đưa vào đây.)
@@ -1784,7 +1786,7 @@ url: https://lira.obspm.fr/
 research: Hệ Mặt Trời-hành tinh và sao-ngoại hành tinh, khí quyển Trái Đất và hành tinh, thiên hà phân giải sao và quần thể sao; thiết kế và chế tạo thiết bị không gian và mặt đất (SPHERE, GRAVITY, MICADO, JUICE, PLATO, Solar Orbiter).
 coverage: full
 structure: Một trong ba khoa học bộ của Observatoire de Paris-PSL, lập ngày 1/1/2025 từ việc hợp nhất các đội của LESIA, LERMA và GEPI; khoảng 300 thành viên tại Meudon và Paris. Sáu pôle: Sao & Thiên hà, Độ phân giải góc cao, Nhật quyển & Plasma, Hành tinh học, Hệ ngoại hành tinh, Kỹ thuật.
-structureUrl: https://lesia.obspm.fr/Le-LESIA-est-devenu-le-LIRA-au-1er.html
+structureUrl: https://lira.observatoiredeparis.psl.eu/Who-are-we
 scope: Đủ danh sách theo Annuaire LIRA lọc theo từng pôle (11/2026); người thuộc nhiều pôle chỉ ghi ở pôle đầu tiên. Trang không ghi chức danh nên vai trò để chung; một số người có trang cá nhân. Bỏ pôle Hành chính.
 
 #unit Pôle Sao và Thiên hà (ETGA)
@@ -2224,7 +2226,7 @@ research: Vũ trụ học và sóng hấp dẫn.
 coverage: partial
 structure: Hồ sơ giảng viên theo cơ quan công tác.
 structureUrl: https://u-paris.fr/
-scope: Giảng viên nghiên cứu tại LPENS.
+scope: Đại học giảng dạy của Danièle Steer. Nhóm nghiên cứu của bà đặt tại LPENS.
 
 #unit Cosmologie et ondes gravitationnelles
 kind: Hướng nghiên cứu
@@ -2428,29 +2430,6 @@ p: Leonardo Stanzani | Nghiên cứu sinh (theses.fr) | https://apc.u-paris.fr/a
 p: Maria Cristina Volpe | Directeur de thèse (theses.fr) | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 p: Zhanfeng Zhu | Nghiên cứu sinh (theses.fr) | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 
-@inst LERMA — Laboratoire d'Études du Rayonnement et de la Matière en Astrophysique et Atmosphères
-city: paris
-type: institute
-url: https://lerma.obspm.fr
-research: Vật lý phân tử thiên văn, môi trường liên sao, thiết bị vô tuyến milimet, khí quyển.
-coverage: leaders
-structure: 
-structureUrl: https://lerma.obspm.fr
-scope: LERMA đã hợp nhất vào LUX (Observatoire de Paris/CNRS/Sorbonne); sơ đồ LUX 11/2025 chỉ ghi chữ cái đầu tên.
-
-#unit Ban giám đốc (nay thuộc phòng thí nghiệm LUX)
-kind: Nhóm nghiên cứu
-parent: LERMA
-topics: Từ phân tử đến vũ trụ học: thiết bị, thí nghiệm phòng lab, quan sát; vật lý khí quyển. LERMA đã gộp vào phòng thí nghiệm mới LUX (khoảng 120 người).
-url: https://lerma.obspm.fr
-src: https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: Philippe Salomé | Giám đốc LERMA (12/2024); phó giám đốc LUX (11/2025) | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: S. Vergani | Phó giám đốc LUX | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: E. Bron | Phụ trách nhóm nghiên cứu (theo sơ đồ LUX) | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: A. Ciardi | Phụ trách nhóm nghiên cứu (theo sơ đồ LUX) | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: C. Balança | Chưa rõ — nhà nghiên cứu theo sơ đồ LUX | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-p: S. Cabrit | Chưa rõ — nhà nghiên cứu theo sơ đồ LUX | https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024137-ST3-LERMA-RF.pdf
-
 @inst LMD — Laboratoire de Météorologie Dynamique (IPSL)
 city: paris
 type: institute
@@ -2537,7 +2516,7 @@ p: Mimoza Hafizi | Nghiên cứu viên (tiến sĩ 1995; hội đồng luận á
 p: Michaela Hirschmann | Nghiên cứu viên (tiến sĩ 2022; hội đồng luận án, theses.fr) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
 p: Joe Lewis | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
 p: Alessandro Lupi | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
-p: Sylvia Manconi | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
+p: Silvia Manconi | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
 p: Jesse Palmerio | Nghiên cứu viên (tiến sĩ 2018, theses.fr) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
 p: Clément Pellouin | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
 p: Adèle Plat | PD / NCS / cộng tác (chưa tách được theo trang) | https://www.iap.fr/recherche/groupes/groupes-3.php?nom=hautesenergies
@@ -2795,7 +2774,7 @@ src: https://syrte.obspm.fr/spip/fr/services/centre-de-conventions-de-l-iers/
 p: Christian Bizouard | Phụ trách Trung tâm Quy ước IERS | https://syrte.obspm.fr/spip/fr/services/centre-de-conventions-de-l-iers/
 p: Sébastien Lambert | Phụ trách Trung tâm Quy ước IERS | https://syrte.obspm.fr/spip/fr/services/centre-de-conventions-de-l-iers/
 
-@inst Observatoire de Paris-PSL — LUX (Centre de recherche en astronomie et astrophysique)
+@inst Observatoire de Paris-PSL — LUX (Laboratoire d’étude de l’Univers et des phénomènes eXtrêmes)
 city: paris
 type: institute
 url: https://lux.observatoiredeparis.psl.eu/
@@ -2803,7 +2782,7 @@ research: Vật lý thiên văn tương đối tính và năng lượng cao (sao
 coverage: full
 structure: Một trong ba khoa học bộ của Observatoire de Paris-PSL (hình thành 2025 từ các đội LUTH, LERMA, GEPI); giám đốc Philippe Grandclement, phó giám đốc Philippe Salomé và Susanna Vergani. Ba đội khoa học ASTRE, COSGAL, MIS-PLASMAS và đội R&D Detector.
 structureUrl: https://lux.observatoiredeparis.psl.eu/-Organisation-
-scope: Đủ thành viên theo trang của từng đội (11/2026), có phân loại nhà nghiên cứu, kỹ sư, postdoc, NCS và danh dự. Trang không có hồ sơ cá nhân; danh bạ Observatoire cần đăng nhập.
+scope: Đơn vị hoạt động tại các cơ sở Paris và Meudon của Observatoire de Paris và tại Jussieu. LERMA cũ đóng góp các nhóm vào LUX và LIRA.
 
 #unit ASTRE — Vật lý thiên văn tương đối tính và năng lượng cao
 kind: Nhóm nghiên cứu
@@ -3385,7 +3364,7 @@ topics: Tìm kiếm vật chất tối trực tiếp và gián tiếp bằng tia
 url: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
 src: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
 p: Marco Cirelli | Directeur de thèse (theses.fr) | https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
-p: Silvia Manconi | Nghiên cứu viên (tiến sĩ 2026; hội đồng luận án, theses.fr) | https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+p: Silvia Manconi | Giáo sư trẻ (chaire de professeur junior) | https://orcid.org/0000-0003-0268-463X
 
 @inst Observatoire de Paris-PSL — Unité d’ingénierie et de développements instrumentaux pour l’astrophysique (UNIDIA)
 city: meudon
@@ -3715,7 +3694,7 @@ p: Lionel Vacher | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organi
 p: Laurent Zimmermann | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organigramme-organisation/
 
 @inst Géosciences Paris-Saclay (GEOPS) — Université Paris-Saclay / CNRS
-city: saclay
+city: orsay
 type: institute
 url: https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops
 research: Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.
@@ -3786,7 +3765,7 @@ src: https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/inde
 p: David Cébron | Nhà nghiên cứu | https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html
 
 @inst Fluides, Automatique et Systèmes Thermiques (FAST) — Université Paris-Saclay / CNRS
-city: saclay
+city: orsay
 type: institute
 url: https://www.fast.universite-paris-saclay.fr/perso_davaille.html
 research: Đối lưu trong lớp phủ hành tinh và động lực học chất lưu nhớt.
