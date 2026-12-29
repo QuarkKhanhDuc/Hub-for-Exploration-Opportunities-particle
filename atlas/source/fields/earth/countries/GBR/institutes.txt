@@ -16,10 +16,10 @@ city: cambridge
 type: university
 url: https://www.esc.cam.ac.uk
 research: Địa chất, núi lửa và thạch học, kiến tạo, địa chấn và địa động lực, địa hóa, cổ khí hậu, cổ sinh vật học.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.esc.cam.ac.uk/people/academic-staff
-scope: Giảng viên (academic staff) và nghiên cứu viên (research staff) theo trang danh sách của khoa; nhánh của giảng viên gán theo chức danh chuyên môn ghi trên trang, nghiên cứu viên chưa phân nhánh. Người có trang cá nhân trên trang danh sách thì dẫn link trang đó; trang 3 của danh sách giảng viên chưa đọc được.
+scope: Đủ 39 Academic staff và 27 Research staff theo danh bạ chính thức esc.cam.ac.uk (12/2026).
 
 #unit Academic staff — Địa vật lý & cấu trúc sâu Trái Đất
 kind: Nhóm nghiên cứu
@@ -129,6 +129,18 @@ p: Zoltán Taracsák | Nhà nghiên cứu (Research Associate) | https://www.esc
 p: Lucy Tweed | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/lucy-tweed
 p: Xiaopeng Wang | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/xiaopeng-wang
 p: Yihe Xu | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/yihe-xu
+
+#unit Academic & Research Staff (bổ sung)
+kind: Nhóm nghiên cứu
+topics: Khoa học Trái Đất, địa chất, địa vật lý và cổ sinh.
+url: https://www.esc.cam.ac.uk/people/academic-staff
+src: https://www.esc.cam.ac.uk/people/academic-staff
+p: Sally Gibson PhD, FGS, AGU, F.MinSoc | Professor of Petrology & Geochemistry | https://www.esc.cam.ac.uk/people/sally-gibson
+p: Marian Holness FRS | Professor in Igneous Petrology | https://www.esc.cam.ac.uk/people/marian-holness
+p: Owen Weller-Gibbs (né Weller) | Professor of Metamorphic Petrology Fellow and Director of Studies, Sidney Sussex College UKRI Future Leaders Fellow | https://www.esc.cam.ac.uk/people/owen-weller-gibbs-ne-weller
+p: Helen Williams (she/her/hers) | Professor (Grade 12) of Geochemistry and Planetary Science | https://www.esc.cam.ac.uk/people/helen-williams
+p: Isabel Papanagnou | Research Associate | https://www.esc.cam.ac.uk/people/isabel-papanagnou
+p: Adomas Valantinas | Leverhulme Centre for Life in the Universe (LCLU) fellow | https://www.esc.cam.ac.uk/people/adomas-valantinas
 
 @inst University of Leeds — School of Earth, Environment and Sustainability
 city: leeds
@@ -245,41 +257,132 @@ city: london
 type: university
 url: https://www.imperial.ac.uk/earth-science
 research: Địa chấn, địa vật lý biển, kiến tạo, địa chất cấu trúc và trầm tích, khoa học hành tinh.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.imperial.ac.uk/earth-science/people/academic/
-scope: Một phần danh sách giảng viên (trang chỉ hiển thị đến chữ H); chỉ lấy người có chức danh thuộc khoa học Trái Đất, bỏ mảng kỹ thuật khai khoáng, dòng chảy trong đá xốp, tính toán và AI.
+scope: Đủ 50 Academic staff (cả 3 trang A–Z), 38 Research staff và 6 Emeritus từ danh bạ chính thức Imperial ESE (12/2026).
 
-#unit ESE — Địa vật lý & cấu trúc sâu Trái Đất
+#unit Imperial ESE — Academic Staff
 kind: Nhóm nghiên cứu
-topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+topics: Địa chấn học, kiến tạo mảng, hành tinh học, địa chất dầu khí và môi trường.
 url: https://www.imperial.ac.uk/earth-science/people/academic/
 src: https://www.imperial.ac.uk/earth-science/people/academic/
-p: Ian D Bastow | Phó giáo sư (Associate Professor in Earthquake Seismology) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Jenny Collier | Giáo sư (Professor of Marine Geophysics) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Saskia Goes | Giáo sư (Professor of Geophysics) | https://www.imperial.ac.uk/earth-science/people/academic/
+p: Peter A Allison | Giáo sư / Giảng viên (Faculty) | https://profiles.imperial.ac.uk/p.a.allison
+p: Rossella Arcucci | Associate Professor in Data Learning and AI for Good | https://profiles.imperial.ac.uk/r.arcucci
+p: Ian D Bastow | Associate Professor in Earthquake Seismology | https://profiles.imperial.ac.uk/i.bastow
+p: Rebecca E Bell | Associate Professor in Tectonics | https://profiles.imperial.ac.uk/rebecca.bell
+p: Martin J Blunt | Chair in Flow in Porous Media | https://profiles.imperial.ac.uk/m.blunt
+p: Nigel P Brandon FREng FRS | Vice-President (Corporate Engagement) | https://profiles.imperial.ac.uk/n.brandon
+p: Pablo Brito Parada | Associate Professor in Sustainable Minerals Processing | https://profiles.imperial.ac.uk/p.brito-parada
+p: Jenny Collier | Professor of Marine Geophysics | https://profiles.imperial.ac.uk/jenny.collier
+p: Gareth S Collins | Professor of Planetary Science | https://profiles.imperial.ac.uk/g.collins
+p: John W Cosgrove | Professor of Structural Geology | https://profiles.imperial.ac.uk/j.cosgrove
+p: Carlos Cueto Mondejar | Assistant Professor in AI and Fluid Flow Imaging | https://profiles.imperial.ac.uk/c.cueto
+p: Joel Davis | Associate Professor in Planetary Science | https://profiles.imperial.ac.uk/joel.davis
+p: Sevket Durucan | Professor of Mining and Environmental Engineering | https://profiles.imperial.ac.uk/s.durucan
+p: Matthew J Genge | Associate Professor in Earth and Planetary Science | https://profiles.imperial.ac.uk/m.genge
+p: Saskia Goes | Professor of Geophysics | https://profiles.imperial.ac.uk/s.goes
+p: Gerard Gorman | Professor of Computational Science and Engineering | https://profiles.imperial.ac.uk/g.gorman
+p: Lluis Guasch Batalla | Associate Professor in Seismic and Medical Imaging | https://profiles.imperial.ac.uk/l.guasch08
+p: Sanjeev Gupta | Professor of Earth Science | https://profiles.imperial.ac.uk/s.gupta
+p: Gary J Hampson | Professor of Sedimentary Geology | https://profiles.imperial.ac.uk/g.j.hampson
+p: Matthew D Jackson | Chair in Geological Fluid Dynamics | https://profiles.imperial.ac.uk/m.d.jackson
+p: Doyeon Kim | Assistant Professor in Earth and Planetary Science | https://profiles.imperial.ac.uk/doyeon.kim
+p: Jonny Kingslake | Associate Professor of Glaciology | https://profiles.imperial.ac.uk/j.kingslake
+p: Anna Korre | Associate Provost (Sustainability), Prof Environmental Eng | https://profiles.imperial.ac.uk/a.korre
+p: Samuel C Krevor | Professor of Subsurface Carbon Storage | https://profiles.imperial.ac.uk/s.krevor
+p: John-Paul Latham | Associate Professor in Geomechanics | https://profiles.imperial.ac.uk/j.p.latham
+p: Philippa J Mason | Associate Professor in Planetary Remote Sensing | https://profiles.imperial.ac.uk/p.j.mason
+p: Tristan McKenzie | Assistant Professor in Coastal Hydrology and Chemistry | https://profiles.imperial.ac.uk/t.mckenzie
+p: Ben Moseley | Assistant Professor in AI (Schmidt AI in Science Fellow) | https://profiles.imperial.ac.uk/b.moseley
+p: Ann Muggeridge | Senior Consul & Chair in Subsurface Physics | https://profiles.imperial.ac.uk/a.muggeridge
+p: Adrian R Muxworthy | Professor of Earth and Planetary Magnetism | https://profiles.imperial.ac.uk/adrian.muxworthy
+p: Chetan Nathwani | Assistant Professor of Mineral Resources | https://profiles.imperial.ac.uk/chetan.nathwani
+p: Stephen Neethling | Professor of Minerals Processing | https://profiles.imperial.ac.uk/s.neethling
+p: Christopher Pain | Professorial Research Fellow | https://profiles.imperial.ac.uk/c.pain
+p: Adriana Paluszny Rodriguez | Professor of Computational Geomechanics | https://profiles.imperial.ac.uk/apaluszn
+p: Matthew D Piggott | Professor of Computational Geoscience and Engineering | https://profiles.imperial.ac.uk/m.d.piggott
+p: Yves Plancherel | Associate Professor in Climate Change and Environment | https://profiles.imperial.ac.uk/y.plancherel
+p: Mark Rehkamper | Professor of Isotope Geochemistry | https://profiles.imperial.ac.uk/markrehk
+p: Frederick Richards | Associate Professor in Earth Sciences | https://profiles.imperial.ac.uk/f.richards19
+p: Gareth G Roberts | Associate Professor in Earth Sciences | https://profiles.imperial.ac.uk/gareth.roberts
+p: Dylan H Rood | Associate Professor in Geohazards | https://profiles.imperial.ac.uk/d.rood
+p: Mark A Sephton | Professor of Organic Geochemistry | https://profiles.imperial.ac.uk/m.a.sephton
+p: Mark D Sutton | Associate Professor in Palaeontology | https://profiles.imperial.ac.uk/m.sutton
+p: Tina van de Flierdt | Head of the Department of Earth Science and Engineering | https://profiles.imperial.ac.uk/tina.vandeflierdt
+p: Velisa Vesovic | Professor of Transport Phenomena | https://profiles.imperial.ac.uk/v.vesovic
+p: Mike Warner | Professor | https://profiles.imperial.ac.uk/m.warner
+p: Dominik J Weiss | Professor of Environmental Geochemistry | https://profiles.imperial.ac.uk/d.weiss
+p: Gege Wen | Assistant Professor In AI/Machine Learning | https://profiles.imperial.ac.uk/g.wen
+p: Alexander C Whittaker | Reader in Landscape Dynamics | https://profiles.imperial.ac.uk/a.whittaker
+p: Jamie J Wilkinson | Professor of Geology | https://profiles.imperial.ac.uk/j.wilkinson
+p: Robert W Zimmerman | John Bray Chair in Rock Mechanics | https://profiles.imperial.ac.uk/r.w.zimmerman
 
-#unit ESE — Địa chất học, khoáng vật & kiến tạo mảng
+#unit Imperial ESE — Research Staff
 kind: Nhóm nghiên cứu
-topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
-url: https://www.imperial.ac.uk/earth-science/people/academic/
-src: https://www.imperial.ac.uk/earth-science/people/academic/
-p: Rebecca E Bell | Phó giáo sư (Associate Professor in Tectonics) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Gareth S Collins | Giáo sư (Professor of Planetary Science) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: John W Cosgrove | Giáo sư (Professor of Structural Geology) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Matthew J Genge | Phó giáo sư (Associate Professor in Earth and Planetary Science) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Sanjeev Gupta | Giáo sư (Professor of Earth Science) | https://www.imperial.ac.uk/earth-science/people/academic/
-p: Gary J Hampson | Giáo sư (Professor of Sedimentary Geology) | https://www.imperial.ac.uk/earth-science/people/academic/
+topics: Nghiên cứu sau tiến sĩ và nghiên cứu viên tại ESE.
+url: https://www.imperial.ac.uk/earth-science/people/research/
+src: https://www.imperial.ac.uk/earth-science/people/research/
+p: Ekta Aggarwal | Visiting Researcher | https://profiles.imperial.ac.uk/e.aggarwal21
+p: Emily Archibald | Research Associate | https://profiles.imperial.ac.uk/e.archibald22
+p: Shubham Awasthi | Research Associate | https://profiles.imperial.ac.uk/s.awasthi
+p: Meissam L Bahlali | Research Associate | https://profiles.imperial.ac.uk/m.bahlali
+p: Robert Barnes | Research Associate | https://profiles.imperial.ac.uk/robert.barnes
+p: Branko Bijeljic | Principal Research Fellow | https://profiles.imperial.ac.uk/b.bijeljic
+p: Catherine Booth | Research Associate | https://profiles.imperial.ac.uk/c.booth17
+p: Oscar Calderon Agudo | Advanced Research Fellow | https://profiles.imperial.ac.uk/o.calderon-agudo14
+p: Wenzhuo Cao | Visiting Researcher | https://profiles.imperial.ac.uk/w.cao15
+p: Rukuan Chai | Research Associate in Pore-scale Imaging of Multiphase Flow | https://profiles.imperial.ac.uk/r.chai
+p: Steven Dargaville | Research Associate | https://profiles.imperial.ac.uk/s.dargaville
+p: Simon Davis | Research Officer | https://profiles.imperial.ac.uk/simon.davis
+p: Tom Davison | Senior Teaching Fellow | https://profiles.imperial.ac.uk/thomas.davison
+p: Richard G Davy | Nghiên cứu sau tiến sĩ / Research Associate | https://profiles.imperial.ac.uk/r.davy
+p: Zach Dickeson | Research Associate | https://profiles.imperial.ac.uk/z.dickeson
+p: Fangxin Fang | Principal Research Fellow | https://profiles.imperial.ac.uk/f.fang
+p: Sajjad Foroughi | Visiting Researcher | https://profiles.imperial.ac.uk/s.foroughi
+p: Paula A Gago | Nghiên cứu sau tiến sĩ / Research Associate | https://profiles.imperial.ac.uk/p.gago
+p: Lluis Guasch Batalla | Associate Professor in Seismic and Medical Imaging | https://profiles.imperial.ac.uk/l.guasch08
+p: Claire E Heaney | Eric and Wendy Schmidt AI in Science Postdoctoral Fellows, a | https://profiles.imperial.ac.uk/c.heaney
+p: Connor S Inglis | Research Assistant | https://profiles.imperial.ac.uk/c.inglis
+p: Stephan Kramer | Advanced Research Fellow | https://profiles.imperial.ac.uk/s.kramer
+p: Siyi Li | Research Assistant | https://profiles.imperial.ac.uk/siyi.li20
+p: James W B Marschalek | Research Associate | https://profiles.imperial.ac.uk/j.marschalek18
+p: Matthew Morris | Research Associate | https://profiles.imperial.ac.uk/matthew.morris15
+p: Sadjad Naderi | Research Associate | https://profiles.imperial.ac.uk/sadjad.naderi
+p: Rhodri B Nelson | Senior Teaching Fellow in Computational Data Science | https://profiles.imperial.ac.uk/rhodri.nelson
+p: Zhenggang Nie | Visiting Researcher | https://profiles.imperial.ac.uk/zhenggang.nie04
+p: Mengzheng Ouyang | Visiting Researcher | https://profiles.imperial.ac.uk/m.ouyang15
+p: Michele Paulatto | Advanced Research Fellow | https://profiles.imperial.ac.uk/m.paulatto
+p: Catalina A Pino-Munoz | Visiting Researcher | https://profiles.imperial.ac.uk/c.pino15
+p: Joshua N Rasera | Research Associate | https://profiles.imperial.ac.uk/j.rasera
+p: Nahin Rezwan | Visiting Researcher | https://profiles.imperial.ac.uk/n.rezwan
+p: Ji-Quan Shi | Advanced Research Fellow | https://profiles.imperial.ac.uk/j.q.shi
+p: Mohammad Javad Shojaei | Research Associate in Materials and structure of next genera | https://profiles.imperial.ac.uk/m.shojaei
+p: Lior Suchoy | Research Associate | https://profiles.imperial.ac.uk/l.suchoy17
+p: Simon C Warder | Teaching Fellow | https://profiles.imperial.ac.uk/s.warder15
+p: Jiansheng Xiang | Research Fellow | https://profiles.imperial.ac.uk/j.xiang
+
+#unit Imperial ESE — Emeritus
+kind: Nhóm nghiên cứu
+topics: Giáo sư danh dự.
+url: https://www.imperial.ac.uk/earth-science/people/emeritus/
+src: https://www.imperial.ac.uk/earth-science/people/emeritus/
+p: Jan Cilliers | Emeritus Professor of Mineral Processing | https://profiles.imperial.ac.uk/j.j.cilliers
+p: Howard Johnson | Emeritus Professor of Reservoir Geology | https://profiles.imperial.ac.uk/h.d.johnson
+p: Peter R King | Emeritus Professor in Petroleum Engineering | https://profiles.imperial.ac.uk/peter.king
+p: Jianguo Lin FREng, FIMechE, FIMMM, FISME | Emeritus Professor in Mechanics of | https://profiles.imperial.ac.uk/jianguo.lin
+p: Lidia Lonergan | Emeritus Reader of Geotectonics | https://profiles.imperial.ac.uk/l.lonergan
+p: Joanna V Morgan | Emeritus Professor of Geophysics | https://profiles.imperial.ac.uk/j.v.morgan
 
 @inst University of Aberdeen — School of Geosciences, Department of Geology and Geophysics
 city: aberdeen
 type: university
 url: https://www.abdn.ac.uk/geosciences/
 research: Địa chất trầm tích và dầu khí, địa chất cấu trúc, địa vật lý, núi lửa, thủy văn.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://abdn.ac.uk/geosciences/departments/geology/people/
-scope: Giảng viên theo trang danh sách của bộ môn, cộng nghiên cứu viên và nghiên cứu sinh của nhóm Tectonics & Geophysics; bỏ giáo sư và giảng viên danh dự (emeritus). Tên nghiên cứu sinh viết hoa họ trên trang nguồn được đổi sang chữ thường.
+scope: Đủ giảng viên và nghiên cứu viên từ danh bạ chính thức Geology & Geophysics (12/2026).
 
 #unit Geology & Geophysics — Địa chất học, khoáng vật & kiến tạo mảng
 kind: Nhóm nghiên cứu
@@ -344,6 +447,19 @@ p: Francisca Robledo Carvajal | Nghiên cứu sinh (PhD student) | https://www.a
 p: Panayiota Sketaiou | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
 p: Pheobe Sleath | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
 p: Olusoji Taiwo | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+
+#unit Giảng viên Geology & Geophysics (bổ sung)
+kind: Nhóm nghiên cứu
+topics: Địa chất, trầm tích, kiến tạo mảng và địa vật lý.
+url: https://www.abdn.ac.uk/geosciences/departments/geology/people/
+src: https://www.abdn.ac.uk/geosciences/departments/geology/people/
+p: Alex Braiser | Giảng viên / Nghiên cứu viên (Faculty) | https://www.abdn.ac.uk/geosciences/people/profiles/a.brasier
+p: Rob Butler | Giáo sư (Professor) | https://www.abdn.ac.uk/people/rob.butler
+p: Benjamin Kneller | Giáo sư (Professor) | https://www.abdn.ac.uk/people/b.kneller
+p: Joyce Neilson | Giảng viên / Nghiên cứu viên (Faculty) | https://www.abdn.ac.uk/people/j.neilson
+p: Colin P. North | Giảng viên / Nghiên cứu viên (Faculty) | https://www.abdn.ac.uk/people/c.p.north
+p: Randell Stephenson | Giáo sư (Professor) | https://www.abdn.ac.uk/people/r.stephenson
+p: David MacDonald | Giáo sư (Professor) | https://www.abdn.ac.uk/people/d.macdonald
 
 @inst University of Glasgow — School of Geographical & Earth Sciences
 city: glasgow

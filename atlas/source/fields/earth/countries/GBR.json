@@ -4347,10 +4347,10 @@
      "type": "university",
      "research": "Địa chất trầm tích và dầu khí, địa chất cấu trúc, địa vật lý, núi lửa, thủy văn.",
      "url": "https://www.abdn.ac.uk/geosciences/",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://abdn.ac.uk/geosciences/departments/geology/people/",
-     "scopeNote": "Giảng viên theo trang danh sách của bộ môn, cộng nghiên cứu viên và nghiên cứu sinh của nhóm Tectonics & Geophysics; bỏ giáo sư và giảng viên danh dự (emeritus). Tên nghiên cứu sinh viết hoa họ trên trang nguồn được đổi sang chữ thường.",
+     "scopeNote": "Đủ giảng viên và nghiên cứu viên từ danh bạ chính thức Geology & Geophysics (12/2026).",
      "units": [
       {
        "name": "Geology & Geophysics — Địa chất học, khoáng vật & kiến tạo mảng",
@@ -4606,6 +4606,58 @@
         "note": "",
         "checked": "2026-12-27"
        }
+      },
+      {
+       "name": "Giảng viên Geology & Geophysics (bổ sung)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chất, trầm tích, kiến tạo mảng và địa vật lý.",
+       "url": "https://www.abdn.ac.uk/geosciences/departments/geology/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alex Braiser",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.abdn.ac.uk/geosciences/people/profiles/a.brasier"
+         },
+         {
+          "name": "Rob Butler",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.abdn.ac.uk/people/rob.butler"
+         },
+         {
+          "name": "Benjamin Kneller",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.abdn.ac.uk/people/b.kneller"
+         },
+         {
+          "name": "Joyce Neilson",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.abdn.ac.uk/people/j.neilson"
+         },
+         {
+          "name": "Colin P. North",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.abdn.ac.uk/people/c.p.north"
+         },
+         {
+          "name": "Randell Stephenson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.abdn.ac.uk/people/r.stephenson"
+         },
+         {
+          "name": "David MacDonald",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.abdn.ac.uk/people/d.macdonald"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.abdn.ac.uk/geosciences/departments/geology/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
       }
      ],
      "networks": []
@@ -4625,33 +4677,268 @@
      "type": "university",
      "research": "Địa chấn, địa vật lý biển, kiến tạo, địa chất cấu trúc và trầm tích, khoa học hành tinh.",
      "url": "https://www.imperial.ac.uk/earth-science",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.imperial.ac.uk/earth-science/people/academic/",
-     "scopeNote": "Một phần danh sách giảng viên (trang chỉ hiển thị đến chữ H); chỉ lấy người có chức danh thuộc khoa học Trái Đất, bỏ mảng kỹ thuật khai khoáng, dòng chảy trong đá xốp, tính toán và AI.",
+     "scopeNote": "Đủ 50 Academic staff (cả 3 trang A–Z), 38 Research staff và 6 Emeritus từ danh bạ chính thức Imperial ESE (12/2026).",
      "units": [
       {
-       "name": "ESE — Địa vật lý & cấu trúc sâu Trái Đất",
+       "name": "Imperial ESE — Academic Staff",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
-       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "topics": "Địa chấn học, kiến tạo mảng, hành tinh học, địa chất dầu khí và môi trường.",
        "url": "https://www.imperial.ac.uk/earth-science/people/academic/",
        "researchers": {
         "people": [
          {
+          "name": "Peter A Allison",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://profiles.imperial.ac.uk/p.a.allison"
+         },
+         {
+          "name": "Rossella Arcucci",
+          "role": "Associate Professor in Data Learning and AI for Good",
+          "url": "https://profiles.imperial.ac.uk/r.arcucci"
+         },
+         {
           "name": "Ian D Bastow",
-          "role": "Phó giáo sư (Associate Professor in Earthquake Seismology)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "role": "Associate Professor in Earthquake Seismology",
+          "url": "https://profiles.imperial.ac.uk/i.bastow"
+         },
+         {
+          "name": "Rebecca E Bell",
+          "role": "Associate Professor in Tectonics",
+          "url": "https://profiles.imperial.ac.uk/rebecca.bell"
+         },
+         {
+          "name": "Martin J Blunt",
+          "role": "Chair in Flow in Porous Media",
+          "url": "https://profiles.imperial.ac.uk/m.blunt"
+         },
+         {
+          "name": "Nigel P Brandon FREng FRS",
+          "role": "Vice-President (Corporate Engagement)",
+          "url": "https://profiles.imperial.ac.uk/n.brandon"
+         },
+         {
+          "name": "Pablo Brito Parada",
+          "role": "Associate Professor in Sustainable Minerals Processing",
+          "url": "https://profiles.imperial.ac.uk/p.brito-parada"
          },
          {
           "name": "Jenny Collier",
-          "role": "Giáo sư (Professor of Marine Geophysics)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "role": "Professor of Marine Geophysics",
+          "url": "https://profiles.imperial.ac.uk/jenny.collier"
+         },
+         {
+          "name": "Gareth S Collins",
+          "role": "Professor of Planetary Science",
+          "url": "https://profiles.imperial.ac.uk/g.collins"
+         },
+         {
+          "name": "John W Cosgrove",
+          "role": "Professor of Structural Geology",
+          "url": "https://profiles.imperial.ac.uk/j.cosgrove"
+         },
+         {
+          "name": "Carlos Cueto Mondejar",
+          "role": "Assistant Professor in AI and Fluid Flow Imaging",
+          "url": "https://profiles.imperial.ac.uk/c.cueto"
+         },
+         {
+          "name": "Joel Davis",
+          "role": "Associate Professor in Planetary Science",
+          "url": "https://profiles.imperial.ac.uk/joel.davis"
+         },
+         {
+          "name": "Sevket Durucan",
+          "role": "Professor of Mining and Environmental Engineering",
+          "url": "https://profiles.imperial.ac.uk/s.durucan"
+         },
+         {
+          "name": "Matthew J Genge",
+          "role": "Associate Professor in Earth and Planetary Science",
+          "url": "https://profiles.imperial.ac.uk/m.genge"
          },
          {
           "name": "Saskia Goes",
-          "role": "Giáo sư (Professor of Geophysics)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "role": "Professor of Geophysics",
+          "url": "https://profiles.imperial.ac.uk/s.goes"
+         },
+         {
+          "name": "Gerard Gorman",
+          "role": "Professor of Computational Science and Engineering",
+          "url": "https://profiles.imperial.ac.uk/g.gorman"
+         },
+         {
+          "name": "Lluis Guasch Batalla",
+          "role": "Associate Professor in Seismic and Medical Imaging",
+          "url": "https://profiles.imperial.ac.uk/l.guasch08"
+         },
+         {
+          "name": "Sanjeev Gupta",
+          "role": "Professor of Earth Science",
+          "url": "https://profiles.imperial.ac.uk/s.gupta"
+         },
+         {
+          "name": "Gary J Hampson",
+          "role": "Professor of Sedimentary Geology",
+          "url": "https://profiles.imperial.ac.uk/g.j.hampson"
+         },
+         {
+          "name": "Matthew D Jackson",
+          "role": "Chair in Geological Fluid Dynamics",
+          "url": "https://profiles.imperial.ac.uk/m.d.jackson"
+         },
+         {
+          "name": "Doyeon Kim",
+          "role": "Assistant Professor in Earth and Planetary Science",
+          "url": "https://profiles.imperial.ac.uk/doyeon.kim"
+         },
+         {
+          "name": "Jonny Kingslake",
+          "role": "Associate Professor of Glaciology",
+          "url": "https://profiles.imperial.ac.uk/j.kingslake"
+         },
+         {
+          "name": "Anna Korre",
+          "role": "Associate Provost (Sustainability), Prof Environmental Eng",
+          "url": "https://profiles.imperial.ac.uk/a.korre"
+         },
+         {
+          "name": "Samuel C Krevor",
+          "role": "Professor of Subsurface Carbon Storage",
+          "url": "https://profiles.imperial.ac.uk/s.krevor"
+         },
+         {
+          "name": "John-Paul Latham",
+          "role": "Associate Professor in Geomechanics",
+          "url": "https://profiles.imperial.ac.uk/j.p.latham"
+         },
+         {
+          "name": "Philippa J Mason",
+          "role": "Associate Professor in Planetary Remote Sensing",
+          "url": "https://profiles.imperial.ac.uk/p.j.mason"
+         },
+         {
+          "name": "Tristan McKenzie",
+          "role": "Assistant Professor in Coastal Hydrology and Chemistry",
+          "url": "https://profiles.imperial.ac.uk/t.mckenzie"
+         },
+         {
+          "name": "Ben Moseley",
+          "role": "Assistant Professor in AI (Schmidt AI in Science Fellow)",
+          "url": "https://profiles.imperial.ac.uk/b.moseley"
+         },
+         {
+          "name": "Ann Muggeridge",
+          "role": "Senior Consul & Chair in Subsurface Physics",
+          "url": "https://profiles.imperial.ac.uk/a.muggeridge"
+         },
+         {
+          "name": "Adrian R Muxworthy",
+          "role": "Professor of Earth and Planetary Magnetism",
+          "url": "https://profiles.imperial.ac.uk/adrian.muxworthy"
+         },
+         {
+          "name": "Chetan Nathwani",
+          "role": "Assistant Professor of Mineral Resources",
+          "url": "https://profiles.imperial.ac.uk/chetan.nathwani"
+         },
+         {
+          "name": "Stephen Neethling",
+          "role": "Professor of Minerals Processing",
+          "url": "https://profiles.imperial.ac.uk/s.neethling"
+         },
+         {
+          "name": "Christopher Pain",
+          "role": "Professorial Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/c.pain"
+         },
+         {
+          "name": "Adriana Paluszny Rodriguez",
+          "role": "Professor of Computational Geomechanics",
+          "url": "https://profiles.imperial.ac.uk/apaluszn"
+         },
+         {
+          "name": "Matthew D Piggott",
+          "role": "Professor of Computational Geoscience and Engineering",
+          "url": "https://profiles.imperial.ac.uk/m.d.piggott"
+         },
+         {
+          "name": "Yves Plancherel",
+          "role": "Associate Professor in Climate Change and Environment",
+          "url": "https://profiles.imperial.ac.uk/y.plancherel"
+         },
+         {
+          "name": "Mark Rehkamper",
+          "role": "Professor of Isotope Geochemistry",
+          "url": "https://profiles.imperial.ac.uk/markrehk"
+         },
+         {
+          "name": "Frederick Richards",
+          "role": "Associate Professor in Earth Sciences",
+          "url": "https://profiles.imperial.ac.uk/f.richards19"
+         },
+         {
+          "name": "Gareth G Roberts",
+          "role": "Associate Professor in Earth Sciences",
+          "url": "https://profiles.imperial.ac.uk/gareth.roberts"
+         },
+         {
+          "name": "Dylan H Rood",
+          "role": "Associate Professor in Geohazards",
+          "url": "https://profiles.imperial.ac.uk/d.rood"
+         },
+         {
+          "name": "Mark A Sephton",
+          "role": "Professor of Organic Geochemistry",
+          "url": "https://profiles.imperial.ac.uk/m.a.sephton"
+         },
+         {
+          "name": "Mark D Sutton",
+          "role": "Associate Professor in Palaeontology",
+          "url": "https://profiles.imperial.ac.uk/m.sutton"
+         },
+         {
+          "name": "Tina van de Flierdt",
+          "role": "Head of the Department of Earth Science and Engineering",
+          "url": "https://profiles.imperial.ac.uk/tina.vandeflierdt"
+         },
+         {
+          "name": "Velisa Vesovic",
+          "role": "Professor of Transport Phenomena",
+          "url": "https://profiles.imperial.ac.uk/v.vesovic"
+         },
+         {
+          "name": "Mike Warner",
+          "role": "Professor",
+          "url": "https://profiles.imperial.ac.uk/m.warner"
+         },
+         {
+          "name": "Dominik J Weiss",
+          "role": "Professor of Environmental Geochemistry",
+          "url": "https://profiles.imperial.ac.uk/d.weiss"
+         },
+         {
+          "name": "Gege Wen",
+          "role": "Assistant Professor In AI/Machine Learning",
+          "url": "https://profiles.imperial.ac.uk/g.wen"
+         },
+         {
+          "name": "Alexander C Whittaker",
+          "role": "Reader in Landscape Dynamics",
+          "url": "https://profiles.imperial.ac.uk/a.whittaker"
+         },
+         {
+          "name": "Jamie J Wilkinson",
+          "role": "Professor of Geology",
+          "url": "https://profiles.imperial.ac.uk/j.wilkinson"
+         },
+         {
+          "name": "Robert W Zimmerman",
+          "role": "John Bray Chair in Rock Mechanics",
+          "url": "https://profiles.imperial.ac.uk/r.w.zimmerman"
          }
         ],
         "external": [],
@@ -4663,47 +4950,254 @@
        }
       },
       {
-       "name": "ESE — Địa chất học, khoáng vật & kiến tạo mảng",
+       "name": "Imperial ESE — Research Staff",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
-       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
-       "url": "https://www.imperial.ac.uk/earth-science/people/academic/",
+       "topics": "Nghiên cứu sau tiến sĩ và nghiên cứu viên tại ESE.",
+       "url": "https://www.imperial.ac.uk/earth-science/people/research/",
        "researchers": {
         "people": [
          {
-          "name": "Rebecca E Bell",
-          "role": "Phó giáo sư (Associate Professor in Tectonics)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Ekta Aggarwal",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/e.aggarwal21"
          },
          {
-          "name": "Gareth S Collins",
-          "role": "Giáo sư (Professor of Planetary Science)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Emily Archibald",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/e.archibald22"
          },
          {
-          "name": "John W Cosgrove",
-          "role": "Giáo sư (Professor of Structural Geology)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Shubham Awasthi",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/s.awasthi"
          },
          {
-          "name": "Matthew J Genge",
-          "role": "Phó giáo sư (Associate Professor in Earth and Planetary Science)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Meissam L Bahlali",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/m.bahlali"
          },
          {
-          "name": "Sanjeev Gupta",
-          "role": "Giáo sư (Professor of Earth Science)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Robert Barnes",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/robert.barnes"
          },
          {
-          "name": "Gary J Hampson",
-          "role": "Giáo sư (Professor of Sedimentary Geology)",
-          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+          "name": "Branko Bijeljic",
+          "role": "Principal Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/b.bijeljic"
+         },
+         {
+          "name": "Catherine Booth",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/c.booth17"
+         },
+         {
+          "name": "Oscar Calderon Agudo",
+          "role": "Advanced Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/o.calderon-agudo14"
+         },
+         {
+          "name": "Wenzhuo Cao",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/w.cao15"
+         },
+         {
+          "name": "Rukuan Chai",
+          "role": "Research Associate in Pore-scale Imaging of Multiphase Flow",
+          "url": "https://profiles.imperial.ac.uk/r.chai"
+         },
+         {
+          "name": "Steven Dargaville",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/s.dargaville"
+         },
+         {
+          "name": "Simon Davis",
+          "role": "Research Officer",
+          "url": "https://profiles.imperial.ac.uk/simon.davis"
+         },
+         {
+          "name": "Tom Davison",
+          "role": "Senior Teaching Fellow",
+          "url": "https://profiles.imperial.ac.uk/thomas.davison"
+         },
+         {
+          "name": "Richard G Davy",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://profiles.imperial.ac.uk/r.davy"
+         },
+         {
+          "name": "Zach Dickeson",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/z.dickeson"
+         },
+         {
+          "name": "Fangxin Fang",
+          "role": "Principal Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/f.fang"
+         },
+         {
+          "name": "Sajjad Foroughi",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/s.foroughi"
+         },
+         {
+          "name": "Paula A Gago",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://profiles.imperial.ac.uk/p.gago"
+         },
+         {
+          "name": "Lluis Guasch Batalla",
+          "role": "Associate Professor in Seismic and Medical Imaging",
+          "url": "https://profiles.imperial.ac.uk/l.guasch08"
+         },
+         {
+          "name": "Claire E Heaney",
+          "role": "Eric and Wendy Schmidt AI in Science Postdoctoral Fellows, a",
+          "url": "https://profiles.imperial.ac.uk/c.heaney"
+         },
+         {
+          "name": "Connor S Inglis",
+          "role": "Research Assistant",
+          "url": "https://profiles.imperial.ac.uk/c.inglis"
+         },
+         {
+          "name": "Stephan Kramer",
+          "role": "Advanced Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/s.kramer"
+         },
+         {
+          "name": "Siyi Li",
+          "role": "Research Assistant",
+          "url": "https://profiles.imperial.ac.uk/siyi.li20"
+         },
+         {
+          "name": "James W B Marschalek",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/j.marschalek18"
+         },
+         {
+          "name": "Matthew Morris",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/matthew.morris15"
+         },
+         {
+          "name": "Sadjad Naderi",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/sadjad.naderi"
+         },
+         {
+          "name": "Rhodri B Nelson",
+          "role": "Senior Teaching Fellow in Computational Data Science",
+          "url": "https://profiles.imperial.ac.uk/rhodri.nelson"
+         },
+         {
+          "name": "Zhenggang Nie",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/zhenggang.nie04"
+         },
+         {
+          "name": "Mengzheng Ouyang",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/m.ouyang15"
+         },
+         {
+          "name": "Michele Paulatto",
+          "role": "Advanced Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/m.paulatto"
+         },
+         {
+          "name": "Catalina A Pino-Munoz",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/c.pino15"
+         },
+         {
+          "name": "Joshua N Rasera",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/j.rasera"
+         },
+         {
+          "name": "Nahin Rezwan",
+          "role": "Visiting Researcher",
+          "url": "https://profiles.imperial.ac.uk/n.rezwan"
+         },
+         {
+          "name": "Ji-Quan Shi",
+          "role": "Advanced Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/j.q.shi"
+         },
+         {
+          "name": "Mohammad Javad Shojaei",
+          "role": "Research Associate in Materials and structure of next genera",
+          "url": "https://profiles.imperial.ac.uk/m.shojaei"
+         },
+         {
+          "name": "Lior Suchoy",
+          "role": "Research Associate",
+          "url": "https://profiles.imperial.ac.uk/l.suchoy17"
+         },
+         {
+          "name": "Simon C Warder",
+          "role": "Teaching Fellow",
+          "url": "https://profiles.imperial.ac.uk/s.warder15"
+         },
+         {
+          "name": "Jiansheng Xiang",
+          "role": "Research Fellow",
+          "url": "https://profiles.imperial.ac.uk/j.xiang"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.imperial.ac.uk/earth-science/people/academic/"
+         "https://www.imperial.ac.uk/earth-science/people/research/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Imperial ESE — Emeritus",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giáo sư danh dự.",
+       "url": "https://www.imperial.ac.uk/earth-science/people/emeritus/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Cilliers",
+          "role": "Emeritus Professor of Mineral Processing",
+          "url": "https://profiles.imperial.ac.uk/j.j.cilliers"
+         },
+         {
+          "name": "Howard Johnson",
+          "role": "Emeritus Professor of Reservoir Geology",
+          "url": "https://profiles.imperial.ac.uk/h.d.johnson"
+         },
+         {
+          "name": "Peter R King",
+          "role": "Emeritus Professor in Petroleum Engineering",
+          "url": "https://profiles.imperial.ac.uk/peter.king"
+         },
+         {
+          "name": "Jianguo Lin FREng, FIMechE, FIMMM, FISME",
+          "role": "Emeritus Professor in Mechanics of",
+          "url": "https://profiles.imperial.ac.uk/jianguo.lin"
+         },
+         {
+          "name": "Lidia Lonergan",
+          "role": "Emeritus Reader of Geotectonics",
+          "url": "https://profiles.imperial.ac.uk/l.lonergan"
+         },
+         {
+          "name": "Joanna V Morgan",
+          "role": "Emeritus Professor of Geophysics",
+          "url": "https://profiles.imperial.ac.uk/j.v.morgan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.imperial.ac.uk/earth-science/people/emeritus/"
         ],
         "note": "",
         "checked": "2026-12-27"
@@ -5528,10 +6022,10 @@
      "type": "university",
      "research": "Địa chất, núi lửa và thạch học, kiến tạo, địa chấn và địa động lực, địa hóa, cổ khí hậu, cổ sinh vật học.",
      "url": "https://www.esc.cam.ac.uk",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.esc.cam.ac.uk/people/academic-staff",
-     "scopeNote": "Giảng viên (academic staff) và nghiên cứu viên (research staff) theo trang danh sách của khoa; nhánh của giảng viên gán theo chức danh chuyên môn ghi trên trang, nghiên cứu viên chưa phân nhánh. Người có trang cá nhân trên trang danh sách thì dẫn link trang đó; trang 3 của danh sách giảng viên chưa đọc được.",
+     "scopeNote": "Đủ 39 Academic staff và 27 Research staff theo danh bạ chính thức esc.cam.ac.uk (12/2026).",
      "units": [
       {
        "name": "Academic staff — Địa vật lý & cấu trúc sâu Trái Đất",
@@ -5982,6 +6476,53 @@
         "external": [],
         "sources": [
          "https://www.esc.cam.ac.uk/people/research-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic & Research Staff (bổ sung)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khoa học Trái Đất, địa chất, địa vật lý và cổ sinh.",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sally Gibson PhD, FGS, AGU, F.MinSoc",
+          "role": "Professor of Petrology & Geochemistry",
+          "url": "https://www.esc.cam.ac.uk/people/sally-gibson"
+         },
+         {
+          "name": "Marian Holness FRS",
+          "role": "Professor in Igneous Petrology",
+          "url": "https://www.esc.cam.ac.uk/people/marian-holness"
+         },
+         {
+          "name": "Owen Weller-Gibbs (né Weller)",
+          "role": "Professor of Metamorphic Petrology Fellow and Director of Studies, Sidney Sussex College UKRI Future Leaders Fellow",
+          "url": "https://www.esc.cam.ac.uk/people/owen-weller-gibbs-ne-weller"
+         },
+         {
+          "name": "Helen Williams (she/her/hers)",
+          "role": "Professor (Grade 12) of Geochemistry and Planetary Science",
+          "url": "https://www.esc.cam.ac.uk/people/helen-williams"
+         },
+         {
+          "name": "Isabel Papanagnou",
+          "role": "Research Associate",
+          "url": "https://www.esc.cam.ac.uk/people/isabel-papanagnou"
+         },
+         {
+          "name": "Adomas Valantinas",
+          "role": "Leverhulme Centre for Life in the Universe (LCLU) fellow",
+          "url": "https://www.esc.cam.ac.uk/people/adomas-valantinas"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
         ],
         "note": "",
         "checked": "2026-12-27"

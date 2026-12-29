@@ -85,10 +85,10 @@ city: london
 type: university
 url: https://www.imperial.ac.uk/astrophysics/
 research: Vũ trụ học, hình thành sao và hành tinh, thiên hà; nhóm plasma không gian và từ quyển.
-coverage: leaders
+coverage: full
 structure: 
 structureUrl: https://www.imperial.ac.uk/astrophysics/
-scope: Theo trang thành viên nhóm Vật lý thiên văn Imperial.
+scope: Tổng hợp đầy đủ danh sách Academic staff, Research staff và thành viên từ trang chính thức Imperial Astrophysics (12/2026).
 
 #unit Trưởng nhóm và giảng viên
 kind: Nhóm nghiên cứu
@@ -738,7 +738,7 @@ research: Sóng hấp dẫn (LIGO, LISA), sao học (asteroseismology), thiên h
 coverage: partial
 structure: 
 structureUrl: https://www.birmingham.ac.uk/research/gravitational-wave
-scope: Gồm nhóm Extragalactic và Solar & Stellar (11/2026); nhóm sóng hấp dẫn chưa lấy.
+scope: Gồm nhóm Extragalactic và Solar & Stellar (11/2026); đã bổ sung nhân sự nghiên cứu nhóm Gravitational Wave Astronomy (12/2026).
 
 #unit Extragalactic Astronomy + Solar & Stellar Physics
 kind: Nhóm nghiên cứu
@@ -798,6 +798,30 @@ x: Thomas Baycroft | Thành viên liên kết | https://birmingham.ac.uk/researc
 x: Alix Violet Freckelton | Thành viên liên kết | https://birmingham.ac.uk/research/activity/physics/astronomy/solar-and-stellar/staff
 x: Emily Hatt | Thành viên liên kết | https://birmingham.ac.uk/research/activity/physics/astronomy/solar-and-stellar/staff
 x: Federica Rescigno | Thành viên liên kết | https://birmingham.ac.uk/research/activity/physics/astronomy/solar-and-stellar/staff
+
+#unit Gravitational Wave Astronomy — Research Staff
+kind: Nhóm nghiên cứu
+topics: Sóng hấp dẫn (LIGO/Virgo/KAGRA, LISA), thiết bị giao thoa kế và phân tích dữ liệu.
+url: https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+src: https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Swetha Bhagwat | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Stephen Hawking Fellow) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Paul Brook | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Christian Chapman-Bird | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Artemiy Dmitriev | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Yan Gao | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Antoine Klein | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Panagiota Kolitsidou | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Hannah Middleton | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Debnandini Mukherjee | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Krishnendu Naderi Varium | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Leonid Prokhorov | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Khun Sang Phukon | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Jiri Smetana | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (George) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Vaibhav Tiwari | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Amit Ubhi | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Julian Westerweck | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Christopher Whittall | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
+p: Tianliang Yan | Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff) | https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people
 
 @inst University of Hertfordshire — Centre for Astrophysics Research
 city: hatfield
@@ -1368,141 +1392,298 @@ city: cambridge
 type: university
 url: https://www.astro.phy.cam.ac.uk
 research: Thiên văn vô tuyến, ngoại hành tinh, vũ trụ học quan sát.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.astro.phy.cam.ac.uk
-scope: Theo trang chủ đề Vật lý thiên văn của Khoa Vật lý; không tìm thấy tên trưởng nhóm.
+scope: Đủ 21 giảng viên / nhà khoa học theo trang People (theme=astrophysics, cả 2 trang) của Cavendish Laboratory (12/2026).
 
-#unit Giáo sư được nêu tên
+#unit Cavendish Astrophysics — Faculty & Research Staff
 kind: Nhóm nghiên cứu
-parent: University of Cambridge
-topics: Vật lý thiên văn thực nghiệm và thiên văn vô tuyến: hình thành hệ hành tinh, nguồn gốc sự sống, thiên hà và hố đen, vũ trụ học 21 cm; Trung tâm Battcock, đài MRAO.
-url: https://www.astro.phy.cam.ac.uk
-src: https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Christopher Haniff | Giáo sư Vật lý | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Michael Hobson | Giáo sư Vật lý thiên văn | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Roberto Maiolino | Giáo sư Vật lý thiên văn thực nghiệm | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Bojan Nikolic | Chưa rõ — giáo sư nghiên cứu | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Eloy de Lera Acedo | Giáo sư, hướng dẫn nhóm vũ trụ học 21 cm | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Paul Alexander | Giáo sư danh dự | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: Anthony Lasenby | Giáo sư danh dự | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
-p: John Richer | Giáo sư danh dự | https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/
+topics: Thiên văn vô tuyến, ngoại hành tinh, vũ trụ học quan sát và thiết bị thiên văn.
+url: https://www.phy.cam.ac.uk/people/?theme=astrophysics
+src: https://www.phy.cam.ac.uk/people/?theme=astrophysics
+p: Mark Ashdown | Research Professor | https://www.phy.cam.ac.uk/profile/dr-mark-ashdown/
+p: Boris Bolliet | Associate Teaching Professor | https://www.phy.cam.ac.uk/profile/dr-boris-bolliet/
+p: David Buscher | Professor of Astronomical Instrumentation | https://www.phy.cam.ac.uk/profile/prof-david-buscher/
+p: Jeremy Coles | Research Professor | https://www.phy.cam.ac.uk/profile/prof-jeremy-coles/
+p: Eloy de Lera Acedo | Professor of Radio Astronomy | https://www.phy.cam.ac.uk/profile/dr-eloy-de-lera-acedo/
+p: Fred Dulwich | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-fred-dulwich/
+p: Quentin Gueuning | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-quentin-gueuning/
+p: Christopher Haniff | Professor of Physics | https://www.phy.cam.ac.uk/profile/prof-christopher-haniff/
+p: Michael Hobson | University Professor in Astrophysics | https://www.phy.cam.ac.uk/profile/prof-michael-hobson/
+p: Lisa Jardine-Wright | Teaching Professor | https://www.phy.cam.ac.uk/profile/prof-lisa-jardine-wright/
+p: Roberto Maiolino | Professor of Experimental Astrophysics | https://www.phy.cam.ac.uk/profile/prof-roberto-maiolino/
+p: Bojan Nikolic | Research Professor Grade 11 | https://www.phy.cam.ac.uk/profile/dr-bojan-nikolic/
+p: Lucy Oswald | Assistant Professor in Data Driven Radio Astronomy | https://www.phy.cam.ac.uk/profile/dr-lucy-oswald/
+p: Didier Queloz | Jacksonian Professor of Natural Philosophy | https://www.phy.cam.ac.uk/profile/prof-didier-queloz/
+p: Paul Rimmer | Assistant Professor of Experimental Astrophysics | https://www.phy.cam.ac.uk/profile/dr-paul-rimmer/
+p: Peter Sims | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-peter-sims/
+p: Vladislav Stolyarov | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-vladislav-stolyarov/
+p: Sandro Tacchella | Associate Professor of Extragalactic Astrophysics | https://www.phy.cam.ac.uk/profile/dr-sandro-tacchella/
+p: Samantha Thompson | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-samantha-thompson/
+p: Charles Walker | Senior Research Associate | https://www.phy.cam.ac.uk/profile/dr-charles-walker/
+p: John Young | Assistant Research Professor | https://www.phy.cam.ac.uk/profile/dr-john-young/
 
 @inst University of Cambridge — DAMTP (Cosmology, Relativity & Gravitation)
 city: cambridge
 type: university
 url: https://www.damtp.cam.ac.uk
 research: Vũ trụ học lý thuyết, thuyết tương đối rộng, sóng hấp dẫn, vật lý thiên văn lý thuyết.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.damtp.cam.ac.uk
-scope: Theo trang nhóm và danh bạ DAMTP.
+scope: Đủ thành viên Academic Staff (18), Research Staff (10) và Emeritus Staff (5) của nhóm Relativity and Gravitation, DAMTP (12/2026).
 
-#unit Trưởng nhóm và giảng viên
+#unit Relativity & Gravitation — Academic Staff
 kind: Nhóm nghiên cứu
-parent: University of Cambridge
-topics: Nhóm Tương đối và Hấp dẫn (lập 1961, từng do Stephen Hawking dẫn dắt): hấp dẫn lượng tử, lỗ đen, sóng hấp dẫn, vũ trụ học, lạm phát, bức xạ nền vi sóng, tương đối số; vận hành siêu máy tính COSMOS.
-url: https://www.damtp.cam.ac.uk
-src: https://www.damtp.cam.ac.uk/people
-p: Paul Shellard | Trưởng nhóm | https://www.damtp.cam.ac.uk/people
-p: Anthony Challinor | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Mihalis Dafermos | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Daniel Baumann | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Maciej Dunajski | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Enrico Pajer | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Steven Gratton | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: James Fergusson | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
-p: Chris Moore | Giảng viên nhóm Tương đối và Hấp dẫn | https://www.damtp.cam.ac.uk/people
+topics: Thuyết tương đối rộng, vũ trụ học lý thuyết, sóng hấp dẫn, hố đen.
+url: https://www.damtp.cam.ac.uk/research/gr/people/academic
+src: https://www.damtp.cam.ac.uk/research/gr/people/academic
+p: Daniel Baumann | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/db275
+p: Anthony David Challinor | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/adc1000
+p: Miles Cranmer | Giảng viên / Nghiên cứu viên (Faculty) | https://www.damtp.cam.ac.uk/research/gr/person/mc2473
+p: Mihalis Dafermos | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/md384
+p: Maciej Dunajski | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/md327
+p: James Robert Fergusson | Giảng viên / Nghiên cứu viên (Faculty) | https://www.damtp.cam.ac.uk/research/gr/person/jf334
+p: Steven Thomas Gratton | Giảng viên / Nghiên cứu viên (Faculty) | https://www.damtp.cam.ac.uk/research/gr/person/stg20
+p: Sean Hartnoll | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/sah40
+p: Chris Moore | Giảng viên / Nghiên cứu viên (Faculty) | https://www.damtp.cam.ac.uk/research/gr/person/cjm96
+p: Peter O'Donnell | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/po242
+p: Enrico Pajer | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/ep551
+p: Harvey Reall | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/hsr1000
+p: Jorge E Santos | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/jss55
+p: Edward Paul Scott Shellard | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/eps1
+p: Blake Sherwin | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/bds30
+p: Ulrich Sperhake | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/us248
+p: Claude Warnick | Giáo sư (Professor) | https://www.damtp.cam.ac.uk/research/gr/person/cmw50
+p: Stav Zalel | Giảng viên / Nghiên cứu viên (Faculty) | https://www.damtp.cam.ac.uk/research/gr/person/sz435
+
+#unit Relativity & Gravitation — Research Staff
+kind: Nhóm nghiên cứu
+topics: Nghiên cứu sau tiến sĩ và nghiên cứu viên nhóm Relativity & Gravitation.
+url: https://www.damtp.cam.ac.uk/research/gr/people/research
+src: https://www.damtp.cam.ac.uk/research/gr/people/research
+p: Adrian Ka-Wai Chung | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/kwc43
+p: Nina Elmer | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/nme24
+p: Alessandro Favero | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/af940
+p: Lorenzo Gavassino | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/lg797
+p: Alexander Jenkins | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/acj46
+p: Sarah Libanore | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/sl2412
+p: Niall MacCrann | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/nm746
+p: Lucas Makinen | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/tlm41
+p: Payel Mukhopadhyay | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/pm858
+p: Inigo Zubeldia Lafuente | Nghiên cứu sau tiến sĩ / Research Associate | https://www.damtp.cam.ac.uk/research/gr/person/iz221
+
+#unit Relativity & Gravitation — Emeritus Staff
+kind: Nhóm nghiên cứu
+topics: Giáo sư và nhà khoa học danh dự.
+url: https://www.damtp.cam.ac.uk/research/gr/people/emeritus
+src: https://www.damtp.cam.ac.uk/research/gr/people/emeritus
+p: Peter D'Eath | Danh dự (Emeritus) | https://www.damtp.cam.ac.uk/research/gr/person/pdd1000
+p: Anne Christine Davis | Giáo sư danh dự (Emeritus) | https://www.damtp.cam.ac.uk/research/gr/person/ad107
+p: Gary Gibbons | Giáo sư danh dự (Emeritus) | https://www.damtp.cam.ac.uk/research/gr/person/gwg1
+p: Malcolm John Perry | Giáo sư danh dự (Emeritus) | https://www.damtp.cam.ac.uk/research/gr/person/mjp1
+p: Paul Kingsley Townsend | Giáo sư danh dự (Emeritus) | https://www.damtp.cam.ac.uk/research/gr/person/pkt10
 
 @inst Kavli Institute for Cosmology, Cambridge (KICC)
 city: cambridge
 type: institute
 url: https://www.kicc.cam.ac.uk
 research: Vũ trụ học quan sát và lý thuyết (liên khoa IoA, Cavendish, DAMTP).
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.kicc.cam.ac.uk
-scope: Theo hồ sơ Quỹ Kavli, Wikipedia và danh bạ KICC.
+scope: Đủ 26 Academic staff và 46 Research staff theo danh bạ chính thức KICC (12/2026).
 
-#unit Ban giám đốc và nghiên cứu viên
+#unit KICC — Academic Staff
 kind: Nhóm nghiên cứu
-parent: Kavli Institute for Cosmology, Cambridge
-topics: Vũ trụ học và vật lý thiên văn liên ngành (Viện Thiên văn, Cavendish, DAMTP): vũ trụ sơ khai, thiên hà, hố đen, sóng hấp dẫn, ngoại hành tinh.
-url: https://www.kicc.cam.ac.uk
-src: https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: Anthony Challinor | Giám đốc (từ 09/2021) | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: Debora Sijacki | Phó giám đốc (theo Wikipedia) | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: James Alvey | Kavli Institute Senior Fellow (Sóng hấp dẫn) | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: James Rogers | Kavli Institute Senior Fellow (Ngoại hành tinh) | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: Lily Whitler | Kavli Institute Fellow | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: Minjung Park | Kavli Institute Fellow | https://www.kicc.cam.ac.uk/taxonomy/term/19
-p: Mark Ashdown | Principal Research Associate | https://www.kicc.cam.ac.uk/taxonomy/term/19
+topics: Vũ trụ học quan sát và lý thuyết, thiên hà sơ khai, sóng hấp dẫn.
+url: https://www.kicc.cam.ac.uk/people/academic-staff
+src: https://www.kicc.cam.ac.uk/people/academic-staff
+p: Daniel Baumann | Stephen W Hawking Professor of Cosmology | https://www.kicc.cam.ac.uk/people/daniel-baumann
+p: Boris Bolliet | Assistant Teaching Professor | https://www.kicc.cam.ac.uk/people/boris-bolliet
+p: Anthony Challinor | Professor of Cosmology and Astrophysics | https://www.kicc.cam.ac.uk/people/anthony-challinor
+p: Miles Cranmer | Assistant Professor in Data Intensive Science | https://www.kicc.cam.ac.uk/people/miles-cranmer
+p: Anne-Christine Davis | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/anne-christine-davis
+p: Eloy de Lera Acedo | Professor of Radio Astronomy STFC Ernest Rutherford Fellow Selwyn College Fellow | https://www.kicc.cam.ac.uk/people/eloy-de-lera-acedo
+p: George Efstathiou | Leverhulme Trust Emeritus Fellow | https://www.kicc.cam.ac.uk/people/george-efstathiou
+p: Anastasia Fialkov | UK representative on the SKA EoR/CD Science Working Group Board Member of the UK SKAO Science Committee Member of the Astronomy Advisory Panel | https://www.kicc.cam.ac.uk/people/anastasia-fialkov
+p: Steven Gratton | Associate Teaching Professor | https://www.kicc.cam.ac.uk/people/steven-gratton
+p: Boryana Hadzhiyska | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/boryana-hadzhiyska
+p: Martin Haehnelt | Professor of Cosmology and Astrophysics | https://www.kicc.cam.ac.uk/people/martin-haehnelt
+p: Will Handley | Professor of Cosmology | https://www.kicc.cam.ac.uk/people/will-handley
+p: Christopher (Chris) J. Moore PhD | Associate Professor | https://www.kicc.cam.ac.uk/people/christopher-chris-j-moore
+p: Anthony Lasenby | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/anthony-lasenby
+p: Roberto Maiolino | Professor of Experimental Astrophysics | https://www.kicc.cam.ac.uk/people/roberto-maiolino
+p: Kaisey Mandel | Professor of Astrostatistics and Data Science | https://www.kicc.cam.ac.uk/people/kaisey-mandel
+p: Sera Markoff | Plumian Professor of Astronomy and Experimental Philosophy | https://www.kicc.cam.ac.uk/people/sera-markoff
+p: Richard McMahon | Institute of Astronomy | https://www.kicc.cam.ac.uk/people/richard-mcmahon
+p: Lucy Oswald | Assistant Professor in Data Driven Radio Astronomy | https://www.kicc.cam.ac.uk/people/lucy-oswald
+p: Enrico Pajer | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/enrico-pajer
+p: Hiranya Peiris | Professor of Astrophysics (1909) | https://www.kicc.cam.ac.uk/people/hiranya-peiris
+p: E.P.S. Shellard | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/eps-shellard
+p: Blake Sherwin | Deputy Director, Kavli Institute for Cosmology, Cambridge | https://www.kicc.cam.ac.uk/people/blake-sherwin
+p: Debora Sijacki | Director, Kavli Institute for Cosmology, Cambridge | https://www.kicc.cam.ac.uk/people/debora-sijacki
+p: Ulrich Sperhake | Giáo sư / Giảng viên (Faculty) | https://www.kicc.cam.ac.uk/people/ulrich-sperhake
+p: Sandro Tacchella | Deputy Director, Kavli Institute for Cosmology, Cambridge Associate Professor of Extragalactic Astrophysics at the Department of Physics (Cavendish) | https://www.kicc.cam.ac.uk/people/sandro-tacchella
 
-#unit Giảng viên (trang Faculty, 12/2026)
+#unit KICC — Research Staff
 kind: Nhóm nghiên cứu
-parent: Kavli Institute for Cosmology, Cambridge
-topics: Giảng viên thuộc KICC (từ IoA, Cavendish, DAMTP).
-url: https://www.kicc.cam.ac.uk/directory/faculty
-src: https://www.kicc.cam.ac.uk/directory/faculty
-p: Eloy de Lera Acedo | Giáo sư (Professor of Radio Astronomy); STFC Ernest Rutherford Fellow | https://www.kicc.cam.ac.uk/directory/faculty
-p: George P Efstathiou | Giáo sư, Leverhulme Trust Emeritus Fellow | https://www.kicc.cam.ac.uk/directory/faculty
-p: Anastasia Fialkov | Giáo sư (Prof.), Royal Society University Research Fellow | https://www.kicc.cam.ac.uk/directory/faculty
-p: Will Handley | Phó giáo sư (Associate Professor) | https://www.kicc.cam.ac.uk/directory/faculty
-p: Kaisey Mandel | Giáo sư (Professor of Astrostatistics and Data Science) | https://www.kicc.cam.ac.uk/directory/faculty
-p: Richard G McMahon | Giáo sư (Plumian Professor of Astronomy and Experimental Philosophy) | https://www.kicc.cam.ac.uk/directory/faculty
-p: Sandro Tacchella | Trợ lý giáo sư (Assistant Professor in Extragalactic Astrophysics) | https://www.kicc.cam.ac.uk/directory/faculty
+topics: Nghiên cứu sau tiến sĩ và research fellows tại KICC.
+url: https://www.kicc.cam.ac.uk/people/research-staff
+src: https://www.kicc.cam.ac.uk/people/research-staff
+p: Maximilian Autenrieth | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/maximilian-autenrieth
+p: Mohammed Al-Badri | Research Associate | https://www.kicc.cam.ac.uk/people/mohammed-al-badri
+p: James Alvey | Kavli Institute Senior Fellow in Gravitational Waves | https://www.kicc.cam.ac.uk/people/james-alvey
+p: Dominic Anstey | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/dominic-anstey
+p: Mark Ashdown | Research Professor | https://www.kicc.cam.ac.uk/people/mark-ashdown
+p: Christopher Cain | Kavli Institute Senior Fellow | https://www.kicc.cam.ac.uk/people/christopher-cain
+p: Stefano Carniani | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/stefano-carniani
+p: Ricardo Chavez | CONACyT Fellow | https://www.kicc.cam.ac.uk/people/ricardo-chavez
+p: Nicholas Choustikov | Kavli Fellow | https://www.kicc.cam.ac.uk/people/nicholas-choustikov
+p: John Cumner | Reserch Associate | https://www.kicc.cam.ac.uk/people/john-cumner
+p: Francesco D'Eugenio | Research Associate | https://www.kicc.cam.ac.uk/people/francesco-deugenio
+p: Jaco de Swart | Marie Skłodowska-Curie Postdoctoral Fellow | https://www.kicc.cam.ac.uk/people/jaco-de-swart
+p: Sinan Deger | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/sinan-deger
+p: Aaron Do | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/aaron-do
+p: Madeleine Ginolin | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/madeleine-ginolin
+p: Matthew Grayling | Research Associate | https://www.kicc.cam.ac.uk/people/matthew-grayling
+p: Quentin Gueuning | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/quentin-gueuning
+p: Anik Halder | Research Associate | https://www.kicc.cam.ac.uk/people/anik-halder
+p: Anishya Harshan | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/anishya-harshan
+p: Emilie Hertig | Postdoctoral Research Associate | https://www.kicc.cam.ac.uk/people/emilie-hertig
+p: Natalie Hogg | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/natalie-hogg
+p: Jiamin Hou | Research Associate | https://www.kicc.cam.ac.uk/people/jiamin-hou
+p: Alex Jenkins | Gavin Boyle Fellow in Cosmology EPSRC Stephen Hawking Fellow | https://www.kicc.cam.ac.uk/people/alex-jenkins
+p: Gareth Jones | Postdoctoral Research Associate | https://www.kicc.cam.ac.uk/people/gareth-jones
+p: Lisa Kelsey | Leverhulme Early Career Fellow | https://www.kicc.cam.ac.uk/people/lisa-kelsey
+p: Christian Kirkham | Postdoctoral Research Associate | https://www.kicc.cam.ac.uk/people/christian-kirkham
+p: Timo Kist | Research Fellow | https://www.kicc.cam.ac.uk/people/timo-kist
+p: Aleksandra Kusiak | Research Assistant/Associate:CMB Cosmology | https://www.kicc.cam.ac.uk/people/aleksandra-kusiak
+p: Danial Langeroodi | Carlsberg Foundation Fellow | https://www.kicc.cam.ac.uk/people/danial-langeroodi
+p: Chris Lovell | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/chris-lovell
+p: Niall MacCrann | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/niall-maccrann
+p: Vijay Mahatma | Research Associate | https://www.kicc.cam.ac.uk/people/vijay-mahatma
+p: Fiona McCarthy | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/fiona-mccarthy
+p: Toshiya Namikawa | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/toshiya-namikawa
+p: Oscar Ohara | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.kicc.cam.ac.uk/people/oscar-ohara
+p: Lurdes Ondaro Mallea PhD | Research Associate | https://www.kicc.cam.ac.uk/people/lurdes-ondaro-mallea
+p: Minjung Park | Kavli Institute Fellow | https://www.kicc.cam.ac.uk/people/minjung-park
+p: Antti Rantala | Kavli Senior Fellow | https://www.kicc.cam.ac.uk/people/antti-rantala
+p: Bernardita Ried Guachalla | Postdoc | https://www.kicc.cam.ac.uk/people/bernardita-ried-guachalla
+p: James Rogers | Kavli Institute Senior Fellow in Exoplanets | https://www.kicc.cam.ac.uk/people/james-rogers
+p: Peter Sims | Assistant Research Professor | https://www.kicc.cam.ac.uk/people/peter-sims
+p: Albert Sneppen | Independent Research Fund Denmark Fellow | https://www.kicc.cam.ac.uk/people/albert-sneppen
+p: Stephen Thorp | Research Associate | https://www.kicc.cam.ac.uk/people/stephen-thorp
+p: Floor van Donkelaar | Herchel Smith Postdoctoral Fellow | https://www.kicc.cam.ac.uk/people/floor-van-donkelaar
+p: Lily Whitler | Kavli Institute Fellow | https://www.kicc.cam.ac.uk/people/lily-whitler
+p: Callum Witten | Research Associate | https://www.kicc.cam.ac.uk/people/callum-witten
 
 @inst Institute of Astronomy, University of Cambridge (IoA)
 city: cambridge
 type: university
 url: https://www.ast.cam.ac.uk/
 research: Vũ trụ học và CMB, thiên hà sớm và chuẩn tinh, khảo cổ học Ngân Hà và Gaia (trung tâm xử lý dữ liệu Gaia DPAC), ngoại hành tinh và khí quyển hành tinh, đĩa tiền hành tinh và đĩa mảnh vụn, hố đen và vật lý thiên văn năng lượng cao, sóng hấp dẫn, khoa học dữ liệu.
-coverage: partial
+coverage: full
 structure: Viện thuộc Khoa Vật lý thiên văn, Đại học Cambridge; gắn với Kavli Institute for Cosmology Cambridge (KICC); khoảng 205 người theo danh bạ.
 structureUrl: https://www.ast.cam.ac.uk/people
-scope: Gồm 15/21 giảng viên (faculty), đủ 5 giáo sư nghiên cứu và 15/62 nghiên cứu viên sau tiến sĩ theo danh bạ IoA (11/2026); các trang tiếp theo của danh bạ không mở được nên còn thiếu.
+scope: Đủ 21 Academic staff và 63 Research staff theo danh bạ chính thức IoA (12/2026).
 
-#unit Institute of Astronomy (IoA)
+#unit IoA — Academic Staff
 kind: Nhóm nghiên cứu
-parent: IoA Cambridge
 topics: Vũ trụ học, thiên hà, Gaia, ngoại hành tinh, đĩa tiền hành tinh, hố đen.
-url: https://research.ast.cam.ac.uk
-src: https://www.ast.cam.ac.uk/people
-p: Sera Markoff | Plumian Professor of Astronomy and Experimental Philosophy | https://www.ast.cam.ac.uk/people
-p: Vasily Belokurov | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Amy Bonsor | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Anthony Challinor | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Cathie Clarke | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Miles Cranmer | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Wyn Evans | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Anastasia Fialkov | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Boryana Hadzhiyska | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Martin Haehnelt | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Will Handley | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Nikku Madhusudhan | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Kaisey Mandel | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Richard McMahon | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Christopher Moore | Giảng viên (faculty) | https://www.ast.cam.ac.uk/people
-p: Francesca De Angeli | Giáo sư nghiên cứu | https://www.ast.cam.ac.uk/people
-p: Dafydd Wyn Evans | Giáo sư nghiên cứu | https://www.ast.cam.ac.uk/people
-p: Simon Hodgkin | Giáo sư nghiên cứu | https://www.ast.cam.ac.uk/people
-p: Floor van Leeuwen | Giáo sư nghiên cứu | https://www.ast.cam.ac.uk/people
-p: Nicholas Walton | Giáo sư nghiên cứu | https://www.ast.cam.ac.uk/people
-p: Saad Ahmed | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Mohammad Al Sad | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: James Alvey | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Maxmillian Autenrieth | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Elmé Breedt | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Patrick Burgess | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Giorgia Busso | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Christopher Cain | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Nicholas Choustikov | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Gregory Cooke | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Giuseppe D'Ago | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Sinan Deger | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Aaron Do | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Callum Fairbairn | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
-p: Marcelo Aron Fetzner Keniger | Nghiên cứu viên sau tiến sĩ | https://www.ast.cam.ac.uk/people
+url: https://www.ast.cam.ac.uk/people/academic-staff
+src: https://www.ast.cam.ac.uk/people/academic-staff
+p: Vasily Belokurov | Professor Of Astronomy | https://www.ast.cam.ac.uk/people/vasily-belokurov
+p: Amy Bonsor | Associate Professor | https://www.ast.cam.ac.uk/people/amy-bonsor
+p: Anthony Challinor | Professor of Cosmology and Astrophysics | https://www.ast.cam.ac.uk/people/anthony-challinor
+p: Cathie Clarke | Professor of Theoretical Astrophysics | https://www.ast.cam.ac.uk/people/cathie-clarke
+p: Miles Cranmer | Giáo sư / Giảng viên (Faculty) | https://www.ast.cam.ac.uk/people/miles-cranmer
+p: Wyn Evans | Professor of Astrophysics | https://www.ast.cam.ac.uk/people/wyn-evans
+p: Anastasia Fialkov | Professor of Astrophysics and Cosmology | https://www.ast.cam.ac.uk/people/anastasia-fialkov
+p: Boryana Hadzhiyska | Assistant Professor | https://www.ast.cam.ac.uk/people/boryana-hadzhiyska
+p: Martin Haehnelt | Professor of Cosmology and Astrophysics | https://www.ast.cam.ac.uk/people/martin-haehnelt
+p: Will Handley | Professor of Cosmology | https://www.ast.cam.ac.uk/people/will-handley
+p: Nikku Madhusudhan | Professor of Astrophysics and Exoplanetary Science | https://www.ast.cam.ac.uk/people/nikku-madhusudhan
+p: Kaisey Mandel | Professor of Astrostatistics & Data Science | https://www.ast.cam.ac.uk/people/kaisey-mandel
+p: Sera Markoff | Plumian Professor of Astronomy and Experimental Philosophy | https://www.ast.cam.ac.uk/people/sera-markoff
+p: Richard McMahon | Professor of Astronomy | https://www.ast.cam.ac.uk/people/richard-mcmahon
+p: Christopher Moore | Associate Professor | https://www.ast.cam.ac.uk/people/christopher-moore
+p: Ian Parry | Professor of Self-Aligning Space Optics | https://www.ast.cam.ac.uk/people/ian-parry
+p: Hiranya Peiris | Professor of Astrophysics (1909) | https://www.ast.cam.ac.uk/people/hiranya-peiris
+p: Oliver Shorttle | Professor of Natural Philosophy | https://www.ast.cam.ac.uk/people/oliver-shorttle
+p: Debora Sijacki | Professor of Astrophysics and Cosmology | https://www.ast.cam.ac.uk/people/debora-sijacki
+p: Christopher Tout | Professor of Stellar Evolution | https://www.ast.cam.ac.uk/people/christopher-tout
+p: Mark Wyatt | Professor of Astrophysics | https://www.ast.cam.ac.uk/people/mark-wyatt
+
+#unit IoA — Research Staff
+kind: Nhóm nghiên cứu
+topics: Nghiên cứu sau tiến sĩ và nghiên cứu viên tại IoA.
+url: https://www.ast.cam.ac.uk/people/research-staff
+src: https://www.ast.cam.ac.uk/people/research-staff
+p: Saad Ahmed | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/saad-ahmed
+p: Mohammad Al Sad | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/mohammad-al-sad
+p: James Alvey | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/james-alvey
+p: Maxmillian Autenrieth | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/maxmillian-autenrieth
+p: Elmé Breedt | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/elme-breedt
+p: Patrick Burgess | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/patrick-burgess
+p: Giorgia Busso | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/giorgia-busso
+p: Christopher Cain | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/christopher-cain
+p: Nicholas Choustikov | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/nicholas-choustikov
+p: Gregory Cooke | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/gregory-cooke
+p: Giuseppe D'Ago | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/giuseppe-dago
+p: Sinan Deger | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/sinan-deger
+p: Aaron Do | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/aaron-do
+p: Dafydd Wyn Evans | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/dafydd-wyn-evans
+p: Callum Fairbairn | Royal Society Dorothy Hodgkin Research Fellow | https://www.ast.cam.ac.uk/people/callum-fairbairn
+p: Marcelo Aron Fetzner Keniger | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/marcelo-aron-fetzner-keniger
+p: Dominic Ford | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/dominic-ford
+p: Madeleine Ginolin | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/madeleine-ginolin
+p: Eduardo González Solares | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/eduardo-gonzalez-solares
+p: Dhanya Gopalakrishnan Nair | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/dhanya-gopalakrishnan-nair
+p: Matthew Grayling | Research Associate | https://www.ast.cam.ac.uk/people/matthew-grayling
+p: Anik Halder | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/anik-halder
+p: Diana Harrison | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/diana-harrison
+p: Emilie Hertig | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/emilie-hertig
+p: Simon Hodgkin | Principal Research Associate | https://www.ast.cam.ac.uk/people/simon-hodgkin
+p: Natalie Hogg | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/natalie-hogg
+p: David Homan | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/david-homan
+p: Jonathan Irwin | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/jonathan-irwin
+p: Gurjeet Jagwani | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/gurjeet-jagwani
+p: Alexander Jenkins | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/alexander-jenkins
+p: Mingjie Jian | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/mingjie-jian
+p: Lisa Kelsey | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/lisa-kelsey
+p: Timo Kist | Rubicon Research Fellow | https://www.ast.cam.ac.uk/people/timo-kist
+p: Ola (Aleksandra) Kusiak | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/ola-aleksandra-kusiak
+p: Cristiano Longarini | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/cristiano-longarini
+p: Christopher Lovell | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/christopher-lovell
+p: Fiona McCarthy | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/fiona-mccarthy
+p: Chris Meadows | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/chris-meadows
+p: David Murphy | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/david-murphy
+p: Pooneh Nazari | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/pooneh-nazari
+p: Michael Nedzelsky | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/michael-nedzelsky
+p: Harrison Nicholls | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/harrison-nicholls
+p: Lurdes Ondaro | Postdoctoral researcher | https://www.ast.cam.ac.uk/people/lurdes-ondaro
+p: Paul Osborne | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/paul-osborne
+p: Jaymie Phillips | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/jaymie-phillips
+p: Antti Rantala | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/antti-rantala
+p: Bernardita Ried Guachalla | Postdoctoral researcher | https://www.ast.cam.ac.uk/people/bernardita-ried-guachalla
+p: Marco Riello | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/marco-riello
+p: Guy Rixon | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/guy-rixon
+p: James Rogers | Kavli Institute Senior Fellow in Exoplanets | https://www.ast.cam.ac.uk/people/james-rogers
+p: Daniela Ruz-Mieres | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/daniela-ruz-mieres
+p: Lalitha Sairam | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/lalitha-sairam
+p: Nikhil Sarin | Kavli Senior Fellow | https://www.ast.cam.ac.uk/people/nikhil-sarin
+p: Leigh Smith | Senior Research Associate | https://www.ast.cam.ac.uk/people/leigh-smith
+p: Elisabeth Sola | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/elisabeth-sola
+p: Maximilian Sommer | Research Associate | https://www.ast.cam.ac.uk/people/maximilian-sommer
+p: Stephen Thorp | Research Associate | https://www.ast.cam.ac.uk/people/stephen-thorp
+p: Madalina Tudorache | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/madalina-tudorache
+p: Floor van Donkelaar | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/floor-van-donkelaar
+p: Austen Wallis | Research Assistant in Exoplanetary Remote Sensing and Data Science | https://www.ast.cam.ac.uk/people/austen-wallis
+p: Craig Walton | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/craig-walton
+p: Tristan Whitmarsh | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/tristan-whitmarsh
+p: Jamie Williams | Nghiên cứu sau tiến sĩ (Postdoc) | https://www.ast.cam.ac.uk/people/jamie-williams
 
 @inst Durham Astronomy (Department of Physics, Durham University)
 city: durham
@@ -1930,48 +2111,161 @@ city: oxford
 type: university
 url: https://www.physics.ox.ac.uk/research/subdepartment/astrophysics
 research: Vũ trụ học (CMB, Simons Observatory, cấu trúc quy mô lớn), thiên hà và động lực học (MUSE, HARMONI cho ELT, JWST), thiên văn vô tuyến và hiện tượng thoáng qua (MeerKAT, SKA), ngoại hành tinh và khí quyển hành tinh, hố đen và tia phản lực, khoa học công dân (Zooniverse), vật lý thiên văn lý thuyết.
-coverage: partial
+coverage: full
 structure: Phân bộ Vật lý thiên văn thuộc Khoa Vật lý, Đại học Oxford; trưởng phân bộ Rob Fender.
 structureUrl: https://www.physics.ox.ac.uk/our-people?theme=29
-scope: Chỉ một phần: các giảng viên đọc được trong danh sách học thuật (A–M) và trang đầu của danh bạ chủ đề Thiên văn và Vật lý thiên văn; danh bạ phân trang dài nên chưa lấy hết.
+scope: Đủ toàn bộ danh bạ chủ đề Astrophysics (theme=29, 145 hồ sơ gồm giảng viên, nghiên cứu sau tiến sĩ, khách mời và NCS) tại Đại học Oxford (12/2026).
 
 #unit Astrophysics
 kind: Nhóm nghiên cứu
-parent: Oxford Astrophysics
 topics: Vũ trụ học, thiên hà, thiên văn vô tuyến, ngoại hành tinh, hố đen.
 url: https://www.physics.ox.ac.uk/our-people?theme=29
 src: https://www.physics.ox.ac.uk/our-people?theme=29
-p: Rob Fender | Giáo sư; trưởng phân bộ Vật lý thiên văn | https://www.physics.ox.ac.uk/our-people?subdept=5
-p: Suzanne Aigrain | Giảng viên | https://www.physics.ox.ac.uk/our-people/aigrain
-p: David Alonso | Giảng viên | https://www.physics.ox.ac.uk/our-people?theme=29
-p: Jayne Birkby | Giảng viên | https://www.physics.ox.ac.uk/our-people/birkby
-p: Katherine Blundell | Giảng viên | https://www.physics.ox.ac.uk/our-people/blundell
-p: Andrew Bunker | Giảng viên | https://www.physics.ox.ac.uk/our-people/bunker
-p: Martin Bureau | Giảng viên | https://www.physics.ox.ac.uk/our-people/bureau
-p: Michele Cappellari | Giảng viên | https://www.physics.ox.ac.uk/our-people/cappellari
-p: Garret Cotter | Giảng viên | https://www.physics.ox.ac.uk/our-people/cotter
-p: Gavin Dalton | Giảng viên | https://www.physics.ox.ac.uk/our-people/dalton
-p: Roger Davies | Giảng viên | https://www.physics.ox.ac.uk/our-people/davies
-p: Julien Devriendt | Giảng viên | https://www.physics.ox.ac.uk/our-people/devriendt
-p: Pedro Ferreira | Giảng viên | https://www.physics.ox.ac.uk/our-people?theme=29
-p: Matt Jarvis | Giảng viên | https://www.physics.ox.ac.uk/our-people/jarvis
-p: Michael Jones | Giảng viên | https://www.physics.ox.ac.uk/our-people?theme=29
-p: Aris Karastergiou | Giảng viên | https://www.physics.ox.ac.uk/our-people/karastergiou
-p: Bence Kocsis | Giảng viên | https://www.physics.ox.ac.uk/our-people/kocsis
-p: Chris Lintott | Giảng viên | https://www.physics.ox.ac.uk/our-people/lintott
-p: John Magorrian | Giảng viên | https://www.physics.ox.ac.uk/our-people/magorrian
-p: Steven Balbus (giáo sư danh dự) | Giảng viên | https://www.physics.ox.ac.uk/our-people?theme=29
-p: Sara Maleubre Molinero | Nghiên cứu viên | https://www.physics.ox.ac.uk/our-people/maleubremolinero
-p: Alex Andersson | Nghiên cứu viên | https://www.physics.ox.ac.uk/our-people/andersson
-p: Josu Aurrekoetxea | Nghiên cứu viên | https://www.physics.ox.ac.uk/our-people/aurrekoetxea
-p: Deaglan Bartlett | Nghiên cứu viên | https://www.physics.ox.ac.uk/our-people/bartlett
-p: Pablo Bilbao | Nghiên cứu viên | https://www.physics.ox.ac.uk/our-people/bilbao
-p: Lana Alabbasi | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/alabbasi
-p: John Allen | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/johnallen
-p: Aikya Banerjee | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/aikyabanerjee
-p: Sally Blumenthal | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/blumenthal
-p: Alexander Boone | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/boonea
-p: Maria Carranza Escudero | Nghiên cứu sinh | https://www.physics.ox.ac.uk/our-people/carranzaescudero
+p: Pal Aggarwal | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/aggarwal
+p: Suzanne Aigrain | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/aigrain
+p: Lana Alabbasi | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/alabbasi
+p: John Allen | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/johnallen
+p: Alex Andersson | Nghiên cứu sau tiến sĩ (Postdoctoral Fellow) | https://www.physics.ox.ac.uk/our-people/andersson
+p: Alisa Apreleva Kolomeytseva | Artist-Researcher and Creative Science Communicator | https://www.physics.ox.ac.uk/our-people/aprelevakolomeytseva
+p: Josu Aurrekoetxea | Nghiên cứu sau tiến sĩ (Beecroft Fellow and eJRF at The Queen's College) | https://www.physics.ox.ac.uk/our-people/aurrekoetxea
+p: Michael Backes | Khách mời (Research Chair (UNAM) & Visitor (Oxford)) | https://www.physics.ox.ac.uk/our-people/backesm
+p: Steven Balbus | Danh dự (Emeritus Savilian Professor) | https://www.physics.ox.ac.uk/our-people/balbus
+p: Aikya Banerjee | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/aikyabanerjee
+p: Oscar Barragan Villanueva | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/barragan
+p: Deaglan Bartlett | Nghiên cứu sau tiến sĩ (Career Development Fellow in Astrophysics) | https://www.physics.ox.ac.uk/our-people/bartlett
+p: Pablo Bilbao | Nghiên cứu sau tiến sĩ (Leverhulme-Peierls Fellow) | https://www.physics.ox.ac.uk/our-people/bilbao
+p: Jayne Birkby | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/birkby
+p: Sally Blumenthal | Postgraduate | https://www.physics.ox.ac.uk/our-people/blumenthal
+p: Katherine Blundell | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/blundell
+p: Tjarda Boekholt | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/boekholt
+p: Alexander Boone | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/boonea
+p: Micah Bowles | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/bowlesm
+p: Joe Bright | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/bright
+p: Andrew Bunker | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/bunker
+p: Martin Bureau | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/bureau
+p: Michele Cappellari | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/cappellari
+p: Maria Carranza Escudero | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/carranzaescudero
+p: Bastien Carreres | Nghiên cứu sau tiến sĩ (Marie Curie Fellow) | https://www.physics.ox.ac.uk/our-people/carreres
+p: Guangwen Chen | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/guangwenchen
+p: Jacopo Chevallard | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/chevellard
+p: Garret Cotter | Giáo sư / Giảng viên (Professor of Physics) | https://www.physics.ox.ac.uk/our-people/cotter
+p: Will Coulton | Nghiên cứu sau tiến sĩ (Ernest Rutherford Fellow) | https://www.physics.ox.ac.uk/our-people/williamcoulton
+p: Fraser Cowie | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/cowie
+p: Steve Croft | Senior Researcher, Breakthrough Listen | https://www.physics.ox.ac.uk/our-people/crofts
+p: Mark Cunningham | AIT Engineer | https://www.physics.ox.ac.uk/our-people/cunningham
+p: Gavin Dalton | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/dalton
+p: Roger Davies | Danh dự (Emeritus Wetton Professor) | https://www.physics.ox.ac.uk/our-people/davies
+p: David DeBoer | Researcher | https://www.physics.ox.ac.uk/our-people/deboer
+p: Harry Desmond | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/desmond
+p: Julien Devriendt | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/devriendt
+p: Pandora Dominiak | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant with the WISDOM project) | https://www.physics.ox.ac.uk/our-people/dominiak
+p: Gareth Dorrian | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/dorrian
+p: George Dransfield | JRF - Magdalen College | https://www.physics.ox.ac.uk/our-people/dransfield
+p: Charlotte Eades | Nghiên cứu sinh (Grad Students) | https://www.physics.ox.ac.uk/our-people/eades
+p: Rory Evans | Space Optomechanical Design Lead | https://www.physics.ox.ac.uk/our-people/evansr
+p: Rob Fender | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/fender
+p: Vanessa Ferraro-Wood | HARMONI Project Administrator | https://www.physics.ox.ac.uk/our-people/ferraro-wood
+p: Guy Flint | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/flintg
+p: Ismael Garcia Bernete | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/garcia-bernete
+p: Isabel Gerrard | Technosignature Researcher | https://www.physics.ox.ac.uk/our-people/gerrard
+p: James Gillanders | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/gillanders
+p: Yonadav Barry Ginat | Nghiên cứu sau tiến sĩ (Royal Commission for the Exhibition 1851 and Branco Weiss Research Fellow) | https://www.physics.ox.ac.uk/our-people/ginat
+p: Emma Godden | Nghiên cứu sau tiến sĩ (Postdoctoral Data Scientist for the Global Jet Watch) | https://www.physics.ox.ac.uk/our-people/godden
+p: Namrah Habib | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Space Instrumentation) | https://www.physics.ox.ac.uk/our-people/habibn
+p: Catherine Hale | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/hale
+p: Peter Hatfield | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/hatfield
+p: Ian Heywood | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/heywood
+p: Philip Holloway | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/hollowayp
+p: Jordan Iga | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/iga
+p: Matt Jarvis | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/jarvis
+p: Sophie Jewell | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/jewell
+p: Seoyoung Lyla Jung | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher in Galaxy Evolution with MIGHTEE) | https://www.physics.ox.ac.uk/our-people/jungs
+p: Wei-Bo Kao | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/kao
+p: Aris Karastergiou | Nghiên cứu sau tiến sĩ (Professor of Astrophysics and Fellow at St Edmund Hall) | https://www.physics.ox.ac.uk/our-people/karastergiou
+p: Ildar Khabibullin | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/khabibullin
+p: Jinhyub Kim | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/kimj
+p: Baptiste Klein | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/kleinb
+p: Nikita Klimovich | PDRA in Superconducting Quantum Detectors | https://www.physics.ox.ac.uk/our-people/klimovich
+p: Bence Kocsis | Giáo sư / Giảng viên (Associate Professor of Theoretical Astrophysics) | https://www.physics.ox.ac.uk/our-people/kocsis
+p: Ian Lewis | Instrument Scientist | https://www.physics.ox.ac.uk/our-people/lewisi
+p: Chris Lintott | Giáo sư / Giảng viên (Professor of Astrophysics and Citizen Science Lead) | https://www.physics.ox.ac.uk/our-people/lintott
+p: Chang Liu | Nghiên cứu sau tiến sĩ (Hintze Fellow) | https://www.physics.ox.ac.uk/our-people/changliu
+p: Zujia Lu | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.physics.ox.ac.uk/our-people/luz
+p: John Magorrian | Giáo sư / Giảng viên (Associate Professor of Theoretical Astrophysics) | https://www.physics.ox.ac.uk/our-people/magorrian
+p: Siddharth Maharana | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/maharana
+p: Mei Ting Mak | Nghiên cứu sau tiến sĩ (Croucher Fellow) | https://www.physics.ox.ac.uk/our-people/makm
+p: Sara Maleubre Molinero | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/maleubremolinero
+p: James Matthews | Nghiên cứu sau tiến sĩ (Royal Society University Research Fellow) | https://www.physics.ox.ac.uk/our-people/matthewsj
+p: Jake Mendelsohn | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/mendelsohn
+p: John Miller | Nghiên cứu sau tiến sĩ (Honorary Research Fellow) | https://www.physics.ox.ac.uk/our-people/millerj
+p: Lance Miller | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/miller
+p: Roya Mohayaee | Prof | https://www.physics.ox.ac.uk/our-people/mohayaee
+p: Alexander Mushtukov | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/mushtukov
+p: Harrison Nicholls | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/nichollsh
+p: Lucy Oswald | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/oswald
+p: Vivien Parmentier | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/parmentier
+p: Coral Pillay | Nghiên cứu sinh (Graduate Students) | https://www.physics.ox.ac.uk/our-people/pillay
+p: Michele Piscitelli | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/piscitelli
+p: Adriano Poci | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/poci
+p: Anastasia Ponomareva | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/ponomareva
+p: Bettina Posselt | Giáo sư / Giảng viên (Research Scientist / Affiliate Associate Research Professor (PSU)) | https://www.physics.ox.ac.uk/our-people/posselt
+p: Kaustubh Rajwade | Senior Researcher / Principal RSE-Physics | https://www.physics.ox.ac.uk/our-people/rajwade
+p: Shilpa Ranchod | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/ranchod
+p: Lauren Rhodes | Nghiên cứu sau tiến sĩ (TSI Postdoctoral Research Fellow) | https://www.physics.ox.ac.uk/our-people/rhodes
+p: Dimitra Rigopoulou | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/rigopoulou
+p: Patrick Roche | Giáo sư / Giảng viên (Professor of Physics) | https://www.physics.ox.ac.uk/our-people/rochep
+p: Brian Rogers | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/rogersb
+p: Jake Rule | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/rule
+p: Katherine Savard | PDRA | https://www.physics.ox.ac.uk/our-people/savard
+p: Aayush Saxena | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/saxenaa
+p: Ellen Schallig | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/schallig
+p: Alexander Schekochihin | Giáo sư / Giảng viên (Professor of Theoretical Physics, Head of Theoretical Astrophysics and Plasma Physics Group) | https://www.physics.ox.ac.uk/our-people/schekochihin
+p: Charles Sharpe | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/sharpe
+p: Andrew Siemion | Giáo sư / Giảng viên (Director of Breakthrough Listen Oxford Hub) | https://www.physics.ox.ac.uk/our-people/siemion
+p: Stephen Smartt | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/smartt
+p: Becky Smethurst | Nghiên cứu sau tiến sĩ (Royal Astronomical Society Research Fellow) | https://www.physics.ox.ac.uk/our-people/smethurst
+p: Graeme Smith | Giáo sư / Giảng viên (Stipendiary Lecturer) | https://www.physics.ox.ac.uk/our-people/smithg
+p: Kenneth Smith | Research Software Engineer | https://www.physics.ox.ac.uk/our-people/kennethsmith
+p: Anton Sokolov | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/sokolov
+p: Thomas Spieksma | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/spieksma
+p: Chiara Spiniello | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/spiniello
+p: Shubham Srivastav | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/srivastav
+p: Heloise Stevance | Nghiên cứu sau tiến sĩ (Schmidt AI in Science Fellow) | https://www.physics.ox.ac.uk/our-people/stevance
+p: Richard Stiskalek | Nghiên cứu sau tiến sĩ (Career Development Research Fellow, St John's College; Hintze Prize Fellow in Cosmology) | https://www.physics.ox.ac.uk/our-people/stiskalek
+p: Fiorenzo Stoppa | Nghiên cứu sau tiến sĩ (Royal Society Newton International Fellow) | https://www.physics.ox.ac.uk/our-people/stoppa
+p: Anatole Storck | Nghiên cứu sinh (DPhil student in Astrophysics) | https://www.physics.ox.ac.uk/our-people/storck
+p: Chen Su | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Cosmology) | https://www.physics.ox.ac.uk/our-people/suc
+p: Geert Jan Talens | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/talens
+p: Boon Kok Tan | Senior Researcher | https://www.physics.ox.ac.uk/our-people/tanb
+p: Xianyu Tan | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/tanx
+p: Angela Taylor | Giáo sư / Giảng viên (Professor of Experimental Astrophysics) | https://www.physics.ox.ac.uk/our-people/taylora
+p: Jake Taylor | Nghiên cứu sau tiến sĩ (Glasstone Fellow) | https://www.physics.ox.ac.uk/our-people/jaketaylor
+p: Matthias Tecza | Senior Astrophysics Scientist Specialist | https://www.physics.ox.ac.uk/our-people/tecza
+p: Caroline Terquem | Giáo sư / Giảng viên (Professor of Physics) | https://www.physics.ox.ac.uk/our-people/terquem
+p: Niranjan Thatte | Giáo sư / Giảng viên (Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/thatte
+p: Nijin Thykkathu | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/thykkathu
+p: Selcuk Topal | Khách mời (Academic Visitor) | https://www.physics.ox.ac.uk/our-people/topal
+p: Madalina Tudorache | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/tudorache
+p: Jane Turner | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/turnerj
+p: Jack Tweddle | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/tweddle
+p: Dmitri Uzdensky | Giáo sư / Giảng viên (Professor of Theoretical Physics) | https://www.physics.ox.ac.uk/our-people/uzdensky
+p: Rohan Varadaraj | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/varadaraj
+p: Andreea Varasteanu | Nghiên cứu sinh (Graduate student) | https://www.physics.ox.ac.uk/our-people/varasteanu
+p: Aprajita Verma | Giáo sư / Giảng viên (Asssociate Professor of Astrophysics) | https://www.physics.ox.ac.uk/our-people/verma
+p: Maria Vincenzi | Giáo sư / Giảng viên (Associate Professorship / Professorship in Astrophysics) | https://www.physics.ox.ac.uk/our-people/vincenzi
+p: Sebastian Von Hausegger | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/vonhausegger
+p: Jonah Wagenveld | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Data processing for the MIGHTEE survey) | https://www.physics.ox.ac.uk/our-people/wagenveld
+p: Gilles Weymann-Despres | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant - CMB) | https://www.physics.ox.ac.uk/our-people/weymann-despres
+p: Henry Whitehead | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/whiteheadh
+p: Imogen Whittam | Nghiên cứu sau tiến sĩ (Hintze Fellow) | https://www.physics.ox.ac.uk/our-people/whittam
+p: Thomas Williams | Khách mời (Visitor) | https://www.physics.ox.ac.uk/our-people/thomaswilliams
+p: Kevin Wolz | PDRA in Cosmic Microwave Background Research (Simons Observatory:UK Project) | https://www.physics.ox.ac.uk/our-people/wolz
+p: Callan Wood | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Very High Angular Resolution Astrophysics) | https://www.physics.ox.ac.uk/our-people/callanwood
+p: Wenkang Xin | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/xinw
+p: Nancy Yang | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/yangn
+p: Bohan Yue | Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant) | https://www.physics.ox.ac.uk/our-people/yueb
+p: Maximilian Zemsch | Nghiên cứu sinh (Graduate Student) | https://www.physics.ox.ac.uk/our-people/zemsch
+p: Hengyue Zhang | Nghiên cứu sinh (Grad Student) | https://www.physics.ox.ac.uk/our-people/hengyuezhang
 
 @inst Institute of Cosmology and Gravitation (ICG), University of Portsmouth
 city: portsmouth

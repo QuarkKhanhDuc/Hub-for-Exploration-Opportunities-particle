@@ -170,10 +170,10 @@
      "type": "university",
      "research": "Vũ trụ học, hình thành sao và hành tinh, thiên hà; nhóm plasma không gian và từ quyển.",
      "url": "https://www.imperial.ac.uk/astrophysics/",
-     "coverage": "leaders",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.imperial.ac.uk/astrophysics/",
-     "scopeNote": "Theo trang thành viên nhóm Vật lý thiên văn Imperial.",
+     "scopeNote": "Tổng hợp đầy đủ danh sách Academic staff, Research staff và thành viên từ trang chính thức Imperial Astrophysics (12/2026).",
      "units": [
       {
        "name": "Trưởng nhóm và giảng viên",
@@ -2832,7 +2832,7 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.birmingham.ac.uk/research/gravitational-wave",
-     "scopeNote": "Gồm nhóm Extragalactic và Solar & Stellar (11/2026); nhóm sóng hấp dẫn chưa lấy.",
+     "scopeNote": "Gồm nhóm Extragalactic và Solar & Stellar (11/2026); đã bổ sung nhân sự nghiên cứu nhóm Gravitational Wave Astronomy (12/2026).",
      "units": [
       {
        "name": "Extragalactic Astronomy + Solar & Stellar Physics",
@@ -3107,6 +3107,113 @@
         ],
         "sources": [
          "https://birmingham.ac.uk/research/activity/physics/astronomy/solar-and-stellar/staff"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Gravitational Wave Astronomy — Research Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Sóng hấp dẫn (LIGO/Virgo/KAGRA, LISA), thiết bị giao thoa kế và phân tích dữ liệu.",
+       "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Swetha Bhagwat",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Stephen Hawking Fellow)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Paul Brook",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Christian Chapman-Bird",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Artemiy Dmitriev",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Yan Gao",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Antoine Klein",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Panagiota Kolitsidou",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Hannah Middleton",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Debnandini Mukherjee",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Krishnendu Naderi Varium",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Leonid Prokhorov",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Khun Sang Phukon",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Jiri Smetana",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (George)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Vaibhav Tiwari",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Amit Ubhi",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Julian Westerweck",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Christopher Whittall",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         },
+         {
+          "name": "Tianliang Yan",
+          "role": "Nghiên cứu sau tiến sĩ / Nghiên cứu viên (Research Staff)",
+          "url": "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy/our-people"
         ],
         "note": "",
         "checked": "2026-11-28"
@@ -5186,63 +5293,128 @@
      "type": "university",
      "research": "Thiên văn vô tuyến, ngoại hành tinh, vũ trụ học quan sát.",
      "url": "https://www.astro.phy.cam.ac.uk",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.astro.phy.cam.ac.uk",
-     "scopeNote": "Theo trang chủ đề Vật lý thiên văn của Khoa Vật lý; không tìm thấy tên trưởng nhóm.",
+     "scopeNote": "Đủ 21 giảng viên / nhà khoa học theo trang People (theme=astrophysics, cả 2 trang) của Cavendish Laboratory (12/2026).",
      "units": [
       {
-       "name": "Giáo sư được nêu tên",
+       "name": "Cavendish Astrophysics — Faculty & Research Staff",
        "kind": "Nhóm nghiên cứu",
-       "parent": "University of Cambridge",
-       "topics": "Vật lý thiên văn thực nghiệm và thiên văn vô tuyến: hình thành hệ hành tinh, nguồn gốc sự sống, thiên hà và hố đen, vũ trụ học 21 cm; Trung tâm Battcock, đài MRAO.",
-       "url": "https://www.astro.phy.cam.ac.uk",
+       "parent": "",
+       "topics": "Thiên văn vô tuyến, ngoại hành tinh, vũ trụ học quan sát và thiết bị thiên văn.",
+       "url": "https://www.phy.cam.ac.uk/people/?theme=astrophysics",
        "researchers": {
         "people": [
          {
-          "name": "Christopher Haniff",
-          "role": "Giáo sư Vật lý",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Mark Ashdown",
+          "role": "Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-mark-ashdown/"
          },
          {
-          "name": "Michael Hobson",
-          "role": "Giáo sư Vật lý thiên văn",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Boris Bolliet",
+          "role": "Associate Teaching Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-boris-bolliet/"
          },
          {
-          "name": "Roberto Maiolino",
-          "role": "Giáo sư Vật lý thiên văn thực nghiệm",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "David Buscher",
+          "role": "Professor of Astronomical Instrumentation",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-david-buscher/"
          },
          {
-          "name": "Bojan Nikolic",
-          "role": "Chưa rõ — giáo sư nghiên cứu",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Jeremy Coles",
+          "role": "Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-jeremy-coles/"
          },
          {
           "name": "Eloy de Lera Acedo",
-          "role": "Giáo sư, hướng dẫn nhóm vũ trụ học 21 cm",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "role": "Professor of Radio Astronomy",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-eloy-de-lera-acedo/"
          },
          {
-          "name": "Paul Alexander",
-          "role": "Giáo sư danh dự",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Fred Dulwich",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-fred-dulwich/"
          },
          {
-          "name": "Anthony Lasenby",
-          "role": "Giáo sư danh dự",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Quentin Gueuning",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-quentin-gueuning/"
          },
          {
-          "name": "John Richer",
-          "role": "Giáo sư danh dự",
-          "url": "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+          "name": "Christopher Haniff",
+          "role": "Professor of Physics",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-christopher-haniff/"
+         },
+         {
+          "name": "Michael Hobson",
+          "role": "University Professor in Astrophysics",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-michael-hobson/"
+         },
+         {
+          "name": "Lisa Jardine-Wright",
+          "role": "Teaching Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-lisa-jardine-wright/"
+         },
+         {
+          "name": "Roberto Maiolino",
+          "role": "Professor of Experimental Astrophysics",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-roberto-maiolino/"
+         },
+         {
+          "name": "Bojan Nikolic",
+          "role": "Research Professor Grade 11",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-bojan-nikolic/"
+         },
+         {
+          "name": "Lucy Oswald",
+          "role": "Assistant Professor in Data Driven Radio Astronomy",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-lucy-oswald/"
+         },
+         {
+          "name": "Didier Queloz",
+          "role": "Jacksonian Professor of Natural Philosophy",
+          "url": "https://www.phy.cam.ac.uk/profile/prof-didier-queloz/"
+         },
+         {
+          "name": "Paul Rimmer",
+          "role": "Assistant Professor of Experimental Astrophysics",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-paul-rimmer/"
+         },
+         {
+          "name": "Peter Sims",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-peter-sims/"
+         },
+         {
+          "name": "Vladislav Stolyarov",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-vladislav-stolyarov/"
+         },
+         {
+          "name": "Sandro Tacchella",
+          "role": "Associate Professor of Extragalactic Astrophysics",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-sandro-tacchella/"
+         },
+         {
+          "name": "Samantha Thompson",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-samantha-thompson/"
+         },
+         {
+          "name": "Charles Walker",
+          "role": "Senior Research Associate",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-charles-walker/"
+         },
+         {
+          "name": "John Young",
+          "role": "Assistant Research Professor",
+          "url": "https://www.phy.cam.ac.uk/profile/dr-john-young/"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.phy.cam.ac.uk/job/research-associate-in-galaxy-formation-and-evolution-fixed-term-2/"
+         "https://www.phy.cam.ac.uk/people/?theme=astrophysics"
         ],
         "note": "",
         "checked": "2026-11-28"
@@ -5256,68 +5428,222 @@
      "type": "university",
      "research": "Vũ trụ học lý thuyết, thuyết tương đối rộng, sóng hấp dẫn, vật lý thiên văn lý thuyết.",
      "url": "https://www.damtp.cam.ac.uk",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.damtp.cam.ac.uk",
-     "scopeNote": "Theo trang nhóm và danh bạ DAMTP.",
+     "scopeNote": "Đủ thành viên Academic Staff (18), Research Staff (10) và Emeritus Staff (5) của nhóm Relativity and Gravitation, DAMTP (12/2026).",
      "units": [
       {
-       "name": "Trưởng nhóm và giảng viên",
+       "name": "Relativity & Gravitation — Academic Staff",
        "kind": "Nhóm nghiên cứu",
-       "parent": "University of Cambridge",
-       "topics": "Nhóm Tương đối và Hấp dẫn (lập 1961, từng do Stephen Hawking dẫn dắt): hấp dẫn lượng tử, lỗ đen, sóng hấp dẫn, vũ trụ học, lạm phát, bức xạ nền vi sóng, tương đối số; vận hành siêu máy tính COSMOS.",
-       "url": "https://www.damtp.cam.ac.uk",
+       "parent": "",
+       "topics": "Thuyết tương đối rộng, vũ trụ học lý thuyết, sóng hấp dẫn, hố đen.",
+       "url": "https://www.damtp.cam.ac.uk/research/gr/people/academic",
        "researchers": {
         "people": [
          {
-          "name": "Paul Shellard",
-          "role": "Trưởng nhóm",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "name": "Daniel Baumann",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/db275"
          },
          {
-          "name": "Anthony Challinor",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "name": "Anthony David Challinor",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/adc1000"
+         },
+         {
+          "name": "Miles Cranmer",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/mc2473"
          },
          {
           "name": "Mihalis Dafermos",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
-         },
-         {
-          "name": "Daniel Baumann",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/md384"
          },
          {
           "name": "Maciej Dunajski",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/md327"
          },
          {
-          "name": "Enrico Pajer",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "name": "James Robert Fergusson",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/jf334"
          },
          {
-          "name": "Steven Gratton",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "name": "Steven Thomas Gratton",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/stg20"
          },
          {
-          "name": "James Fergusson",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "name": "Sean Hartnoll",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/sah40"
          },
          {
           "name": "Chris Moore",
-          "role": "Giảng viên nhóm Tương đối và Hấp dẫn",
-          "url": "https://www.damtp.cam.ac.uk/people"
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/cjm96"
+         },
+         {
+          "name": "Peter O'Donnell",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/po242"
+         },
+         {
+          "name": "Enrico Pajer",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/ep551"
+         },
+         {
+          "name": "Harvey Reall",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/hsr1000"
+         },
+         {
+          "name": "Jorge E Santos",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/jss55"
+         },
+         {
+          "name": "Edward Paul Scott Shellard",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/eps1"
+         },
+         {
+          "name": "Blake Sherwin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/bds30"
+         },
+         {
+          "name": "Ulrich Sperhake",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/us248"
+         },
+         {
+          "name": "Claude Warnick",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/cmw50"
+         },
+         {
+          "name": "Stav Zalel",
+          "role": "Giảng viên / Nghiên cứu viên (Faculty)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/sz435"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.damtp.cam.ac.uk/people"
+         "https://www.damtp.cam.ac.uk/research/gr/people/academic"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Relativity & Gravitation — Research Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ và nghiên cứu viên nhóm Relativity & Gravitation.",
+       "url": "https://www.damtp.cam.ac.uk/research/gr/people/research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrian Ka-Wai Chung",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/kwc43"
+         },
+         {
+          "name": "Nina Elmer",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/nme24"
+         },
+         {
+          "name": "Alessandro Favero",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/af940"
+         },
+         {
+          "name": "Lorenzo Gavassino",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/lg797"
+         },
+         {
+          "name": "Alexander Jenkins",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/acj46"
+         },
+         {
+          "name": "Sarah Libanore",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/sl2412"
+         },
+         {
+          "name": "Niall MacCrann",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/nm746"
+         },
+         {
+          "name": "Lucas Makinen",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/tlm41"
+         },
+         {
+          "name": "Payel Mukhopadhyay",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/pm858"
+         },
+         {
+          "name": "Inigo Zubeldia Lafuente",
+          "role": "Nghiên cứu sau tiến sĩ / Research Associate",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/iz221"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.damtp.cam.ac.uk/research/gr/people/research"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Relativity & Gravitation — Emeritus Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giáo sư và nhà khoa học danh dự.",
+       "url": "https://www.damtp.cam.ac.uk/research/gr/people/emeritus",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter D'Eath",
+          "role": "Danh dự (Emeritus)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/pdd1000"
+         },
+         {
+          "name": "Anne Christine Davis",
+          "role": "Giáo sư danh dự (Emeritus)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/ad107"
+         },
+         {
+          "name": "Gary Gibbons",
+          "role": "Giáo sư danh dự (Emeritus)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/gwg1"
+         },
+         {
+          "name": "Malcolm John Perry",
+          "role": "Giáo sư danh dự (Emeritus)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/mjp1"
+         },
+         {
+          "name": "Paul Kingsley Townsend",
+          "role": "Giáo sư danh dự (Emeritus)",
+          "url": "https://www.damtp.cam.ac.uk/research/gr/person/pkt10"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.damtp.cam.ac.uk/research/gr/people/emeritus"
         ],
         "note": "",
         "checked": "2026-11-28"
@@ -5331,110 +5657,400 @@
      "type": "institute",
      "research": "Vũ trụ học quan sát và lý thuyết (liên khoa IoA, Cavendish, DAMTP).",
      "url": "https://www.kicc.cam.ac.uk",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.kicc.cam.ac.uk",
-     "scopeNote": "Theo hồ sơ Quỹ Kavli, Wikipedia và danh bạ KICC.",
+     "scopeNote": "Đủ 26 Academic staff và 46 Research staff theo danh bạ chính thức KICC (12/2026).",
      "units": [
       {
-       "name": "Ban giám đốc và nghiên cứu viên",
+       "name": "KICC — Academic Staff",
        "kind": "Nhóm nghiên cứu",
-       "parent": "Kavli Institute for Cosmology, Cambridge",
-       "topics": "Vũ trụ học và vật lý thiên văn liên ngành (Viện Thiên văn, Cavendish, DAMTP): vũ trụ sơ khai, thiên hà, hố đen, sóng hấp dẫn, ngoại hành tinh.",
-       "url": "https://www.kicc.cam.ac.uk",
+       "parent": "",
+       "topics": "Vũ trụ học quan sát và lý thuyết, thiên hà sơ khai, sóng hấp dẫn.",
+       "url": "https://www.kicc.cam.ac.uk/people/academic-staff",
        "researchers": {
         "people": [
          {
+          "name": "Daniel Baumann",
+          "role": "Stephen W Hawking Professor of Cosmology",
+          "url": "https://www.kicc.cam.ac.uk/people/daniel-baumann"
+         },
+         {
+          "name": "Boris Bolliet",
+          "role": "Assistant Teaching Professor",
+          "url": "https://www.kicc.cam.ac.uk/people/boris-bolliet"
+         },
+         {
           "name": "Anthony Challinor",
-          "role": "Giám đốc (từ 09/2021)",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
+          "role": "Professor of Cosmology and Astrophysics",
+          "url": "https://www.kicc.cam.ac.uk/people/anthony-challinor"
+         },
+         {
+          "name": "Miles Cranmer",
+          "role": "Assistant Professor in Data Intensive Science",
+          "url": "https://www.kicc.cam.ac.uk/people/miles-cranmer"
+         },
+         {
+          "name": "Anne-Christine Davis",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/anne-christine-davis"
+         },
+         {
+          "name": "Eloy de Lera Acedo",
+          "role": "Professor of Radio Astronomy STFC Ernest Rutherford Fellow Selwyn College Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/eloy-de-lera-acedo"
+         },
+         {
+          "name": "George Efstathiou",
+          "role": "Leverhulme Trust Emeritus Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/george-efstathiou"
+         },
+         {
+          "name": "Anastasia Fialkov",
+          "role": "UK representative on the SKA EoR/CD Science Working Group Board Member of the UK SKAO Science Committee Member of the Astronomy Advisory Panel",
+          "url": "https://www.kicc.cam.ac.uk/people/anastasia-fialkov"
+         },
+         {
+          "name": "Steven Gratton",
+          "role": "Associate Teaching Professor",
+          "url": "https://www.kicc.cam.ac.uk/people/steven-gratton"
+         },
+         {
+          "name": "Boryana Hadzhiyska",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/boryana-hadzhiyska"
+         },
+         {
+          "name": "Martin Haehnelt",
+          "role": "Professor of Cosmology and Astrophysics",
+          "url": "https://www.kicc.cam.ac.uk/people/martin-haehnelt"
+         },
+         {
+          "name": "Will Handley",
+          "role": "Professor of Cosmology",
+          "url": "https://www.kicc.cam.ac.uk/people/will-handley"
+         },
+         {
+          "name": "Christopher (Chris) J. Moore PhD",
+          "role": "Associate Professor",
+          "url": "https://www.kicc.cam.ac.uk/people/christopher-chris-j-moore"
+         },
+         {
+          "name": "Anthony Lasenby",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/anthony-lasenby"
+         },
+         {
+          "name": "Roberto Maiolino",
+          "role": "Professor of Experimental Astrophysics",
+          "url": "https://www.kicc.cam.ac.uk/people/roberto-maiolino"
+         },
+         {
+          "name": "Kaisey Mandel",
+          "role": "Professor of Astrostatistics and Data Science",
+          "url": "https://www.kicc.cam.ac.uk/people/kaisey-mandel"
+         },
+         {
+          "name": "Sera Markoff",
+          "role": "Plumian Professor of Astronomy and Experimental Philosophy",
+          "url": "https://www.kicc.cam.ac.uk/people/sera-markoff"
+         },
+         {
+          "name": "Richard McMahon",
+          "role": "Institute of Astronomy",
+          "url": "https://www.kicc.cam.ac.uk/people/richard-mcmahon"
+         },
+         {
+          "name": "Lucy Oswald",
+          "role": "Assistant Professor in Data Driven Radio Astronomy",
+          "url": "https://www.kicc.cam.ac.uk/people/lucy-oswald"
+         },
+         {
+          "name": "Enrico Pajer",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/enrico-pajer"
+         },
+         {
+          "name": "Hiranya Peiris",
+          "role": "Professor of Astrophysics (1909)",
+          "url": "https://www.kicc.cam.ac.uk/people/hiranya-peiris"
+         },
+         {
+          "name": "E.P.S. Shellard",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/eps-shellard"
+         },
+         {
+          "name": "Blake Sherwin",
+          "role": "Deputy Director, Kavli Institute for Cosmology, Cambridge",
+          "url": "https://www.kicc.cam.ac.uk/people/blake-sherwin"
          },
          {
           "name": "Debora Sijacki",
-          "role": "Phó giám đốc (theo Wikipedia)",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
+          "role": "Director, Kavli Institute for Cosmology, Cambridge",
+          "url": "https://www.kicc.cam.ac.uk/people/debora-sijacki"
          },
          {
-          "name": "James Alvey",
-          "role": "Kavli Institute Senior Fellow (Sóng hấp dẫn)",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
+          "name": "Ulrich Sperhake",
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.kicc.cam.ac.uk/people/ulrich-sperhake"
          },
          {
-          "name": "James Rogers",
-          "role": "Kavli Institute Senior Fellow (Ngoại hành tinh)",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
-         },
-         {
-          "name": "Lily Whitler",
-          "role": "Kavli Institute Fellow",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
-         },
-         {
-          "name": "Minjung Park",
-          "role": "Kavli Institute Fellow",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
-         },
-         {
-          "name": "Mark Ashdown",
-          "role": "Principal Research Associate",
-          "url": "https://www.kicc.cam.ac.uk/taxonomy/term/19"
+          "name": "Sandro Tacchella",
+          "role": "Deputy Director, Kavli Institute for Cosmology, Cambridge Associate Professor of Extragalactic Astrophysics at the Department of Physics (Cavendish)",
+          "url": "https://www.kicc.cam.ac.uk/people/sandro-tacchella"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.kicc.cam.ac.uk/taxonomy/term/19"
+         "https://www.kicc.cam.ac.uk/people/academic-staff"
         ],
         "note": "",
         "checked": "2026-11-28"
        }
       },
       {
-       "name": "Giảng viên (trang Faculty, 12/2026)",
+       "name": "KICC — Research Staff",
        "kind": "Nhóm nghiên cứu",
-       "parent": "Kavli Institute for Cosmology, Cambridge",
-       "topics": "Giảng viên thuộc KICC (từ IoA, Cavendish, DAMTP).",
-       "url": "https://www.kicc.cam.ac.uk/directory/faculty",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ và research fellows tại KICC.",
+       "url": "https://www.kicc.cam.ac.uk/people/research-staff",
        "researchers": {
         "people": [
          {
-          "name": "Eloy de Lera Acedo",
-          "role": "Giáo sư (Professor of Radio Astronomy); STFC Ernest Rutherford Fellow",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Maximilian Autenrieth",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/maximilian-autenrieth"
          },
          {
-          "name": "George P Efstathiou",
-          "role": "Giáo sư, Leverhulme Trust Emeritus Fellow",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Mohammed Al-Badri",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/mohammed-al-badri"
          },
          {
-          "name": "Anastasia Fialkov",
-          "role": "Giáo sư (Prof.), Royal Society University Research Fellow",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "James Alvey",
+          "role": "Kavli Institute Senior Fellow in Gravitational Waves",
+          "url": "https://www.kicc.cam.ac.uk/people/james-alvey"
          },
          {
-          "name": "Will Handley",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Dominic Anstey",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/dominic-anstey"
          },
          {
-          "name": "Kaisey Mandel",
-          "role": "Giáo sư (Professor of Astrostatistics and Data Science)",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Mark Ashdown",
+          "role": "Research Professor",
+          "url": "https://www.kicc.cam.ac.uk/people/mark-ashdown"
          },
          {
-          "name": "Richard G McMahon",
-          "role": "Giáo sư (Plumian Professor of Astronomy and Experimental Philosophy)",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Christopher Cain",
+          "role": "Kavli Institute Senior Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/christopher-cain"
          },
          {
-          "name": "Sandro Tacchella",
-          "role": "Trợ lý giáo sư (Assistant Professor in Extragalactic Astrophysics)",
-          "url": "https://www.kicc.cam.ac.uk/directory/faculty"
+          "name": "Stefano Carniani",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/stefano-carniani"
+         },
+         {
+          "name": "Ricardo Chavez",
+          "role": "CONACyT Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/ricardo-chavez"
+         },
+         {
+          "name": "Nicholas Choustikov",
+          "role": "Kavli Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/nicholas-choustikov"
+         },
+         {
+          "name": "John Cumner",
+          "role": "Reserch Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/john-cumner"
+         },
+         {
+          "name": "Francesco D'Eugenio",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/francesco-deugenio"
+         },
+         {
+          "name": "Jaco de Swart",
+          "role": "Marie Skłodowska-Curie Postdoctoral Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/jaco-de-swart"
+         },
+         {
+          "name": "Sinan Deger",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/sinan-deger"
+         },
+         {
+          "name": "Aaron Do",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/aaron-do"
+         },
+         {
+          "name": "Madeleine Ginolin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/madeleine-ginolin"
+         },
+         {
+          "name": "Matthew Grayling",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/matthew-grayling"
+         },
+         {
+          "name": "Quentin Gueuning",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/quentin-gueuning"
+         },
+         {
+          "name": "Anik Halder",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/anik-halder"
+         },
+         {
+          "name": "Anishya Harshan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/anishya-harshan"
+         },
+         {
+          "name": "Emilie Hertig",
+          "role": "Postdoctoral Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/emilie-hertig"
+         },
+         {
+          "name": "Natalie Hogg",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/natalie-hogg"
+         },
+         {
+          "name": "Jiamin Hou",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/jiamin-hou"
+         },
+         {
+          "name": "Alex Jenkins",
+          "role": "Gavin Boyle Fellow in Cosmology EPSRC Stephen Hawking Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/alex-jenkins"
+         },
+         {
+          "name": "Gareth Jones",
+          "role": "Postdoctoral Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/gareth-jones"
+         },
+         {
+          "name": "Lisa Kelsey",
+          "role": "Leverhulme Early Career Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/lisa-kelsey"
+         },
+         {
+          "name": "Christian Kirkham",
+          "role": "Postdoctoral Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/christian-kirkham"
+         },
+         {
+          "name": "Timo Kist",
+          "role": "Research Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/timo-kist"
+         },
+         {
+          "name": "Aleksandra Kusiak",
+          "role": "Research Assistant/Associate:CMB Cosmology",
+          "url": "https://www.kicc.cam.ac.uk/people/aleksandra-kusiak"
+         },
+         {
+          "name": "Danial Langeroodi",
+          "role": "Carlsberg Foundation Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/danial-langeroodi"
+         },
+         {
+          "name": "Chris Lovell",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/chris-lovell"
+         },
+         {
+          "name": "Niall MacCrann",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/niall-maccrann"
+         },
+         {
+          "name": "Vijay Mahatma",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/vijay-mahatma"
+         },
+         {
+          "name": "Fiona McCarthy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/fiona-mccarthy"
+         },
+         {
+          "name": "Toshiya Namikawa",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/toshiya-namikawa"
+         },
+         {
+          "name": "Oscar Ohara",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.kicc.cam.ac.uk/people/oscar-ohara"
+         },
+         {
+          "name": "Lurdes Ondaro Mallea PhD",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/lurdes-ondaro-mallea"
+         },
+         {
+          "name": "Minjung Park",
+          "role": "Kavli Institute Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/minjung-park"
+         },
+         {
+          "name": "Antti Rantala",
+          "role": "Kavli Senior Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/antti-rantala"
+         },
+         {
+          "name": "Bernardita Ried Guachalla",
+          "role": "Postdoc",
+          "url": "https://www.kicc.cam.ac.uk/people/bernardita-ried-guachalla"
+         },
+         {
+          "name": "James Rogers",
+          "role": "Kavli Institute Senior Fellow in Exoplanets",
+          "url": "https://www.kicc.cam.ac.uk/people/james-rogers"
+         },
+         {
+          "name": "Peter Sims",
+          "role": "Assistant Research Professor",
+          "url": "https://www.kicc.cam.ac.uk/people/peter-sims"
+         },
+         {
+          "name": "Albert Sneppen",
+          "role": "Independent Research Fund Denmark Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/albert-sneppen"
+         },
+         {
+          "name": "Stephen Thorp",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/stephen-thorp"
+         },
+         {
+          "name": "Floor van Donkelaar",
+          "role": "Herchel Smith Postdoctoral Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/floor-van-donkelaar"
+         },
+         {
+          "name": "Lily Whitler",
+          "role": "Kavli Institute Fellow",
+          "url": "https://www.kicc.cam.ac.uk/people/lily-whitler"
+         },
+         {
+          "name": "Callum Witten",
+          "role": "Research Associate",
+          "url": "https://www.kicc.cam.ac.uk/people/callum-witten"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.kicc.cam.ac.uk/directory/faculty"
+         "https://www.kicc.cam.ac.uk/people/research-staff"
         ],
         "note": "",
         "checked": "2026-11-28"
@@ -5448,198 +6064,460 @@
      "type": "university",
      "research": "Vũ trụ học và CMB, thiên hà sớm và chuẩn tinh, khảo cổ học Ngân Hà và Gaia (trung tâm xử lý dữ liệu Gaia DPAC), ngoại hành tinh và khí quyển hành tinh, đĩa tiền hành tinh và đĩa mảnh vụn, hố đen và vật lý thiên văn năng lượng cao, sóng hấp dẫn, khoa học dữ liệu.",
      "url": "https://www.ast.cam.ac.uk/",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "Viện thuộc Khoa Vật lý thiên văn, Đại học Cambridge; gắn với Kavli Institute for Cosmology Cambridge (KICC); khoảng 205 người theo danh bạ.",
      "structureUrl": "https://www.ast.cam.ac.uk/people",
-     "scopeNote": "Gồm 15/21 giảng viên (faculty), đủ 5 giáo sư nghiên cứu và 15/62 nghiên cứu viên sau tiến sĩ theo danh bạ IoA (11/2026); các trang tiếp theo của danh bạ không mở được nên còn thiếu.",
+     "scopeNote": "Đủ 21 Academic staff và 63 Research staff theo danh bạ chính thức IoA (12/2026).",
      "units": [
       {
-       "name": "Institute of Astronomy (IoA)",
+       "name": "IoA — Academic Staff",
        "kind": "Nhóm nghiên cứu",
-       "parent": "IoA Cambridge",
+       "parent": "",
        "topics": "Vũ trụ học, thiên hà, Gaia, ngoại hành tinh, đĩa tiền hành tinh, hố đen.",
-       "url": "https://research.ast.cam.ac.uk",
+       "url": "https://www.ast.cam.ac.uk/people/academic-staff",
        "researchers": {
         "people": [
          {
-          "name": "Sera Markoff",
-          "role": "Plumian Professor of Astronomy and Experimental Philosophy",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
           "name": "Vasily Belokurov",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor Of Astronomy",
+          "url": "https://www.ast.cam.ac.uk/people/vasily-belokurov"
          },
          {
           "name": "Amy Bonsor",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Associate Professor",
+          "url": "https://www.ast.cam.ac.uk/people/amy-bonsor"
          },
          {
           "name": "Anthony Challinor",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Cosmology and Astrophysics",
+          "url": "https://www.ast.cam.ac.uk/people/anthony-challinor"
          },
          {
           "name": "Cathie Clarke",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Theoretical Astrophysics",
+          "url": "https://www.ast.cam.ac.uk/people/cathie-clarke"
          },
          {
           "name": "Miles Cranmer",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Giáo sư / Giảng viên (Faculty)",
+          "url": "https://www.ast.cam.ac.uk/people/miles-cranmer"
          },
          {
           "name": "Wyn Evans",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Astrophysics",
+          "url": "https://www.ast.cam.ac.uk/people/wyn-evans"
          },
          {
           "name": "Anastasia Fialkov",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Astrophysics and Cosmology",
+          "url": "https://www.ast.cam.ac.uk/people/anastasia-fialkov"
          },
          {
           "name": "Boryana Hadzhiyska",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Assistant Professor",
+          "url": "https://www.ast.cam.ac.uk/people/boryana-hadzhiyska"
          },
          {
           "name": "Martin Haehnelt",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Cosmology and Astrophysics",
+          "url": "https://www.ast.cam.ac.uk/people/martin-haehnelt"
          },
          {
           "name": "Will Handley",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Cosmology",
+          "url": "https://www.ast.cam.ac.uk/people/will-handley"
          },
          {
           "name": "Nikku Madhusudhan",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Astrophysics and Exoplanetary Science",
+          "url": "https://www.ast.cam.ac.uk/people/nikku-madhusudhan"
          },
          {
           "name": "Kaisey Mandel",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Astrostatistics & Data Science",
+          "url": "https://www.ast.cam.ac.uk/people/kaisey-mandel"
+         },
+         {
+          "name": "Sera Markoff",
+          "role": "Plumian Professor of Astronomy and Experimental Philosophy",
+          "url": "https://www.ast.cam.ac.uk/people/sera-markoff"
          },
          {
           "name": "Richard McMahon",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Professor of Astronomy",
+          "url": "https://www.ast.cam.ac.uk/people/richard-mcmahon"
          },
          {
           "name": "Christopher Moore",
-          "role": "Giảng viên (faculty)",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "role": "Associate Professor",
+          "url": "https://www.ast.cam.ac.uk/people/christopher-moore"
          },
          {
-          "name": "Francesca De Angeli",
-          "role": "Giáo sư nghiên cứu",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Ian Parry",
+          "role": "Professor of Self-Aligning Space Optics",
+          "url": "https://www.ast.cam.ac.uk/people/ian-parry"
          },
          {
-          "name": "Dafydd Wyn Evans",
-          "role": "Giáo sư nghiên cứu",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Hiranya Peiris",
+          "role": "Professor of Astrophysics (1909)",
+          "url": "https://www.ast.cam.ac.uk/people/hiranya-peiris"
          },
          {
-          "name": "Simon Hodgkin",
-          "role": "Giáo sư nghiên cứu",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Oliver Shorttle",
+          "role": "Professor of Natural Philosophy",
+          "url": "https://www.ast.cam.ac.uk/people/oliver-shorttle"
          },
          {
-          "name": "Floor van Leeuwen",
-          "role": "Giáo sư nghiên cứu",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Debora Sijacki",
+          "role": "Professor of Astrophysics and Cosmology",
+          "url": "https://www.ast.cam.ac.uk/people/debora-sijacki"
          },
          {
-          "name": "Nicholas Walton",
-          "role": "Giáo sư nghiên cứu",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Christopher Tout",
+          "role": "Professor of Stellar Evolution",
+          "url": "https://www.ast.cam.ac.uk/people/christopher-tout"
          },
          {
-          "name": "Saad Ahmed",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Mohammad Al Sad",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "James Alvey",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Maxmillian Autenrieth",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Elmé Breedt",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Patrick Burgess",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Giorgia Busso",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Christopher Cain",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Nicholas Choustikov",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Gregory Cooke",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Giuseppe D'Ago",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Sinan Deger",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Aaron Do",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Callum Fairbairn",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
-         },
-         {
-          "name": "Marcelo Aron Fetzner Keniger",
-          "role": "Nghiên cứu viên sau tiến sĩ",
-          "url": "https://www.ast.cam.ac.uk/people"
+          "name": "Mark Wyatt",
+          "role": "Professor of Astrophysics",
+          "url": "https://www.ast.cam.ac.uk/people/mark-wyatt"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.ast.cam.ac.uk/people"
+         "https://www.ast.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "IoA — Research Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ và nghiên cứu viên tại IoA.",
+       "url": "https://www.ast.cam.ac.uk/people/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Saad Ahmed",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/saad-ahmed"
+         },
+         {
+          "name": "Mohammad Al Sad",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/mohammad-al-sad"
+         },
+         {
+          "name": "James Alvey",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/james-alvey"
+         },
+         {
+          "name": "Maxmillian Autenrieth",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/maxmillian-autenrieth"
+         },
+         {
+          "name": "Elmé Breedt",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/elme-breedt"
+         },
+         {
+          "name": "Patrick Burgess",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/patrick-burgess"
+         },
+         {
+          "name": "Giorgia Busso",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/giorgia-busso"
+         },
+         {
+          "name": "Christopher Cain",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/christopher-cain"
+         },
+         {
+          "name": "Nicholas Choustikov",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/nicholas-choustikov"
+         },
+         {
+          "name": "Gregory Cooke",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/gregory-cooke"
+         },
+         {
+          "name": "Giuseppe D'Ago",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/giuseppe-dago"
+         },
+         {
+          "name": "Sinan Deger",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/sinan-deger"
+         },
+         {
+          "name": "Aaron Do",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/aaron-do"
+         },
+         {
+          "name": "Dafydd Wyn Evans",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/dafydd-wyn-evans"
+         },
+         {
+          "name": "Callum Fairbairn",
+          "role": "Royal Society Dorothy Hodgkin Research Fellow",
+          "url": "https://www.ast.cam.ac.uk/people/callum-fairbairn"
+         },
+         {
+          "name": "Marcelo Aron Fetzner Keniger",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/marcelo-aron-fetzner-keniger"
+         },
+         {
+          "name": "Dominic Ford",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/dominic-ford"
+         },
+         {
+          "name": "Madeleine Ginolin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/madeleine-ginolin"
+         },
+         {
+          "name": "Eduardo González Solares",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/eduardo-gonzalez-solares"
+         },
+         {
+          "name": "Dhanya Gopalakrishnan Nair",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/dhanya-gopalakrishnan-nair"
+         },
+         {
+          "name": "Matthew Grayling",
+          "role": "Research Associate",
+          "url": "https://www.ast.cam.ac.uk/people/matthew-grayling"
+         },
+         {
+          "name": "Anik Halder",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/anik-halder"
+         },
+         {
+          "name": "Diana Harrison",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/diana-harrison"
+         },
+         {
+          "name": "Emilie Hertig",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/emilie-hertig"
+         },
+         {
+          "name": "Simon Hodgkin",
+          "role": "Principal Research Associate",
+          "url": "https://www.ast.cam.ac.uk/people/simon-hodgkin"
+         },
+         {
+          "name": "Natalie Hogg",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/natalie-hogg"
+         },
+         {
+          "name": "David Homan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/david-homan"
+         },
+         {
+          "name": "Jonathan Irwin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/jonathan-irwin"
+         },
+         {
+          "name": "Gurjeet Jagwani",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/gurjeet-jagwani"
+         },
+         {
+          "name": "Alexander Jenkins",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/alexander-jenkins"
+         },
+         {
+          "name": "Mingjie Jian",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/mingjie-jian"
+         },
+         {
+          "name": "Lisa Kelsey",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/lisa-kelsey"
+         },
+         {
+          "name": "Timo Kist",
+          "role": "Rubicon Research Fellow",
+          "url": "https://www.ast.cam.ac.uk/people/timo-kist"
+         },
+         {
+          "name": "Ola (Aleksandra) Kusiak",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/ola-aleksandra-kusiak"
+         },
+         {
+          "name": "Cristiano Longarini",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/cristiano-longarini"
+         },
+         {
+          "name": "Christopher Lovell",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/christopher-lovell"
+         },
+         {
+          "name": "Fiona McCarthy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/fiona-mccarthy"
+         },
+         {
+          "name": "Chris Meadows",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/chris-meadows"
+         },
+         {
+          "name": "David Murphy",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/david-murphy"
+         },
+         {
+          "name": "Pooneh Nazari",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/pooneh-nazari"
+         },
+         {
+          "name": "Michael Nedzelsky",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/michael-nedzelsky"
+         },
+         {
+          "name": "Harrison Nicholls",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/harrison-nicholls"
+         },
+         {
+          "name": "Lurdes Ondaro",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.ast.cam.ac.uk/people/lurdes-ondaro"
+         },
+         {
+          "name": "Paul Osborne",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/paul-osborne"
+         },
+         {
+          "name": "Jaymie Phillips",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/jaymie-phillips"
+         },
+         {
+          "name": "Antti Rantala",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/antti-rantala"
+         },
+         {
+          "name": "Bernardita Ried Guachalla",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.ast.cam.ac.uk/people/bernardita-ried-guachalla"
+         },
+         {
+          "name": "Marco Riello",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/marco-riello"
+         },
+         {
+          "name": "Guy Rixon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/guy-rixon"
+         },
+         {
+          "name": "James Rogers",
+          "role": "Kavli Institute Senior Fellow in Exoplanets",
+          "url": "https://www.ast.cam.ac.uk/people/james-rogers"
+         },
+         {
+          "name": "Daniela Ruz-Mieres",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/daniela-ruz-mieres"
+         },
+         {
+          "name": "Lalitha Sairam",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/lalitha-sairam"
+         },
+         {
+          "name": "Nikhil Sarin",
+          "role": "Kavli Senior Fellow",
+          "url": "https://www.ast.cam.ac.uk/people/nikhil-sarin"
+         },
+         {
+          "name": "Leigh Smith",
+          "role": "Senior Research Associate",
+          "url": "https://www.ast.cam.ac.uk/people/leigh-smith"
+         },
+         {
+          "name": "Elisabeth Sola",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/elisabeth-sola"
+         },
+         {
+          "name": "Maximilian Sommer",
+          "role": "Research Associate",
+          "url": "https://www.ast.cam.ac.uk/people/maximilian-sommer"
+         },
+         {
+          "name": "Stephen Thorp",
+          "role": "Research Associate",
+          "url": "https://www.ast.cam.ac.uk/people/stephen-thorp"
+         },
+         {
+          "name": "Madalina Tudorache",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/madalina-tudorache"
+         },
+         {
+          "name": "Floor van Donkelaar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/floor-van-donkelaar"
+         },
+         {
+          "name": "Austen Wallis",
+          "role": "Research Assistant in Exoplanetary Remote Sensing and Data Science",
+          "url": "https://www.ast.cam.ac.uk/people/austen-wallis"
+         },
+         {
+          "name": "Craig Walton",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/craig-walton"
+         },
+         {
+          "name": "Tristan Whitmarsh",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/tristan-whitmarsh"
+         },
+         {
+          "name": "Jamie Williams",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://www.ast.cam.ac.uk/people/jamie-williams"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ast.cam.ac.uk/people/research-staff"
         ],
         "note": "",
         "checked": "2026-11-28"
@@ -7515,173 +8393,743 @@
      "type": "university",
      "research": "Vũ trụ học (CMB, Simons Observatory, cấu trúc quy mô lớn), thiên hà và động lực học (MUSE, HARMONI cho ELT, JWST), thiên văn vô tuyến và hiện tượng thoáng qua (MeerKAT, SKA), ngoại hành tinh và khí quyển hành tinh, hố đen và tia phản lực, khoa học công dân (Zooniverse), vật lý thiên văn lý thuyết.",
      "url": "https://www.physics.ox.ac.uk/research/subdepartment/astrophysics",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "Phân bộ Vật lý thiên văn thuộc Khoa Vật lý, Đại học Oxford; trưởng phân bộ Rob Fender.",
      "structureUrl": "https://www.physics.ox.ac.uk/our-people?theme=29",
-     "scopeNote": "Chỉ một phần: các giảng viên đọc được trong danh sách học thuật (A–M) và trang đầu của danh bạ chủ đề Thiên văn và Vật lý thiên văn; danh bạ phân trang dài nên chưa lấy hết.",
+     "scopeNote": "Đủ toàn bộ danh bạ chủ đề Astrophysics (theme=29, 145 hồ sơ gồm giảng viên, nghiên cứu sau tiến sĩ, khách mời và NCS) tại Đại học Oxford (12/2026).",
      "units": [
       {
        "name": "Astrophysics",
        "kind": "Nhóm nghiên cứu",
-       "parent": "Oxford Astrophysics",
+       "parent": "",
        "topics": "Vũ trụ học, thiên hà, thiên văn vô tuyến, ngoại hành tinh, hố đen.",
        "url": "https://www.physics.ox.ac.uk/our-people?theme=29",
        "researchers": {
         "people": [
          {
-          "name": "Rob Fender",
-          "role": "Giáo sư; trưởng phân bộ Vật lý thiên văn",
-          "url": "https://www.physics.ox.ac.uk/our-people?subdept=5"
+          "name": "Pal Aggarwal",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/aggarwal"
          },
          {
           "name": "Suzanne Aigrain",
-          "role": "Giảng viên",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
           "url": "https://www.physics.ox.ac.uk/our-people/aigrain"
          },
          {
-          "name": "David Alonso",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people?theme=29"
-         },
-         {
-          "name": "Jayne Birkby",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/birkby"
-         },
-         {
-          "name": "Katherine Blundell",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/blundell"
-         },
-         {
-          "name": "Andrew Bunker",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/bunker"
-         },
-         {
-          "name": "Martin Bureau",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/bureau"
-         },
-         {
-          "name": "Michele Cappellari",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/cappellari"
-         },
-         {
-          "name": "Garret Cotter",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/cotter"
-         },
-         {
-          "name": "Gavin Dalton",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/dalton"
-         },
-         {
-          "name": "Roger Davies",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/davies"
-         },
-         {
-          "name": "Julien Devriendt",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/devriendt"
-         },
-         {
-          "name": "Pedro Ferreira",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people?theme=29"
-         },
-         {
-          "name": "Matt Jarvis",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/jarvis"
-         },
-         {
-          "name": "Michael Jones",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people?theme=29"
-         },
-         {
-          "name": "Aris Karastergiou",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/karastergiou"
-         },
-         {
-          "name": "Bence Kocsis",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/kocsis"
-         },
-         {
-          "name": "Chris Lintott",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/lintott"
-         },
-         {
-          "name": "John Magorrian",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/magorrian"
-         },
-         {
-          "name": "Steven Balbus (giáo sư danh dự)",
-          "role": "Giảng viên",
-          "url": "https://www.physics.ox.ac.uk/our-people?theme=29"
-         },
-         {
-          "name": "Sara Maleubre Molinero",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/maleubremolinero"
-         },
-         {
-          "name": "Alex Andersson",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/andersson"
-         },
-         {
-          "name": "Josu Aurrekoetxea",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/aurrekoetxea"
-         },
-         {
-          "name": "Deaglan Bartlett",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/bartlett"
-         },
-         {
-          "name": "Pablo Bilbao",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.physics.ox.ac.uk/our-people/bilbao"
-         },
-         {
           "name": "Lana Alabbasi",
-          "role": "Nghiên cứu sinh",
+          "role": "Nghiên cứu sinh (Graduate Student)",
           "url": "https://www.physics.ox.ac.uk/our-people/alabbasi"
          },
          {
           "name": "John Allen",
-          "role": "Nghiên cứu sinh",
+          "role": "Nghiên cứu sinh (Graduate Student)",
           "url": "https://www.physics.ox.ac.uk/our-people/johnallen"
          },
          {
+          "name": "Alex Andersson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/andersson"
+         },
+         {
+          "name": "Alisa Apreleva Kolomeytseva",
+          "role": "Artist-Researcher and Creative Science Communicator",
+          "url": "https://www.physics.ox.ac.uk/our-people/aprelevakolomeytseva"
+         },
+         {
+          "name": "Josu Aurrekoetxea",
+          "role": "Nghiên cứu sau tiến sĩ (Beecroft Fellow and eJRF at The Queen's College)",
+          "url": "https://www.physics.ox.ac.uk/our-people/aurrekoetxea"
+         },
+         {
+          "name": "Michael Backes",
+          "role": "Khách mời (Research Chair (UNAM) & Visitor (Oxford))",
+          "url": "https://www.physics.ox.ac.uk/our-people/backesm"
+         },
+         {
+          "name": "Steven Balbus",
+          "role": "Danh dự (Emeritus Savilian Professor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/balbus"
+         },
+         {
           "name": "Aikya Banerjee",
-          "role": "Nghiên cứu sinh",
+          "role": "Nghiên cứu sinh (Grad Student)",
           "url": "https://www.physics.ox.ac.uk/our-people/aikyabanerjee"
          },
          {
+          "name": "Oscar Barragan Villanueva",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/barragan"
+         },
+         {
+          "name": "Deaglan Bartlett",
+          "role": "Nghiên cứu sau tiến sĩ (Career Development Fellow in Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bartlett"
+         },
+         {
+          "name": "Pablo Bilbao",
+          "role": "Nghiên cứu sau tiến sĩ (Leverhulme-Peierls Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bilbao"
+         },
+         {
+          "name": "Jayne Birkby",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/birkby"
+         },
+         {
           "name": "Sally Blumenthal",
-          "role": "Nghiên cứu sinh",
+          "role": "Postgraduate",
           "url": "https://www.physics.ox.ac.uk/our-people/blumenthal"
          },
          {
+          "name": "Katherine Blundell",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/blundell"
+         },
+         {
+          "name": "Tjarda Boekholt",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/boekholt"
+         },
+         {
           "name": "Alexander Boone",
-          "role": "Nghiên cứu sinh",
+          "role": "Nghiên cứu sinh (Graduate Student)",
           "url": "https://www.physics.ox.ac.uk/our-people/boonea"
          },
          {
+          "name": "Micah Bowles",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bowlesm"
+         },
+         {
+          "name": "Joe Bright",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bright"
+         },
+         {
+          "name": "Andrew Bunker",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bunker"
+         },
+         {
+          "name": "Martin Bureau",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/bureau"
+         },
+         {
+          "name": "Michele Cappellari",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/cappellari"
+         },
+         {
           "name": "Maria Carranza Escudero",
-          "role": "Nghiên cứu sinh",
+          "role": "Nghiên cứu sinh (Grad Student)",
           "url": "https://www.physics.ox.ac.uk/our-people/carranzaescudero"
+         },
+         {
+          "name": "Bastien Carreres",
+          "role": "Nghiên cứu sau tiến sĩ (Marie Curie Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/carreres"
+         },
+         {
+          "name": "Guangwen Chen",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/guangwenchen"
+         },
+         {
+          "name": "Jacopo Chevallard",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/chevellard"
+         },
+         {
+          "name": "Garret Cotter",
+          "role": "Giáo sư / Giảng viên (Professor of Physics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/cotter"
+         },
+         {
+          "name": "Will Coulton",
+          "role": "Nghiên cứu sau tiến sĩ (Ernest Rutherford Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/williamcoulton"
+         },
+         {
+          "name": "Fraser Cowie",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/cowie"
+         },
+         {
+          "name": "Steve Croft",
+          "role": "Senior Researcher, Breakthrough Listen",
+          "url": "https://www.physics.ox.ac.uk/our-people/crofts"
+         },
+         {
+          "name": "Mark Cunningham",
+          "role": "AIT Engineer",
+          "url": "https://www.physics.ox.ac.uk/our-people/cunningham"
+         },
+         {
+          "name": "Gavin Dalton",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/dalton"
+         },
+         {
+          "name": "Roger Davies",
+          "role": "Danh dự (Emeritus Wetton Professor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/davies"
+         },
+         {
+          "name": "David DeBoer",
+          "role": "Researcher",
+          "url": "https://www.physics.ox.ac.uk/our-people/deboer"
+         },
+         {
+          "name": "Harry Desmond",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/desmond"
+         },
+         {
+          "name": "Julien Devriendt",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/devriendt"
+         },
+         {
+          "name": "Pandora Dominiak",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant with the WISDOM project)",
+          "url": "https://www.physics.ox.ac.uk/our-people/dominiak"
+         },
+         {
+          "name": "Gareth Dorrian",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/dorrian"
+         },
+         {
+          "name": "George Dransfield",
+          "role": "JRF - Magdalen College",
+          "url": "https://www.physics.ox.ac.uk/our-people/dransfield"
+         },
+         {
+          "name": "Charlotte Eades",
+          "role": "Nghiên cứu sinh (Grad Students)",
+          "url": "https://www.physics.ox.ac.uk/our-people/eades"
+         },
+         {
+          "name": "Rory Evans",
+          "role": "Space Optomechanical Design Lead",
+          "url": "https://www.physics.ox.ac.uk/our-people/evansr"
+         },
+         {
+          "name": "Rob Fender",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/fender"
+         },
+         {
+          "name": "Vanessa Ferraro-Wood",
+          "role": "HARMONI Project Administrator",
+          "url": "https://www.physics.ox.ac.uk/our-people/ferraro-wood"
+         },
+         {
+          "name": "Guy Flint",
+          "role": "Nghiên cứu sinh (Grad Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/flintg"
+         },
+         {
+          "name": "Ismael Garcia Bernete",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/garcia-bernete"
+         },
+         {
+          "name": "Isabel Gerrard",
+          "role": "Technosignature Researcher",
+          "url": "https://www.physics.ox.ac.uk/our-people/gerrard"
+         },
+         {
+          "name": "James Gillanders",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/gillanders"
+         },
+         {
+          "name": "Yonadav Barry Ginat",
+          "role": "Nghiên cứu sau tiến sĩ (Royal Commission for the Exhibition 1851 and Branco Weiss Research Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/ginat"
+         },
+         {
+          "name": "Emma Godden",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Data Scientist for the Global Jet Watch)",
+          "url": "https://www.physics.ox.ac.uk/our-people/godden"
+         },
+         {
+          "name": "Namrah Habib",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Space Instrumentation)",
+          "url": "https://www.physics.ox.ac.uk/our-people/habibn"
+         },
+         {
+          "name": "Catherine Hale",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/hale"
+         },
+         {
+          "name": "Peter Hatfield",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/hatfield"
+         },
+         {
+          "name": "Ian Heywood",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/heywood"
+         },
+         {
+          "name": "Philip Holloway",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/hollowayp"
+         },
+         {
+          "name": "Jordan Iga",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/iga"
+         },
+         {
+          "name": "Matt Jarvis",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/jarvis"
+         },
+         {
+          "name": "Sophie Jewell",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/jewell"
+         },
+         {
+          "name": "Seoyoung Lyla Jung",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher in Galaxy Evolution with MIGHTEE)",
+          "url": "https://www.physics.ox.ac.uk/our-people/jungs"
+         },
+         {
+          "name": "Wei-Bo Kao",
+          "role": "Nghiên cứu sinh (Grad Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/kao"
+         },
+         {
+          "name": "Aris Karastergiou",
+          "role": "Nghiên cứu sau tiến sĩ (Professor of Astrophysics and Fellow at St Edmund Hall)",
+          "url": "https://www.physics.ox.ac.uk/our-people/karastergiou"
+         },
+         {
+          "name": "Ildar Khabibullin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/khabibullin"
+         },
+         {
+          "name": "Jinhyub Kim",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/kimj"
+         },
+         {
+          "name": "Baptiste Klein",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/kleinb"
+         },
+         {
+          "name": "Nikita Klimovich",
+          "role": "PDRA in Superconducting Quantum Detectors",
+          "url": "https://www.physics.ox.ac.uk/our-people/klimovich"
+         },
+         {
+          "name": "Bence Kocsis",
+          "role": "Giáo sư / Giảng viên (Associate Professor of Theoretical Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/kocsis"
+         },
+         {
+          "name": "Ian Lewis",
+          "role": "Instrument Scientist",
+          "url": "https://www.physics.ox.ac.uk/our-people/lewisi"
+         },
+         {
+          "name": "Chris Lintott",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics and Citizen Science Lead)",
+          "url": "https://www.physics.ox.ac.uk/our-people/lintott"
+         },
+         {
+          "name": "Chang Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Hintze Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/changliu"
+         },
+         {
+          "name": "Zujia Lu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://www.physics.ox.ac.uk/our-people/luz"
+         },
+         {
+          "name": "John Magorrian",
+          "role": "Giáo sư / Giảng viên (Associate Professor of Theoretical Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/magorrian"
+         },
+         {
+          "name": "Siddharth Maharana",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/maharana"
+         },
+         {
+          "name": "Mei Ting Mak",
+          "role": "Nghiên cứu sau tiến sĩ (Croucher Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/makm"
+         },
+         {
+          "name": "Sara Maleubre Molinero",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/maleubremolinero"
+         },
+         {
+          "name": "James Matthews",
+          "role": "Nghiên cứu sau tiến sĩ (Royal Society University Research Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/matthewsj"
+         },
+         {
+          "name": "Jake Mendelsohn",
+          "role": "Nghiên cứu sinh (Grad Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/mendelsohn"
+         },
+         {
+          "name": "John Miller",
+          "role": "Nghiên cứu sau tiến sĩ (Honorary Research Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/millerj"
+         },
+         {
+          "name": "Lance Miller",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/miller"
+         },
+         {
+          "name": "Roya Mohayaee",
+          "role": "Prof",
+          "url": "https://www.physics.ox.ac.uk/our-people/mohayaee"
+         },
+         {
+          "name": "Alexander Mushtukov",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/mushtukov"
+         },
+         {
+          "name": "Harrison Nicholls",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/nichollsh"
+         },
+         {
+          "name": "Lucy Oswald",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/oswald"
+         },
+         {
+          "name": "Vivien Parmentier",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/parmentier"
+         },
+         {
+          "name": "Coral Pillay",
+          "role": "Nghiên cứu sinh (Graduate Students)",
+          "url": "https://www.physics.ox.ac.uk/our-people/pillay"
+         },
+         {
+          "name": "Michele Piscitelli",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/piscitelli"
+         },
+         {
+          "name": "Adriano Poci",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/poci"
+         },
+         {
+          "name": "Anastasia Ponomareva",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/ponomareva"
+         },
+         {
+          "name": "Bettina Posselt",
+          "role": "Giáo sư / Giảng viên (Research Scientist / Affiliate Associate Research Professor (PSU))",
+          "url": "https://www.physics.ox.ac.uk/our-people/posselt"
+         },
+         {
+          "name": "Kaustubh Rajwade",
+          "role": "Senior Researcher / Principal RSE-Physics",
+          "url": "https://www.physics.ox.ac.uk/our-people/rajwade"
+         },
+         {
+          "name": "Shilpa Ranchod",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/ranchod"
+         },
+         {
+          "name": "Lauren Rhodes",
+          "role": "Nghiên cứu sau tiến sĩ (TSI Postdoctoral Research Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/rhodes"
+         },
+         {
+          "name": "Dimitra Rigopoulou",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/rigopoulou"
+         },
+         {
+          "name": "Patrick Roche",
+          "role": "Giáo sư / Giảng viên (Professor of Physics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/rochep"
+         },
+         {
+          "name": "Brian Rogers",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/rogersb"
+         },
+         {
+          "name": "Jake Rule",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/rule"
+         },
+         {
+          "name": "Katherine Savard",
+          "role": "PDRA",
+          "url": "https://www.physics.ox.ac.uk/our-people/savard"
+         },
+         {
+          "name": "Aayush Saxena",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/saxenaa"
+         },
+         {
+          "name": "Ellen Schallig",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/schallig"
+         },
+         {
+          "name": "Alexander Schekochihin",
+          "role": "Giáo sư / Giảng viên (Professor of Theoretical Physics, Head of Theoretical Astrophysics and Plasma Physics Group)",
+          "url": "https://www.physics.ox.ac.uk/our-people/schekochihin"
+         },
+         {
+          "name": "Charles Sharpe",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/sharpe"
+         },
+         {
+          "name": "Andrew Siemion",
+          "role": "Giáo sư / Giảng viên (Director of Breakthrough Listen Oxford Hub)",
+          "url": "https://www.physics.ox.ac.uk/our-people/siemion"
+         },
+         {
+          "name": "Stephen Smartt",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/smartt"
+         },
+         {
+          "name": "Becky Smethurst",
+          "role": "Nghiên cứu sau tiến sĩ (Royal Astronomical Society Research Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/smethurst"
+         },
+         {
+          "name": "Graeme Smith",
+          "role": "Giáo sư / Giảng viên (Stipendiary Lecturer)",
+          "url": "https://www.physics.ox.ac.uk/our-people/smithg"
+         },
+         {
+          "name": "Kenneth Smith",
+          "role": "Research Software Engineer",
+          "url": "https://www.physics.ox.ac.uk/our-people/kennethsmith"
+         },
+         {
+          "name": "Anton Sokolov",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/sokolov"
+         },
+         {
+          "name": "Thomas Spieksma",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/spieksma"
+         },
+         {
+          "name": "Chiara Spiniello",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/spiniello"
+         },
+         {
+          "name": "Shubham Srivastav",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/srivastav"
+         },
+         {
+          "name": "Heloise Stevance",
+          "role": "Nghiên cứu sau tiến sĩ (Schmidt AI in Science Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/stevance"
+         },
+         {
+          "name": "Richard Stiskalek",
+          "role": "Nghiên cứu sau tiến sĩ (Career Development Research Fellow, St John's College; Hintze Prize Fellow in Cosmology)",
+          "url": "https://www.physics.ox.ac.uk/our-people/stiskalek"
+         },
+         {
+          "name": "Fiorenzo Stoppa",
+          "role": "Nghiên cứu sau tiến sĩ (Royal Society Newton International Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/stoppa"
+         },
+         {
+          "name": "Anatole Storck",
+          "role": "Nghiên cứu sinh (DPhil student in Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/storck"
+         },
+         {
+          "name": "Chen Su",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Cosmology)",
+          "url": "https://www.physics.ox.ac.uk/our-people/suc"
+         },
+         {
+          "name": "Geert Jan Talens",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/talens"
+         },
+         {
+          "name": "Boon Kok Tan",
+          "role": "Senior Researcher",
+          "url": "https://www.physics.ox.ac.uk/our-people/tanb"
+         },
+         {
+          "name": "Xianyu Tan",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/tanx"
+         },
+         {
+          "name": "Angela Taylor",
+          "role": "Giáo sư / Giảng viên (Professor of Experimental Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/taylora"
+         },
+         {
+          "name": "Jake Taylor",
+          "role": "Nghiên cứu sau tiến sĩ (Glasstone Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/jaketaylor"
+         },
+         {
+          "name": "Matthias Tecza",
+          "role": "Senior Astrophysics Scientist Specialist",
+          "url": "https://www.physics.ox.ac.uk/our-people/tecza"
+         },
+         {
+          "name": "Caroline Terquem",
+          "role": "Giáo sư / Giảng viên (Professor of Physics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/terquem"
+         },
+         {
+          "name": "Niranjan Thatte",
+          "role": "Giáo sư / Giảng viên (Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/thatte"
+         },
+         {
+          "name": "Nijin Thykkathu",
+          "role": "Nghiên cứu sinh (Grad Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/thykkathu"
+         },
+         {
+          "name": "Selcuk Topal",
+          "role": "Khách mời (Academic Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/topal"
+         },
+         {
+          "name": "Madalina Tudorache",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/tudorache"
+         },
+         {
+          "name": "Jane Turner",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/turnerj"
+         },
+         {
+          "name": "Jack Tweddle",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/tweddle"
+         },
+         {
+          "name": "Dmitri Uzdensky",
+          "role": "Giáo sư / Giảng viên (Professor of Theoretical Physics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/uzdensky"
+         },
+         {
+          "name": "Rohan Varadaraj",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/varadaraj"
+         },
+         {
+          "name": "Andreea Varasteanu",
+          "role": "Nghiên cứu sinh (Graduate student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/varasteanu"
+         },
+         {
+          "name": "Aprajita Verma",
+          "role": "Giáo sư / Giảng viên (Asssociate Professor of Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/verma"
+         },
+         {
+          "name": "Maria Vincenzi",
+          "role": "Giáo sư / Giảng viên (Associate Professorship / Professorship in Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/vincenzi"
+         },
+         {
+          "name": "Sebastian Von Hausegger",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/vonhausegger"
+         },
+         {
+          "name": "Jonah Wagenveld",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Data processing for the MIGHTEE survey)",
+          "url": "https://www.physics.ox.ac.uk/our-people/wagenveld"
+         },
+         {
+          "name": "Gilles Weymann-Despres",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant - CMB)",
+          "url": "https://www.physics.ox.ac.uk/our-people/weymann-despres"
+         },
+         {
+          "name": "Henry Whitehead",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/whiteheadh"
+         },
+         {
+          "name": "Imogen Whittam",
+          "role": "Nghiên cứu sau tiến sĩ (Hintze Fellow)",
+          "url": "https://www.physics.ox.ac.uk/our-people/whittam"
+         },
+         {
+          "name": "Thomas Williams",
+          "role": "Khách mời (Visitor)",
+          "url": "https://www.physics.ox.ac.uk/our-people/thomaswilliams"
+         },
+         {
+          "name": "Kevin Wolz",
+          "role": "PDRA in Cosmic Microwave Background Research (Simons Observatory:UK Project)",
+          "url": "https://www.physics.ox.ac.uk/our-people/wolz"
+         },
+         {
+          "name": "Callan Wood",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Very High Angular Resolution Astrophysics)",
+          "url": "https://www.physics.ox.ac.uk/our-people/callanwood"
+         },
+         {
+          "name": "Wenkang Xin",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/xinw"
+         },
+         {
+          "name": "Nancy Yang",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/yangn"
+         },
+         {
+          "name": "Bohan Yue",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://www.physics.ox.ac.uk/our-people/yueb"
+         },
+         {
+          "name": "Maximilian Zemsch",
+          "role": "Nghiên cứu sinh (Graduate Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/zemsch"
+         },
+         {
+          "name": "Hengyue Zhang",
+          "role": "Nghiên cứu sinh (Grad Student)",
+          "url": "https://www.physics.ox.ac.uk/our-people/hengyuezhang"
          }
         ],
         "external": [],

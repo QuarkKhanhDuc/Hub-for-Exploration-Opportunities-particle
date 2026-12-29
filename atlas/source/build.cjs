@@ -414,7 +414,7 @@ for(const [fld, countriesObj] of Object.entries(FIELDS)){
        instP++; cHasP=true;
        const nk=nameKey(x.name);
        const pk=(x.profile && x.url && (urlsByNk.get(nk)?.size||0)>1) ? `${nk}|${x.url}` : nk;
-       people.add(pk);
+       if(x.k!=='student'&&x.k!=='tech') people.add(pk);
        if(x.k==='staff') sup.add(pk);
        if(x.k==='researcher') res.add(pk);
       }
@@ -506,7 +506,7 @@ for (let fi = 0; fi < sFields.length; fi++) {
      const r = u.researchers;
      if (!r) continue;
      for (const person of [...(r.people || []), ...(r.external || [])]) {
-      if (!person?.name) continue;
+      if (!person?.name || person.k === 'student' || person.k === 'tech') continue;
       const entry = [instIdx, person.name];
       const affiliation = searchAffiliation(person);
       if (affiliation) entry.push(affiliation);
