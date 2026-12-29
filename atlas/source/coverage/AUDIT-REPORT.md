@@ -11,12 +11,12 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 
 | Field | Region | Countries | Active inst. | Empty inst. | Registry buckets | Unique people | Fuzzy unique | Confirmed supervisors (`staff`) | Unverified research staff (`researcher`) | `profile` % | Root URL % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `astro` | `eu` | 43 | 442 | 6 | 0 | 13459 | 13432 | 3721 | 2122 | 39.9% | 4.9% |
+| `astro` | `eu` | 43 | 448 | 6 | 0 | 13528 | 13500 | 3736 | 2125 | 39.9% | 5.0% |
 | `astro` | `na` | 3 | 401 | 0 | 0 | 9852 | 9844 | 2822 | 2033 | 13.9% | 15.3% |
 | `astro` | `apac` | 13 | 100 | 0 | 0 | 4441 | 4439 | 1469 | 1540 | 58.4% | 0.0% |
 | `astro` | `latam` | 2 | 2 | 0 | 0 | 104 | 104 | 54 | 0 | 100.0% | 0.0% |
 | `astro` | `mena_af` | 2 | 2 | 0 | 0 | 48 | 48 | 42 | 3 | 100.0% | 0.0% |
-| `astro` | `world` | 63 | 947 | 6 | 0 | 27635 | 27588 | 8080 | 5681 | 34.0% | 7.8% |
+| `astro` | `world` | 63 | 953 | 6 | 0 | 27701 | 27653 | 8094 | 5684 | 34.0% | 7.8% |
 | `earth` | `eu` | 24 | 93 | 0 | 0 | 6673 | 6671 | 2138 | 2291 | 58.8% | 0.3% |
 | `earth` | `na` | 3 | 358 | 0 | 0 | 8075 | 8073 | 3988 | 1527 | 5.7% | 20.0% |
 | `earth` | `apac` | 9 | 23 | 0 | 0 | 970 | 970 | 658 | 181 | 75.2% | 0.0% |

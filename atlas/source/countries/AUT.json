@@ -1188,6 +1188,299 @@
    ]
   },
   {
+   "id": "klosterneuburg",
+   "city": "Klosterneuburg",
+   "coordinates": [
+    16.325,
+    48.305
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Science and Technology Austria (ISTA) — Astronomy and Astrophysics",
+     "type": "institute",
+     "research": "Thiên hà sơ khai và tái ion hóa (Matthee), hố đen siêu khối lượng và vũ trụ học (Haiman), địa chấn học sao và từ trường sao (Bugnet), sao đặc và sao lùn trắng (Caiazzo), sao đôi khối lượng lớn (Götberg).",
+     "url": "https://astro.ista.ac.at/people/",
+     "coverage": "full",
+     "structure": "Cụm Astronomy and Astrophysics tại ISTA (Klosterneuburg, Áo), thành lập năm 2023 với 5 nhóm nghiên cứu độc lập.",
+     "structureUrl": "https://astro.ista.ac.at/",
+     "scopeNote": "Đầy đủ theo trang People chính thức của cụm Astronomy & Astrophysics tại ISTA (12/2026); không đưa cựu thành viên (Alumni) vào danh sách hiện hành.",
+     "units": [
+      {
+       "name": "Matthee Group — Astrophysics of Galaxies",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy and Astrophysics, ISTA",
+       "topics": "Early galaxies, epoch of reionization, AGN, interstellar medium (ISM), galaxy evolution, JWST observations",
+       "url": "https://ista.ac.at/en/research/matthee-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorryt Matthee",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://jmatthee.github.io/ista-xgal/"
+         },
+         {
+          "name": "Claudia Di Cesare",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/matthee-group/"
+         },
+         {
+          "name": "Edoardo Iani",
+          "role": "Nghiên cứu sau tiến sĩ (ISTA Fellow)",
+          "url": "https://ista.ac.at/en/research/matthee-group/"
+         },
+         {
+          "name": "Sara Mascia",
+          "role": "Nghiên cứu sau tiến sĩ (ISTA Fellow)",
+          "url": "https://ista.ac.at/en/research/matthee-group/"
+         },
+         {
+          "name": "Alberto Torralba",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://totoal.github.io/"
+         },
+         {
+          "name": "Rohan Varadaraj",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.ista.ac.at/people/"
+         },
+         {
+          "name": "Gauri Kotiwale",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ista.ac.at/en/research/matthee-group/"
+         },
+         {
+          "name": "Ivan Kramarenko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ista.ac.at/en/research/matthee-group/"
+         },
+         {
+          "name": "Benjamín Navarrete",
+          "role": "Nghiên cứu sinh",
+          "url": "https://sites.google.com/view/bnavarrivas/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.ista.ac.at/people/",
+         "https://ista.ac.at/en/research/matthee-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Bugnet Group — Asterics (Asteroseismology and Stellar Dynamics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy and Astrophysics, ISTA",
+       "topics": "Asteroseismology, stellar magnetism, stellar rotation, stellar fluid dynamics, white dwarf magnetism, stellar evolution",
+       "url": "https://ista.ac.at/en/research/bugnet-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lisa Bugnet",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.asterics.at/"
+         },
+         {
+          "name": "Lynn Buchele",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.asterics.at/team-personal-pages/dr."
+         },
+         {
+          "name": "Emily Hatt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ehatt98.github.io/ehatt-web.github.io/"
+         },
+         {
+          "name": "Armand Leclerc",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/bugnet-group/"
+         },
+         {
+          "name": "Camille Moisset",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/bugnet-group/"
+         },
+         {
+          "name": "Lucas Barrault",
+          "role": "Nghiên cứu sinh (DOC Fellow)",
+          "url": "https://www.asterics.at/team-personal-pages/lucas-barrault"
+         },
+         {
+          "name": "Lukas Einramhof",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.asterics.at/team-personal-pages/lukas-einramhof"
+         },
+         {
+          "name": "Nicolas Muntean",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.asterics.at/team-personal-pages/nicolas-muntean"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.ista.ac.at/people/",
+         "https://ista.ac.at/en/research/bugnet-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Caiazzo Group — Stars and Compact Objects",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy and Astrophysics, ISTA",
+       "topics": "White dwarfs, neutron stars, compact objects, magnetohydrodynamics, compact object mergers, stellar evolution",
+       "url": "https://ista.ac.at/en/research/caiazzo-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilaria Caiazzo",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://ilariacaiazzo.com/"
+         },
+         {
+          "name": "Andrei-Alexandru Cristea",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ista.ac.at/en/research/caiazzo-group/"
+         },
+         {
+          "name": "Aayush Desai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://aayushdesai.github.io/"
+         },
+         {
+          "name": "Gracjan Sienkiewicz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ista.ac.at/en/research/caiazzo-group/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.ista.ac.at/people/",
+         "https://ista.ac.at/en/research/caiazzo-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Haiman Group — Black Hole Astrophysics and Cosmology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy and Astrophysics, ISTA",
+       "topics": "Supermassive black holes, black hole binaries, cosmology, gravitational waves, multi-messenger astronomy, QPEs, EMRIs, early universe",
+       "url": "https://ista.ac.at/en/research/haiman-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zoltan Haiman",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://user.astro.columbia.edu/~zoltan/"
+         },
+         {
+          "name": "Mark Avara",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/haiman-group/"
+         },
+         {
+          "name": "David O'Neill",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/haiman-group/"
+         },
+         {
+          "name": "Niccolo Veronesi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ista.ac.at/en/research/haiman-group/"
+         },
+         {
+          "name": "Henry Whitehead",
+          "role": "Nghiên cứu sau tiến sĩ (ISTA Fellow)",
+          "url": "https://hwhitehead.github.io/"
+         },
+         {
+          "name": "Chiara Allievi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.ista.ac.at/people/"
+         },
+         {
+          "name": "Leopoldo Muñoz Zavala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.ista.ac.at/people/"
+         },
+         {
+          "name": "Kevin Park",
+          "role": "Nghiên cứu sinh",
+          "url": "https://kevinsunpark123.github.io/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Matthew Scoggins",
+          "role": "Nghiên cứu sinh thỉnh giảng",
+          "url": "https://astro.ista.ac.at/people/"
+         },
+         {
+          "name": "Sviatoslav Khukhlaev",
+          "role": "Thực tập sinh nghiên cứu (gravitational waves)",
+          "url": "https://ista.ac.at/en/research/haiman-group/"
+         }
+        ],
+        "sources": [
+         "https://astro.ista.ac.at/people/",
+         "https://ista.ac.at/en/research/haiman-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Götberg Group — Massive Binary Stars",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy and Astrophysics, ISTA",
+       "topics": "Massive binary stars, interacting binaries, stripped stars, supernovae, stellar evolution",
+       "url": "https://ista.ac.at/en/research/gotberg-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ylva Götberg",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://sites.google.com/view/ylvagotberg"
+         },
+         {
+          "name": "Ruggero Valli",
+          "role": "Nghiên cứu sau tiến sĩ (NOMIS-ISTA Fellow)",
+          "url": "https://ista.ac.at/en/research/gotberg-group/"
+         },
+         {
+          "name": "Dandan Wei",
+          "role": "Nghiên cứu sau tiến sĩ (ISTA Fellow)",
+          "url": "https://dandan-star0.github.io/"
+         },
+         {
+          "name": "Debasish Dutta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ista.ac.at/en/research/gotberg-group/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.ista.ac.at/people/",
+         "https://ista.ac.at/en/research/gotberg-group/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -18.0,
+    -16.0
+   ]
+  },
+  {
    "id": "wien",
    "city": "Wien",
    "coordinates": [
@@ -1195,6 +1488,87 @@
     48.21
    ],
    "institutions": [
+    {
+     "name": "ÖAW — Marietta Blau Institute for Particle Physics (MBI, formerly HEPHY)",
+     "type": "institute",
+     "research": "Vật lý hạt thiên văn và tìm kiếm vật chất tối trực tiếp (CRESST, COSINUS, NUCLEUS), đầu dò siêu lạnh (cryogenic detectors) và vật lý neutrino.",
+     "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches",
+     "coverage": "partial",
+     "structure": "Viện thuộc Viện Hàn lâm Khoa học Áo (ÖAW), hình thành từ việc sáp nhập HEPHY và Stefan Meyer Institute.",
+     "structureUrl": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches",
+     "scopeNote": "Trang oeaw.ac.at trả HTTP 403 cho trình thu thập tự động; danh sách hiện gồm các thành viên chủ chốt nhóm Rare Event Searches được xác nhận công khai qua trang chính thức và hội thảo Indico (12/2026).",
+     "units": [
+      {
+       "name": "Rare Event Searches (CRESST, COSINUS, NUCLEUS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Marietta Blau Institute for Particle Physics (MBI), ÖAW",
+       "topics": "Dark matter direct detection, astroparticle physics, CRESST, COSINUS, NUCLEUS, neutrino physics, cryogenic detectors",
+       "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jochen Schieck",
+          "role": "Giám đốc viện; trưởng nhóm",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Florian Reindl",
+          "role": "Nhà khoa học cấp cao (người phát ngôn COSINUS)",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Vasile-Mihai Ghete",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Valentyna Mokina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Samir Banik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Mariano Cababie",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Dominik Fuchs",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Holger Kluck",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Alexander Böhmer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         },
+         {
+          "name": "Sarah Braun",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/en/mbi/research/rare-event-searches",
+         "https://www.oeaw.ac.at/en/mbi/institute/staff-members"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Universität Wien — Institut für Astrophysik",
      "type": "university",
@@ -1765,6 +2139,294 @@
         "external": [],
         "sources": [
          "https://astro.univie.ac.at/index.php?id=190250&L=0"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Wien — Faculty of Physics, Gravitational Physics Group",
+     "type": "university",
+     "research": "Thuyết tương đối rộng, phân tích hình học phương trình Einstein, vũ trụ học tương đối tính, hố đen và sóng hấp dẫn.",
+     "url": "https://gravity.univie.ac.at/",
+     "coverage": "full",
+     "structure": "Nhóm Vật lý hấp dẫn thuộc Khoa Vật lý, Đại học Vienna (nằm ngoài Institut für Astrophysik).",
+     "structureUrl": "https://gravity.univie.ac.at/about-us/staff",
+     "scopeNote": "Đầy đủ theo trang Staff và Our Researchers chính thức (12/2026); loại trừ nhân sự hành chính (secretariat) và học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Gravitational Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Universität Wien",
+       "topics": "General relativity, gravitational waves, black holes, relativistic cosmology, Einstein equations, mathematical relativity",
+       "url": "https://gravity.univie.ac.at/research/our-researchers",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Fajman",
+          "role": "Phó giáo sư; trưởng nhóm",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=50759"
+         },
+         {
+          "name": "Walter Simon",
+          "role": "Phó giáo sư (Univ.-Doz.)",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=5284"
+         },
+         {
+          "name": "Hamed Barzegar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=102009"
+         },
+         {
+          "name": "Adam Cieślik-Gwinner",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1015641"
+         },
+         {
+          "name": "Wan Cong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=117870"
+         },
+         {
+          "name": "Elliot Marshall",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://gravity.univie.ac.at/research/our-researchers"
+         },
+         {
+          "name": "Marius Adrian Oancea",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=1000566"
+         },
+         {
+          "name": "Benjamin Moser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=1017482"
+         },
+         {
+          "name": "Chiara Sophie Naumann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=1021211"
+         },
+         {
+          "name": "Peter Aichelburg",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=28"
+         },
+         {
+          "name": "Robert Beig",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=297"
+         },
+         {
+          "name": "Helmuth Urbantke",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=5882"
+         }
+        ],
+        "external": [
+         {
+          "name": "Filip Ficek",
+          "role": "Nhà khoa học thỉnh giảng",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=1005791"
+         },
+         {
+          "name": "Maciej Maliborski",
+          "role": "Nhà khoa học thỉnh giảng",
+          "url": "https://ufind.univie.ac.at/de/person.html?id=55754"
+         }
+        ],
+        "sources": [
+         "https://gravity.univie.ac.at/about-us/staff",
+         "https://gravity.univie.ac.at/research/our-researchers"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Wien — Department of Lithospheric Research (Impact & Planetary Geology)",
+     "type": "university",
+     "research": "Hố va chạm thiên thạch, địa chất hành tinh, hóa học vũ trụ (cosmochemistry) và niên đại đồng vị.",
+     "url": "https://ufind.univie.ac.at/en/person.html?id=2353",
+     "coverage": "limited",
+     "structure": "Nghiên cứu va chạm hành tinh thuộc Department of Lithospheric Research, Đại học Vienna.",
+     "structureUrl": "https://ufind.univie.ac.at/en/person.html?id=2353",
+     "scopeNote": "Ghi nhận nhân sự đầu ngành về khoa học hành tinh / va chạm thiên thạch thuộc khoa Địa chất (nằm ngoài Institut für Astrophysik).",
+     "units": [
+      {
+       "name": "Impact Research & Planetary Geology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Lithospheric Research, Universität Wien",
+       "topics": "Planetary geology, meteorite impact craters, cosmochemistry, solar system small bodies, isotope geochemistry",
+       "url": "https://ufind.univie.ac.at/en/person.html?id=2353",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Köberl",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=2353"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ufind.univie.ac.at/en/person.html?id=2353"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "TU Wien — Institute for Theoretical Physics (Fundamental Interactions)",
+     "type": "university",
+     "research": "Vật lý hấp dẫn, hố đen, đối xứng tiệm cận, lý thuyết dây, toàn ảnh (holography), vũ trụ học và sóng hấp dẫn.",
+     "url": "https://www.tuwien.at/phy/itp/forschung/fundamentale-wechselwirkungen/gravitation",
+     "coverage": "partial",
+     "structure": "Nhóm Fundamental Interactions thuộc Institute for Theoretical Physics (ITP), TU Wien.",
+     "structureUrl": "https://www.itp.tuwien.ac.at/index.php?title=Fundamental_Interactions_Group",
+     "scopeNote": "Theo trang Gravitation/String-Theorie hiện hành và wiki Fundamental Interactions / Staff của ITP TU Wien (12/2026); tách mảng hấp dẫn và lý thuyết dây/vũ trụ học khỏi nhóm QCD/QGP.",
+     "units": [
+      {
+       "name": "Gravitation, Black Holes & Holography",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Theoretical Physics (ITP), TU Wien",
+       "topics": "General relativity, black holes, quantum gravity, asymptotic symmetries, holography, cosmology, gravitational waves, dark matter",
+       "url": "https://www.tuwien.at/phy/itp/forschung/fundamentale-wechselwirkungen/gravitation",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Grumiller",
+          "role": "Phó giáo sư; trưởng nhóm",
+          "url": "https://quark.itp.tuwien.ac.at/~grumil/"
+         },
+         {
+          "name": "Herbert Balasin",
+          "role": "Phó giáo sư (Privatdoz.)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         },
+         {
+          "name": "Benjamin Koch",
+          "role": "Phó giáo sư (Privatdoz.)",
+          "url": "https://www.fis.puc.cl/~bkoch/"
+         },
+         {
+          "name": "Adrien Fiorucci",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         },
+         {
+          "name": "Iva Lovrekovic",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hep.itp.tuwien.ac.at/~lovrekovic/"
+         },
+         {
+          "name": "Rohan Poojary",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         },
+         {
+          "name": "Romain Ruzziconi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         },
+         {
+          "name": "Florian Ecker",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/phy/itp/forschung/fundamentale-wechselwirkungen/gravitation",
+         "https://www.itp.tuwien.ac.at/index.php?title=Fundamental_Interactions_Group"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "String Theory & Cosmology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Theoretical Physics (ITP), TU Wien",
+       "topics": "String theory, supergravity, cosmology, compactifications, holography, early universe",
+       "url": "https://www.tuwien.at/phy/itp/forschung/fundamentale-wechselwirkungen/string-theorie",
+       "researchers": {
+        "people": [
+         {
+          "name": "Harald Skarke",
+          "role": "Phó giáo sư (Univ.-Doz.)",
+          "url": "https://hep.itp.tuwien.ac.at/~skarke/"
+         },
+         {
+          "name": "Timm Wrase",
+          "role": "Phó giáo sư",
+          "url": "https://www.lehigh.edu/~tiw419/index.html"
+         },
+         {
+          "name": "Daniel Junghans",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/phy/itp/forschung/fundamentale-wechselwirkungen/string-theorie",
+         "https://www.itp.tuwien.ac.at/index.php?title=Fundamental_Interactions_Group"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Naturhistorisches Museum Wien (NHM Wien) — Meteorite Collection & Planetary Science",
+     "type": "institute",
+     "research": "Nghiên cứu thiên thạch, phân loại thiên thạch Mặt Trăng/Sao Hỏa, hố va chạm và khoáng vật học hành tinh.",
+     "url": "https://www.nhm.at/en/research",
+     "coverage": "partial",
+     "structure": "Thuộc Department of Mineralogy and Petrography, Bảo tàng Lịch sử Tự nhiên Vienna (NHM Wien).",
+     "structureUrl": "https://www.nhm.at/en/research",
+     "scopeNote": "Trang danh bạ nhân sự nhm.at tải động qua JS; ghi nhận các nhà khoa học chủ chốt phụ trách bộ sưu tập thiên thạch và địa chất va chạm (bỏ qua mảng khoáng vật học Trái Đất thuần túy).",
+     "units": [
+      {
+       "name": "Meteorite Collection & Impact Science",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Mineralogy and Petrography, NHM Wien",
+       "topics": "Meteorites, planetary science, lunar and martian meteorites, impact craters, cosmochemistry, solar system",
+       "url": "https://www.nhm.at/en/research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Julia Walter-Roszjár",
+          "role": "Phó trưởng khoa; phụ trách bộ sưu tập thiên thạch",
+          "url": "https://www.nhm.at/en/research"
+         },
+         {
+          "name": "Lidia Pittarello",
+          "role": "Phó trưởng khoa; nghiên cứu hố va chạm & địa chất hành tinh",
+          "url": "https://www.nhm.at/en/research"
+         }
+        ],
+        "external": [
+         {
+          "name": "Franz Brandstätter",
+          "role": "Nhà khoa học liên kết (cựu phụ trách bộ sưu tập thiên thạch)",
+          "url": "https://www.nhm.at/en/research"
+         }
+        ],
+        "sources": [
+         "https://www.nhm.at/en/research",
+         "https://www.nhm.at/en/visit/exhibitions/meteorites"
         ],
         "note": "",
         "checked": "2026-11-22"

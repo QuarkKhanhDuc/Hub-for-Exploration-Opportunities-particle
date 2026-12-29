@@ -1,0 +1,76 @@
+@city klosterneuburg | Klosterneuburg | 16.325, 48.305 | -18, -16
+
+@inst Institute of Science and Technology Austria (ISTA) — Astronomy and Astrophysics
+city: klosterneuburg
+type: institute
+url: https://astro.ista.ac.at/people/
+research: Thiên hà sơ khai và tái ion hóa (Matthee), hố đen siêu khối lượng và vũ trụ học (Haiman), địa chấn học sao và từ trường sao (Bugnet), sao đặc và sao lùn trắng (Caiazzo), sao đôi khối lượng lớn (Götberg).
+coverage: full
+structure: Cụm Astronomy and Astrophysics tại ISTA (Klosterneuburg, Áo), thành lập năm 2023 với 5 nhóm nghiên cứu độc lập.
+structureUrl: https://astro.ista.ac.at/
+scope: Đầy đủ theo trang People chính thức của cụm Astronomy & Astrophysics tại ISTA (12/2026); không đưa cựu thành viên (Alumni) vào danh sách hiện hành.
+
+#unit Matthee Group — Astrophysics of Galaxies
+parent: Astronomy and Astrophysics, ISTA
+topics: Early galaxies, epoch of reionization, AGN, interstellar medium (ISM), galaxy evolution, JWST observations
+url: https://ista.ac.at/en/research/matthee-group/
+src: https://astro.ista.ac.at/people/ ; https://ista.ac.at/en/research/matthee-group/
+p: Jorryt Matthee | Giáo sư; trưởng nhóm | https://jmatthee.github.io/ista-xgal/
+p: Claudia Di Cesare | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/matthee-group/
+p: Edoardo Iani | Nghiên cứu sau tiến sĩ (ISTA Fellow) | https://ista.ac.at/en/research/matthee-group/
+p: Sara Mascia | Nghiên cứu sau tiến sĩ (ISTA Fellow) | https://ista.ac.at/en/research/matthee-group/
+p: Alberto Torralba | Nghiên cứu sau tiến sĩ | https://totoal.github.io/
+p: Rohan Varadaraj | Nghiên cứu sau tiến sĩ | https://astro.ista.ac.at/people/
+p: Gauri Kotiwale | Nghiên cứu sinh | https://ista.ac.at/en/research/matthee-group/
+p: Ivan Kramarenko | Nghiên cứu sinh | https://ista.ac.at/en/research/matthee-group/
+p: Benjamín Navarrete | Nghiên cứu sinh | https://sites.google.com/view/bnavarrivas/
+
+#unit Bugnet Group — Asterics (Asteroseismology and Stellar Dynamics)
+parent: Astronomy and Astrophysics, ISTA
+topics: Asteroseismology, stellar magnetism, stellar rotation, stellar fluid dynamics, white dwarf magnetism, stellar evolution
+url: https://ista.ac.at/en/research/bugnet-group/
+src: https://astro.ista.ac.at/people/ ; https://ista.ac.at/en/research/bugnet-group/
+p: Lisa Bugnet | Giáo sư; trưởng nhóm | https://www.asterics.at/
+p: Lynn Buchele | Nghiên cứu sau tiến sĩ | https://www.asterics.at/team-personal-pages/dr.
+p: Emily Hatt | Nghiên cứu sau tiến sĩ | https://ehatt98.github.io/ehatt-web.github.io/
+p: Armand Leclerc | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/bugnet-group/
+p: Camille Moisset | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/bugnet-group/
+p: Lucas Barrault | Nghiên cứu sinh (DOC Fellow) | https://www.asterics.at/team-personal-pages/lucas-barrault
+p: Lukas Einramhof | Nghiên cứu sinh | https://www.asterics.at/team-personal-pages/lukas-einramhof
+p: Nicolas Muntean | Nghiên cứu sinh | https://www.asterics.at/team-personal-pages/nicolas-muntean
+
+#unit Caiazzo Group — Stars and Compact Objects
+parent: Astronomy and Astrophysics, ISTA
+topics: White dwarfs, neutron stars, compact objects, magnetohydrodynamics, compact object mergers, stellar evolution
+url: https://ista.ac.at/en/research/caiazzo-group/
+src: https://astro.ista.ac.at/people/ ; https://ista.ac.at/en/research/caiazzo-group/
+p: Ilaria Caiazzo | Giáo sư; trưởng nhóm | https://ilariacaiazzo.com/
+p: Andrei-Alexandru Cristea | Nghiên cứu sinh | https://ista.ac.at/en/research/caiazzo-group/
+p: Aayush Desai | Nghiên cứu sinh | https://aayushdesai.github.io/
+p: Gracjan Sienkiewicz | Nghiên cứu sinh | https://ista.ac.at/en/research/caiazzo-group/
+
+#unit Haiman Group — Black Hole Astrophysics and Cosmology
+parent: Astronomy and Astrophysics, ISTA
+topics: Supermassive black holes, black hole binaries, cosmology, gravitational waves, multi-messenger astronomy, QPEs, EMRIs, early universe
+url: https://ista.ac.at/en/research/haiman-group/
+src: https://astro.ista.ac.at/people/ ; https://ista.ac.at/en/research/haiman-group/
+p: Zoltan Haiman | Giáo sư; trưởng nhóm | https://user.astro.columbia.edu/~zoltan/
+p: Mark Avara | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/haiman-group/
+p: David O'Neill | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/haiman-group/
+p: Niccolo Veronesi | Nghiên cứu sau tiến sĩ | https://ista.ac.at/en/research/haiman-group/
+p: Henry Whitehead | Nghiên cứu sau tiến sĩ (ISTA Fellow) | https://hwhitehead.github.io/
+p: Chiara Allievi | Nghiên cứu sinh | https://astro.ista.ac.at/people/
+p: Leopoldo Muñoz Zavala | Nghiên cứu sinh | https://astro.ista.ac.at/people/
+p: Kevin Park | Nghiên cứu sinh | https://kevinsunpark123.github.io/
+x: Matthew Scoggins | Nghiên cứu sinh thỉnh giảng | https://astro.ista.ac.at/people/
+x: Sviatoslav Khukhlaev | Thực tập sinh nghiên cứu (gravitational waves) | https://ista.ac.at/en/research/haiman-group/
+
+#unit Götberg Group — Massive Binary Stars
+parent: Astronomy and Astrophysics, ISTA
+topics: Massive binary stars, interacting binaries, stripped stars, supernovae, stellar evolution
+url: https://ista.ac.at/en/research/gotberg-group/
+src: https://astro.ista.ac.at/people/ ; https://ista.ac.at/en/research/gotberg-group/
+p: Ylva Götberg | Giáo sư; trưởng nhóm | https://sites.google.com/view/ylvagotberg
+p: Ruggero Valli | Nghiên cứu sau tiến sĩ (NOMIS-ISTA Fellow) | https://ista.ac.at/en/research/gotberg-group/
+p: Dandan Wei | Nghiên cứu sau tiến sĩ (ISTA Fellow) | https://dandan-star0.github.io/
+p: Debasish Dutta | Nghiên cứu sinh | https://ista.ac.at/en/research/gotberg-group/
