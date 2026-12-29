@@ -184,6 +184,93 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire d’Annecy-le-Vieux de physique théorique (LAPTh)",
+     "type": "institute",
+     "research": "Truyền tia vũ trụ, vật chất tối, neutrino và vũ trụ học sơ khai.",
+     "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Astroparticules et cosmologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Truyền tia vũ trụ, vật chất tối, neutrino và vũ trụ học sơ khai.",
+       "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesca Calore",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Pasquale Serpico",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Yoann Génolini",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Abhishek Maniyar",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Azadeh Moradinezhad",
+          "role": "Giáo sư trẻ (CPJ)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Zucheng Gao",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Matthieu Bouchet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Louis Christoph",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Léo Lam Kon Seng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Ruben Zatini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         },
+         {
+          "name": "Pierre Salati",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/",
+         "https://www.lapth.cnrs.fr/annuaire/",
+         "https://www.lapth.cnrs.fr/wp-content/uploads/fichiers_externes/organigrammelapthumr5108.pdf#page=1"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -474,6 +561,117 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Centre de physique théorique (CPHT) — École polytechnique / CNRS",
+     "type": "institute",
+     "research": "Mô hình vũ trụ học từ lý thuyết dây.",
+     "url": "https://portail.polytechnique.edu/cpht/herve-partouche",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portail.polytechnique.edu/cpht/herve-partouche",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô hình vũ trụ học từ lý thuyết dây.",
+       "url": "https://portail.polytechnique.edu/cpht/herve-partouche",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hervé Partouche",
+          "role": "Nhà nghiên cứu",
+          "url": "https://portail.polytechnique.edu/cpht/herve-partouche"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portail.polytechnique.edu/cpht/herve-partouche"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire pour l’utilisation des lasers intenses (LULI) — École polytechnique",
+     "type": "institute",
+     "research": "Thí nghiệm plasma từ hóa mật độ năng lượng cao bằng laser.",
+     "url": "https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Astrophysique de laboratoire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thí nghiệm plasma từ hóa mật độ năng lượng cao bằng laser.",
+       "url": "https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise",
+       "researchers": {
+        "people": [
+         {
+          "name": "Julien Fuchs",
+          "role": "Nhà nghiên cứu",
+          "url": "https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire Charles Fabry (LCF) — Institut d’Optique Graduate School / CNRS",
+     "type": "institute",
+     "research": "Điều khiển quang học thích nghi để chụp ảnh trực tiếp ngoại hành tinh với SPHERE+.",
+     "url": "https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Optique adaptative",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Điều khiển quang học thích nghi để chụp ảnh trực tiếp ngoại hành tinh với SPHERE+.",
+       "url": "https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa",
+       "researchers": {
+        "people": [
+         {
+          "name": "Caroline Kulcsár",
+          "role": "Giáo sư",
+          "url": "https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1"
+         },
+         {
+          "name": "Henri-François Raynaud",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa",
+         "https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
@@ -711,6 +909,41 @@
         "external": [],
         "sources": [
          "https://lpc-clermont.in2p3.fr/IMG/pdf/organigramme-2026-06.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire Magmas et Volcans (LMV) — Université Clermont Auvergne / CNRS",
+     "type": "institute",
+     "research": "Mô hình từ trường Sao Hỏa, Mặt Trăng, Sao Mộc và Sao Thủy.",
+     "url": "https://lmv.uca.fr/thebault-erwan/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://lmv.uca.fr/thebault-erwan/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Magnétisme planétaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô hình từ trường Sao Hỏa, Mặt Trăng, Sao Mộc và Sao Thủy.",
+       "url": "https://lmv.uca.fr/thebault-erwan/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erwan Thébault",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://lmv.uca.fr/thebault-erwan/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lmv.uca.fr/thebault-erwan/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -2238,6 +2471,140 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "CEA Paris-Saclay — Département de physique des particules (DPhP, Irfu)",
+     "type": "institute",
+     "research": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
+     "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://irfu.cea.fr/dphp/cosmologie-2/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.",
+       "url": "https://irfu.cea.fr/dphp/cosmologie-2/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christophe Yèche",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
+         },
+         {
+          "name": "Étienne Burtin",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         },
+         {
+          "name": "Vanina Ruhlmann-Kleider",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         },
+         {
+          "name": "Arnaud de Mattia",
+          "role": "Nhà nghiên cứu",
+          "url": "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irfu.cea.fr/dphp/cosmologie-2/",
+         "https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926",
+         "https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Géosciences Paris-Saclay (GEOPS) — Université Paris-Saclay / CNRS",
+     "type": "institute",
+     "research": "Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.",
+     "url": "https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Géomorphologie planétaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.",
+       "url": "https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frédéric Schmidt",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.master-planeto.universite-paris-saclay.fr/?page_id=79"
+         },
+         {
+          "name": "Sylvain Bouley",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations"
+         },
+         {
+          "name": "François Costard",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops",
+         "https://www.master-planeto.universite-paris-saclay.fr/?page_id=79",
+         "https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Fluides, Automatique et Systèmes Thermiques (FAST) — Université Paris-Saclay / CNRS",
+     "type": "institute",
+     "research": "Đối lưu trong lớp phủ hành tinh và động lực học chất lưu nhớt.",
+     "url": "https://www.fast.universite-paris-saclay.fr/perso_davaille.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.fast.universite-paris-saclay.fr/perso_davaille.html",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Dynamique des manteaux planétaires",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Đối lưu trong lớp phủ hành tinh và động lực học chất lưu nhớt.",
+       "url": "https://www.fast.universite-paris-saclay.fr/perso_davaille.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anne Davaille",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.fast.universite-paris-saclay.fr/perso_davaille.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fast.universite-paris-saclay.fr/perso_davaille.html"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
@@ -2794,6 +3161,84 @@
         "external": [],
         "sources": [
          "https://cral.osu-lyon.fr/airi/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire des matériaux avancés (LMA) — IP2I Lyon / CNRS",
+     "type": "institute",
+     "research": "Lớp phủ quang học và gương giao thoa kế Virgo.",
+     "url": "https://lma.in2p3.fr/Lmagb.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://lma.in2p3.fr/Lmagb.htm",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Optique pour les détecteurs d’ondes gravitationnelles",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Lớp phủ quang học và gương giao thoa kế Virgo.",
+       "url": "https://lma.in2p3.fr/Lmagb.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laurent Pinard",
+          "role": "Giám đốc",
+          "url": "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+         },
+         {
+          "name": "Jérôme Degallaix",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://www.univ-lyon1.fr/actualites/sciences-pour-tous-lemission-a-la-poursuite-des-ondes-gravitationnelles"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lma.in2p3.fr/Lmagb.htm",
+         "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux",
+         "https://www.univ-lyon1.fr/actualites/sciences-pour-tous-lemission-a-la-poursuite-des-ondes-gravitationnelles"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre de calcul de l’IN2P3 (CC-IN2P3) — CNRS",
+     "type": "institute",
+     "research": "Hạ tầng tính toán và xử lý dữ liệu khảo sát bầu trời LSST.",
+     "url": "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Vera C. Rubin Observatory — LSST France",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Hạ tầng tính toán và xử lý dữ liệu khảo sát bầu trời LSST.",
+       "url": "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabio Hernandez",
+          "role": "Phụ trách kỹ thuật LSST France",
+          "url": "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1",
+         "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -3769,6 +4214,42 @@
         "external": [],
         "sources": [
          "https://iram-institute.org/science-portal/science-contacts/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut des sciences de la Terre (ISTerre) — Université Grenoble Alpes / CNRS",
+     "type": "institute",
+     "research": "Dòng chảy trong lõi hành tinh và nguồn gốc từ trường cổ của Mặt Trăng.",
+     "url": "https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Géodynamo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dòng chảy trong lõi hành tinh và nguồn gốc từ trường cổ của Mặt Trăng.",
+       "url": "https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Cébron",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html",
+         "https://master-tma.gricad-pages.univ-grenoble-alpes.fr/BIBLIO/PhD_2024_CEBRON.pdf#page=1"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -4929,6 +5410,92 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire des 2 Infinis de Toulouse (L2IT) — CNRS / Université de Toulouse",
+     "type": "institute",
+     "research": "Dạng sóng, suy luận thông số nguồn và vũ trụ học bằng sóng hấp dẫn.",
+     "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Ondes gravitationnelles",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dạng sóng, suy luận thông số nguồn và vũ trụ học bằng sóng hấp dẫn.",
+       "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicola Tamanini",
+          "role": "Trưởng nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "John Baker",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Tom Bertheas",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Christelle Buy",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Vasco Gennari",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Clément Jacquet",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Sylvain Marsat",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Francesco Nobili",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Manuel Piarulli",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Alice Spadaro",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         },
+         {
+          "name": "Zheng Wu",
+          "role": "Thành viên nhóm",
+          "url": "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/",
+         "https://www.l2it.in2p3.fr/wp-content/uploads/2026/11/Organigramme_web-L2IT_11-mai-2026_DU.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -5335,6 +5902,92 @@
         "external": [],
         "sources": [
          "https://astrophy.u-bordeaux.fr/annuaire/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut des sciences moléculaires (ISM) — Université de Bordeaux / CNRS",
+     "type": "institute",
+     "research": "Phản ứng ở nhiệt độ thấp trong môi trường liên sao và khí quyển hành tinh.",
+     "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Collisions moléculaires en milieux extrêmes (COMEX)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Phản ứng ở nhiệt độ thấp trong môi trường liên sao và khí quyển hành tinh.",
+       "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes",
+       "researchers": {
+        "people": [
+         {
+          "name": "Astrid Bergeat",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes"
+         },
+         {
+          "name": "Christian Naulin",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes"
+         },
+         {
+          "name": "Kévin Hickson",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes"
+         },
+         {
+          "name": "Jean-Christophe Loison",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre Lasers Intenses et Applications (CELIA) — Université de Bordeaux / CNRS / CEA",
+     "type": "institute",
+     "research": "Mô phỏng các hiện tượng vật lý thiên văn bằng plasma laser trong phòng thí nghiệm.",
+     "url": "https://celia-bordeaux.cnrs.fr/recherche/ifcia/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://celia-bordeaux.cnrs.fr/recherche/ifcia/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Interaction, Fusion par Confinement Inertiel, Astrophysique (IFCIA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô phỏng các hiện tượng vật lý thiên văn bằng plasma laser trong phòng thí nghiệm.",
+       "url": "https://celia-bordeaux.cnrs.fr/recherche/ifcia/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vladimir Tikhonchuk",
+          "role": "Danh dự (emeritus)",
+          "url": "https://celia-bordeaux.cnrs.fr/annuaire/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://celia-bordeaux.cnrs.fr/recherche/ifcia/",
+         "https://celia-bordeaux.cnrs.fr/annuaire/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -6491,6 +7144,83 @@
         "external": [],
         "sources": [
          "https://www.lam.fr/laboratoire/annuaire/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire sous-marin Provence Méditerranée (LSPM) — CNRS",
+     "type": "institute",
+     "research": "Cơ sở dưới biển của kính thiên văn neutrino KM3NeT tại Pháp, điều khiển từ Marseille.",
+     "url": "https://www.cppm.in2p3.fr/web/fr/LSPM/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cppm.in2p3.fr/web/fr/LSPM/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "KM3NeT — ORCA",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Cơ sở dưới biển của kính thiên văn neutrino KM3NeT tại Pháp, điều khiển từ Marseille.",
+       "url": "https://www.cppm.in2p3.fr/web/fr/LSPM/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paschal Coyle",
+          "role": "Giám đốc",
+          "url": "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cppm.in2p3.fr/web/fr/LSPM/",
+         "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Physique des interactions ioniques et moléculaires (PIIM) — Aix-Marseille Université / CNRS",
+     "type": "institute",
+     "research": "Mô phỏng sự tiến hóa hóa học của vật chất hữu cơ quanh sao và trên hành tinh.",
+     "url": "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "ASTRO — Astrochimie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô phỏng sự tiến hóa hóa học của vật chất hữu cơ quanh sao và trên hành tinh.",
+       "url": "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thierry Chiavassa",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/"
+         },
+         {
+          "name": "Grégoire Danger",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/",
+         "https://piim.univ-amu.fr/annuaire/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -7914,6 +8644,47 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Observatoire de Paris-PSL — Unité d’ingénierie et de développements instrumentaux pour l’astrophysique (UNIDIA)",
+     "type": "institute",
+     "research": "Thiết bị thiên văn và xử lý dữ liệu quang phổ, trắc lượng thiên thể cho Gaia.",
+     "url": "https://unidia.observatoiredeparis.psl.eu/-Presentation-",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://unidia.observatoiredeparis.psl.eu/-Presentation-",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "UNIDIA — UAR 2050",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Thiết bị thiên văn và xử lý dữ liệu quang phổ, trắc lượng thiên thể cho Gaia.",
+       "url": "https://unidia.observatoiredeparis.psl.eu/-Presentation-",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philippe Laporte",
+          "role": "Giám đốc",
+          "url": "https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R"
+         },
+         {
+          "name": "Isabelle Guinouard",
+          "role": "Phó giám đốc",
+          "url": "https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://unidia.observatoiredeparis.psl.eu/-Presentation-",
+         "https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
@@ -8571,6 +9342,122 @@
      "networks": []
     },
     {
+     "name": "Université Paris Cité",
+     "type": "university",
+     "research": "Vũ trụ học và sóng hấp dẫn.",
+     "url": "https://u-paris.fr/",
+     "coverage": "partial",
+     "structure": "Hồ sơ giảng viên theo cơ quan công tác.",
+     "structureUrl": "https://u-paris.fr/",
+     "scopeNote": "Giảng viên nghiên cứu tại LPENS.",
+     "units": [
+      {
+       "name": "Cosmologie et ondes gravitationnelles",
+       "kind": "Hướng nghiên cứu",
+       "parent": "",
+       "topics": "Vũ trụ học và kiểm định lý thuyết hấp dẫn bằng sóng hấp dẫn.",
+       "url": "https://blogs.helsinki.fi/physics-colloquium/14th-march-at-1415-daniele-steer/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Danièle Steer",
+          "role": "Giáo sư vật lý (nghiên cứu tại LPENS)",
+          "url": "https://orcid.org/0000-0002-8781-1273"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://orcid.org/0000-0002-8781-1273",
+         "https://blogs.helsinki.fi/physics-colloquium/14th-march-at-1415-daniele-steer/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire de Physique de l’École Normale Supérieure (LPENS) — ENS-PSL / CNRS",
+     "type": "institute",
+     "research": "Vật lý thiên văn, vũ trụ học và hấp dẫn.",
+     "url": "https://www.phys.ens.fr/en/article/laboratories",
+     "coverage": "partial",
+     "structure": "Nhánh Vật lý thiên văn, Vũ trụ học và Hấp dẫn của LPENS.",
+     "structureUrl": "https://www.phys.ens.fr/en/article/laboratories",
+     "scopeNote": "Năm 2023, GRACES ghi Danièle Steer là khách mời dài hạn. ORCID của bà ghi LPENS từ năm 2024.",
+     "units": [
+      {
+       "name": "Gravitation et Cosmologie à l’ENS (GRACES)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPENS",
+       "topics": "Lạm phát vũ trụ, vũ trụ sơ khai, sóng hấp dẫn và các lý thuyết hấp dẫn.",
+       "url": "https://www.lpens.ens.psl.eu/equipe-20/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cédric Deffayet",
+          "role": "Giáo sư",
+          "url": "https://www.phys.ens.fr/en/annuaire/48/cedric-deffayet"
+         },
+         {
+          "name": "Lucas Pinol",
+          "role": "Nhà nghiên cứu, chủ nhiệm dự án TARTI",
+          "url": "https://inspirehep.net/authors/1824640"
+         },
+         {
+          "name": "Danièle Steer",
+          "role": "Giáo sư Université Paris Cité, nghiên cứu tại LPENS",
+          "url": "https://www.phys.ens.fr/fr/annuaire/123/daniele-steer"
+         },
+         {
+          "name": "Vincent Vennin",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.phys.ens.fr/en/annuaire/166/vincent-vennin"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.in2p3.fr/event/29276/contributions/127475/attachments/80284/117943/TUG%202023.pdf#page=5",
+         "https://academicjobsonline.org/ajo/jobs/33123",
+         "https://orcid.org/0000-0002-8781-1273"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Astrophysique — Milieu interstellaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPENS",
+       "topics": "Vật lý môi trường liên sao và bức xạ phân cực của bụi thiên hà.",
+       "url": "https://www.phys.ens.fr/en/article/laboratories",
+       "researchers": {
+        "people": [
+         {
+          "name": "François Levrier",
+          "role": "Giảng viên kiêm nhà nghiên cứu",
+          "url": "https://www.inp.cnrs.fr/sites/institut_inp/files/download-file/Annee_de_la_physique_Bilan_CNRS.pdf#page=69"
+         },
+         {
+          "name": "François Boulanger",
+          "role": "Nhà nghiên cứu",
+          "url": "https://inspirehep.net/authors/1038975"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inp.cnrs.fr/sites/institut_inp/files/download-file/Annee_de_la_physique_Bilan_CNRS.pdf#page=69",
+         "https://inspirehep.net/authors/1038975"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
      "name": "Laboratoire AstroParticule et Cosmologie (APC) — Université Paris Cité / CNRS / CEA",
      "type": "institute",
      "research": "Vật lý thiên văn năng lượng cao và đa thông điệp (gamma, neutrino, tia vũ trụ, SVOM), vũ trụ học (CMB, khảo sát cấu trúc lớn), sóng hấp dẫn (LISA, Virgo), vật lý lý thuyết.",
@@ -9031,6 +9918,11 @@
           "name": "Calum Murray",
           "role": "Thành viên nhóm",
           "url": "https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php"
+         },
+         {
+          "name": "Guillaume Patanchon",
+          "role": "Phó giáo sư (Maître de conférences, Université Paris Cité; biệt phái Kavli IPMU / ILANCE)",
+          "url": "https://db.ipmu.jp/member/personal/4763en.html"
          },
          {
           "name": "Michel Piat",
@@ -11454,6 +12346,179 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Institut de physique du globe de Paris (IPGP)",
+     "type": "institute",
+     "research": "Sự hình thành hành tinh, vật liệu ngoài Trái Đất và tiến hóa Hệ Mặt Trời.",
+     "url": "https://www.ipgp.fr/membres-de-lequipe-cage/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ipgp.fr/membres-de-lequipe-cage/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmochimie, astrophysique et géophysique expérimentale (CAGE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Sự hình thành hành tinh, vật liệu ngoài Trái Đất và tiến hóa Hệ Mặt Trời.",
+       "url": "https://www.ipgp.fr/membres-de-lequipe-cage/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mathilde Andronaco",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Guillaume Avice",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "James Badro",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Stephan Borensztajn",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Ginger Brown",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Lucas Matias Calvo",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Razvan Caracas",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Nicolás Cárcamo",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Sébastien Charnoz",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Rajorshi Chattopadhyay",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Marc Chaussidon",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         },
+         {
+          "name": "Frédéric Moynier",
+          "role": "Thành viên nhóm",
+          "url": "https://www.ipgp.fr/actus-et-agenda/actualites/frederic-moynier-elu-fellow-2024-de-lagu/"
+         },
+         {
+          "name": "Catherine Chauvel",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://www.ipgp.fr/membres-de-lequipe-cage/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipgp.fr/membres-de-lequipe-cage/",
+         "https://www.ipgp.fr/la-recherche/equipes/cage/",
+         "https://www.ipgp.fr/actus-et-agenda/actualites/frederic-moynier-elu-fellow-2024-de-lagu/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de minéralogie, de physique des matériaux et de cosmochimie (IMPMC) — Sorbonne Université / MNHN",
+     "type": "institute",
+     "research": "Hạt tiền Mặt Trời, đồng vị thiên thạch và tổng hợp hạt nhân trong sao.",
+     "url": "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmochimie (COSMO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hạt tiền Mặt Trời, đồng vị thiên thạch và tổng hợp hạt nhân trong sao.",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Smaïl Mostefaoui",
+          "role": "Nhà nghiên cứu",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html",
+         "https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo/liste_des_membres/membres_permanents/smail_mostefaoui.html"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire de physique théorique et hautes énergies (LPTHE) — Sorbonne Université / CNRS",
+     "type": "institute",
+     "research": "Tìm kiếm vật chất tối trực tiếp và gián tiếp bằng tia vũ trụ, photon và neutrino.",
+     "url": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Astroparticules et cosmologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Tìm kiếm vật chất tối trực tiếp và gián tiếp bằng tia vũ trụ, photon và neutrino.",
+       "url": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Cirelli",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html"
+         },
+         {
+          "name": "Silvia Manconi",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -11959,6 +13024,42 @@
         "external": [],
         "sources": [
          "https://astro.unistra.fr/?p=3367"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut pluridisciplinaire Hubert Curien (IPHC) — Université de Strasbourg / CNRS",
+     "type": "institute",
+     "research": "Thiên văn neutrino năng lượng cao và kính thiên văn neutrino dưới nước.",
+     "url": "https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Neutrino",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn neutrino năng lượng cao và kính thiên văn neutrino dưới nước.",
+       "url": "https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/",
+       "researchers": {
+        "people": [
+         {
+          "name": "João Pedro Athayde Marcondes de André",
+          "role": "Trưởng nhóm",
+          "url": "https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/",
+         "https://iphc.cnrs.fr/en/research/subatomic-research-drs/en-du-big-bang-aux-particules/"
         ],
         "note": "",
         "checked": "2026-11-22"
@@ -12898,6 +13999,112 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Laboratoire ARTEMIS — Observatoire de la Côte d’Azur / CNRS / Université Côte d’Azur",
+     "type": "institute",
+     "research": "Giao thoa kế laser, phát hiện sóng hấp dẫn và quần thể nguồn thiên văn.",
+     "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Virgo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Giao thoa kế laser, phát hiện sóng hấp dẫn và quần thể nguồn thiên văn.",
+       "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marie-Anne Bizouard",
+          "role": "Trưởng nhóm",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Nelson Christensen",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Oualid Chaibi",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Astrid Lamberts",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Eleonora Polini",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Frédéric Cleva",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Jean-Pierre Coulon",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Henrich Heitmann",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Dylan Sabulsky",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Armando Domiciano de Souza",
+          "role": "Nhà thiên văn",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Agnès Fienga",
+          "role": "Nhà thiên văn",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Mourad Merzougui",
+          "role": "Kỹ sư (IE)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Mikhaël Pichot du Mezeray",
+          "role": "Kỹ sư (IE)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Marina Trad-Nery",
+          "role": "Giáo sư trẻ (CPJ)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         },
+         {
+          "name": "Margherita Turconi",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe",
+         "https://artemis.oca.eu/fr/ondes-gravitationnelles"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -12990,12 +14197,857 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "lilleobs",
+   "city": "Lille",
+   "coordinates": [
+    3.07,
+    50.62
+   ],
+   "institutions": [
+    {
+     "name": "Observatoire de l’Université de Lille",
+     "type": "institute",
+     "research": "Cơ học thiên thể, quỹ đạo sao chổi và vệ tinh tự nhiên.",
+     "url": "https://astronomie.univ-lille.fr/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://astronomie.univ-lille.fr/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Mécanique céleste et planétologie dynamique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cơ học thiên thể, quỹ đạo sao chổi và vệ tinh tự nhiên.",
+       "url": "https://astronomie.univ-lille.fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc Fouchard",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://astronomie.univ-lille.fr/"
+         },
+         {
+          "name": "Stefan Renner",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://astronomie.univ-lille.fr/"
+         },
+         {
+          "name": "Alain Vienne",
+          "role": "Giáo sư",
+          "url": "https://astronomie.univ-lille.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astronomie.univ-lille.fr/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -22.0,
+    3.0
+   ]
+  },
+  {
+   "id": "calern",
+   "city": "Plateau de Calern",
+   "coordinates": [
+    6.92,
+    43.75
+   ],
+   "institutions": [
+    {
+     "name": "Observatoire de la Côte d’Azur — Centre Pédagogique Planète Univers (C2PU), Calern",
+     "type": "institute",
+     "research": "Hai kính 1 m quan sát tiểu hành tinh, ngoại hành tinh, sao đôi và hỗ trợ Gaia.",
+     "url": "https://c2pu.oca.eu/fr/accueil-c2pu",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://c2pu.oca.eu/fr/accueil-c2pu",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "C2PU",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Hai kính 1 m quan sát tiểu hành tinh, ngoại hành tinh, sao đôi và hỗ trợ Gaia.",
+       "url": "https://c2pu.oca.eu/fr/accueil-c2pu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lyu Abe",
+          "role": "Đồng phụ trách dự án",
+          "url": "https://c2pu.oca.eu/fr/accueil-c2pu"
+         },
+         {
+          "name": "Philippe Bendjoya",
+          "role": "Đồng phụ trách dự án",
+          "url": "https://c2pu.oca.eu/fr/accueil-c2pu"
+         },
+         {
+          "name": "Jean-Pierre Rivet",
+          "role": "Đồng phụ trách dự án",
+          "url": "https://c2pu.oca.eu/fr/accueil-c2pu"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://c2pu.oca.eu/fr/accueil-c2pu"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -20.0,
+    -13.0
+   ]
+  },
+  {
+   "id": "picmidi",
+   "city": "Pic du Midi de Bigorre",
+   "coordinates": [
+    0.14,
+    42.94
+   ],
+   "institutions": [
+    {
+     "name": "Observatoire du Pic du Midi de Bigorre — Observatoire Midi-Pyrénées",
+     "type": "institute",
+     "research": "Quang phổ phân cực sao, từ trường sao và thiết bị Neo-Narval trên kính 2 m.",
+     "url": "https://tbl.omp.eu/contacts/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://tbl.omp.eu/contacts/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Télescope Bernard Lyot (TBL)",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Quang phổ phân cực sao, từ trường sao và thiết bị Neo-Narval trên kính 2 m.",
+       "url": "https://tbl.omp.eu/contacts/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arturo Lopez Ariste",
+          "role": "Ban phụ trách khoa học",
+          "url": "https://tbl.omp.eu/contacts/"
+         },
+         {
+          "name": "Jean-Baptiste Daban",
+          "role": "Ban phụ trách khoa học",
+          "url": "https://tbl.omp.eu/contacts/"
+         },
+         {
+          "name": "Philippe Mathias",
+          "role": "Ban phụ trách khoa học",
+          "url": "https://tbl.omp.eu/contacts/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tbl.omp.eu/contacts/",
+         "https://spip.omp.eu/fr/telescope-bernard-lyot/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "gradignan",
+   "city": "Gradignan",
+   "coordinates": [
+    -0.6,
+    44.77
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire de physique des deux infinis de Bordeaux (LP2i Bordeaux)",
+     "type": "institute",
+     "research": "Thiên văn gamma, pulsar, nhân thiên hà hoạt động và gia tốc hạt.",
+     "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "ASTRO — Astroparticules",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn gamma, pulsar, nhân thiên hà hoạt động và gia tốc hạt.",
+       "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marianne Lemoine-Goumard",
+          "role": "Trưởng nhóm",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Denis Dumora",
+          "role": "Thành viên biên chế",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Marie-Hélène Grondin",
+          "role": "Thành viên biên chế",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Armelle Jardin-Blicq",
+          "role": "Thành viên biên chế",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Benoît Lott",
+          "role": "Thành viên biên chế",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Thierry Reposeur",
+          "role": "Thành viên biên chế",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Aimie Clément",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         },
+         {
+          "name": "Paul Fauverge",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    13.0,
+    19.0
+   ]
+  },
+  {
+   "id": "caen",
+   "city": "Caen",
+   "coordinates": [
+    -0.37,
+    49.2
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire de physique corpusculaire de Caen (LPC Caen)",
+     "type": "institute",
+     "research": "Phương trình trạng thái vật chất đậm đặc, cấu trúc và quá trình nguội của sao neutron.",
+     "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Physique théorique et phénoménologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Phương trình trạng thái vật chất đậm đặc, cấu trúc và quá trình nguội của sao neutron.",
+       "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Antonelli",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         },
+         {
+          "name": "Francesca Gulminelli",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         },
+         {
+          "name": "Olivier Juillet",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         },
+         {
+          "name": "Adarsh Karekkat",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         },
+         {
+          "name": "Pietro Klausner",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         },
+         {
+          "name": "Gabriele Montefusco",
+          "role": "Thành viên nhóm",
+          "url": "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Grand Accélérateur National d’Ions Lourds (GANIL) — CEA / CNRS",
+     "type": "institute",
+     "research": "Phản ứng hạt nhân trong sao và tổng hợp nguyên tố trong các vụ nổ sao.",
+     "url": "https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Astrophysique nucléaire",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Phản ứng hạt nhân trong sao và tổng hợp nguyên tố trong các vụ nổ sao.",
+       "url": "https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "François de Oliveira",
+          "role": "Nhà nghiên cứu",
+          "url": "https://indico.in2p3.fr/event/40130/contributions/174976/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/",
+         "https://indico.in2p3.fr/event/40130/contributions/174976/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "modane",
+   "city": "Modane",
+   "coordinates": [
+    6.68,
+    45.2
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire souterrain de Modane (LSM) — CNRS",
+     "type": "institute",
+     "research": "Tìm kiếm vật chất tối trong môi trường phông bức xạ thấp ở đường hầm Fréjus.",
+     "url": "https://platforms.in2p3.fr/platform/710/details",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://platforms.in2p3.fr/platform/710/details",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Détection directe de matière noire",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Tìm kiếm vật chất tối trong môi trường phông bức xạ thấp ở đường hầm Fréjus.",
+       "url": "https://platforms.in2p3.fr/platform/710/details",
+       "researchers": {
+        "people": [
+         {
+          "name": "Silvia Scorza",
+          "role": "Giám đốc",
+          "url": "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://platforms.in2p3.fr/platform/710/details",
+         "https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "nancy",
+   "city": "Vandœuvre-lès-Nancy",
+   "coordinates": [
+    6.15,
+    48.65
+   ],
+   "institutions": [
+    {
+     "name": "Centre de recherches pétrographiques et géochimiques (CRPG) — CNRS / Université de Lorraine",
+     "type": "institute",
+     "research": "Thiên thạch, nguồn gốc chất dễ bay hơi và sự tiến hóa của các hành tinh.",
+     "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://crpg.univ-lorraine.fr/organigramme-organisation/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Cosmochimie et planétologie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên thạch, nguồn gốc chất dễ bay hơi và sự tiến hóa của các hành tinh.",
+       "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jessica Flahaut",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Laurette Piani",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Guillaume Caro",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Célia Dalou",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Marine Paquet",
+          "role": "Nghiên cứu viên (CR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Camille Cartier",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Isabella Pignatelli",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Émilie Thomassot",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "François Faure",
+          "role": "Giáo sư",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Evelyn Füri",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Béatrice Luais",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Yves Marrocchi",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Sune Nielsen",
+          "role": "Giám đốc nghiên cứu (DR)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Bernard Marty",
+          "role": "Danh dự (emeritus)",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Thomas Rigaudier",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Laurent Tissandier",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Lionel Vacher",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         },
+         {
+          "name": "Laurent Zimmermann",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://crpg.univ-lorraine.fr/organigramme-organisation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://crpg.univ-lorraine.fr/organigramme-organisation/",
+         "https://crpg.univ-lorraine.fr/cosmochimie-et-planetologie/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "aix",
+   "city": "Aix-en-Provence",
+   "coordinates": [
+    5.33,
+    43.49
+   ],
+   "institutions": [
+    {
+     "name": "Centre européen de recherche et d’enseignement des géosciences de l’environnement (CEREGE)",
+     "type": "institute",
+     "research": "Từ tính và thạch học thiên thạch, thông lượng vật chất ngoài Trái Đất.",
+     "url": "https://www.cerege.fr/fr/cerege/jerome-gattacceca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cerege.fr/fr/cerege/jerome-gattacceca/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Terre et Planètes",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Từ tính và thạch học thiên thạch, thông lượng vật chất ngoài Trái Đất.",
+       "url": "https://www.cerege.fr/fr/cerege/jerome-gattacceca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jérôme Gattacceca",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cerege.fr/fr/cerege/jerome-gattacceca/"
+         },
+         {
+          "name": "Carine Sadaka",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cerege.fr/fr/cerege/jerome-gattacceca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cerege.fr/fr/cerege/jerome-gattacceca/",
+         "https://www.cerege.fr/fr/cerege/carine-sadaka/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    14.0,
+    -16.0
+   ]
+  },
+  {
+   "id": "soleil",
+   "city": "Saint-Aubin",
+   "coordinates": [
+    2.15,
+    48.71
+   ],
+   "institutions": [
+    {
+     "name": "Synchrotron SOLEIL — Saint-Aubin",
+     "type": "institute",
+     "research": "Phổ hấp thụ tử ngoại chân không của các phân tử trong không gian.",
+     "url": "https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "DESIRS",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Phổ hấp thụ tử ngoại chân không của các phân tử trong không gian.",
+       "url": "https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nelson De Oliveira",
+          "role": "Đầu mối khoa học",
+          "url": "https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -3.0,
+    32.0
+   ]
+  },
+  {
+   "id": "salon",
+   "city": "Salon-de-Provence",
+   "coordinates": [
+    5.12,
+    43.61
+   ],
+   "institutions": [
+    {
+     "name": "ONERA — Département optique et techniques associées (DOTA), Salon-de-Provence",
+     "type": "institute",
+     "research": "Bù nhiễu loạn khí quyển cho kính thiên văn lớn và quan sát ngoại hành tinh.",
+     "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Optique adaptative pour l’astronomie",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Bù nhiễu loạn khí quyển cho kính thiên văn lớn và quan sát ngoại hành tinh.",
+       "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thierry Fusco",
+          "role": "Nhà nghiên cứu",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3"
+         },
+         {
+          "name": "Jean-François Sauvage",
+          "role": "Nhà nghiên cứu",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3",
+         "https://w3.onera.fr/alumni/sites/w3.onera.fr.alumni/files/lettre-3af-46_optim.pdf#page=49"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -19.0,
+    -8.0
+   ]
+  },
+  {
+   "id": "bures",
+   "city": "Bures-sur-Yvette",
+   "coordinates": [
+    2.17,
+    48.7
+   ],
+   "institutions": [
+    {
+     "name": "Institut des Hautes Études Scientifiques (IHES)",
+     "type": "institute",
+     "research": "Tán xạ hấp dẫn, hệ lỗ đen đôi và dạng sóng hấp dẫn.",
+     "url": "https://www.ihes.fr/professeur/julio-parra-martinez/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ihes.fr/professeur/julio-parra-martinez/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Gravitation relativiste",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Tán xạ hấp dẫn, hệ lỗ đen đôi và dạng sóng hấp dẫn.",
+       "url": "https://www.ihes.fr/professeur/julio-parra-martinez/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Julio Parra-Martinez",
+          "role": "Giáo sư",
+          "url": "https://www.ihes.fr/professeur/julio-parra-martinez/"
+         },
+         {
+          "name": "Thibault Damour",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ihes.fr/en/professeur/thibault-damour-2/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ihes.fr/professeur/julio-parra-martinez/",
+         "https://www.ihes.fr/arrivee-julio-parra-martinez/",
+         "https://www.ihes.fr/en/professeur/thibault-damour-2/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -21.0,
+    19.0
+   ]
+  },
+  {
+   "id": "tours",
+   "city": "Tours",
+   "coordinates": [
+    0.69,
+    47.37
+   ],
+   "institutions": [
+    {
+     "name": "Institut Denis Poisson (IDP) — Université de Tours / CNRS",
+     "type": "institute",
+     "research": "Nghiệm lỗ đen và các lý thuyết hấp dẫn.",
+     "url": "https://www.univ-tours.fr/annuaire/m-mikhail-volkov",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.univ-tours.fr/annuaire/m-mikhail-volkov",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Gravitation et théorie des champs",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiệm lỗ đen và các lý thuyết hấp dẫn.",
+       "url": "https://www.univ-tours.fr/annuaire/m-mikhail-volkov",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mikhail S. Volkov",
+          "role": "Giáo sư",
+          "url": "https://www.univ-tours.fr/annuaire/m-mikhail-volkov"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.univ-tours.fr/annuaire/m-mikhail-volkov",
+         "https://www.idpoisson.fr/volkov/research.html",
+         "https://www.idpoisson.fr/volkov/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "makes",
+   "city": "Les Makes (La Réunion)",
+   "coordinates": [
+    55.41,
+    -21.2
+   ],
+   "institutions": [
+    {
+     "name": "Observatoire astronomique des Makes — La Réunion",
+     "type": "institute",
+     "research": "Đo vị trí và trắc quang tiểu hành tinh bằng kính T60, theo dõi hiện tượng thoáng qua và mảnh vỡ không gian.",
+     "url": "https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles",
+     "scopeNote": "Kính T60 phục vụ trắc lượng và trắc quang tiểu hành tinh. IRAP điều khiển quan sát từ Toulouse. Bản đồ chỉ hiển thị phần châu Âu của Pháp.",
+     "units": [
+      {
+       "name": "T60 et TAROT Réunion (TRE)",
+       "kind": "Cơ sở nghiên cứu",
+       "parent": "",
+       "topics": "Đo vị trí và trắc quang tiểu hành tinh bằng kính T60, theo dõi hiện tượng thoáng qua và mảnh vỡ không gian.",
+       "url": "https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles",
+         "https://gaia.oca.eu/fr/instruments-et-stations/tarot",
+         "https://www.irap.omp.eu/2025/02/le-sursaut-gamma-du-29-janvier-2025-observe-par-les-telescopes-tarot/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},
  "country": "FRA",
  "checked": "2026-11-22",
  "pin": 4,
- "coordinateNote": "Chỉ vẽ phần lãnh thổ Pháp ở châu Âu. Meudon và Saclay đặt lệch nhẹ khỏi Paris để không chồng chấm.",
+ "coordinateNote": "Bản đồ hiển thị phần châu Âu của Pháp. Chọn Les Makes (La Réunion) trong danh sách địa điểm.",
+ "listOnlyCity": "makes",
  "listSource": "https://www.insu.cnrs.fr/"
 }

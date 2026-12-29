@@ -1,5 +1,6 @@
 @city bern | Bern | 7.44, 46.95
 @city zurich | Zürich | 8.55, 47.37
+@city davos | Davos | 9.84, 46.8
 
 @inst Universität Zürich — Geographisches Institut (GIUZ), các nhóm địa lý tự nhiên
 city: zurich
@@ -335,3 +336,41 @@ p: Donghe Zhu | Nghiên cứu sau tiến sĩ (PostDoc) | https://iac.ethz.ch/peo
 p: Jan Zibell | Nghiên cứu sau tiến sĩ (PostDoc) | https://iac.ethz.ch/people-iac/person-detail.MjI2MzY2.TGlzdC82MzcsLTE5NDE2NTk2NTg=.html
 p: Nora Zilibotti | Nghiên cứu sinh (PhD Student) | https://iac.ethz.ch/people-iac/person-detail.MjM1Nzc0.TGlzdC82MzcsLTE5NDE2NTk2NTg=.html
 p: Ziping Zuo | Nghiên cứu sau tiến sĩ (PostDoc) | https://iac.ethz.ch/people-iac/person-detail.Mzc2MTk2.TGlzdC82MzcsLTE5NDE2NTk2NTg=.html
+
+@inst PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center
+city: davos
+type: institute
+url: https://www.pmodwrc.ch
+research: Đo bức xạ khí quyển và bề mặt (chuẩn thế giới WRC: IRS, WORCC, WCC-UV), quan trắc ozon và sol khí khí quyển, mô hình hóa khí hậu – tầng bình lưu.
+coverage: full
+structure: Các mảng bức xạ khí quyển/UV/hồng ngoại và ozon thuộc Trung tâm Bức xạ Thế giới (WRC) cùng nhóm Mô hình khí hậu tại PMOD/WRC Davos.
+structureUrl: https://www.pmodwrc.ch/?p=10994
+scope: 21 nhà khoa học, kỹ sư ozon và nghiên cứu sinh mảng khí quyển, bức xạ UV/IR, sol khí và mô hình khí hậu theo danh bạ PMOD/WRC (12/2026); nhóm vật lý Mặt Trời và thiết bị bay không gian đặt ở bản đồ Vật lý thiên văn / Công nghệ vệ tinh.
+
+#unit WRC (Bức xạ khí quyển, UV, Ozon) & Mô hình khí hậu
+kind: Nhóm nghiên cứu
+parent: PMOD/WRC
+topics: Bức xạ khí quyển và UV, sol khí, tầng ozon, biến đổi và mô hình hóa khí hậu.
+url: https://www.pmodwrc.ch/?p=10994
+src: https://www.pmodwrc.ch/?p=10994
+p: Julian Gröbner | Đồng trưởng WRC; trưởng các mảng IRS, WORCC, WCC-UV và Ozone | https://www.pmodwrc.ch/?p=10994
+p: Timofei Sukhodolov | Trưởng nhóm Mô hình khí hậu | https://www.pmodwrc.ch/?p=10994
+p: Luca Egli | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Tatiana Egorova | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Gregor Hülsen | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Stelios Kazadzis | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Natalia Kouremeti | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Eugene Rozanov | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Jan Sedlacek | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Kevin Kilchhofer | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Kyriaki Papachristopoulou | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Sandro Vattioni | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Fernanda Cabello | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Miguel Huerta | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Dhrona Jaine | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Andrin Jörimann | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Angelos Karanikolas | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Anna Moustaka | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Franz Zeilinger | Kỹ sư kỹ thuật (mảng Ozone) | https://www.pmodwrc.ch/?p=10994
+p: Xinyuan Hou | Nghiên cứu sinh (mảng WRC) | https://www.pmodwrc.ch/?p=10994
+p: Salim Ferhat | Nhà khoa học đo bức xạ quang học (mảng WRC) | https://www.pmodwrc.ch/?p=10994

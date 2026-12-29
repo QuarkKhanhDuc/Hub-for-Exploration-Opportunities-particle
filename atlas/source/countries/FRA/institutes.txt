@@ -22,6 +22,19 @@
 @city strasbourg | Strasbourg | 7.75, 48.58
 @city nice | Nice | 7.3, 43.72
 @city besancon | Besançon | 6.02, 47.25
+@city lilleobs | Lille | 3.07, 50.62 | -22, 3
+@city calern | Plateau de Calern | 6.92, 43.75 | -20, -13
+@city picmidi | Pic du Midi de Bigorre | 0.14, 42.94
+@city gradignan | Gradignan | -0.60, 44.77 | 13, 19
+@city caen | Caen | -0.37, 49.20
+@city modane | Modane | 6.68, 45.20
+@city nancy | Vandœuvre-lès-Nancy | 6.15, 48.65
+@city aix | Aix-en-Provence | 5.33, 43.49 | 14, -16
+@city soleil | Saint-Aubin | 2.15, 48.71 | -3, 32
+@city salon | Salon-de-Provence | 5.12, 43.61 | -19, -8
+@city bures | Bures-sur-Yvette | 2.17, 48.70 | -21, 19
+@city tours | Tours | 0.69, 47.37
+@city makes | Les Makes (La Réunion) | 55.41, -21.20
 
 @inst Institut de Physique de Rennes (IPR, UMR 6251) — Département de Physique Moléculaire
 city: rennes
@@ -2203,6 +2216,53 @@ p: Luca Scotto Lavina | Chưa rõ — tên trong sơ đồ dự án (vật lý t
 p: Luigi Del Buono | Chưa rõ — tên trong sơ đồ dự án (vật lý thiên văn đa sứ giả, vật chất tối) | https://lpnhe-d0.in2p3.fr/IMG/pdf/organigramme_2026_projets.pdf
 p: Jean-Philippe Lenain | Chưa rõ — tên trong sơ đồ dự án (vật lý thiên văn đa sứ giả, vật chất tối) | https://lpnhe-d0.in2p3.fr/IMG/pdf/organigramme_2026_projets.pdf
 
+@inst Université Paris Cité
+city: paris
+type: university
+url: https://u-paris.fr/
+research: Vũ trụ học và sóng hấp dẫn.
+coverage: partial
+structure: Hồ sơ giảng viên theo cơ quan công tác.
+structureUrl: https://u-paris.fr/
+scope: Giảng viên nghiên cứu tại LPENS.
+
+#unit Cosmologie et ondes gravitationnelles
+kind: Hướng nghiên cứu
+topics: Vũ trụ học và kiểm định lý thuyết hấp dẫn bằng sóng hấp dẫn.
+url: https://blogs.helsinki.fi/physics-colloquium/14th-march-at-1415-daniele-steer/
+src: https://orcid.org/0000-0002-8781-1273 ; https://blogs.helsinki.fi/physics-colloquium/14th-march-at-1415-daniele-steer/
+p: Danièle Steer | Giáo sư vật lý (nghiên cứu tại LPENS) | https://orcid.org/0000-0002-8781-1273
+
+@inst Laboratoire de Physique de l’École Normale Supérieure (LPENS) — ENS-PSL / CNRS
+city: paris
+type: institute
+url: https://www.phys.ens.fr/en/article/laboratories
+research: Vật lý thiên văn, vũ trụ học và hấp dẫn.
+coverage: partial
+structure: Nhánh Vật lý thiên văn, Vũ trụ học và Hấp dẫn của LPENS.
+structureUrl: https://www.phys.ens.fr/en/article/laboratories
+scope: Năm 2023, GRACES ghi Danièle Steer là khách mời dài hạn. ORCID của bà ghi LPENS từ năm 2024.
+
+#unit Gravitation et Cosmologie à l’ENS (GRACES)
+kind: Nhóm nghiên cứu
+parent: LPENS
+topics: Lạm phát vũ trụ, vũ trụ sơ khai, sóng hấp dẫn và các lý thuyết hấp dẫn.
+url: https://www.lpens.ens.psl.eu/equipe-20/?lang=en
+src: https://indico.in2p3.fr/event/29276/contributions/127475/attachments/80284/117943/TUG%202023.pdf#page=5 ; https://academicjobsonline.org/ajo/jobs/33123 ; https://orcid.org/0000-0002-8781-1273
+p: Cédric Deffayet | Giáo sư | https://www.phys.ens.fr/en/annuaire/48/cedric-deffayet
+p: Lucas Pinol | Nhà nghiên cứu, chủ nhiệm dự án TARTI | https://inspirehep.net/authors/1824640
+p: Danièle Steer | Giáo sư Université Paris Cité, nghiên cứu tại LPENS | https://www.phys.ens.fr/fr/annuaire/123/daniele-steer
+p: Vincent Vennin | Nhà nghiên cứu | https://www.phys.ens.fr/en/annuaire/166/vincent-vennin
+
+#unit Astrophysique — Milieu interstellaire
+kind: Nhóm nghiên cứu
+parent: LPENS
+topics: Vật lý môi trường liên sao và bức xạ phân cực của bụi thiên hà.
+url: https://www.phys.ens.fr/en/article/laboratories
+src: https://www.inp.cnrs.fr/sites/institut_inp/files/download-file/Annee_de_la_physique_Bilan_CNRS.pdf#page=69 ; https://inspirehep.net/authors/1038975
+p: François Levrier | Giảng viên kiêm nhà nghiên cứu | https://www.inp.cnrs.fr/sites/institut_inp/files/download-file/Annee_de_la_physique_Bilan_CNRS.pdf#page=69
+p: François Boulanger | Nhà nghiên cứu | https://inspirehep.net/authors/1038975
+
 @inst Laboratoire AstroParticule et Cosmologie (APC) — Université Paris Cité / CNRS / CEA
 city: paris
 type: institute
@@ -2315,6 +2375,7 @@ p: Nicolas Mai | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annua
 p: Pierre Masson | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 p: Simona Mei | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 p: Calum Murray | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
+p: Guillaume Patanchon | Phó giáo sư (Maître de conférences, Université Paris Cité; biệt phái Kavli IPMU / ILANCE) | https://db.ipmu.jp/member/personal/4763en.html
 p: Michel Piat | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 p: Anna Preto | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
 p: Elisa Radjabou | Thành viên nhóm | https://apc.u-paris.fr/apps/annuaire/annuaireSiteAPC.php
@@ -3242,6 +3303,714 @@ p: Jochen Stadler | Thành viên | https://lagrange.oca.eu/fr/jochen-stadler
 p: Florian Thuillet | Thành viên | https://lagrange.oca.eu/fr/florian-thuillet
 p: Mark Wieczorek | Thành viên | https://lagrange.oca.eu/fr/mark-wieczorek
 p: Yun Zhang | Thành viên | https://lagrange.oca.eu/fr/yun-zhang
+
+@inst Observatoire de l’Université de Lille
+city: lilleobs
+type: institute
+url: https://astronomie.univ-lille.fr/
+research: Cơ học thiên thể, quỹ đạo sao chổi và vệ tinh tự nhiên.
+coverage: partial
+structure:
+structureUrl: https://astronomie.univ-lille.fr/
+scope:
+
+#unit Mécanique céleste et planétologie dynamique
+kind: Nhóm nghiên cứu
+topics: Cơ học thiên thể, quỹ đạo sao chổi và vệ tinh tự nhiên.
+url: https://astronomie.univ-lille.fr/
+src: https://astronomie.univ-lille.fr/
+p: Marc Fouchard | Giảng viên (maître de conférences) | https://astronomie.univ-lille.fr/
+p: Stefan Renner | Giảng viên (maître de conférences) | https://astronomie.univ-lille.fr/
+p: Alain Vienne | Giáo sư | https://astronomie.univ-lille.fr/
+
+@inst Institut de physique du globe de Paris (IPGP)
+city: paris
+type: institute
+url: https://www.ipgp.fr/membres-de-lequipe-cage/
+research: Sự hình thành hành tinh, vật liệu ngoài Trái Đất và tiến hóa Hệ Mặt Trời.
+coverage: partial
+structure:
+structureUrl: https://www.ipgp.fr/membres-de-lequipe-cage/
+scope:
+
+#unit Cosmochimie, astrophysique et géophysique expérimentale (CAGE)
+kind: Nhóm nghiên cứu
+topics: Sự hình thành hành tinh, vật liệu ngoài Trái Đất và tiến hóa Hệ Mặt Trời.
+url: https://www.ipgp.fr/membres-de-lequipe-cage/
+src: https://www.ipgp.fr/membres-de-lequipe-cage/ ; https://www.ipgp.fr/la-recherche/equipes/cage/ ; https://www.ipgp.fr/actus-et-agenda/actualites/frederic-moynier-elu-fellow-2024-de-lagu/
+p: Mathilde Andronaco | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Guillaume Avice | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: James Badro | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Stephan Borensztajn | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Ginger Brown | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Lucas Matias Calvo | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Razvan Caracas | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Nicolás Cárcamo | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Sébastien Charnoz | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Rajorshi Chattopadhyay | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Marc Chaussidon | Thành viên nhóm | https://www.ipgp.fr/membres-de-lequipe-cage/
+p: Frédéric Moynier | Thành viên nhóm | https://www.ipgp.fr/actus-et-agenda/actualites/frederic-moynier-elu-fellow-2024-de-lagu/
+p: Catherine Chauvel | Giám đốc nghiên cứu (DR) | https://www.ipgp.fr/membres-de-lequipe-cage/
+
+@inst Institut de minéralogie, de physique des matériaux et de cosmochimie (IMPMC) — Sorbonne Université / MNHN
+city: paris
+type: institute
+url: https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html
+research: Hạt tiền Mặt Trời, đồng vị thiên thạch và tổng hợp hạt nhân trong sao.
+coverage: partial
+structure:
+structureUrl: https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html
+scope:
+
+#unit Cosmochimie (COSMO)
+kind: Nhóm nghiên cứu
+topics: Hạt tiền Mặt Trời, đồng vị thiên thạch và tổng hợp hạt nhân trong sao.
+url: https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html
+src: https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html ; https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo/liste_des_membres/membres_permanents/smail_mostefaoui.html
+p: Smaïl Mostefaoui | Nhà nghiên cứu | https://impmc.sorbonne-universite.fr/fr/equipes/cosmochimie_cosmo.html
+
+@inst Laboratoire de physique théorique et hautes énergies (LPTHE) — Sorbonne Université / CNRS
+city: paris
+type: institute
+url: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+research: Tìm kiếm vật chất tối trực tiếp và gián tiếp bằng tia vũ trụ, photon và neutrino.
+coverage: partial
+structure:
+structureUrl: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+scope:
+
+#unit Astroparticules et cosmologie
+kind: Nhóm nghiên cứu
+topics: Tìm kiếm vật chất tối trực tiếp và gián tiếp bằng tia vũ trụ, photon và neutrino.
+url: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+src: https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+p: Marco Cirelli | Thành viên nhóm | https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+p: Silvia Manconi | Thành viên nhóm | https://www.lpthe.jussieu.fr/static/fr/groups/cosmo.html
+
+@inst Observatoire de Paris-PSL — Unité d’ingénierie et de développements instrumentaux pour l’astrophysique (UNIDIA)
+city: meudon
+type: institute
+url: https://unidia.observatoiredeparis.psl.eu/-Presentation-
+research: Thiết bị thiên văn và xử lý dữ liệu quang phổ, trắc lượng thiên thể cho Gaia.
+coverage: partial
+structure:
+structureUrl: https://unidia.observatoiredeparis.psl.eu/-Presentation-
+scope:
+
+#unit UNIDIA — UAR 2050
+kind: Cơ sở nghiên cứu
+topics: Thiết bị thiên văn và xử lý dữ liệu quang phổ, trắc lượng thiên thể cho Gaia.
+url: https://unidia.observatoiredeparis.psl.eu/-Presentation-
+src: https://unidia.observatoiredeparis.psl.eu/-Presentation- ; https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R
+p: Philippe Laporte | Giám đốc | https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R
+p: Isabelle Guinouard | Phó giám đốc | https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=202524628R
+
+@inst Laboratoire ARTEMIS — Observatoire de la Côte d’Azur / CNRS / Université Côte d’Azur
+city: nice
+type: institute
+url: https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+research: Giao thoa kế laser, phát hiện sóng hấp dẫn và quần thể nguồn thiên văn.
+coverage: partial
+structure:
+structureUrl: https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+scope:
+
+#unit Virgo
+kind: Nhóm nghiên cứu
+topics: Giao thoa kế laser, phát hiện sóng hấp dẫn và quần thể nguồn thiên văn.
+url: https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+src: https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe ; https://artemis.oca.eu/fr/ondes-gravitationnelles
+p: Marie-Anne Bizouard | Trưởng nhóm | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Nelson Christensen | Giám đốc nghiên cứu (DR) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Oualid Chaibi | Nghiên cứu viên (CR) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Astrid Lamberts | Nghiên cứu viên (CR) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Eleonora Polini | Nghiên cứu viên (CR) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Frédéric Cleva | Kỹ sư nghiên cứu | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Jean-Pierre Coulon | Kỹ sư nghiên cứu | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Henrich Heitmann | Kỹ sư nghiên cứu | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Dylan Sabulsky | Kỹ sư nghiên cứu | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Armando Domiciano de Souza | Nhà thiên văn | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Agnès Fienga | Nhà thiên văn | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Mourad Merzougui | Kỹ sư (IE) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Mikhaël Pichot du Mezeray | Kỹ sư (IE) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Marina Trad-Nery | Giáo sư trẻ (CPJ) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+p: Margherita Turconi | Giảng viên (maître de conférences) | https://artemis.oca.eu/fr/rechercheartemis/projets/virgo/375-equipe
+
+@inst Observatoire de la Côte d’Azur — Centre Pédagogique Planète Univers (C2PU), Calern
+city: calern
+type: institute
+url: https://c2pu.oca.eu/fr/accueil-c2pu
+research: Hai kính 1 m quan sát tiểu hành tinh, ngoại hành tinh, sao đôi và hỗ trợ Gaia.
+coverage: partial
+structure:
+structureUrl: https://c2pu.oca.eu/fr/accueil-c2pu
+scope:
+
+#unit C2PU
+kind: Cơ sở nghiên cứu
+topics: Hai kính 1 m quan sát tiểu hành tinh, ngoại hành tinh, sao đôi và hỗ trợ Gaia.
+url: https://c2pu.oca.eu/fr/accueil-c2pu
+src: https://c2pu.oca.eu/fr/accueil-c2pu
+p: Lyu Abe | Đồng phụ trách dự án | https://c2pu.oca.eu/fr/accueil-c2pu
+p: Philippe Bendjoya | Đồng phụ trách dự án | https://c2pu.oca.eu/fr/accueil-c2pu
+p: Jean-Pierre Rivet | Đồng phụ trách dự án | https://c2pu.oca.eu/fr/accueil-c2pu
+
+@inst Observatoire du Pic du Midi de Bigorre — Observatoire Midi-Pyrénées
+city: picmidi
+type: institute
+url: https://tbl.omp.eu/contacts/
+research: Quang phổ phân cực sao, từ trường sao và thiết bị Neo-Narval trên kính 2 m.
+coverage: partial
+structure:
+structureUrl: https://tbl.omp.eu/contacts/
+scope:
+
+#unit Télescope Bernard Lyot (TBL)
+kind: Cơ sở nghiên cứu
+topics: Quang phổ phân cực sao, từ trường sao và thiết bị Neo-Narval trên kính 2 m.
+url: https://tbl.omp.eu/contacts/
+src: https://tbl.omp.eu/contacts/ ; https://spip.omp.eu/fr/telescope-bernard-lyot/
+p: Arturo Lopez Ariste | Ban phụ trách khoa học | https://tbl.omp.eu/contacts/
+p: Jean-Baptiste Daban | Ban phụ trách khoa học | https://tbl.omp.eu/contacts/
+p: Philippe Mathias | Ban phụ trách khoa học | https://tbl.omp.eu/contacts/
+
+@inst Laboratoire des 2 Infinis de Toulouse (L2IT) — CNRS / Université de Toulouse
+city: toulouse
+type: institute
+url: https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+research: Dạng sóng, suy luận thông số nguồn và vũ trụ học bằng sóng hấp dẫn.
+coverage: partial
+structure:
+structureUrl: https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+scope:
+
+#unit Ondes gravitationnelles
+kind: Nhóm nghiên cứu
+topics: Dạng sóng, suy luận thông số nguồn và vũ trụ học bằng sóng hấp dẫn.
+url: https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+src: https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/ ; https://www.l2it.in2p3.fr/wp-content/uploads/2026/11/Organigramme_web-L2IT_11-mai-2026_DU.pdf
+p: Nicola Tamanini | Trưởng nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: John Baker | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Tom Bertheas | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Christelle Buy | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Vasco Gennari | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Clément Jacquet | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Sylvain Marsat | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Francesco Nobili | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Manuel Piarulli | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Alice Spadaro | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+p: Zheng Wu | Thành viên nhóm | https://www.l2it.in2p3.fr/en/l2it-homepage-2/l2it-members/
+
+@inst Laboratoire de physique des deux infinis de Bordeaux (LP2i Bordeaux)
+city: gradignan
+type: institute
+url: https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+research: Thiên văn gamma, pulsar, nhân thiên hà hoạt động và gia tốc hạt.
+coverage: partial
+structure:
+structureUrl: https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+scope:
+
+#unit ASTRO — Astroparticules
+kind: Nhóm nghiên cứu
+topics: Thiên văn gamma, pulsar, nhân thiên hà hoạt động và gia tốc hạt.
+url: https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+src: https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Marianne Lemoine-Goumard | Trưởng nhóm | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Denis Dumora | Thành viên biên chế | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Marie-Hélène Grondin | Thành viên biên chế | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Armelle Jardin-Blicq | Thành viên biên chế | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Benoît Lott | Thành viên biên chế | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Thierry Reposeur | Thành viên biên chế | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Aimie Clément | Nghiên cứu sinh | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+p: Paul Fauverge | Nghiên cứu sinh | https://www.lp2ib.in2p3.fr/astro-neutrino/astroparticules/
+
+@inst Laboratoire d’Annecy-le-Vieux de physique théorique (LAPTh)
+city: annecy
+type: institute
+url: https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+research: Truyền tia vũ trụ, vật chất tối, neutrino và vũ trụ học sơ khai.
+coverage: partial
+structure:
+structureUrl: https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+scope:
+
+#unit Astroparticules et cosmologie
+kind: Nhóm nghiên cứu
+topics: Truyền tia vũ trụ, vật chất tối, neutrino và vũ trụ học sơ khai.
+url: https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+src: https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/ ; https://www.lapth.cnrs.fr/annuaire/ ; https://www.lapth.cnrs.fr/wp-content/uploads/fichiers_externes/organigrammelapthumr5108.pdf#page=1
+p: Francesca Calore | Giám đốc nghiên cứu (DR) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Pasquale Serpico | Giám đốc nghiên cứu (DR) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Yoann Génolini | Giảng viên (maître de conférences) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Abhishek Maniyar | Nghiên cứu viên (CR) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Azadeh Moradinezhad | Giáo sư trẻ (CPJ) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Zucheng Gao | Nghiên cứu sau tiến sĩ | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Matthieu Bouchet | Nghiên cứu sinh | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Louis Christoph | Nghiên cứu sinh | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Léo Lam Kon Seng | Nghiên cứu sinh | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Ruben Zatini | Nghiên cứu sinh | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+p: Pierre Salati | Danh dự (emeritus) | https://www.lapth.cnrs.fr/themes-de-recherche/astro-cosmo/
+
+@inst Laboratoire de physique corpusculaire de Caen (LPC Caen)
+city: caen
+type: institute
+url: https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+research: Phương trình trạng thái vật chất đậm đặc, cấu trúc và quá trình nguội của sao neutron.
+coverage: partial
+structure:
+structureUrl: https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+scope:
+
+#unit Physique théorique et phénoménologie
+kind: Nhóm nghiên cứu
+topics: Phương trình trạng thái vật chất đậm đặc, cấu trúc và quá trình nguội của sao neutron.
+url: https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+src: https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Marco Antonelli | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Francesca Gulminelli | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Olivier Juillet | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Adarsh Karekkat | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Pietro Klausner | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+p: Gabriele Montefusco | Thành viên nhóm | https://www.lpc-caen.in2p3.fr/recherche/physique-theorique-phenomenologie/
+
+@inst Institut pluridisciplinaire Hubert Curien (IPHC) — Université de Strasbourg / CNRS
+city: strasbourg
+type: institute
+url: https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/
+research: Thiên văn neutrino năng lượng cao và kính thiên văn neutrino dưới nước.
+coverage: partial
+structure:
+structureUrl: https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/
+scope:
+
+#unit Neutrino
+kind: Nhóm nghiên cứu
+topics: Thiên văn neutrino năng lượng cao và kính thiên văn neutrino dưới nước.
+url: https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/
+src: https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/ ; https://iphc.cnrs.fr/en/research/subatomic-research-drs/en-du-big-bang-aux-particules/
+p: João Pedro Athayde Marcondes de André | Trưởng nhóm | https://iphc.cnrs.fr/la-recherche/drs-recherches-subatomiques/neutrino/
+
+@inst Laboratoire des matériaux avancés (LMA) — IP2I Lyon / CNRS
+city: lyon
+type: institute
+url: https://lma.in2p3.fr/Lmagb.htm
+research: Lớp phủ quang học và gương giao thoa kế Virgo.
+coverage: partial
+structure:
+structureUrl: https://lma.in2p3.fr/Lmagb.htm
+scope:
+
+#unit Optique pour les détecteurs d’ondes gravitationnelles
+kind: Cơ sở nghiên cứu
+topics: Lớp phủ quang học và gương giao thoa kế Virgo.
+url: https://lma.in2p3.fr/Lmagb.htm
+src: https://lma.in2p3.fr/Lmagb.htm ; https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux ; https://www.univ-lyon1.fr/actualites/sciences-pour-tous-lemission-a-la-poursuite-des-ondes-gravitationnelles
+p: Laurent Pinard | Giám đốc | https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+p: Jérôme Degallaix | Giảng viên kiêm nhà nghiên cứu | https://www.univ-lyon1.fr/actualites/sciences-pour-tous-lemission-a-la-poursuite-des-ondes-gravitationnelles
+
+@inst Laboratoire souterrain de Modane (LSM) — CNRS
+city: modane
+type: institute
+url: https://platforms.in2p3.fr/platform/710/details
+research: Tìm kiếm vật chất tối trong môi trường phông bức xạ thấp ở đường hầm Fréjus.
+coverage: partial
+structure:
+structureUrl: https://platforms.in2p3.fr/platform/710/details
+scope:
+
+#unit Détection directe de matière noire
+kind: Cơ sở nghiên cứu
+topics: Tìm kiếm vật chất tối trong môi trường phông bức xạ thấp ở đường hầm Fréjus.
+url: https://platforms.in2p3.fr/platform/710/details
+src: https://platforms.in2p3.fr/platform/710/details ; https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+p: Silvia Scorza | Giám đốc | https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+
+@inst Laboratoire sous-marin Provence Méditerranée (LSPM) — CNRS
+city: marseille
+type: institute
+url: https://www.cppm.in2p3.fr/web/fr/LSPM/
+research: Cơ sở dưới biển của kính thiên văn neutrino KM3NeT tại Pháp, điều khiển từ Marseille.
+coverage: partial
+structure:
+structureUrl: https://www.cppm.in2p3.fr/web/fr/LSPM/
+scope:
+
+#unit KM3NeT — ORCA
+kind: Cơ sở nghiên cứu
+topics: Cơ sở dưới biển của kính thiên văn neutrino KM3NeT tại Pháp, điều khiển từ Marseille.
+url: https://www.cppm.in2p3.fr/web/fr/LSPM/
+src: https://www.cppm.in2p3.fr/web/fr/LSPM/ ; https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+p: Paschal Coyle | Giám đốc | https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+
+@inst Centre de physique théorique (CPHT) — École polytechnique / CNRS
+city: palaiseau
+type: institute
+url: https://portail.polytechnique.edu/cpht/herve-partouche
+research: Mô hình vũ trụ học từ lý thuyết dây.
+coverage: partial
+structure:
+structureUrl: https://portail.polytechnique.edu/cpht/herve-partouche
+scope:
+
+#unit Cosmologie
+kind: Nhóm nghiên cứu
+topics: Mô hình vũ trụ học từ lý thuyết dây.
+url: https://portail.polytechnique.edu/cpht/herve-partouche
+src: https://portail.polytechnique.edu/cpht/herve-partouche
+p: Hervé Partouche | Nhà nghiên cứu | https://portail.polytechnique.edu/cpht/herve-partouche
+
+@inst CEA Paris-Saclay — Département de physique des particules (DPhP, Irfu)
+city: saclay
+type: institute
+url: https://irfu.cea.fr/dphp/cosmologie-2/
+research: Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.
+coverage: partial
+structure:
+structureUrl: https://irfu.cea.fr/dphp/cosmologie-2/
+scope:
+
+#unit Cosmologie
+kind: Nhóm nghiên cứu
+topics: Cấu trúc lớn, dao động âm học baryon, DESI và siêu tân tinh loại Ia.
+url: https://irfu.cea.fr/dphp/cosmologie-2/
+src: https://irfu.cea.fr/dphp/cosmologie-2/ ; https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926 ; https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428
+p: Christophe Yèche | Nhà nghiên cứu | https://irfu.cea.fr/dedip/en/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3428
+p: Étienne Burtin | Nhà nghiên cứu | https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926
+p: Vanina Ruhlmann-Kleider | Nhà nghiên cứu | https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926
+p: Arnaud de Mattia | Nhà nghiên cứu | https://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_groupe.php?id_groupe=3926
+
+@inst Centre de recherches pétrographiques et géochimiques (CRPG) — CNRS / Université de Lorraine
+city: nancy
+type: institute
+url: https://crpg.univ-lorraine.fr/organigramme-organisation/
+research: Thiên thạch, nguồn gốc chất dễ bay hơi và sự tiến hóa của các hành tinh.
+coverage: partial
+structure:
+structureUrl: https://crpg.univ-lorraine.fr/organigramme-organisation/
+scope:
+
+#unit Cosmochimie et planétologie
+kind: Nhóm nghiên cứu
+topics: Thiên thạch, nguồn gốc chất dễ bay hơi và sự tiến hóa của các hành tinh.
+url: https://crpg.univ-lorraine.fr/organigramme-organisation/
+src: https://crpg.univ-lorraine.fr/organigramme-organisation/ ; https://crpg.univ-lorraine.fr/cosmochimie-et-planetologie/
+p: Jessica Flahaut | Nghiên cứu viên (CR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Laurette Piani | Nghiên cứu viên (CR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Guillaume Caro | Nghiên cứu viên (CR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Célia Dalou | Nghiên cứu viên (CR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Marine Paquet | Nghiên cứu viên (CR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Camille Cartier | Giảng viên (maître de conférences) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Isabella Pignatelli | Giảng viên (maître de conférences) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Émilie Thomassot | Giảng viên (maître de conférences) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: François Faure | Giáo sư | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Evelyn Füri | Giám đốc nghiên cứu (DR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Béatrice Luais | Giám đốc nghiên cứu (DR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Yves Marrocchi | Giám đốc nghiên cứu (DR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Sune Nielsen | Giám đốc nghiên cứu (DR) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Bernard Marty | Danh dự (emeritus) | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Thomas Rigaudier | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Laurent Tissandier | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Lionel Vacher | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organigramme-organisation/
+p: Laurent Zimmermann | Kỹ sư nghiên cứu | https://crpg.univ-lorraine.fr/organigramme-organisation/
+
+@inst Géosciences Paris-Saclay (GEOPS) — Université Paris-Saclay / CNRS
+city: saclay
+type: institute
+url: https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops
+research: Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.
+coverage: partial
+structure:
+structureUrl: https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops
+scope:
+
+#unit Géomorphologie planétaire
+kind: Nhóm nghiên cứu
+topics: Địa mạo Sao Hỏa, lịch sử nước và các hố va chạm.
+url: https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops
+src: https://www.universite-paris-saclay.fr/laboratoires/geosciences-paris-saclay-geops ; https://www.master-planeto.universite-paris-saclay.fr/?page_id=79 ; https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations
+p: Frédéric Schmidt | Nhà nghiên cứu | https://www.master-planeto.universite-paris-saclay.fr/?page_id=79
+p: Sylvain Bouley | Nhà nghiên cứu | https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations
+p: François Costard | Nhà nghiên cứu | https://www.universite-paris-saclay.fr/actualites/le-sol-martien-sous-le-feu-de-nouvelles-explorations
+
+@inst Centre européen de recherche et d’enseignement des géosciences de l’environnement (CEREGE)
+city: aix
+type: institute
+url: https://www.cerege.fr/fr/cerege/jerome-gattacceca/
+research: Từ tính và thạch học thiên thạch, thông lượng vật chất ngoài Trái Đất.
+coverage: partial
+structure:
+structureUrl: https://www.cerege.fr/fr/cerege/jerome-gattacceca/
+scope:
+
+#unit Terre et Planètes
+kind: Nhóm nghiên cứu
+topics: Từ tính và thạch học thiên thạch, thông lượng vật chất ngoài Trái Đất.
+url: https://www.cerege.fr/fr/cerege/jerome-gattacceca/
+src: https://www.cerege.fr/fr/cerege/jerome-gattacceca/ ; https://www.cerege.fr/fr/cerege/carine-sadaka/
+p: Jérôme Gattacceca | Nhà nghiên cứu | https://www.cerege.fr/fr/cerege/jerome-gattacceca/
+p: Carine Sadaka | Nghiên cứu sinh | https://www.cerege.fr/fr/cerege/jerome-gattacceca/
+
+@inst Laboratoire Magmas et Volcans (LMV) — Université Clermont Auvergne / CNRS
+city: clermont
+type: institute
+url: https://lmv.uca.fr/thebault-erwan/
+research: Mô hình từ trường Sao Hỏa, Mặt Trăng, Sao Mộc và Sao Thủy.
+coverage: partial
+structure:
+structureUrl: https://lmv.uca.fr/thebault-erwan/
+scope:
+
+#unit Magnétisme planétaire
+kind: Nhóm nghiên cứu
+topics: Mô hình từ trường Sao Hỏa, Mặt Trăng, Sao Mộc và Sao Thủy.
+url: https://lmv.uca.fr/thebault-erwan/
+src: https://lmv.uca.fr/thebault-erwan/
+p: Erwan Thébault | Giám đốc nghiên cứu (DR) | https://lmv.uca.fr/thebault-erwan/
+
+@inst Institut des sciences de la Terre (ISTerre) — Université Grenoble Alpes / CNRS
+city: grenoble
+type: institute
+url: https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html
+research: Dòng chảy trong lõi hành tinh và nguồn gốc từ trường cổ của Mặt Trăng.
+coverage: partial
+structure:
+structureUrl: https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html
+scope:
+
+#unit Géodynamo
+kind: Nhóm nghiên cứu
+topics: Dòng chảy trong lõi hành tinh và nguồn gốc từ trường cổ của Mặt Trăng.
+url: https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html
+src: https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html ; https://master-tma.gricad-pages.univ-grenoble-alpes.fr/BIBLIO/PhD_2024_CEBRON.pdf#page=1
+p: David Cébron | Nhà nghiên cứu | https://www.isterre.fr/french/recherche/equipes-de-recherche/geodynamo/index.html
+
+@inst Fluides, Automatique et Systèmes Thermiques (FAST) — Université Paris-Saclay / CNRS
+city: saclay
+type: institute
+url: https://www.fast.universite-paris-saclay.fr/perso_davaille.html
+research: Đối lưu trong lớp phủ hành tinh và động lực học chất lưu nhớt.
+coverage: partial
+structure:
+structureUrl: https://www.fast.universite-paris-saclay.fr/perso_davaille.html
+scope:
+
+#unit Dynamique des manteaux planétaires
+kind: Nhóm nghiên cứu
+topics: Đối lưu trong lớp phủ hành tinh và động lực học chất lưu nhớt.
+url: https://www.fast.universite-paris-saclay.fr/perso_davaille.html
+src: https://www.fast.universite-paris-saclay.fr/perso_davaille.html
+p: Anne Davaille | Nhà nghiên cứu | https://www.fast.universite-paris-saclay.fr/perso_davaille.html
+
+@inst Institut des sciences moléculaires (ISM) — Université de Bordeaux / CNRS
+city: bordeaux
+type: institute
+url: https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+research: Phản ứng ở nhiệt độ thấp trong môi trường liên sao và khí quyển hành tinh.
+coverage: partial
+structure:
+structureUrl: https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+scope:
+
+#unit Collisions moléculaires en milieux extrêmes (COMEX)
+kind: Nhóm nghiên cứu
+topics: Phản ứng ở nhiệt độ thấp trong môi trường liên sao và khí quyển hành tinh.
+url: https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+src: https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+p: Astrid Bergeat | Giảng viên kiêm nhà nghiên cứu | https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+p: Christian Naulin | Giảng viên kiêm nhà nghiên cứu | https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+p: Kévin Hickson | Nhà nghiên cứu | https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+p: Jean-Christophe Loison | Nhà nghiên cứu | https://www.ism.u-bordeaux.fr/groupe-de-recherche/collisions-moleculaires-en-milieux-extremes
+
+@inst Physique des interactions ioniques et moléculaires (PIIM) — Aix-Marseille Université / CNRS
+city: marseille
+type: institute
+url: https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/
+research: Mô phỏng sự tiến hóa hóa học của vật chất hữu cơ quanh sao và trên hành tinh.
+coverage: partial
+structure:
+structureUrl: https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/
+scope:
+
+#unit ASTRO — Astrochimie
+kind: Nhóm nghiên cứu
+topics: Mô phỏng sự tiến hóa hóa học của vật chất hữu cơ quanh sao và trên hành tinh.
+url: https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/
+src: https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/ ; https://piim.univ-amu.fr/annuaire/
+p: Thierry Chiavassa | Giảng viên kiêm nhà nghiên cứu | https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/
+p: Grégoire Danger | Giảng viên kiêm nhà nghiên cứu | https://piim.univ-amu.fr/la-recherche/la-recherche-3/equipe-astro/
+
+@inst Laboratoire pour l’utilisation des lasers intenses (LULI) — École polytechnique
+city: palaiseau
+type: institute
+url: https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise
+research: Thí nghiệm plasma từ hóa mật độ năng lượng cao bằng laser.
+coverage: partial
+structure:
+structureUrl: https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise
+scope:
+
+#unit Astrophysique de laboratoire
+kind: Nhóm nghiên cứu
+topics: Thí nghiệm plasma từ hóa mật độ năng lượng cao bằng laser.
+url: https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise
+src: https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise
+p: Julien Fuchs | Nhà nghiên cứu | https://portail.polytechnique.edu/luli/recherche/astrophysique-de-laboratoire/plasma-magnetise
+
+@inst Centre Lasers Intenses et Applications (CELIA) — Université de Bordeaux / CNRS / CEA
+city: bordeaux
+type: institute
+url: https://celia-bordeaux.cnrs.fr/recherche/ifcia/
+research: Mô phỏng các hiện tượng vật lý thiên văn bằng plasma laser trong phòng thí nghiệm.
+coverage: partial
+structure:
+structureUrl: https://celia-bordeaux.cnrs.fr/recherche/ifcia/
+scope:
+
+#unit Interaction, Fusion par Confinement Inertiel, Astrophysique (IFCIA)
+kind: Nhóm nghiên cứu
+topics: Mô phỏng các hiện tượng vật lý thiên văn bằng plasma laser trong phòng thí nghiệm.
+url: https://celia-bordeaux.cnrs.fr/recherche/ifcia/
+src: https://celia-bordeaux.cnrs.fr/recherche/ifcia/ ; https://celia-bordeaux.cnrs.fr/annuaire/
+p: Vladimir Tikhonchuk | Danh dự (emeritus) | https://celia-bordeaux.cnrs.fr/annuaire/
+
+@inst Synchrotron SOLEIL — Saint-Aubin
+city: soleil
+type: institute
+url: https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent
+research: Phổ hấp thụ tử ngoại chân không của các phân tử trong không gian.
+coverage: partial
+structure:
+structureUrl: https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent
+scope:
+
+#unit DESIRS
+kind: Cơ sở nghiên cứu
+topics: Phổ hấp thụ tử ngoại chân không của các phân tử trong không gian.
+url: https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent
+src: https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent
+p: Nelson De Oliveira | Đầu mối khoa học | https://www.synchrotron-soleil.fr/fr/actualites/spectroscopie-vuv-tres-haute-resolution-quand-les-mesures-de-laboratoire-viennent
+
+@inst Laboratoire Charles Fabry (LCF) — Institut d’Optique Graduate School / CNRS
+city: palaiseau
+type: institute
+url: https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa
+research: Điều khiển quang học thích nghi để chụp ảnh trực tiếp ngoại hành tinh với SPHERE+.
+coverage: partial
+structure:
+structureUrl: https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa
+scope:
+
+#unit Optique adaptative
+kind: Nhóm nghiên cứu
+topics: Điều khiển quang học thích nghi để chụp ảnh trực tiếp ngoại hành tinh với SPHERE+.
+url: https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa
+src: https://www.institutoptique.fr/offres-emploi/stage-m2-commande-autonome-doptique-adaptative-sur-le-banc-minoa ; https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1
+p: Caroline Kulcsár | Giáo sư | https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1
+p: Henri-François Raynaud | Giảng viên (maître de conférences) | https://www.lcf.institutoptique.fr/sites/default/files/2023-11/organigramme_lcf_octobre_2023.pdf#page=1
+
+@inst ONERA — Département optique et techniques associées (DOTA), Salon-de-Provence
+city: salon
+type: institute
+url: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3
+research: Bù nhiễu loạn khí quyển cho kính thiên văn lớn và quan sát ngoại hành tinh.
+coverage: partial
+structure:
+structureUrl: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3
+scope:
+
+#unit Optique adaptative pour l’astronomie
+kind: Nhóm nghiên cứu
+topics: Bù nhiễu loạn khí quyển cho kính thiên văn lớn và quan sát ngoại hành tinh.
+url: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3
+src: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3 ; https://w3.onera.fr/alumni/sites/w3.onera.fr.alumni/files/lettre-3af-46_optim.pdf#page=49
+p: Thierry Fusco | Nhà nghiên cứu | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3
+p: Jean-François Sauvage | Nhà nghiên cứu | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dota-2025-09.pdf#page=3
+
+@inst Grand Accélérateur National d’Ions Lourds (GANIL) — CEA / CNRS
+city: caen
+type: institute
+url: https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/
+research: Phản ứng hạt nhân trong sao và tổng hợp nguyên tố trong các vụ nổ sao.
+coverage: partial
+structure:
+structureUrl: https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/
+scope:
+
+#unit Astrophysique nucléaire
+kind: Nhóm nghiên cứu
+topics: Phản ứng hạt nhân trong sao và tổng hợp nguyên tố trong các vụ nổ sao.
+url: https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/
+src: https://www.ganil-spiral2.eu/scientists/research-topics/nuclear-physics/nuclear-thermo-dynamics/ ; https://indico.in2p3.fr/event/40130/contributions/174976/
+p: François de Oliveira | Nhà nghiên cứu | https://indico.in2p3.fr/event/40130/contributions/174976/
+
+@inst Institut des Hautes Études Scientifiques (IHES)
+city: bures
+type: institute
+url: https://www.ihes.fr/professeur/julio-parra-martinez/
+research: Tán xạ hấp dẫn, hệ lỗ đen đôi và dạng sóng hấp dẫn.
+coverage: partial
+structure:
+structureUrl: https://www.ihes.fr/professeur/julio-parra-martinez/
+scope:
+
+#unit Gravitation relativiste
+kind: Nhóm nghiên cứu
+topics: Tán xạ hấp dẫn, hệ lỗ đen đôi và dạng sóng hấp dẫn.
+url: https://www.ihes.fr/professeur/julio-parra-martinez/
+src: https://www.ihes.fr/professeur/julio-parra-martinez/ ; https://www.ihes.fr/arrivee-julio-parra-martinez/ ; https://www.ihes.fr/en/professeur/thibault-damour-2/
+p: Julio Parra-Martinez | Giáo sư | https://www.ihes.fr/professeur/julio-parra-martinez/
+p: Thibault Damour | Danh dự (emeritus) | https://www.ihes.fr/en/professeur/thibault-damour-2/
+
+@inst Institut Denis Poisson (IDP) — Université de Tours / CNRS
+city: tours
+type: institute
+url: https://www.univ-tours.fr/annuaire/m-mikhail-volkov
+research: Nghiệm lỗ đen và các lý thuyết hấp dẫn.
+coverage: partial
+structure:
+structureUrl: https://www.univ-tours.fr/annuaire/m-mikhail-volkov
+scope:
+
+#unit Gravitation et théorie des champs
+kind: Nhóm nghiên cứu
+topics: Nghiệm lỗ đen và các lý thuyết hấp dẫn.
+url: https://www.univ-tours.fr/annuaire/m-mikhail-volkov
+src: https://www.univ-tours.fr/annuaire/m-mikhail-volkov ; https://www.idpoisson.fr/volkov/research.html ; https://www.idpoisson.fr/volkov/
+p: Mikhail S. Volkov | Giáo sư | https://www.univ-tours.fr/annuaire/m-mikhail-volkov
+
+@inst Centre de calcul de l’IN2P3 (CC-IN2P3) — CNRS
+city: lyon
+type: institute
+url: https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1
+research: Hạ tầng tính toán và xử lý dữ liệu khảo sát bầu trời LSST.
+coverage: partial
+structure:
+structureUrl: https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1
+scope:
+
+#unit Vera C. Rubin Observatory — LSST France
+kind: Cơ sở nghiên cứu
+topics: Hạ tầng tính toán và xử lý dữ liệu khảo sát bầu trời LSST.
+url: https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1
+src: https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1 ; https://www.in2p3.cnrs.fr/fr/un-ancrage-fort-sur-les-grands-campus-nationaux
+p: Fabio Hernandez | Phụ trách kỹ thuật LSST France | https://indico.in2p3.fr/event/35986/contributions/156684/attachments/93043/142277/Rubin-LSST_France_Juin_2025.pptx.pdf#page=1
+
+@inst Observatoire astronomique des Makes — La Réunion
+city: makes
+type: institute
+url: https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles
+research: Đo vị trí và trắc quang tiểu hành tinh bằng kính T60, theo dõi hiện tượng thoáng qua và mảnh vỡ không gian.
+coverage: partial
+structure:
+structureUrl: https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles
+scope: Kính T60 phục vụ trắc lượng và trắc quang tiểu hành tinh. IRAP điều khiển quan sát từ Toulouse. Bản đồ chỉ hiển thị phần châu Âu của Pháp.
+
+#unit T60 et TAROT Réunion (TRE)
+kind: Cơ sở nghiên cứu
+topics: Đo vị trí và trắc quang tiểu hành tinh bằng kính T60, theo dõi hiện tượng thoáng qua và mảnh vỡ không gian.
+url: https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles
+src: https://www.observatoiredesmakes.com/l-observatoire/activit%C3%A9s-professionnelles ; https://gaia.oca.eu/fr/instruments-et-stations/tarot ; https://www.irap.omp.eu/2025/02/le-sursaut-gamma-du-29-janvier-2025-observe-par-les-telescopes-tarot/
 
 @inst Institut UTINAM — Observatoire de Besançon (OSU THETA) / Université Marie et Louis Pasteur / CNRS
 city: besancon

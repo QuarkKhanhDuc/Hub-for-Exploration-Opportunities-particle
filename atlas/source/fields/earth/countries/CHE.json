@@ -1505,6 +1505,151 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "davos",
+   "city": "Davos",
+   "coordinates": [
+    9.84,
+    46.8
+   ],
+   "institutions": [
+    {
+     "name": "PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center",
+     "type": "institute",
+     "research": "Đo bức xạ khí quyển và bề mặt (chuẩn thế giới WRC: IRS, WORCC, WCC-UV), quan trắc ozon và sol khí khí quyển, mô hình hóa khí hậu – tầng bình lưu.",
+     "url": "https://www.pmodwrc.ch",
+     "coverage": "full",
+     "structure": "Các mảng bức xạ khí quyển/UV/hồng ngoại và ozon thuộc Trung tâm Bức xạ Thế giới (WRC) cùng nhóm Mô hình khí hậu tại PMOD/WRC Davos.",
+     "structureUrl": "https://www.pmodwrc.ch/?p=10994",
+     "scopeNote": "21 nhà khoa học, kỹ sư ozon và nghiên cứu sinh mảng khí quyển, bức xạ UV/IR, sol khí và mô hình khí hậu theo danh bạ PMOD/WRC (12/2026); nhóm vật lý Mặt Trời và thiết bị bay không gian đặt ở bản đồ Vật lý thiên văn / Công nghệ vệ tinh.",
+     "units": [
+      {
+       "name": "WRC (Bức xạ khí quyển, UV, Ozon) & Mô hình khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "PMOD/WRC",
+       "topics": "Bức xạ khí quyển và UV, sol khí, tầng ozon, biến đổi và mô hình hóa khí hậu.",
+       "url": "https://www.pmodwrc.ch/?p=10994",
+       "researchers": {
+        "people": [
+         {
+          "name": "Julian Gröbner",
+          "role": "Đồng trưởng WRC; trưởng các mảng IRS, WORCC, WCC-UV và Ozone",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Timofei Sukhodolov",
+          "role": "Trưởng nhóm Mô hình khí hậu",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Luca Egli",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Tatiana Egorova",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Gregor Hülsen",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Stelios Kazadzis",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Natalia Kouremeti",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Eugene Rozanov",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Jan Sedlacek",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Kevin Kilchhofer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Kyriaki Papachristopoulou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Sandro Vattioni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Fernanda Cabello",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Miguel Huerta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Dhrona Jaine",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Andrin Jörimann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Angelos Karanikolas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Anna Moustaka",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Franz Zeilinger",
+          "role": "Kỹ sư kỹ thuật (mảng Ozone)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Xinyuan Hou",
+          "role": "Nghiên cứu sinh (mảng WRC)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Salim Ferhat",
+          "role": "Nhà khoa học đo bức xạ quang học (mảng WRC)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pmodwrc.ch/?p=10994"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

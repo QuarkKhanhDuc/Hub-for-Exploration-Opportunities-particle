@@ -308,7 +308,9 @@ const countries = data.features.map(f0 => {
  } else {
   for(const cd of cds){ cd.cities.forEach(city => {city.point=detailProjection(city.coordinates).map(v=>+v.toFixed(1));});
   if(cd && cd.autoView){ // khung nhìn bám sát hình nước + các chấm thành phố
-   const viewBox=autoViewBox(detailProjection, detailFeature, cd.cities);
+   // Overseas sites outside the detail geometry remain searchable in the city list.
+   const mappedCities=cd.cities.filter(city=>city.id!==cd.listOnlyCity);
+   const viewBox=autoViewBox(detailProjection, detailFeature, mappedCities);
    if(viewBox) cd.viewBox=viewBox;
    delete cd.autoView;
   }
@@ -458,6 +460,74 @@ for(const [fld, countriesObj] of Object.entries(FIELDS)){
 fs.writeFileSync('dist/data/programmes.json', JSON.stringify(progData));
 fs.writeFileSync('dist/data/i18n-en.json', JSON.stringify(I18N));
 fs.writeFileSync('dist/data/usa-states.json', JSON.stringify(usaStates));
+
+// Build compact lazy-loaded search index across countries, cities, institutions (+ group topics), researchers, and master's programmes.
+const sFields = Object.keys(FIELDS);
+const sCodeSet = new Set();
+for (const countriesObj of Object.values(FIELDS)) for (const code of Object.keys(countriesObj)) sCodeSet.add(code);
+for (const p of Object.values(progData.programmes)) for (const s of (p.sites || [])) sCodeSet.add(s.country);
+const sCodes = [...sCodeSet].sort();
+const sCodeIdx = Object.fromEntries(sCodes.map((c, idx) => [c, idx]));
+// Label the appointment at this institution. A secondment mentioned in
+// a home institution's role does not make that appointment a visit.
+function searchAffiliation(person) {
+ const role = (person.role || '').toLowerCase().trim();
+ if (/^(cựu |nguyên |former )/.test(role)) return '';
+ if (/thỉnh giảng|visiting|khách mời|nhà nghiên cứu khách|khách nghiên cứu|\bguest\b/.test(role)) {
+  if (/giáo sư|professor/.test(role)) return 'visitingProfessor';
+  if (/visiting scientist|nhà khoa học/.test(role)) return 'visitingScientist';
+  if (/nghiên cứu viên|nhà nghiên cứu|researcher/.test(role)) return 'visitingResearcher';
+  return 'visitor';
+ }
+ if (/\badjunct\b|giáo sư kiêm nhiệm|giảng viên kiêm nhiệm/.test(role)) return 'adjunct';
+ if (person.k !== 'guest') return '';
+ if (/cộng tác|collaborator/.test(role)) return 'collaborator';
+ if (/liên kết|affiliated|affiliate member/.test(role)) return 'affiliate';
+ if (/bên ngoài|ngoài trường|ngoài viện|\bexternal\b/.test(role)) return 'external';
+ return '';
+}
+const sCities = [], sInsts = [], sPeople = [], sProgs = [];
+for (let fi = 0; fi < sFields.length; fi++) {
+ const fld = sFields[fi];
+ for (const [code, cObj] of Object.entries(FIELDS[fld])) {
+  const ci = sCodeIdx[code];
+  for (const city of (cObj.cities || [])) {
+   sCities.push([fi, ci, city.id, city.city]);
+   for (const inst of (city.institutions || [])) {
+    const instIdx = sInsts.length;
+    const tParts = new Set();
+    for (const u of (inst.units || [])) {
+     if (u.topics && u.topics.trim()) tParts.add(u.topics.trim());
+    }
+    if (!tParts.size && inst.research && inst.research.trim()) tParts.add(inst.research.trim());
+    const tBlob = [...tParts].join(' · ').slice(0, 260);
+    sInsts.push(tBlob ? [fi, ci, city.id, inst.name, tBlob] : [fi, ci, city.id, inst.name]);
+    for (const u of (inst.units || [])) {
+     const r = u.researchers;
+     if (!r) continue;
+     for (const person of [...(r.people || []), ...(r.external || [])]) {
+      if (!person?.name) continue;
+      const entry = [instIdx, person.name];
+      const affiliation = searchAffiliation(person);
+      if (affiliation) entry.push(affiliation);
+      sPeople.push(entry);
+     }
+    }
+   }
+  }
+ }
+}
+for (const [progId, p] of Object.entries(progData.programmes)) {
+ const matchFld = sFields.find(fld => p.fields?.some(tag => (PROG_TAGS[fld] || []).includes(tag))) || sFields[0];
+ const fi = sFields.indexOf(matchFld);
+ for (const s of (p.sites || [])) {
+  if (!(s.country in sCodeIdx)) continue;
+  sProgs.push([progId, p.name, fi, sCodeIdx[s.country], s.pin, s.institution || '']);
+ }
+}
+const searchIndexJson = JSON.stringify({f: sFields, c: sCodes, y: sCities, i: sInsts, p: sPeople, m: sProgs});
+fs.writeFileSync('dist/data/search-index.json', searchIndexJson);
+console.log(`Search index: ${(Buffer.byteLength(searchIndexJson,'utf8')/1024/1024).toFixed(2)} MB (countries=${sCodes.length}, cities=${sCities.length}, insts=${sInsts.length}, people=${sPeople.length}, progs=${sProgs.length})`);
 
 const sphere = {type:'Sphere'}, grat = d3.geoGraticule10();
 const oceanAttrs = REGIONS.map(r=>`data-d-${r}="${roundD(REGION_PROJS[r][1](sphere))}"`).join(' ');

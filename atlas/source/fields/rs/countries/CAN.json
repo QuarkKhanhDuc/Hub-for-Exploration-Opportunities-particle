@@ -76,8 +76,8 @@
     }
    ],
    "offset": [
-    5,
-    2
+    5.0,
+    2.0
    ]
   },
   {
@@ -783,8 +783,8 @@
     }
    ],
    "offset": [
-    1,
-    -7
+    1.0,
+    -7.0
    ]
   },
   {
@@ -800,10 +800,10 @@
      "type": "university",
      "research": "Khoa Hải dương học Dalhousie: trung tâm uy tín về quang học biển, màu nước đại dương vệ tinh (ocean colour), phao BGC-Argo, sinh địa hóa biển, lập bản đồ sinh cảnh đáy biển và mô hình hóa đại dương.",
      "url": "https://www.dal.ca/faculty/science/oceanography.html",
-     "coverage": "full",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.dal.ca/faculty/science/oceanography.html",
-     "scopeNote": "Giảng viên cơ hữu và giáo sư hàng đầu về màu nước đại dương/quang học biển (Marlon Lewis).",
+     "scopeNote": "Lọc giảng viên cơ hữu quang học biển, màu nước đại dương (Marlon Lewis) và lập bản đồ sinh cảnh; đã loại 7 giảng viên hải dương học/sinh thái/âm thanh thuần (điểm viễn thám = 0 trên OpenAlex, giữ ở bản đồ Khoa học Trái Đất).",
      "units": [
       {
        "name": "Giảng viên Khoa Hải dương học",
@@ -819,11 +819,6 @@
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
-          "name": "Katja Fennel",
-          "role": "Giáo sư (mô hình sinh địa hóa biển, BGC-Argo)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
           "name": "Zoe Finkel",
           "role": "Giáo sư (thực vật phù du và chu trình carbon đại dương)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
@@ -834,11 +829,6 @@
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
-          "name": "Eric Oliver",
-          "role": "Phó giáo sư (hải dương học vật lý và biến đổi khí hậu)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
           "name": "Craig Brown",
           "role": "Giáo sư (lập bản đồ sinh cảnh đáy biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
@@ -846,11 +836,6 @@
          {
           "name": "Christopher Algar",
           "role": "Phó giáo sư (sinh địa hóa trầm tích)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
-          "name": "David Barclay",
-          "role": "Giáo sư (hải dương học âm thanh)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
@@ -869,33 +854,13 @@
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
-          "name": "Sarah Fortune",
-          "role": "Giáo sư (sinh thái biển)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
           "name": "Alexander E. Hay",
           "role": "Giáo sư (hải dương học âm thanh và trầm tích)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
-          "name": "Paul S. Hill",
-          "role": "Giáo sư (vận chuyển trầm tích)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
-          "name": "Daniel E. Kelley",
-          "role": "Giáo sư (động lực học đại dương)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
           "name": "Stephanie Kienast",
           "role": "Phó giáo sư (cổ hải dương học)",
-          "url": "https://www.dal.ca/faculty/science/oceanography.html"
-         },
-         {
-          "name": "Anna Metaxas",
-          "role": "Giáo sư (sinh thái đáy biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
@@ -1094,8 +1059,8 @@
     }
    ],
    "offset": [
-    -2,
-    1
+    -2.0,
+    1.0
    ]
   },
   {
@@ -1538,8 +1503,8 @@
     }
    ],
    "offset": [
-    0,
-    5
+    0.0,
+    5.0
    ]
   },
   {
@@ -3195,8 +3160,8 @@
     }
    ],
    "offset": [
-    3,
-    5
+    3.0,
+    5.0
    ]
   },
   {
@@ -4298,8 +4263,8 @@
     }
    ],
    "offset": [
-    4,
-    -2
+    4.0,
+    -2.0
    ]
   },
   {
@@ -4473,8 +4438,8 @@
     }
    ],
    "offset": [
-    -5,
-    -2
+    -5.0,
+    -2.0
    ]
   },
   {
@@ -5159,8 +5124,8 @@
     }
    ],
    "offset": [
-    -6,
-    -2
+    -6.0,
+    -2.0
    ]
   },
   {

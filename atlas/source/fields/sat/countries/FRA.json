@@ -117,7 +117,7 @@
          "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -138,10 +138,10 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Pháp: thiết kế và vận hành vệ tinh, hệ thống mặt đất, chương trình quan sát Trái Đất và viễn thông.",
      "url": "https://cnes.fr",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://cnes.fr",
-     "scopeNote": "Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES.",
+     "scopeNote": "Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES. Thêm nhóm Nanolab Academy.",
      "units": [
       {
        "name": "Ban lãnh đạo CNES",
@@ -177,7 +177,39 @@
          "https://cnes.fr/jean-claude-souyris"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Nanolab Academy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CNES",
+       "topics": "Vệ tinh CubeSat và nền tảng SEED cho các trung tâm vũ trụ đại học.",
+       "url": "https://cnes.fr/projets/nanolab-academy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolas Verdier",
+          "role": "Quản lý dự án",
+          "url": "https://cnes.fr/projets/nanolab-academy"
+         },
+         {
+          "name": "Stéphane Fredon",
+          "role": "Phụ trách kỹ thuật hệ thống",
+          "url": "https://cnes.fr/projets/nanolab-academy"
+         },
+         {
+          "name": "Rémi Lapeyre",
+          "role": "Điều phối với các trung tâm vũ trụ đại học",
+          "url": "https://cnes.fr/projets/nanolab-academy"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cnes.fr/projets/nanolab-academy"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -232,7 +264,7 @@
          "https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -414,7 +446,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -464,7 +496,7 @@
          "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -514,7 +546,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -604,7 +636,7 @@
           "url": "https://theses.fr/162536151"
          },
          {
-          "name": "Axel Javier Garcia pena",
+          "name": "Axel Javier Garcia Pena",
           "role": "Directeur de thèse — ENAC-LAB",
           "url": "https://theses.fr/180502336"
          },
@@ -789,7 +821,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -824,7 +856,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -864,7 +896,775 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+     "type": "institute",
+     "research": "Phát triển, tích hợp, thử nghiệm và giám sát thiết bị cho các sứ mệnh không gian.",
+     "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/",
+     "scopeNote": "Các nhóm chuyên môn có tên trong danh bạ của đơn vị. Một số nhóm phát triển cả thiết bị mặt đất và thiết bị bay.",
+     "units": [
+      {
+       "name": "GEDI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Điện tử, cảm biến và điều khiển thiết bị trên JUICE và BepiColombo.",
+       "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Damien Rambaud",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Bernard Bertrand",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Olivier Chassela",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Pierre Devoto",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Christian Jarnot",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Stéphan Maestre",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "David Murat",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Guillaume Orttner",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Christophe Oziol",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Yann Parot",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Thierry Ravel",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Laurent Ravera",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Rituparna Baruah",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Henri-Claude Seran",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Vincent Waegebaert",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "King Wah Wong",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Thom Alkan",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Corentin Guerin",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Benjamin Guillaume",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         },
+         {
+          "name": "Bruno Moutounaïck",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/homepage/organisation/services-techniques/electronique/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "OPTIMISTE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Quang học và cơ khí cho thiết bị của SVOM, LiteBIRD và các đài quan sát mặt đất.",
+       "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Romain Mathon",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Carine Amoros",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Ludovik Bautista",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Thoma Berhamel",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Léa Bonhomme",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Jade Bretonnière",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Thierry Camus",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Jean-Baptiste Daban",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Frédéric Flory",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Julien Garnier",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Jean-Michel Huet",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Loic Noguès",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Nicolas Nalix",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "François Olchewsky",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Enzo Pelletier",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Gilles Roudil",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         },
+         {
+          "name": "Hervé Valentin",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/homepage/organisation/services-techniques/mecanique/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "STIE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Tích hợp và thử nghiệm thiết bị đo cho các dự án không gian và mặt đất.",
+       "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascal Munsch",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Sébastien Benahmed",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Jérémie Boy",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Yves Daydou",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Franck Grimaud",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Alexander Grigoriev",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Eric Le Comte",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Christophe Marty",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Baptiste Mot",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Hélène Pauchet",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Christophe Verdeil",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Michel Dupieux",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "Nicolas Croze",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         },
+         {
+          "name": "David Lafforgue",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/homepage/organisation/services-techniques/instrumentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "SIPI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+       "topics": "Phần mềm giám sát thiết bị, vận hành và thử nghiệm.",
+       "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean-Michel Glorian",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Nathalie Baby",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Mickaël Boiziot",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Myriam Bouchemit",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Laurent Bouchet",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Odile Coeur-Joly",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Ivan Gonçalves",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Guillaume Faury",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Marie Larrieu",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Ludovic Montier",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Etienne Pallier",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Emmanuel Penou",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Paolo Pilleri",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Alexandre Tzeou Hah Fauline",
+          "role": "Thành viên kỹ thuật thường trực",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Juliette Allaux",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Loïc Bertin",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Maxime Devigny",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Alexis Koralewski",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Gaël Meheust",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         },
+         {
+          "name": "Adellain Tsiahina",
+          "role": "Thành viên kỹ thuật tạm thời",
+          "url": "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/homepage/organisation/services-techniques/informatique/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "École nationale de l’aviation civile (ENAC) — SIGNAV",
+     "type": "university",
+     "research": "Xử lý tín hiệu định vị vệ tinh và giám sát độ toàn vẹn GNSS cho hàng không.",
+     "url": "https://signav.recherche.enac.fr/people/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://signav.recherche.enac.fr/people/",
+     "scopeNote": "Nhân sự thường trực và nghiên cứu sinh theo danh bạ SIGNAV, loại cựu thành viên.",
+     "units": [
+      {
+       "name": "SIGNAV",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "École nationale de l’aviation civile (ENAC) — SIGNAV",
+       "topics": "Định vị và dẫn đường bằng tín hiệu vệ tinh.",
+       "url": "https://signav.recherche.enac.fr/people/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Antoine Blais, Julien Lesouple, Axel Javier Garcia Pena, Christophe Macabiau, Carl Milner, Paul Thevenon",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anne-Christine Escher",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Anais Martineau",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Jérémy Vezinet",
+          "role": "Nghiên cứu viên",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Gabriel Thys",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Nina Haag",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Renaud Gasc-Cep",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Evelyn Rojano Fernandez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Robin Duprat",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Alexandre Brochard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Alexandra Reitu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Samuele Alteri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Ibrahim Chemlal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Maria Elisa Delgado Tejedor",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Antoine Muzzolini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Mathias Huyghe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Mohammad Ghannam",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Alexandre Laurent",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         },
+         {
+          "name": "Shang-Ping Weng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://signav.recherche.enac.fr/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://signav.recherche.enac.fr/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "TéSA — Télécommunications Spatiales et Aéronautiques",
+     "type": "institute",
+     "research": "Thông tin vệ tinh, xử lý tín hiệu, định vị và mạng vệ tinh.",
+     "url": "https://www.tesa.prd.fr/en/home/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tesa.prd.fr/en/home/",
+     "scopeNote": "Nhóm nghiên cứu và các luận án đang thực hiện về hệ thống vệ tinh. Loại đề tài chỉ khai thác ảnh.",
+     "units": [
+      {
+       "name": "TéSA Team",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TéSA — Télécommunications Spatiales et Aéronautiques",
+       "topics": "Viễn thông số, xử lý tín hiệu và hệ thống vệ tinh.",
+       "url": "https://www.tesa.prd.fr/en/organization/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Laurent Franck",
+       "researchers": {
+        "people": [
+         {
+          "name": "Corinne Mailhes",
+          "role": "Giám đốc",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Samy Labsir",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Bernard Lacaze",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Hamish McPhee",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Patrice Michel",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Lorenzo Ortega",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Jacques Sombrin",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Philippe Paimblanc",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Raoul Prévost",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tesa.prd.fr/en/organization/",
+         "https://www.tesa.prd.fr/en/home/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "TéSA — Doctorants",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TéSA — Télécommunications Spatiales et Aéronautiques",
+       "topics": "Chòm vệ tinh, liên lạc quang, dẫn đường và tín hiệu GNSS.",
+       "url": "https://www.tesa.prd.fr/en/organization/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Nina Haag, Robin Duprat, Alexandre Brochard, Samuele Alteri",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolas Gresset-Bourgeois",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Yassine Ariouich",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Youssef Minyari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Estebán Morales Aguirre",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         },
+         {
+          "name": "Léa Dubreil",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.tesa.prd.fr/en/organization/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tesa.prd.fr/en/organization/",
+         "https://signav.recherche.enac.fr/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre Spatial Universitaire de Toulouse (CSUT)",
+     "type": "university",
+     "research": "Phát triển vệ tinh nano và thử nghiệm quang tử vi ba trên quỹ đạo.",
+     "url": "https://csut.org/fr/nimph/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://csut.org/fr/nimph/",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "CSUT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centre Spatial Universitaire de Toulouse (CSUT)",
+       "topics": "Vệ tinh sinh viên và hợp tác phát triển công nghệ vệ tinh nano.",
+       "url": "https://csut.org/fr/interviews/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Raphaël Garcia",
+          "role": "Giáo sư, giám đốc CSUT",
+          "url": "https://csut.org/fr/interviews/"
+         },
+         {
+          "name": "Nicolas Nolhier",
+          "role": "Hướng dẫn thực tập kỹ thuật phần mềm bay NIMPH",
+          "url": "https://csut.org/fr/interviews/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://csut.org/fr/interviews/",
+         "https://csut.org/fr/nimph/",
+         "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+         "https://www.laas.fr/fr/offres/cesure-ing%C3%A9nieure-logiciel-de-vol-pour-le-projet-%C3%A9tudiant-de-nanosatellite-nimph-hf/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire d’analyse et d’architecture des systèmes (LAAS-CNRS)",
+     "type": "institute",
+     "research": "Tải trọng quang tử vi ba và phát triển vệ tinh nano cùng CSUT.",
+     "url": "https://www.laas.fr/fr/annuaire/323",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.laas.fr/fr/annuaire/323",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "LAAS-CNRS / CSUT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’analyse et d’architecture des systèmes (LAAS-CNRS)",
+       "topics": "Hợp tác phát triển vệ tinh nano, bao gồm NIMPH.",
+       "url": "https://csut.org/fr/interviews/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olivier Llopis",
+          "role": "Thành viên nghiên cứu và kỹ thuật LAAS–CSUT",
+          "url": "https://csut.org/fr/interviews/"
+         },
+         {
+          "name": "Frédéric Camps",
+          "role": "Thành viên nghiên cứu và kỹ thuật LAAS–CSUT",
+          "url": "https://csut.org/fr/interviews/"
+         },
+         {
+          "name": "Romain Boyer",
+          "role": "Thành viên nghiên cứu và kỹ thuật LAAS–CSUT",
+          "url": "https://csut.org/fr/interviews/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://csut.org/fr/interviews/",
+         "https://csut.org/fr/nimph/",
+         "https://www.laas.fr/fr/annuaire/323"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -934,7 +1734,7 @@
          "https://rnsr.adc.education.fr/print/201722638M"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -979,7 +1779,7 @@
          "https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1141,7 +1941,7 @@
          "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1213,7 +2013,7 @@
          "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1308,7 +2108,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1359,7 +2159,7 @@
          "https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1441,7 +2241,7 @@
          "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1463,7 +2263,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1485,7 +2285,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1535,7 +2335,7 @@
          "https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1557,7 +2357,7 @@
          "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/program-ingenierie-systeme-appliquee-au-spatial-instrumentation-spatiale-et-donnees/.pdf"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       },
       {
@@ -1619,7 +2419,93 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de Planétologie et d’Astrophysique de Grenoble (IPAG)",
+     "type": "institute",
+     "research": "Điện tử và phần mềm thiết bị, xử lý tín hiệu radar không gian bằng FPGA.",
+     "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/",
+     "scopeNote": "Các nhóm chuyên môn có tên trong danh bạ của đơn vị. Một số nhóm phát triển cả thiết bị mặt đất và thiết bị bay.",
+     "units": [
+      {
+       "name": "Électronique et Logiciel Instrumental (ELI)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Planétologie et d’Astrophysique de Grenoble (IPAG)",
+       "topics": "Radar chụp cắt lớp không gian và điều khiển thiết bị đo.",
+       "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Louis Barbier",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Joris Bonnat",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Bastien Brouant",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Stéphane Curaba",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Vincent Gannac",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Loïc Gueguen",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Sylvain Guieu",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Fabrice Pancher",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Jules Recolin",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Sylvain Rochat",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         },
+         {
+          "name": "Aweyi Mariam Tchatchedre",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/membres-du-service-eli/index.html",
+         "https://ipag.osug.fr/french/recherche/groupe-administratif-et-technique/electronique-et-logiciel-instrumental-eli/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1749,7 +2635,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1909,7 +2795,79 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CEA Paris-Saclay — Institut de recherche sur les lois fondamentales de l’Univers (Irfu)",
+     "type": "institute",
+     "research": "Thiết bị tia X, phần mềm bay và phân đoạn mặt đất của vệ tinh SVOM.",
+     "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
+     "scopeNote": "Vai trò trong dự án theo CEA khi phóng SVOM năm 2024 và thông báo về MXT năm 2021.",
+     "units": [
+      {
+       "name": "SVOM — MXT, ECLAIRs, French Science Center",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CEA Paris-Saclay — Institut de recherche sur les lois fondamentales de l’Univers (Irfu)",
+       "topics": "Camera tia X MXT, phát hiện chớp gamma trên vệ tinh và điều hành trung tâm khoa học Pháp.",
+       "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bertrand Cordier",
+          "role": "Co-PI SVOM",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Diego Götz",
+          "role": "PI MXT",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Frederic Pinsard",
+          "role": "Chef de projet MXT",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Arnaud Claret",
+          "role": "PI French Science Center",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Henri Louvin",
+          "role": "Chef de projet French Science Center",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Stéphane Schanne",
+          "role": "Nghiên cứu viên, đảm nhiệm khoa học phần mềm bay ECLAIRs",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Francois Daly",
+          "role": "Chef de projet ECLAIRs",
+          "url": "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/"
+         },
+         {
+          "name": "Aline Meuris",
+          "role": "Đầu mối kỹ thuật MXT tại CEA",
+          "url": "https://irfu.cea.fr/2021/12/mxt-bon-pour-le-service/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irfu.cea.fr/dedip/lilas/2024/06/succes-du-lancement-du-satellite-svom/",
+         "https://irfu.cea.fr/2021/12/mxt-bon-pour-le-service/",
+         "https://www.svom.eu/telescope-eclairs/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -1994,7 +2952,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2064,7 +3022,114 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de Combustion, Aérothermique, Réactivité et Environnement (ICARE)",
+     "type": "institute",
+     "research": "Động cơ plasma và thử nghiệm hệ đẩy điện trong chân không.",
+     "url": "https://icare.cnrs.fr/laboratoire/equipes/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://icare.cnrs.fr/laboratoire/equipes/",
+     "scopeNote": "Hai bệ thử động cơ plasma. Danh sách không bao gồm nhóm khí động học tái nhập.",
+     "units": [
+      {
+       "name": "NExET / PIVOINE-2G",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Combustion, Aérothermique, Réactivité et Environnement (ICARE)",
+       "topics": "Thử nghiệm hệ đẩy plasma cho tàu vũ trụ.",
+       "url": "https://icare.cnrs.fr/laboratoire/equipes/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Stéphane Mazouffre",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascal Lasgorceix",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://icare.cnrs.fr/laboratoire/equipes/"
+         },
+         {
+          "name": "Guillaume Largeau",
+          "role": "Ingénieur d’études",
+          "url": "https://icare.cnrs.fr/laboratoire/equipes/"
+         },
+         {
+          "name": "Sylvain Vallance",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://icare.cnrs.fr/laboratoire/equipes/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://icare.cnrs.fr/laboratoire/equipes/",
+         "https://icare.cnrs.fr/recherche/moyens-experimentaux/pe-nexet/",
+         "https://icare.cnrs.fr/recherche/moyens-experimentaux/pe-pivoine/",
+         "https://icare.cnrs.fr/recherche/axe-iii/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace (LPC2E)",
+     "type": "institute",
+     "research": "Cảm biến điện từ, máy tính trên vệ tinh và buồng thử plasma PEPSO.",
+     "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux",
+     "scopeNote": "Thành viên thường trực của nhóm phát triển cảm biến cho các sứ mệnh không gian.",
+     "units": [
+      {
+       "name": "Plasmas spatiaux",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace (LPC2E)",
+       "topics": "Cảm biến điện và từ cho JUICE, Solar Orbiter và các sứ mệnh plasma.",
+       "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Pierre Henri",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sébastien Célestin",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+         },
+         {
+          "name": "Thierry Dudok de Wit",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+         },
+         {
+          "name": "Youssef Kebbati",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+         },
+         {
+          "name": "Matthieu Kretzschmar",
+          "role": "Nghiên cứu viên có nhiệm vụ giảng dạy",
+          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+         },
+         {
+          "name": "Clara Froment",
+          "role": "Nghiên cứu viên CNRS",
+          "url": "https://www.lpc2e.cnrs.fr/plasmas-spatiaux"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lpc2e.cnrs.fr/plasmas-spatiaux",
+         "https://www.lpc2e.cnrs.fr/instrumentations/caisson-pepso",
+         "https://www.lpc2e.cnrs.fr/instrumentations/calculateur-embarque"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2114,7 +3179,7 @@
          "https://lisic-prod.univ-littoral.fr/annuaire/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2209,7 +3274,7 @@
          "https://astrophy.u-bordeaux.fr/annuaire/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2264,7 +3329,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2289,7 +3354,7 @@
        "researchers": {
         "people": [
          {
-          "name": "Fabio De oliveira fialho",
+          "name": "Fabio De Oliveira Fialho",
           "role": "Directeur de thèse",
           "url": "https://theses.fr/127520805"
          },
@@ -2307,11 +3372,6 @@
           "name": "Gianluca Meneghello",
           "role": "Directeur de thèse — LMD",
           "url": "https://theses.fr/176917942"
-         },
-         {
-          "name": "Boris Segret",
-          "role": "Directeur de thèse",
-          "url": "https://theses.fr/245400141"
          },
          {
           "name": "Jean-Marc Conan",
@@ -2354,7 +3414,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2429,7 +3489,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2469,7 +3529,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2509,7 +3569,45 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sorbonne Université — CurieSat",
+     "type": "university",
+     "research": "Hỗ trợ các dự án vệ tinh nano của Sorbonne Université.",
+     "url": "https://sites-lira.obspm.fr/federation-nanosats/membres/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sites-lira.obspm.fr/federation-nanosats/membres/",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "CurieSat",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sorbonne Université — CurieSat",
+       "topics": "Đại diện CurieSat trong hội đồng Fédération Nanosats.",
+       "url": "https://largo.lip6.fr/peoples/dimitri-galayko/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Nicolas Rambaux",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dimitri Galayko",
+          "role": "Giáo sư, đồng giám đốc CurieSat",
+          "url": "https://largo.lip6.fr/peoples/dimitri-galayko/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://largo.lip6.fr/peoples/dimitri-galayko/",
+         "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+         "https://sites-lira.obspm.fr/federation-nanosats/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2564,7 +3662,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2624,7 +3722,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2664,7 +3762,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2714,7 +3812,44 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre Spatial IRISPACE",
+     "type": "institute",
+     "research": "Vệ tinh nano, phân đoạn mặt đất và thử nghiệm viễn thông trên quỹ đạo.",
+     "url": "https://irispace.fr/plateformes/centre-spatial-irispace/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://irispace.fr/plateformes/centre-spatial-irispace/",
+     "scopeNote": "Dự án liên trường tại Bretagne, gồm các đối tác ở Brest và Rennes. Bản đồ đặt tại Brest.",
+     "units": [
+      {
+       "name": "Centre Spatial IRISPACE — FOSM-1",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centre Spatial IRISPACE",
+       "topics": "Phát triển phần mềm và liên lạc vô tuyến cho tải trọng FOSM-1.",
+       "url": "https://irispace.fr/gouvernance-et-equipe/#equipe",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Boutéraon",
+          "role": "Quản lý dự án Centre Spatial IRISPACE",
+          "url": "https://irispace.fr/gouvernance-et-equipe/#equipe"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irispace.fr/gouvernance-et-equipe/#equipe",
+         "https://irispace.fr/plateformes/centre-spatial-irispace/",
+         "https://irispace.fr/publication/irispace-senvole-avec-la-mission-spatiale-fosm-1/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2764,7 +3899,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2824,7 +3959,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2864,7 +3999,7 @@
          "https://www.ip2i.in2p3.fr/institut/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2904,7 +4039,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -2959,7 +4094,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3019,7 +4154,111 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Université Paris-Est Créteil — Campus Spatial UPEC",
+     "type": "university",
+     "research": "Thiết bị không gian, vệ tinh nano và trạm thu mặt đất.",
+     "url": "https://www.csu.u-pec.fr/presentation/organisation/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.csu.u-pec.fr/presentation/organisation/",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "Campus Spatial UPEC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université Paris-Est Créteil — Campus Spatial UPEC",
+       "topics": "Điều hành trung tâm, thiết bị đo và trạm mặt đất.",
+       "url": "https://www.csu.u-pec.fr/presentation/organisation/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Julien Cervelle",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philippe Bunel",
+          "role": "Phụ trách kỹ thuật trạm mặt đất",
+          "url": "https://www.csu.u-pec.fr/presentation/organisation/"
+         },
+         {
+          "name": "Mathéo Jouannaud",
+          "role": "Kỹ sư thiết bị không gian",
+          "url": "https://www.csu.u-pec.fr/presentation/organisation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.csu.u-pec.fr/presentation/organisation/",
+         "https://sites-lira.obspm.fr/federation-nanosats/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire Interuniversitaire des Systèmes Atmosphériques (LISA)",
+     "type": "institute",
+     "research": "Thiết kế và chế tạo tải trọng thí nghiệm trên quỹ đạo.",
+     "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html",
+     "scopeNote": "Lãnh đạo khoa học và kỹ thuật của IR-Coaster cùng nhân sự kỹ thuật có tên trong danh sách đóng góp của dự án.",
+     "units": [
+      {
+       "name": "IR-Coaster",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire Interuniversitaire des Systèmes Atmosphériques (LISA)",
+       "topics": "Thiết bị thí nghiệm hóa học trên quỹ đạo, điều khiển, cơ khí, quang học và điện tử.",
+       "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hervé Cottin",
+          "role": "Giáo sư, chủ nhiệm khoa học IR-Coaster",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         },
+         {
+          "name": "Noël Grand",
+          "role": "Kỹ sư nghiên cứu CNRS, quản lý dự án",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         },
+         {
+          "name": "Maxime Feingesicht",
+          "role": "Kỹ sư nghiên cứu, điều khiển",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         },
+         {
+          "name": "Léo Balzano",
+          "role": "Kỹ sư nghiên cứu, cơ khí",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         },
+         {
+          "name": "Xavier Landsheere",
+          "role": "Kỹ sư quang học",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         },
+         {
+          "name": "Pascal Zapf",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lisa.u-pec.fr/fr/actualites-4/1473-l-odyssee-spatiale-d-ir-coaster-un-an-en-orbite-pour-un-laboratoire-d-astrochimie.html",
+         "https://www.lisa.u-pec.fr/fr/departement-technique/39-thematique/activites-techniques/pole-developpement-instrumental/58-pole-de-developpement-instrumental",
+         "https://www.csu.u-pec.fr/presentation/organisation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3079,7 +4318,59 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centre Spatial Universitaire Côte d’Azur",
+     "type": "university",
+     "research": "Vệ tinh nano Nice Cube và trạm quang học Calern.",
+     "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "Nice Cube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centre Spatial Universitaire Côte d’Azur",
+       "topics": "Liên lạc quang, UHF, phần mềm bay và phân hệ mặt đất theo sơ đồ tháng 6/2026.",
+       "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florentin Millour",
+          "role": "Chủ nhiệm khoa học (PI)",
+          "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+         },
+         {
+          "name": "Daniel Lecron",
+          "role": "Quản lý dự án và trạm mặt đất",
+          "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+         },
+         {
+          "name": "Lucie Rolland",
+          "role": "Hỗ trợ bảo đảm chất lượng",
+          "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+         },
+         {
+          "name": "Ali Elkerm",
+          "role": "Phụ trách kỹ thuật tải trọng",
+          "url": "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oca.eu/fr/accueil-csu/csu-infospratiques",
+         "https://www.oca.eu/images/Organigramme_NiceCube_2025-2026.jpeg",
+         "https://www.oca.eu/fr/accueil-csu/csu-contact"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3144,7 +4435,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3194,7 +4485,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3249,7 +4540,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3284,7 +4575,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3334,7 +4625,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3389,7 +4680,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3439,7 +4730,297 @@
          "https://mission.lam.fr/vestige/team.html"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Laboratoire d’Astrophysique de Marseille (LAM)",
+     "type": "institute",
+     "research": "Thử nghiệm môi trường không gian, cơ khí, quang học và bảo đảm chất lượng thiết bị.",
+     "url": "https://www.lam.fr/laboratoire/annuaire/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lam.fr/laboratoire/annuaire/",
+     "scopeNote": "Các nhóm chuyên môn có tên trong danh bạ của đơn vị. Một số nhóm phát triển cả thiết bị mặt đất và thiết bị bay.",
+     "units": [
+      {
+       "name": "Cryogénie et Qualification Spatiale (SCQS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’Astrophysique de Marseille (LAM)",
+       "topics": "Thử rung, thử nhiệt trong chân không và mô phỏng môi trường không gian.",
+       "url": "https://www.lam.fr/service/cryogenie-et-qualification-spatiale/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philippe Balard",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/pbalard/"
+         },
+         {
+          "name": "Rudy Barette",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/rbarette/"
+         },
+         {
+          "name": "Michael Carle",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/mcarle/"
+         },
+         {
+          "name": "Christophe Fabron",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.lam.fr/author/cfabron/"
+         },
+         {
+          "name": "Anne-Sophie Hutter",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/ahutter/"
+         },
+         {
+          "name": "Patrick Lanzoni",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/planzoni/"
+         },
+         {
+          "name": "Philippe Laurent",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/plaurent/"
+         },
+         {
+          "name": "Enzo Lorenzelli",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/elorenzelli/"
+         },
+         {
+          "name": "Hugo Mercier",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/hmercier/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lam.fr/service/cryogenie-et-qualification-spatiale/membres/",
+         "https://www.lam.fr/service/cryogenie-et-qualification-spatiale/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Service Mécanique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’Astrophysique de Marseille (LAM)",
+       "topics": "Thiết kế cơ khí, tính bền và kiểm soát nhiệt cho thiết bị không gian.",
+       "url": "https://www.lam.fr/service/mecanique/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Blanchard",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/pblancha/"
+         },
+         {
+          "name": "William Bon",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/wbon/"
+         },
+         {
+          "name": "Anne Bonnefoi",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.lam.fr/author/abonnefoi/"
+         },
+         {
+          "name": "Alexandre Bozier",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/abozier/"
+         },
+         {
+          "name": "William Ceria",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/wceria/"
+         },
+         {
+          "name": "Yannick Charles",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/ycharles/"
+         },
+         {
+          "name": "Andréas Galand",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/agaland/"
+         },
+         {
+          "name": "José Garcia",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/jgarcia/"
+         },
+         {
+          "name": "Jean-Luc Gimenez",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/jlgimene/"
+         },
+         {
+          "name": "Marc Jaquet",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/mjaquet/"
+         },
+         {
+          "name": "Joël Le Merrer",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/jlemerre/"
+         },
+         {
+          "name": "Laurent Martin",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/lmartin/"
+         },
+         {
+          "name": "Tony Pamplona",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/tpamplon/"
+         },
+         {
+          "name": "Yoann Richaud",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/yrichaud/"
+         },
+         {
+          "name": "Patrice Sanchez",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/psanchez/"
+         },
+         {
+          "name": "Améa Simon",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/asimon/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lam.fr/service/mecanique/membres/",
+         "https://www.lam.fr/service/mecanique/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Service Optique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’Astrophysique de Marseille (LAM)",
+       "topics": "Quang học cho thiết bị thiên văn trên vệ tinh và dưới mặt đất.",
+       "url": "https://www.lam.fr/service/optique/membres-2/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Léonard Beddouk-Ginesy",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/lbeddouk-ginesy/"
+         },
+         {
+          "name": "Dimitri Buffat",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/dbuffat/"
+         },
+         {
+          "name": "Zalpha Challita",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/zchallita/"
+         },
+         {
+          "name": "Anne Costille",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/acostille/"
+         },
+         {
+          "name": "Kjetil Dohlen",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://www.lam.fr/author/kdohlen/"
+         },
+         {
+          "name": "Kacem El Hadi",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/kelhadi/"
+         },
+         {
+          "name": "Basile Fayol",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/bfayol/"
+         },
+         {
+          "name": "Johan Floriot",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/jfloriot/"
+         },
+         {
+          "name": "David Le Mignant",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/dlemigna/"
+         },
+         {
+          "name": "Fabrice Madec",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/fmadec/"
+         },
+         {
+          "name": "Michel Marcos",
+          "role": "Thành viên kỹ thuật",
+          "url": "https://www.lam.fr/author/mmarcos/"
+         },
+         {
+          "name": "Thomas Pichon",
+          "role": "Thành viên kỹ thuật (CDD)",
+          "url": "https://www.lam.fr/author/tpichon/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lam.fr/service/optique/membres-2/",
+         "https://www.lam.fr/service/optique/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "Service Qualité",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’Astrophysique de Marseille (LAM)",
+       "topics": "Bảo đảm chất lượng sản phẩm cho các dự án thiết bị.",
+       "url": "https://www.lam.fr/service/qualite/membres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Franck Ducret",
+          "role": "Phụ trách kỹ thuật chất lượng",
+          "url": "https://www.lam.fr/service/qualite/membres/"
+         },
+         {
+          "name": "Florence Roman",
+          "role": "Trợ lý kỹ thuật chất lượng",
+          "url": "https://www.lam.fr/service/qualite/membres/"
+         },
+         {
+          "name": "Céline Paries",
+          "role": "Kỹ sư chất lượng",
+          "url": "https://www.lam.fr/service/qualite/membres/"
+         },
+         {
+          "name": "Benjamin Foulon",
+          "role": "Kỹ sư chất lượng",
+          "url": "https://www.lam.fr/service/qualite/membres/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lam.fr/service/qualite/membres/",
+         "https://www.lam.fr/service/qualite/presentation/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3484,7 +5065,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3529,7 +5110,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3574,7 +5155,7 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3624,7 +5205,502 @@
          "https://theses.fr/"
         ],
         "note": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "meudon",
+   "city": "Meudon",
+   "coordinates": [
+    2.24,
+    48.81
+   ],
+   "institutions": [
+    {
+     "name": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+     "type": "institute",
+     "research": "Phần mềm bay, điện tử, cơ nhiệt và kiểm thử thiết bị không gian.",
+     "url": "https://lira.obspm.fr/-Services-techniques-",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://lira.obspm.fr/-Services-techniques-",
+     "scopeNote": "Trưởng các bộ phận kỹ thuật có tên trong danh bạ Meudon.",
+     "units": [
+      {
+       "name": "GEFL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+       "topics": "Thiết kế cơ nhiệt và chế tạo thiết bị.",
+       "url": "https://lira.obspm.fr/GEFL-Groupe-d-Etudes-et-de-Fabrication-du-LIRA-811",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frédéric Chapron",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://lira.obspm.fr/GEFL-Groupe-d-Etudes-et-de-Fabrication-du-LIRA-811"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/GEFL-Groupe-d-Etudes-et-de-Fabrication-du-LIRA-811",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "MESPAL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+       "topics": "Tích hợp, hiệu chuẩn và thử nghiệm trong phòng sạch.",
+       "url": "https://lira.obspm.fr/Le-MESPAL-Moyens-d-essais-Salles",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jérôme Parisot",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://lira.obspm.fr/Le-MESPAL-Moyens-d-essais-Salles"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/Le-MESPAL-Moyens-d-essais-Salles",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "SIEL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+       "topics": "Phát triển điện tử và kiểm thử điện.",
+       "url": "https://lira.obspm.fr/Le-SIEL-Service-d-Ingenierie",
+       "researchers": {
+        "people": [
+         {
+          "name": "Moustapha Dekkali",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://lira.obspm.fr/Le-SIEL-Service-d-Ingenierie"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/Le-SIEL-Service-d-Ingenierie",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "ELVET",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+       "topics": "Phần mềm bay và phần mềm thử nghiệm cho PLATO và Solar Orbiter.",
+       "url": "https://lira.obspm.fr/Le-SII-Service-Informatique-814",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philippe Plasson",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://lira.obspm.fr/Le-SII-Service-Informatique-814"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/Le-SII-Service-Informatique-814",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "SPIN",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA)",
+       "topics": "Kỹ thuật hệ thống, thiết kế quang học và bảo đảm chất lượng.",
+       "url": "https://lira.obspm.fr/Le-Soutien-Projet-du-LESIA",
+       "researchers": {
+        "people": [
+         {
+          "name": "Didier Zéganadin",
+          "role": "Phụ trách kỹ thuật",
+          "url": "https://lira.obspm.fr/Le-Soutien-Projet-du-LESIA"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lira.obspm.fr/Le-Soutien-Projet-du-LESIA",
+         "https://lira.obspm.fr/-Annuaire-"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Observatoire de Paris – PSL — CENSUS",
+     "type": "institute",
+     "research": "Thiết kế vệ tinh nano và phát triển công cụ mô phỏng nhiệm vụ.",
+     "url": "https://observatoiredeparis.psl.eu/-poles-d-expertise-286-.html",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://observatoiredeparis.psl.eu/-poles-d-expertise-286-.html",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "Centre pour les nanosatellites en sciences de l’Univers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatoire de Paris – PSL — CENSUS",
+       "topics": "Hỗ trợ thiết kế, thử nghiệm và phát triển bộ phần mềm DOCKS.",
+       "url": "https://sites-lira.obspm.fr/federation-nanosats/offres/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Boris Segret",
+          "role": "Directeur de thèse (PSL) — Directeur technique CENSUS",
+          "url": "https://theses.fr/245400141"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sites-lira.obspm.fr/federation-nanosats/offres/",
+         "https://observatoiredeparis.psl.eu/-poles-d-expertise-286-.html",
+         "https://theses.fr/245400141"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Fédération Nanosats",
+     "type": "institute",
+     "research": "Phối hợp các trung tâm và phòng thí nghiệm phát triển vệ tinh nano khoa học.",
+     "url": "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+     "scopeNote": "Thành viên được nêu tên trên trang dự án hoặc sơ đồ tổ chức.",
+     "units": [
+      {
+       "name": "Direction",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fédération Nanosats",
+       "topics": "Điều phối nghiên cứu vệ tinh nano khoa học.",
+       "url": "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+       "note": "Đã có hồ sơ trong ngành tại Pháp — Coralie Neiner",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gauthier Hulot",
+          "role": "Phó giám đốc",
+          "url": "https://sites-lira.obspm.fr/federation-nanosats/la-federation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sites-lira.obspm.fr/federation-nanosats/la-federation/",
+         "https://sites-lira.obspm.fr/federation-nanosats/contact/",
+         "https://sites-lira.obspm.fr/federation-nanosats/membres/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "valbonne",
+   "city": "Valbonne",
+   "coordinates": [
+    7.01,
+    43.64
+   ],
+   "institutions": [
+    {
+     "name": "Géoazur — Observatoire de la Côte d’Azur",
+     "type": "institute",
+     "research": "Đo khoảng cách vệ tinh bằng laser, động lực học quỹ đạo và truyền thời gian.",
+     "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://geoazur.oca.eu/fr/rech-geosim-geoazur",
+     "scopeNote": "Nhóm GEOSIM tại Géoazur và trạm MéO trên cao nguyên Calern. Chọn theo chuyên môn từng người.",
+     "units": [
+      {
+       "name": "Géodésie Spatiale, Instrumentation et Méthodes (GEOSIM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Géoazur — Observatoire de la Côte d’Azur",
+       "topics": "Theo dõi vệ tinh, hiệu chuẩn máy đo cao, đo thời gian và phát triển thiết bị trạm laser.",
+       "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mourad Aimar",
+          "role": "Ingénieur d’étude",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Olivier Laurain",
+          "role": "Ingénieur d’étude",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Nicolas Maurice",
+          "role": "Ingénieur d’étude",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Nils Raymond",
+          "role": "Ingénieur d’étude",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Clément Courde",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Grégoire Martinot-Lagarde",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Hervé Mariey",
+          "role": "Assistant ingénieur",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Julien Scariot",
+          "role": "Assistant ingénieur",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Julien Chabé",
+          "role": "Astronome adjoint",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Gilles Métris",
+          "role": "Astronome",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Carlo Calatroni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         },
+         {
+          "name": "Axel Pillot",
+          "role": "Nghiên cứu sinh",
+          "url": "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geoazur.oca.eu/fr/rech-geosim-geoazur/4662-geo-equipe-geosim-membres",
+         "https://geoazur.oca.eu/fr/rech-geosim-geoazur",
+         "https://www.oca.eu/fr/accueil-csu/csu-infospratiques"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guyancourt",
+   "city": "Guyancourt",
+   "coordinates": [
+    2.07,
+    48.77
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire Atmosphères, Observations Spatiales (LATMOS)",
+     "type": "institute",
+     "research": "Thiết bị đo quang học và vi ba, điện tử và phần mềm nhúng.",
+     "url": "https://latmos.ipsl.fr/fr/departements-techniques/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://latmos.ipsl.fr/fr/departements-techniques/",
+     "scopeNote": "Năm bộ phận kỹ thuật thiết bị của hai cơ sở Guyancourt và Paris. Bản đồ đặt tại Guyancourt.",
+     "units": [
+      {
+       "name": "Départements techniques",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire Atmosphères, Observations Spatiales (LATMOS)",
+       "topics": "Phát triển thiết bị bay từ thiết kế hệ thống đến thử nghiệm.",
+       "url": "https://latmos.ipsl.fr/fr/departements-techniques/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christophe Le Gac",
+          "role": "Phụ trách kỹ thuật — Électronique / Direction technique",
+          "url": "https://latmos.ipsl.fr/fr/departements-techniques/"
+         },
+         {
+          "name": "Aurélie Vontrat",
+          "role": "Phụ trách kỹ thuật — Informatique instrumentale",
+          "url": "https://latmos.ipsl.fr/fr/departements-techniques/"
+         },
+         {
+          "name": "Frédéric Ferreira",
+          "role": "Phụ trách kỹ thuật — Mécanique",
+          "url": "https://latmos.ipsl.fr/fr/departements-techniques/"
+         },
+         {
+          "name": "Vincent Mariage",
+          "role": "Phụ trách kỹ thuật — Optique",
+          "url": "https://latmos.ipsl.fr/fr/departements-techniques/"
+         },
+         {
+          "name": "Charlotte Corbel",
+          "role": "Phụ trách kỹ thuật — Projet, système, qualité",
+          "url": "https://latmos.ipsl.fr/fr/departements-techniques/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://latmos.ipsl.fr/fr/departements-techniques/",
+         "https://latmos.ipsl.fr/fr/filieres-technologiques/",
+         "https://latmos.ipsl.fr/fr/contact/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pessac",
+   "city": "Pessac",
+   "coordinates": [
+    -0.63,
+    44.81
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire d’astrophysique de Bordeaux (LAB)",
+     "type": "institute",
+     "research": "Điện tử nhúng, phần mềm bay và kỹ thuật vệ tinh nano.",
+     "url": "https://astrophy.u-bordeaux.fr/electronique/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://astrophy.u-bordeaux.fr/electronique/",
+     "scopeNote": "Các nhóm chuyên môn có tên trong danh bạ của đơn vị. Một số nhóm phát triển cả thiết bị mặt đất và thiết bị bay.",
+     "units": [
+      {
+       "name": "Systèmes Électroniques et Informatique Instrumentale (SE2I)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’astrophysique de Bordeaux (LAB)",
+       "topics": "Điện tử và phần mềm nhúng cho các thiết bị như MIRS trên tàu MMX.",
+       "url": "https://astrophy.u-bordeaux.fr/electronique/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marin Gerard",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Vincent Carlier",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Théotime Sergeant",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Théo Chicard",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Valentin Hazard",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Stéphane Gauffre",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Benjamin Quertier-Dagorn",
+          "role": "Kỹ sư nghiên cứu, phụ trách SE2I",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Zahroudin Salim",
+          "role": "Assistant ingénieur",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Hervé Soulié",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         },
+         {
+          "name": "Wilfried d’Anna",
+          "role": "Ingénieur d’étude",
+          "url": "https://astrophy.u-bordeaux.fr/electronique/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astrophy.u-bordeaux.fr/electronique/"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
+       }
+      },
+      {
+       "name": "NanoNAASC — Nouvelle-Aquitaine Academic Space Center",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laboratoire d’astrophysique de Bordeaux (LAB)",
+       "topics": "Điều phối kỹ thuật vệ tinh nano sinh viên của vùng Nouvelle-Aquitaine.",
+       "url": "https://astrophy.u-bordeaux.fr/centre-spatial-universitaire/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philippe Caïs",
+          "role": "Kỹ sư nghiên cứu, quản lý dự án",
+          "url": "https://astrophy.u-bordeaux.fr/centre-spatial-universitaire/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astrophy.u-bordeaux.fr/centre-spatial-universitaire/",
+         "https://cnes.fr/projets/nanolab-academy"
+        ],
+        "note": "",
+        "checked": "2026-12-29"
        }
       }
      ],
@@ -3635,7 +5711,7 @@
  ],
  "networks": {},
  "country": "FRA",
- "checked": "2026-12-04",
+ "checked": "2026-12-29",
  "pin": 6,
  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
  "listSource": ""

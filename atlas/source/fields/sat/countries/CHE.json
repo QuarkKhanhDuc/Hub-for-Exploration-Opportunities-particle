@@ -16,13 +16,13 @@
      "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.pmodwrc.ch",
-     "scopeNote": "Theo danh sách nhân viên của PMOD/WRC (12/2026).",
+     "scopeNote": "26 nhà khoa học vật lý Mặt Trời / thiết bị bay, quản lý dự án không gian, kỹ sư điện tử – cơ khí, kỹ thuật viên và học viên học nghề theo danh sách nhân viên PMOD/WRC (12/2026); 21 nhân sự khí quyển/ozon/bức xạ UV-IR/mô hình khí hậu đã chuyển sang bản đồ Khoa học Trái Đất và bỏ 7 nhân sự CNTT/hành chính/quản lý tòa nhà.",
      "units": [
       {
        "name": "Nhân sự PMOD/WRC",
        "kind": "Nhóm nghiên cứu",
        "parent": "PMOD/WRC",
-       "topics": "Khoa học (Vật lý Mặt Trời, WRC, mô hình khí hậu), phòng kỹ thuật (dự án vũ trụ, điện tử, cơ khí) và hành chính.",
+       "topics": "Vật lý Mặt Trời, thiết bị đo bức xạ Mặt Trời trên vệ tinh (WRC-SRS, DARA/PROBA-3) và phòng kỹ thuật (dự án vũ trụ, điện tử, cơ khí).",
        "url": "https://www.pmodwrc.ch/?p=10994",
        "researchers": {
         "people": [
@@ -34,16 +34,6 @@
          {
           "name": "Wolfgang Finsterle",
           "role": "Trưởng mảng WRC-SRS (đồng trưởng WRC)",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Julian Gröbner",
-          "role": "Đồng trưởng WRC; trưởng các mảng IRS, WORCC, WCC-UV và Ozone",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Timofei Sukhodolov",
-          "role": "Trưởng nhóm Mô hình khí hậu",
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
@@ -62,93 +52,13 @@
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
-          "name": "Luca Egli",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Tatiana Egorova",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Gregor Hülsen",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Stelios Kazadzis",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Natalia Kouremeti",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Eugene Rozanov",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Jan Sedlacek",
-          "role": "Nhà khoa học",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
           "name": "Krzysztof Barczynski",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Kevin Kilchhofer",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Kyriaki Papachristopoulou",
-          "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Sandro Vattioni",
           "role": "Nghiên cứu sau tiến sĩ",
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
           "name": "Yingjie Zhu",
           "role": "Nghiên cứu sau tiến sĩ",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Fernanda Cabello",
-          "role": "Nghiên cứu sinh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Miguel Huerta",
-          "role": "Nghiên cứu sinh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Dhrona Jaine",
-          "role": "Nghiên cứu sinh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Andrin Jörimann",
-          "role": "Nghiên cứu sinh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Angelos Karanikolas",
-          "role": "Nghiên cứu sinh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Anna Moustaka",
-          "role": "Nghiên cứu sinh",
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
@@ -212,11 +122,6 @@
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
-          "name": "Franz Zeilinger",
-          "role": "Kỹ sư kỹ thuật (mảng Ozone)",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
           "name": "Christian Thomann",
           "role": "Kỹ thuật viên",
           "url": "https://www.pmodwrc.ch/?p=10994"
@@ -237,16 +142,6 @@
           "url": "https://www.pmodwrc.ch/?p=10994"
          },
          {
-          "name": "Marco Senft",
-          "role": "Quản trị hệ thống CNTT",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Fabrizio Vignali",
-          "role": "Quản trị hệ thống CNTT",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
           "name": "Tomas Bartko",
           "role": "Học viên học nghề (cơ khí chính xác / điện tử)",
           "url": "https://www.pmodwrc.ch/?p=10994"
@@ -259,58 +154,6 @@
          {
           "name": "Janneo Morf",
           "role": "Học viên học nghề (cơ khí chính xác / điện tử)",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Eliane Tobler",
-          "role": "Trưởng hành chính, nhân sự và tài chính",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Kathrin Anhorn",
-          "role": "Điều phối tài chính dự án cao cấp",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Naomi Berchtold",
-          "role": "Nhân viên hành chính kinh doanh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Nina Mark",
-          "role": "Nhân viên hành chính kinh doanh",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Maria Sofia Ferreira Pinto",
-          "role": "Nhân viên quản lý toà nhà",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.pmodwrc.ch/?p=10994"
-        ],
-        "note": "",
-        "checked": "2026-12-04"
-       }
-      },
-      {
-       "name": "Bổ sung từ bảng nhân viên PMOD/WRC",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "PMOD/WRC",
-       "topics": "Mảng WRC.",
-       "url": "https://www.pmodwrc.ch/?p=10994",
-       "researchers": {
-        "people": [
-         {
-          "name": "Xinyuan Hou",
-          "role": "Nghiên cứu sinh (mảng WRC)",
-          "url": "https://www.pmodwrc.ch/?p=10994"
-         },
-         {
-          "name": "Salim Ferhat",
-          "role": "Nhà khoa học đo bức xạ quang học (mảng WRC)",
           "url": "https://www.pmodwrc.ch/?p=10994"
          }
         ],

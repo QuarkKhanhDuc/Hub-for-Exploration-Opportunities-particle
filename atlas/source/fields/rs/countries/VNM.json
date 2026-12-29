@@ -13,63 +13,23 @@
      "type": "university",
      "research": "Viễn thám quang học và radar, quan trắc Trái Đất, khí hậu và môi trường.",
      "url": "https://usth.edu.vn/en/department-of-space-and-earth-sciences/",
-     "coverage": "full",
+     "coverage": "partial",
      "structure": "Khoa Khoa học Vũ trụ và Trái Đất (USTH).",
      "structureUrl": "https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/",
-     "scopeNote": "18 giảng viên trên 2 trang nhân sự chính thức (bỏ trợ lý học vụ). Lưu ý: remosat.usth.edu.vn hết hạn chứng chỉ TLS, vnsc.org.vn lỗi chứng chỉ TLS nên chưa quét tự động.",
+     "scopeNote": "3 giảng viên chuyên trách viễn thám, GIS và khai thác dữ liệu vệ tinh quan sát Trái Đất theo hồ sơ chính thức USTH / VNSC.",
      "units": [
       {
        "name": "USTH — Khoa Khoa học Vũ trụ & Trái Đất",
        "kind": "Nhóm nghiên cứu",
        "parent": "",
-       "topics": "Viễn thám, quan trắc Trái Đất, khí hậu học và thủy văn.",
+       "topics": "Viễn thám, GIS và khai thác dữ liệu vệ tinh quan sát Trái Đất.",
        "url": "https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/",
        "researchers": {
         "people": [
          {
-          "name": "Guillaume Patanchon",
-          "role": "Phó giáo sư / Ban giám đốc khoa (Director)",
-          "url": "https://usth.edu.vn/en/assoc-prof-guillaume-patanchon-4949/"
-         },
-         {
           "name": "Tong Si Son",
           "role": "Phó giáo sư / Ban giám đốc khoa (Deputy Director in charge)",
           "url": "https://usth.edu.vn/en/dr-tong-si-son-4929/"
-         },
-         {
-          "name": "Alexis Chaigneau",
-          "role": "Phó trưởng khoa / Giảng viên (Deputy Director)",
-          "url": "https://usth.edu.vn/en/dr-alexis-chaigneau-9702/"
-         },
-         {
-          "name": "Ngo Duc Thanh",
-          "role": "Phó giáo sư (Senior lecturer)",
-          "url": "https://usth.edu.vn/en/assoc-prof-ngo-duc-thanh-4945/"
-         },
-         {
-          "name": "Trinh Bich Ngoc",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-trinh-bich-ngoc-5876/"
-         },
-         {
-          "name": "Nguyen Quoc Son",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-nguyen-quoc-son-5039/"
-         },
-         {
-          "name": "Pham Le Anh",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-pham-le-anh-5020/"
-         },
-         {
-          "name": "Nguyen Thanh Hien",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-nguyen-thanh-hien-5016/"
-         },
-         {
-          "name": "Phan Thanh Hien",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-phan-thanh-hien-4921/"
          },
          {
           "name": "Pham Duc Binh",
@@ -77,44 +37,9 @@
           "url": "https://usth.edu.vn/en/dr-pham-duc-binh-4916/"
          },
          {
-          "name": "Nguyen Le Dung",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-nguyen-le-dung-4908/"
-         },
-         {
-          "name": "Nguyen Xuan Thanh",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-nguyen-xuan-thanh-4900/"
-         },
-         {
-          "name": "Pham Ngoc Diep",
-          "role": "Phó giáo sư (Lecturer)",
-          "url": "https://usth.edu.vn/en/assoc-prof-pham-ngoc-diep-13596/"
-         },
-         {
-          "name": "Do Thi Hoai",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-do-thi-hoai-13598/"
-         },
-         {
           "name": "Vu Anh Tuan",
           "role": "Giảng viên (Lecturer)",
           "url": "https://usth.edu.vn/en/dr-vu-anh-tuan-13601/"
-         },
-         {
-          "name": "Vu Duong",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-vu-duong-13603/"
-         },
-         {
-          "name": "Pham Tuan Anh",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-pham-tuan-anh-13605/"
-         },
-         {
-          "name": "Do Xuan Phong",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://usth.edu.vn/en/dr-do-xuan-phong-13607/"
          }
         ],
         "external": [],

@@ -13,10 +13,10 @@
      "type": "university",
      "research": "Viễn thám, trắc địa vệ tinh (InSAR/GNSS), quan sát Trái Đất và khoa học môi trường.",
      "url": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
-     "coverage": "full",
+     "coverage": "partial",
      "structure": "Trường Môi trường Châu Á (ASE), Đại học Công nghệ Nanyang (NTU Singapore).",
      "structureUrl": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
-     "scopeNote": "Trích xuất từ danh bạ chính thức ntu.edu.sg/ase/aboutus/staff-directory/faculty (loại Adjunct, Visiting, Emeritus).",
+     "scopeNote": "Danh sách viễn thám gồm 21 trong số 37 giảng viên NTU ASE có trên bản đồ Khoa học Trái Đất. Danh sách loại trừ các chức danh Adjunct, Visiting và Emeritus.",
      "units": [
       {
        "name": "Asian School of the Environment — Faculty",
@@ -32,11 +32,6 @@
           "url": "https://dr.ntu.edu.sg/cris/rp/rp00926"
          },
          {
-          "name": "Adam Switzer",
-          "role": "Giáo sư (Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Adam-Douglas-Switzer"
-         },
-         {
           "name": "Natasha Bhatia",
           "role": "Giảng viên cao cấp (Senior Lecturer)",
           "url": "https://dr.ntu.edu.sg/cris/rp/rp01031"
@@ -45,11 +40,6 @@
           "name": "Perrine Hamel",
           "role": "Phó giáo sư (Associate Professor)",
           "url": "https://dr.ntu.edu.sg/cris/rp/rp00210"
-         },
-         {
-          "name": "Susanna Jenkins",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp01018"
          },
          {
           "name": "Hie Lim Kim",
@@ -62,11 +52,6 @@
           "url": "https://dr.ntu.edu.sg/cris/rp/rp01660"
          },
          {
-          "name": "David Lallemant",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp01045"
-         },
-         {
           "name": "Shawn LUM Kaihekulani Yamauchi",
           "role": "Giảng viên cao cấp (Senior Lecturer)",
           "url": "https://dr.ntu.edu.sg/cris/rp/rp00951"
@@ -77,36 +62,6 @@
           "url": "https://dr.ntu.edu.sg/entities/person/Patrick-Martin"
          },
          {
-          "name": "Aron Meltzner",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Aron-Jeffrey-Meltzner"
-         },
-         {
-          "name": "Edward Park",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Edward-Park"
-         },
-         {
-          "name": "Simon Redfern",
-          "role": "Giáo sư (Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00998"
-         },
-         {
-          "name": "Eleanor Slade",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00568"
-         },
-         {
-          "name": "Benoit Taisne",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Benoit-Taisne"
-         },
-         {
-          "name": "Janelle Thompson",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Janelle-Thompson"
-         },
-         {
           "name": "Xianfeng Wang",
           "role": "Phó giáo sư (Associate Professor)",
           "url": "https://dr.ntu.edu.sg/entities/person/Wang-Xianfeng"
@@ -115,11 +70,6 @@
           "name": "Chencheng Le",
           "role": "Giảng viên (Lecturer)",
           "url": "https://dr.ntu.edu.sg/entities/person/Le-Chencheng"
-         },
-         {
-          "name": "Ping Tong",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00745"
          },
          {
           "name": "Steve Hung-Lam Yim",
@@ -137,11 +87,6 @@
           "url": "https://dr.ntu.edu.sg/entities/person/Pavel-Adamek"
          },
          {
-          "name": "Euan Mutch",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Euan-James-Forsyth-Mutch"
-         },
-         {
           "name": "Lujia Feng",
           "role": "Trợ lý giáo sư (Assistant Professor)",
           "url": "https://dr.ntu.edu.sg/entities/person/Feng-Lujia"
@@ -157,24 +102,9 @@
           "url": "https://dr.ntu.edu.sg/entities/person/Weng-Ngai-Lam"
          },
          {
-          "name": "Pierre Taillardat",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Pierre-Taillardat"
-         },
-         {
-          "name": "Alexander Ruggles Cobb",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
-         },
-         {
           "name": "Ying Chi Chan",
           "role": "Trợ lý giáo sư (Assistant Professor)",
           "url": "https://dr.ntu.edu.sg/entities/person/Ying-Chi-Chan"
-         },
-         {
-          "name": "Thomas Michael Blattmann",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Thomas-Michael-Blattmann"
          },
          {
           "name": "Yanyan Cheng",
@@ -190,16 +120,6 @@
           "name": "Tao Huang",
           "role": "Trợ lý giáo sư (Assistant Professor)",
           "url": "https://dr.ntu.edu.sg/entities/person/Huang-Tao"
-         },
-         {
-          "name": "Stephane Paul Vannitsem",
-          "role": "Giáo sư (Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Stephane-Paul-Vannitsem"
-         },
-         {
-          "name": "Voon Hui Lai",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
          },
          {
           "name": "Feng Tao",
