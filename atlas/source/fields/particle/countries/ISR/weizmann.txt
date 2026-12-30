@@ -1,0 +1,44 @@
+@city rehovot | Rehovot | 34.81, 31.89
+@inst Weizmann Institute of Science — Department of Particle Physics and Astrophysics
+city: rehovot
+type: institute
+url: https://www.weizmann.ac.il/particle/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Weizmann Institute of Science — Department of Particle Physics and Astrophysics.
+structureUrl: https://www.weizmann.ac.il/particle/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Weizmann Institute of Science
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.weizmann.ac.il/particle/
+src: https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics
+p: Konstantin Springmann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9617-6136
+p: Wolfram Ratzinger | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2312-7154
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gilad Perez
+
+#unit Detector & Accelerator R&D
+parent: Weizmann Institute of Science
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.weizmann.ac.il/particle/
+src: https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics
+p: Etienne Dreyer | PD | https://orcid.org/0000-0001-8955-9510
+p: Amos Breskin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-1379-1963
+p: Eilam Gross | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1244-9350
+
+#unit Theoretical particle physics
+parent: Weizmann Institute of Science
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.weizmann.ac.il/particle/
+src: https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics
+p: Ilan Bessudo | NCS | https://orcid.org/0009-0003-8023-5386
+p: Itzhak Tserruya | GS | https://orcid.org/0000-0001-5632-5697
+p: Josef Seitz | NCS | https://orcid.org/0009-0009-0066-3553
+p: Nilotpal Kakati | PD | https://orcid.org/0000-0003-2155-1859
+p: Shikma Bressler | PGS | https://orcid.org/0000-0003-4194-2734
+p: Yiyang Jia | PD | https://orcid.org/0000-0001-9006-2990
+p: Amit Shkuri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3824-4002
+p: Maryna Borysova | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4481-5872
+p: Micha Berkooz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1359-7243
+p: Ofer Aharony | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4966-1665

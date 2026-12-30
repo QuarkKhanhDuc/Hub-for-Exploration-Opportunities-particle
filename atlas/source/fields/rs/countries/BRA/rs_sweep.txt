@@ -1,0 +1,80 @@
+// Wave 7 RS LATAM sweep (2026-12-30): BRA (new universities)
+
+@city porto_alegre | Porto Alegre | -51.23, -30.03
+@city curitiba | Curitiba | -49.27, -25.43
+
+@inst Universidade Federal do Rio Grande do Sul (UFRGS) — PPGSR & CEPSRM
+city: porto_alegre
+type: university
+url: https://www.ufrgs.br/ppgsr/?page_id=117
+research: Chương trình Sau đại học về Viễn thám (PPGSR) và Trung tâm Nghiên cứu Viễn thám & Khí tượng (CEPSRM): trắc địa vệ tinh, GNSS, xử lý ảnh vệ tinh, bản đồ học, địa tin học, viễn thám môi trường, tài nguyên nước và khí quyển.
+coverage: full
+structure: Liên ngành giữa Viện Địa khoa học (Khoa Trắc địa), Viện Nghiên cứu Thủy lực (IPH), CEPSRM và Campus Litoral Norte của UFRGS.
+structureUrl: https://www.ufrgs.br/ppgsr/?page_id=117
+scope: Đã rà soát toàn bộ danh bạ chính thức PPGSR (20 Docente Permanente + 2 Docente Colaborador, 30/12/2026), tất cả đều có bằng Tiến sĩ và hồ sơ Lattes/ORCID xác thực.
+
+#unit Programa de Pós-Graduação em Sensoriamento Remoto (PPGSR)
+kind: Chương trình sau đại học
+parent: Universidade Federal do Rio Grande do Sul (UFRGS)
+topics: Trắc địa vệ tinh, xử lý ảnh viễn thám, bản đồ học, địa tin học, thủy văn và khí quyển.
+url: https://www.ufrgs.br/ppgsr/?page_id=117
+src: https://www.ufrgs.br/ppgsr/?page_id=117
+tags: gnss_geodesy_gis; optical_hyperspectral; water_ocean_cryo_eo; atmos_climate_eo; land_forest_urban
+p: Andrea Lopes Iescheck | GS | https://orcid.org/0000-0002-8390-435X
+p: Claudia Robbi Sluter | GS | https://orcid.org/0000-0002-6765-9526
+p: Claudio Wilson Mendes Junior | GS | https://orcid.org/0000-0003-1745-348X
+p: Clódis de Oliveira Andrades Filho | GS | https://orcid.org/0000-0002-8050-6719
+p: Eliseu José Weber | GS | https://orcid.org/0000-0003-4873-0232
+p: Felipe Geremia Nievinski | GS | https://orcid.org/0000-0002-3325-1987
+p: Fernando Luis Hillebrand | GS | https://orcid.org/0000-0002-0182-8526
+p: Guilherme Garcia de Oliveira | GS | https://orcid.org/0000-0003-4197-5704
+p: Laurindo Antonio Guasselli | GS | https://orcid.org/0000-0001-8300-846X
+p: Leonardo Cardoso Renner | GS | https://orcid.org/0000-0002-9280-1408
+p: Luiz Felipe Velho | GS | https://orcid.org/0000-0001-9543-7544
+p: Marciano Carneiro | GS | https://orcid.org/0000-0003-4436-1935
+p: Marcos Wellausen Dias de Freitas | GS | https://orcid.org/0000-0001-9879-2584
+p: Mauricio Andrades Paixão | GS | https://orcid.org/0000-0002-2936-7047
+p: Péricles Luiz Picanço Junior | GS | https://orcid.org/0000-0001-7982-902X
+p: Rita de Cássia Marques Alves | GS | https://orcid.org/0000-0001-7804-8141
+p: Roosevelt de Lara Santos Junior | GS | https://orcid.org/0000-0003-4390-8636
+p: Sergio Florencio de Souza | GS | https://orcid.org/0000-0002-4720-6714
+p: Tatiana Mora Kuplich | GS | https://orcid.org/0000-0003-0657-4024
+p: Tatiana Silva da Silva | GS | https://orcid.org/0000-0002-7234-0042
+p: Daniel Capella Zanotta | GV | https://orcid.org/0000-0003-2959-6525
+p: Jose Eduardo da Silveira Costa | GV | https://orcid.org/0000-0002-0900-0299
+
+@inst Universidade Federal do Paraná (UFPR) — PPGCG (Geodetic Sciences)
+city: curitiba
+type: university
+url: https://www.prppg.ufpr.br/site/ppgcg/docentes/
+research: Chương trình Sau đại học Khoa học Trắc địa (PPGCG) thuộc Khoa Địa tin học UFPR: trắc địa vệ tinh, GNSS, đo ảnh số, LiDAR, bản đồ học, viễn thám và hệ thống thông tin địa lý.
+coverage: full
+structure: Khoa Địa tin học (Setor de Ciências da Terra), Universidade Federal do Paraná, Curitiba.
+structureUrl: https://www.prppg.ufpr.br/site/ppgcg/docentes/
+scope: Đã rà soát toàn bộ danh bạ chính thức PPGCG (17 Docente Permanente + 1 Docente Colaborador, 30/12/2026), tất cả đều có hồ sơ Lattes xác thực.
+
+#unit Programa de Pós-Graduação em Ciências Geodésicas (PPGCG)
+kind: Chương trình sau đại học
+parent: Universidade Federal do Paraná (UFPR)
+topics: Trắc địa vệ tinh, GNSS, đo ảnh, LiDAR, viễn thám, bản đồ học và GIS.
+url: https://www.prppg.ufpr.br/site/ppgcg/docentes/
+src: https://www.prppg.ufpr.br/site/ppgcg/docentes/
+tags: gnss_geodesy_gis; lidar_photogrammetry; optical_hyperspectral; geoai_data_hazards
+p: Alzir Felippe Buffara Antunes | GS | http://lattes.cnpq.br/8170842656642654
+p: Andreas Jerke | GS | http://lattes.cnpq.br/1541623475784764
+p: Christian Gonzalo Pilapanta Amagua | GS | http://lattes.cnpq.br/7784383267927339
+p: Claudia Pereira Krueger | GS | http://lattes.cnpq.br/7191112729309187
+p: Edson Aparecido Mitishita | GS | http://lattes.cnpq.br/5699099425805843
+p: Hideo Araki | GS | http://lattes.cnpq.br/9974053807470971
+p: Ivandro Klein | GS | http://lattes.cnpq.br/6361473524695838
+p: Jorge Antonio Silva Centeno | GS | http://lattes.cnpq.br/9202801399600456
+p: Luís Augusto Koenig Veiga | GS | http://lattes.cnpq.br/8051046375245837
+p: Marcio Augusto Reolon Schmidt | GS | http://lattes.cnpq.br/5515322256604194
+p: Mario Ernesto Jijón Palma | GS | http://lattes.cnpq.br/8604146224447361
+p: Naissa Batista da Luz | GS | http://lattes.cnpq.br/4514148293700323
+p: Paulo Sergio de Oliveira Junior | GS | http://lattes.cnpq.br/7982736064512091
+p: Regiane Dalazoana | GS | http://lattes.cnpq.br/8763797533546843
+p: Rodrigo de Campos Macedo | GS | http://lattes.cnpq.br/2659602494903108
+p: Silvana Philippi Camboim | GS | http://lattes.cnpq.br/1717463482151255
+p: Tiago Lima Rodrigues | GS | http://lattes.cnpq.br/1649748426450169
+p: Pedro Luis Faggion | GV | http://lattes.cnpq.br/0305985415526913

@@ -7,26 +7,46 @@ research: CMS, Neutrino physics (DUNE, MicroBooNE), theoretical particle physics
 coverage: limited
 structure: University of Notre Dame — Department of Physics and Astronomy.
 structureUrl: https://physics.nd.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Notre Dame (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Notre Dame (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Notre Dame
 topics: CMS
 url: https://physics.nd.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Notre%20Dame%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Michael Hildreth; Colin Jessop; Kevin Patrick Lannon; Nancy Marinelli; Randy Ruchti; Mitchell Ross Wayne; Yuri Musienko; Thomas McCauley; Garvita Agarwal; Reyer Edmond Band; Sergi Castells; Abhishek Das; Abhisek Datta; Amanda Nicole Ehnis; Reza Goldouzian; Todor Trendafilov Ivanov; John Lawrence; Lynne Lutton; Joseph Patrick Mariano; Paola Mastrapasqua; Al Masud; Christopher Mcgrady; Connor Moore; Hannah Nelson; Marc Antoine Osherson; Andrea Piccinelli; Austin Edwin Townsend; Yuyi Wan; Henry Yockey; Rachael Bucci; Kenyi Paolo Hurtado Anampa; Nikitas Loukas; Ian Mcalister; Mateusz Zarucki; Lara Zygala; Dylan Lutton; Anton Karneyeu; A.H. Heering; Ka Wa Ho
+p: Michael Hildreth | GS | https://physics.nd.edu/people/faculty/mike-hildreth
+p: Colin Jessop | GS | https://physics.nd.edu/people/faculty/colin-jessop
+p: Nancy Marinelli | Giáo sư nghiên cứu (Research Professor) | https://physics.nd.edu/people/faculty/nancy-marinelli
+p: Garvita Agarwal | PD | https://physics.nd.edu/people/postdoctoral-research-associates-postdoctoral-fellows-and-research-associates/
+p: Abhisek Datta | Trợ lý giáo sư | https://physics.nd.edu/people/faculty/abhisek-datta
+p: Reza Goldouzian | Giáo sư nghiên cứu (Research Professor) | https://physics.nd.edu/people/faculty/reza-goldouzian
+p: Paola Mastrapasqua | PD | https://physics.nd.edu/people/postdoctoral-research-associates-postdoctoral-fellows-and-research-associates/
+p: Al Masud | NCS | https://physics.nd.edu/people/graduate-students/
+p: Christopher Mcgrady | NCS | https://physics.nd.edu/people/graduate-students/
+p: Connor Moore | NCS | https://physics.nd.edu/people/graduate-students/
+p: Andrea Piccinelli | PD | https://physics.nd.edu/people/postdoctoral-research-associates-postdoctoral-fellows-and-research-associates/
+p: Yuyi Wan | NCS | https://physics.nd.edu/people/graduate-students/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kevin Patrick Lannon; Randy Ruchti; Mitchell Ross Wayne; Yuri Musienko; Thomas McCauley; Reyer Edmond Band; Sergi Castells; Abhishek Das; Amanda Nicole Ehnis; Todor Trendafilov Ivanov; John Lawrence; Lynne Lutton; Joseph Patrick Mariano; Hannah Nelson; Marc Antoine Osherson; Austin Edwin Townsend; Henry Yockey; Rachael Bucci; Kenyi Paolo Hurtado Anampa; Nikitas Loukas; Ian Mcalister; Mateusz Zarucki; Lara Zygala; Dylan Lutton; Anton Karneyeu; A.H. Heering; Ka Wa Ho
 
 #unit Neutrino physics (DUNE, MicroBooNE)
 parent: Notre Dame
 topics: Neutrino physics (DUNE, MicroBooNE)
 url: https://physics.nd.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Notre%20Dame%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | John M. LoSecco; Laura Fields; Qiling Chen; Jaiveer Dutta; Andrew Olivier; Lauren Yates
+p: Laura Fields | PGS | https://physics.nd.edu/people/faculty/laura-fields
+p: Qiling Chen | NCS | https://physics.nd.edu/people/graduate-students/
+p: Jaiveer Dutta | NCS | https://physics.nd.edu/people/graduate-students/
+p: Lauren Yates | Trợ lý giáo sư | https://physics.nd.edu/people/faculty/lauren-yates
+pp: Chưa rõ chức danh (nguồn không phân loại) | John M. LoSecco; Andrew Olivier
 
 #unit Theoretical particle physics
 parent: Notre Dame
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://physics.nd.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Notre%20Dame%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Antonio Delgado; Adam Martin; Seth Koren; Yuhsin Tsai; Daven Wei Ren Ho
+p: Antonio Delgado | GS | https://physics.nd.edu/people/faculty/antonio-delgado
+p: Adam Martin | GS | https://physics.nd.edu/people/faculty/adam-martin
+p: Yuhsin Tsai | Trợ lý giáo sư | https://physics.nd.edu/people/faculty/yuhsin-tsai
+p: Daven Wei Ren Ho | NCS | https://physics.nd.edu/people/graduate-students/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seth Koren
 

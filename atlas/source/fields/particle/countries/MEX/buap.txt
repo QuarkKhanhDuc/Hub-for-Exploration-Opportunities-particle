@@ -1,0 +1,45 @@
+@city puebla | Puebla | -98.21, 19.04
+@inst Benemérita Universidad Autónoma de Puebla (BUAP) — FCFM
+city: puebla
+type: university
+url: https://www.fcfm.buap.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Benemérita Universidad Autónoma de Puebla (BUAP) — FCFM.
+structureUrl: https://www.fcfm.buap.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Benemérita Universidad Autónoma de Puebla (BUAP)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.fcfm.buap.mx/
+src: https://api.crossref.org/works?query.affiliation=BUAP%20Puebla%20physics
+p: J. Hernández-Sánchez | GS | https://orcid.org/0000-0002-9460-351X
+p: Enrique Ramírez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8635-4621
+p: Humberto Vázquez-Castro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-7830-9114
+p: Héctor Novales-Sánchez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1503-3086
+
+#unit Theoretical particle physics
+parent: Benemérita Universidad Autónoma de Puebla (BUAP)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.fcfm.buap.mx/
+src: https://api.crossref.org/works?query.affiliation=BUAP%20Puebla%20physics
+p: A. Fernández Téllez | GS | https://orcid.org/0000-0003-0152-4220
+p: Alfredo Herrera-Aguilar | GS | https://orcid.org/0000-0003-4918-2231
+p: Cupatitzio Ramírez-Romero | GS | https://orcid.org/0000-0001-9864-010X
+p: D. Watko | NCS | https://orcid.org/0009-0004-6901-7844
+p: Diego Carreño | NCS | https://orcid.org/0009-0008-3398-2975
+p: Humberto Salazar | GS | https://orcid.org/0000-0003-4556-7302
+p: J. Martínez-Ramón | NCS | https://orcid.org/0009-0004-5442-9264
+p: J. Mejia Guisao | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1153-816X
+p: Sebastian Rosado-Navarro | GS | https://orcid.org/0009-0000-1891-4706
+p: A. I. Hernández-Juárez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0108-7358
+p: C. G. Honorato | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9148-3516
+p: D. Rosales Herrera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9050-4282
+p: G. Tavares-Velasco | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0922-1163
+p: Iran Melendez-Hernández | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-5399-5746
+p: J. E. Ramírez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4380-8600
+p: J. R. Alvarado García | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5038-1337
+p: M. G. Villanueva-Utrilla | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-8898-2076
+p: Marco A. Arroyo-Ureña | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0696-951X
+p: O. Félix-Beltrán | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4626-1954

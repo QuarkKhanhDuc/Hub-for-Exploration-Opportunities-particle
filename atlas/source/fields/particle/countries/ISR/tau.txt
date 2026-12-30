@@ -1,0 +1,63 @@
+@city telaviv | Tel Aviv | 34.8, 32.11
+@inst Tel Aviv University — Raymond and Beverly Sackler School of Physics and Astronomy
+city: telaviv
+type: university
+url: https://en-exact-sciences.tau.ac.il/physics
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Tel Aviv University — Raymond and Beverly Sackler School of Physics and Astronomy.
+structureUrl: https://en-exact-sciences.tau.ac.il/physics
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: Tel Aviv University
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://en-exact-sciences.tau.ac.il/physics
+src: https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle
+p: Emilie Bertholet | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-3792-2450
+p: Sara P. Gandelman | NCS | https://orcid.org/0009-0003-4682-3213
+p: Abner Soffer | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0749-2146
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Tel Aviv University
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://en-exact-sciences.tau.ac.il/physics
+src: https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle
+p: Adwait Gaikwad | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1675-0450
+p: Michael Geller | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0503-1124
+p: Zamir Heller-Algazi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7958-8713
+
+#unit Detector & Accelerator R&D
+parent: Tel Aviv University
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://en-exact-sciences.tau.ac.il/physics
+src: https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle
+p: A. Gover | GS | https://orcid.org/0000-0002-6132-9462
+
+#unit Theoretical particle physics
+parent: Tel Aviv University
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://en-exact-sciences.tau.ac.il/physics
+src: https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle
+p: Amitay C. Kislev | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0005-9003-5825
+p: Erez Zohar | PGS | https://orcid.org/0000-0001-6993-6569
+p: Gertian Roose | PD | https://orcid.org/0009-0007-7608-0165
+p: Jacob Sonnenschein | GS | https://orcid.org/0000-0001-9283-1554
+p: Marek Karliner | GS | https://orcid.org/0000-0001-7056-8898
+p: Nadav Shrayer | NCS | https://orcid.org/0009-0005-5337-2937
+p: Tom Levy | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0008-4395-9453
+p: Uri Peleg | NCS | https://orcid.org/0009-0000-5904-3433
+p: Yaron Oz | GS | https://orcid.org/0000-0002-1179-5668
+p: Yigal Shamir | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8848-0648
+p: Yoav Zigdon | PD | https://orcid.org/0000-0002-1643-6234
+p: Amit Sever | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1389-2517
+p: E. Piasetzky | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9058-2590
+p: Eugene Levin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1602-0933
+p: I. Korover | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-8988-693X
+p: I. Wischnevsky Shlush | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-4199-8490
+p: Moshe Goldstein | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4456-8004
+p: Naftali Auerbach | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9621-1982
+p: Nissan Itzhaki | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-6769-1693
+p: R. Lalnuntluanga | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9094-8329
+p: R. Wagner | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-0211-6396
+p: Shimon Yankielowicz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-6452-648X

@@ -7,14 +7,18 @@ research: ATLAS, Belle II, Emulsion và forward physics (FASER, SND@LHC, NINJA),
 coverage: limited
 structure: Nagoya University — Department of Physics, KMI và ISEE.
 structureUrl: https://www.phys.nagoya-u.ac.jp/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nagoya University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nagoya University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Nagoya University
 topics: ATLAS
 url: https://www.phys.nagoya-u.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuyuki Horii; Makoto Tomoto; Haruka Asada; Daisuke Hashimoto; Shota Izumiyama; Yuya Osumi; Arisa Wada; Yuki Mitsumori
+p: Makoto Tomoto | GS | https://orcid.org/0000-0002-4603-2070
+p: Daisuke Hashimoto | NCS | https://orcid.org/0009-0001-6650-1305
+p: Shota Izumiyama | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-0808-8022
+p: Arisa Wada | NCS | https://orcid.org/0009-0002-4460-2225
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuyuki Horii; Haruka Asada; Yuya Osumi; Yuki Mitsumori
 
 #unit Belle II
 parent: Nagoya University
@@ -28,21 +32,28 @@ parent: Nagoya University
 topics: Emulsion và forward physics (FASER, SND@LHC, NINJA)
 url: https://www.phys.nagoya-u.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Nakano; Osamu Sato; Hiroki Rokujo; Masahiro Komatsu; Saya Yamamoto; Tsuyoshi Kawahara; Yuya Nakamura
+p: Osamu Sato | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0002-6307-7019
+p: Tsuyoshi Kawahara | NCS | https://orcid.org/0009-0004-0840-5464
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Nakano; Hiroki Rokujo; Masahiro Komatsu; Saya Yamamoto; Yuya Nakamura
 
 #unit Super-Kamiokande và LHCf (ISEE)
 parent: Nagoya University
 topics: Super-Kamiokande và LHCf (ISEE)
 url: https://www.phys.nagoya-u.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yoshitaka Itow; Hiroaki Menjo; Y. Yoshioka
+p: Hiroaki Menjo | Trợ lý giáo sư | https://profs.provost.nagoya-u.ac.jp/view/html/100001120_en.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoshitaka Itow; Y. Yoshioka
 
 #unit TH (KMI)
 parent: Nagoya University
 topics: TH (KMI)
 url: https://www.phys.nagoya-u.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Junji Hisano; Teppei Kitahara; Masaki Shigemori; Tetsuyuki Muramatsu; Syuhei Iguro; Tatsuya Banno; Shono Shibuya; Kiyoto Ogawa; Leon Miyahara; Yasuhiro Yamaguchi; Marcel R.R. Hughes
+p: Junji Hisano | GS | https://orcid.org/0000-0002-0921-8757
+p: Teppei Kitahara | PGS | https://orcid.org/0000-0002-4847-9511
+p: Masaki Shigemori | GS | https://orcid.org/0000-0003-0079-5862
+p: Marcel R.R. Hughes | PD | https://orcid.org/0000-0001-5484-8929
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuyuki Muramatsu; Syuhei Iguro; Tatsuya Banno; Shono Shibuya; Kiyoto Ogawa; Leon Miyahara; Yasuhiro Yamaguchi
 
 #unit DET và ACC
 parent: Nagoya University

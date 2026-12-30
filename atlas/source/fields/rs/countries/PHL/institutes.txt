@@ -1,0 +1,43 @@
+// APAC Wave C RS sweep (2026-12-30): PHL (new country)
+
+@city quezon_city | Quezon City | 121.05, 14.65
+
+@inst University of the Philippines Diliman — Department of Geodetic Engineering (DGE)
+city: quezon_city
+type: university
+url: https://home.dge.upd.edu.ph/faculty
+research: Kỹ thuật trắc địa, viễn thám, GIS, đo ảnh, LiDAR, GNSS và quan sát Trái đất phục vụ quản lý tài nguyên và phòng chống thiên tai Philippines.
+coverage: partial
+structure: Department of Geodetic Engineering, College of Engineering, UP Diliman, Quezon City.
+structureUrl: https://home.dge.upd.edu.ph/faculty
+scope: Đã rà soát danh bạ chính thức home.dge.upd.edu.ph/faculty (30/12/2026); giữ 22 giảng viên cơ hữu cấp Giáo sư / Phó giáo sư / Trợ lý giáo sư (đã loại Instructor, Lecturer và Senior Lecturer).
+
+#unit Full-Time Professorial Faculty (DGE)
+kind: Khoa
+parent: University of the Philippines Diliman — College of Engineering
+topics: Trắc địa, viễn thám, GIS, đo ảnh, LiDAR, GNSS và ứng dụng phòng chống thiên tai.
+url: https://home.dge.upd.edu.ph/faculty
+src: https://home.dge.upd.edu.ph/faculty
+tags: gnss_geodesy_gis; optical_hyperspectral; lidar_photogrammetry; geoai_data_hazards; land_forest_urban
+p: Ariel C. Blanco | GS | https://home.dge.upd.edu.ph/faculty
+p: Enrico C. Paringit | GS | https://home.dge.upd.edu.ph/faculty
+p: Czar Jakiri S. Sarmiento | GS | https://home.dge.upd.edu.ph/faculty
+p: Rosalie B. Reyes | GS | https://home.dge.upd.edu.ph/faculty
+p: Jeark A. Principe | GS | https://home.dge.upd.edu.ph/faculty
+p: Mark Edwin A. Tupas | PGS | https://home.dge.upd.edu.ph/faculty
+p: Ayin M. Tamondong | PGS | https://home.dge.upd.edu.ph/faculty
+p: Alexis Richard C. Claridades | PGS | https://home.dge.upd.edu.ph/faculty
+p: Oliver T. Macapinlac | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Ma. Rosario Concepcion O. Ang | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Florence A. Galeon | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Bienvenido III G. Carcellar | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Roseanne V. Ramos | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Edgardo G. Macatulad | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Jommer M. Medina | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Karl Adrian P. Vergara | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Erica Erin E. Elazegui | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Hanna Mae H. Garcia | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Carlyn Ann G. Ibañez | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Margaux Angelica A. Cruz | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Luis Carlos S. Mabaquiao | TrGS | https://home.dge.upd.edu.ph/faculty
+p: Jennieveive B. Babaan-Mabaquiao | TrGS | https://home.dge.upd.edu.ph/faculty

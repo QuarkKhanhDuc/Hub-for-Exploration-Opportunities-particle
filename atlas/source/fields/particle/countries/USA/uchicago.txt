@@ -7,7 +7,7 @@ research: Neutrino physics (DUNE, MicroBooNE, ICARUS), theoretical particle phys
 coverage: limited
 structure: University of Chicago — Enrico Fermi Institute và Department of Physics.
 structureUrl: https://physics.uchicago.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation UChicago (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation UChicago (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Neutrino physics (DUNE, MicroBooNE, ICARUS)
 parent: UChicago
@@ -21,14 +21,22 @@ parent: UChicago
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://physics.uchicago.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Lian-Tao Wang; Carlos E.M. Wagner; Marcela Carena; Edward W. Kolb; Clay Cordova; Keisuke Harigaya; Aaron S. Chou; Gordan Krnjaic; Yunjia Bao; Yu Cheng; Jinwei Chu; Savan Kharel; Alberto Castellano; Gio Leone; Dhong Yeon Cheong; Sarunas Verner
+p: Marcela Carena | GS | https://kicp.uchicago.edu/people/
+p: Edward W. Kolb | GS | https://astro.uchicago.edu/people/
+p: Gordan Krnjaic | PGS | https://astro.uchicago.edu/people/
+p: Dhong Yeon Cheong | PD | https://kicp.uchicago.edu/people/
+p: Sarunas Verner | PD | https://kicp.uchicago.edu/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lian-Tao Wang; Carlos E.M. Wagner; Clay Cordova; Keisuke Harigaya; Aaron S. Chou; Yunjia Bao; Yu Cheng; Jinwei Chu; Savan Kharel; Alberto Castellano; Gio Leone
 
 #unit Dark matter (XENON, DAMIC, DarkSide)
 parent: UChicago
 topics: Dark matter (XENON, DAMIC, DarkSide)
 url: https://physics.uchicago.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Luca Grandi; Juan Estrada; Emanuele Angelino; David Anton Martin; Lanqing Yuan; Julian Cuevas-Zepeda; Joseph Noonan; Luo Meng; Paolo Salomone; R. Halliday
+p: Luca Grandi | GS | https://kicp.uchicago.edu/people/
+p: Juan Estrada | GS | https://astro.uchicago.edu/people/
+p: Julian Cuevas-Zepeda | PD | https://astro.uchicago.edu/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Emanuele Angelino; David Anton Martin; Lanqing Yuan; Joseph Noonan; Luo Meng; Paolo Salomone; R. Halliday
 
 #unit Accelerator physics
 parent: UChicago

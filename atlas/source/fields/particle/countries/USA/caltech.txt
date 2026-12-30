@@ -7,14 +7,16 @@ research: CMS, NOvA và DUNE, SuperCDMS, theoretical particle physics.
 coverage: limited
 structure: California Institute of Technology — Division of Physics, Mathematics and Astronomy.
 structureUrl: https://pma.caltech.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Caltech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Caltech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Caltech
 topics: CMS
 url: https://pma.caltech.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Harvey Newman; Maria Spiropulu; Ren-Yuan Zhu; Adolf Bornheim; Si Xie; Jean-Roch Vlimant; Alexander Mayanka Albert; Soham Bhattacharya; Olmo Cerri; Zichun Hao; Raghav Kansal; Ludovico Mori; Guillermo Reales Gutierrez; Thomas Coulter Sievert; Paul William Simmerling; Elise Juliette Sledge; Chang Sun; Raymond Wynne; Jiajing Mao
+p: Maria Spiropulu | Nghiên cứu viên | https://www.pma.caltech.edu/people/maria-spiropulu?back_url=%2Fpeople
+p: Soham Bhattacharya | PD | https://www.pma.caltech.edu/people/soham-bhattacharya?back_url=%2Fpeople
+pp: Chưa rõ chức danh (nguồn không phân loại) | Harvey Newman; Ren-Yuan Zhu; Adolf Bornheim; Si Xie; Jean-Roch Vlimant; Alexander Mayanka Albert; Olmo Cerri; Zichun Hao; Raghav Kansal; Ludovico Mori; Guillermo Reales Gutierrez; Thomas Coulter Sievert; Paul William Simmerling; Elise Juliette Sledge; Chang Sun; Raymond Wynne; Jiajing Mao
 
 #unit NOvA và DUNE
 parent: Caltech
@@ -35,5 +37,9 @@ parent: Caltech
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://pma.caltech.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Kathryn M. Zurek; David Simmons-Duffin; Vasiliy Dommes; Austin Batz; Marc S. Klinger; Alexandre Homrich; Jaewon Song; George Yuzhe Zhou
+p: Kathryn M. Zurek | GS | https://www.pma.caltech.edu/people/kathryn-m-zurek?back_url=%2Fpeople
+p: David Simmons-Duffin | GS | https://www.pma.caltech.edu/people/david-simmons-duffin?back_url=%2Fpeople
+p: Austin Batz | PD | https://www.pma.caltech.edu/people/austin-batz?back_url=%2Fpeople
+p: Alexandre Homrich | PD | https://www.pma.caltech.edu/people/alexandre-homrich?back_url=%2Fpeople
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vasiliy Dommes; Marc S. Klinger; Jaewon Song; George Yuzhe Zhou
 

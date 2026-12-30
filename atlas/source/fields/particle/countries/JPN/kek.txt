@@ -7,35 +7,46 @@ research: Theoretical particle physics, Accelerator physics, ATLAS, T2K và Supe
 coverage: limited
 structure: KEK — High Energy Accelerator Research Organization.
 structureUrl: https://www.kek.jp/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation KEK (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation KEK (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: KEK
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.kek.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22KEK%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiaki Kaneko; Shoji Hashimoto; TaeHun Kim; Kyohei Mukaida; Tenta Tsuji; Yuta Hamada; Mihoko Nojiri; Toru Kojo; Shunzo Kumano; Muping Chen
+p: Shunzo Kumano | GS | https://orcid.org/0000-0003-4884-1880
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiaki Kaneko; Shoji Hashimoto; TaeHun Kim; Kyohei Mukaida; Tenta Tsuji; Yuta Hamada; Mihoko Nojiri; Toru Kojo; Muping Chen
 
 #unit Accelerator physics
 parent: KEK
 topics: Accelerator science
 url: https://www.kek.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22KEK%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Masashi Otani; Shinji Ogawa; Ersin Cicek; Kenta Futatsukawa; Gaku Mitsuka
+p: Shinji Ogawa | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0009-0008-9571-2110
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masashi Otani; Ersin Cicek; Kenta Futatsukawa; Gaku Mitsuka
 
 #unit ATLAS
 parent: KEK
 topics: ATLAS
 url: https://www.kek.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22KEK%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Masato Aoki; Yuji Enari; Kazunori Hanagaki; Yoichi Ikegami; Kazuki Kojima; Kunihiro Nagano; Yu Nakahama Higuchi; Koji Nakamura; Hideyuki Oide; Osamu Sasaki; Shima Shimizu; Yuki Sue; Manabu Togawa; Makoto Tomoto; Yuma Uematsu; Louis Vaslin; Chaowaroj Wanotayaroj; Yohei Yamaguchi; Yosuke Takubo; Yasuhiro Makida; Soshi Tsuno; Yoshinobu Unno; Akira Yamamoto; Shiwen An
+p: Yoichi Ikegami | PGS | https://orcid.org/0000-0001-7287-6579
+p: Yuki Sue | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-2430-8707
+p: Makoto Tomoto | GS | https://orcid.org/0000-0002-4603-2070
+p: Yosuke Takubo | PGS | https://orcid.org/0000-0002-3143-8510
+p: Yasuhiro Makida | GS | https://orcid.org/0000-0003-3638-9970
+p: Soshi Tsuno | PGS | https://orcid.org/0000-0002-2055-4364
+p: Yoshinobu Unno | GS | https://orcid.org/0000-0002-4170-8537
+p: Akira Yamamoto | Khách mời / thỉnh giảng | https://orcid.org/0000-0002-5351-5169
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masato Aoki; Yuji Enari; Kazunori Hanagaki; Kazuki Kojima; Kunihiro Nagano; Yu Nakahama Higuchi; Koji Nakamura; Hideyuki Oide; Osamu Sasaki; Shima Shimizu; Manabu Togawa; Yuma Uematsu; Louis Vaslin; Chaowaroj Wanotayaroj; Yohei Yamaguchi; Shiwen An
 
 #unit T2K và Super-K/Hyper-K
 parent: KEK
 topics: T2K và Super-K/Hyper-K
 url: https://www.kek.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22KEK%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Fujii; N.C. Hastings; T.H. Ishida; Y. Nagai; K. Nakayoshi; P. Podlaski; Shota Suzuki; M. Tada; T. Tsukamoto; Takyua Hasegawa; Volodymyr Takhistov; R. Akutsu; M. Friend; Y. Hino; T. Kobayashi; T. Matsubara; T. Nakadaira; Y. Oyama; A.J. Portocarrero Yrey; K. Sakashita; T. Sekiguchi
+p: Volodymyr Takhistov | PGS | https://orcid.org/0000-0003-2647-3431
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Fujii; N.C. Hastings; T.H. Ishida; Y. Nagai; K. Nakayoshi; P. Podlaski; Shota Suzuki; M. Tada; T. Tsukamoto; Takyua Hasegawa; R. Akutsu; M. Friend; Y. Hino; T. Kobayashi; T. Matsubara; T. Nakadaira; Y. Oyama; A.J. Portocarrero Yrey; K. Sakashita; T. Sekiguchi
 
 #unit Belle II
 parent: KEK
@@ -56,7 +67,8 @@ parent: KEK
 topics: Hadron physics (J-PARC Hadron Hall)
 url: https://www.kek.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22KEK%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Shin'ya Sawada; Kyoichiro Ozawa; Mifuyu Ukai; Yuga Nakazawa
+p: Kyoichiro Ozawa | PGS | https://orcid.org/0000-0002-6753-9284
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shin'ya Sawada; Mifuyu Ukai; Yuga Nakazawa
 
 #unit Detector R&D và instrumentation
 parent: KEK

@@ -7,26 +7,45 @@ research: ATLAS, Dark matter và nEXO (DEAP, DarkSide, nEXO), Theoretical partic
 coverage: limited
 structure: Carleton University — Department of Physics.
 structureUrl: https://physics.carleton.ca/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Carleton (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Carleton (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Carleton
 topics: ATLAS
 url: https://physics.carleton.ca/
 src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Manuella Vincter; Thomas Koffas; Alain Bellerive; Dag Gillberg; John Stakely Keller; Philippe Calfayan; Jeffrey Dandoy; Kevin Robert Graham; Jesse Heilman; Callan Egyed Jessiman; Christoph Thomas Klein; Jeremie Lepage-Bourbonnais; Bryce John Norman; Dylan Pizzi; Ian Alejandro Ramirez-Berend; William Rettie; Patrick Scholer; Matthew Bruce Smith; Ezekiel Jared Staats; Ishan Kiritbhai Vyas; Yuzhan Zhao; Owen Darragh; Alexander Bachiu; Sandeep Kaur; Magda Diamantopoulou; Damir Duvnjak; Laura Stephanie Miller
+p: Thomas Koffas | GS | https://carleton.ca/physics/
+p: Alain Bellerive | GS | https://carleton.ca/physics/
+p: Manuella Vincter | GS | https://orcid.org/0000-0002-5338-8972
+p: Dag Gillberg | PGS | https://orcid.org/0000-0003-0341-0171
+p: John Stakely Keller | PD | https://orcid.org/0000-0001-7140-9813
+p: Jesse Heilman | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-6792-2294
+p: Ian Alejandro Ramirez-Berend | NCS | https://orcid.org/0000-0001-5821-1490
+p: William Rettie | NCS | https://orcid.org/0009-0001-6984-6253
+p: Ishan Kiritbhai Vyas | NCS | https://orcid.org/0009-0008-7683-7428
+p: Owen Darragh | NCS | https://orcid.org/0009-0001-2789-7853
+p: Alexander Bachiu | NCS | https://orcid.org/0000-0001-8599-024X
+p: Sandeep Kaur | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7602-1284
+pp: Chưa rõ chức danh (nguồn không phân loại) | Philippe Calfayan; Jeffrey Dandoy; Kevin Robert Graham; Callan Egyed Jessiman; Christoph Thomas Klein; Jeremie Lepage-Bourbonnais; Bryce John Norman; Dylan Pizzi; Patrick Scholer; Matthew Bruce Smith; Ezekiel Jared Staats; Yuzhan Zhao; Magda Diamantopoulou; Damir Duvnjak; Laura Stephanie Miller
 
 #unit Dark matter và nEXO (DEAP, DarkSide, nEXO)
 parent: Carleton
 topics: Dark matter và nEXO (DEAP, DarkSide, nEXO)
 url: https://physics.carleton.ca/
 src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Mark G. Boulay; Simon Viel; R. Gornea; Pushparaj Adhikari; Bansari Vyas; M.A. Bigentini; B. Cai; R. Crampton; S. Daugherty; M. Dunford; A. Erlandson; G. Kaur; G. Killaire; A. Maru; J. Mason; A. Moharana; M. Needs; G. Oliviéro; M. Perry; F. Rad; C. Rethmeier; Susnata Seth; K. Sobotkiewich; T. Sonley; J. Sosiak; R. Stainforth; C. Tierney; R. Turcotte-Tardif; S. Garg; D. Goeldi; M. Hamstra; S. Haskins; D. Gallacher; R. Collister; A. Gaur; I. Badhrees; B. Veenstra; J. Watkins; T. Vallivilayil John; M. Elbeltagi; K. Gracequist
+p: Simon Viel | PGS | https://carleton.ca/physics/
+p: Mark G. Boulay | GS | https://orcid.org/0009-0004-1346-7643
+p: Pushparaj Adhikari | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0004-8558-8583
+p: Susnata Seth | PD | https://orcid.org/0000-0002-0819-575X
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Gornea; Bansari Vyas; M.A. Bigentini; B. Cai; R. Crampton; S. Daugherty; M. Dunford; A. Erlandson; G. Kaur; G. Killaire; A. Maru; J. Mason; A. Moharana; M. Needs; G. Oliviéro; M. Perry; F. Rad; C. Rethmeier; K. Sobotkiewich; T. Sonley; J. Sosiak; R. Stainforth; C. Tierney; R. Turcotte-Tardif; S. Garg; D. Goeldi; M. Hamstra; S. Haskins; D. Gallacher; R. Collister; A. Gaur; I. Badhrees; B. Veenstra; J. Watkins; T. Vallivilayil John; M. Elbeltagi; K. Gracequist
 
 #unit Theoretical particle physics
 parent: Carleton
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://physics.carleton.ca/
 src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yue Zhang; Drona Vatsyayan; Saeid Foroughi-Abari; Camilla Mupo
+p: Yue Zhang | PGS | https://carleton.ca/physics/
+p: Drona Vatsyayan | PD | https://carleton.ca/physics/
+p: Saeid Foroughi-Abari | PD | https://carleton.ca/physics/
+p: Camilla Mupo | NCS | https://carleton.ca/physics/
 

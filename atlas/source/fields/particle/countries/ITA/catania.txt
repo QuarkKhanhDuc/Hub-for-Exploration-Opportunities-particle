@@ -1,0 +1,108 @@
+@city catania | Catania | 15.07, 37.49
+@inst Università di Catania, INFN Sezione di Catania và LNS
+city: catania
+type: institute
+url: https://www.ct.infn.it/
+research: ALICE, CMS, heavy-ion và nuclear physics (INFN-LNS), neutrino và astroparticle physics (KM3NeT), theoretical particle và nuclear physics.
+coverage: limited
+structure: Università di Catania, INFN Sezione di Catania và LNS.
+structureUrl: https://www.ct.infn.it/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Uni Catania / INFN Catania
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ct.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Catania
+p: A. Musumarra | PGS | https://orcid.org/0000-0002-5766-9069
+p: D. Torresi | NCS | https://orcid.org/0000-0002-6043-6178
+p: G. F. Burgio | GS | https://orcid.org/0000-0003-2195-5693
+p: G. Verde | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-8622-8297
+p: H.-J. Schulze | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4744-3277
+p: I. Lombardo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2686-9164
+p: P. Figuera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2321-2463
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Uni Catania / INFN Catania
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ct.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Catania
+p: Fabrizio Murgana | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1000-9551
+p: Giorgio Arcadi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1481-7017
+p: Marco Ruggieri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3627-8413
+
+#unit Detector & Accelerator R&D
+parent: Uni Catania / INFN Catania
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.ct.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Catania
+p: Alessandro Pilloni | PGS | https://orcid.org/0000-0003-4257-0928
+p: G. Mandaglio | GS | https://orcid.org/0000-0003-4486-4807
+p: G. Piparo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-9490-6045
+p: Gianfranco Vecchio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2361-7041
+p: Giorgio Comitini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1758-7878
+p: Luigi Cosentino | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8033-454X
+
+#unit Theoretical particle physics
+parent: Uni Catania / INFN Catania
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ct.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Catania
+p: A. Spatafora | PD | https://orcid.org/0000-0002-9240-009X
+p: Alfio Bonanno | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3175-9776
+p: Andrea Spina | NCS | https://orcid.org/0009-0005-6708-8224
+p: Antonino Del Popolo | NCS | https://orcid.org/0000-0002-9057-0239
+p: D. Carbone | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3601-7632
+p: Dario Zappalà | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8761-6953
+p: Edoardo G. Lanza | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-5662-3504
+p: Emiliano Maria Glaviano | NCS | https://orcid.org/0000-0002-6005-9931
+p: F. Cappuzzello | GS | https://orcid.org/0000-0003-4333-1574
+p: G. Manicò | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6428-1871
+p: Gabriele Giacometti | NCS | https://orcid.org/0009-0006-3429-9006
+p: Giorgio Foti | NCS | https://orcid.org/0009-0000-9791-3823
+p: Giovanni Oglialoro | NCS | https://orcid.org/0009-0008-1368-3089
+p: I. Vidaña | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-7930-9112
+p: Iara Tosta e Melo | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5833-4052
+p: L. Lamia | PD | https://orcid.org/0000-0002-4055-0811
+p: L. Pandola | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2867-0121
+p: Lucia Oliva | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6756-7528
+p: M. Gulino | PGS | https://orcid.org/0000-0003-4125-9150
+p: M. La Cognata | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1819-4814
+p: Marco Scalisi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-6832-6670
+p: P. Finocchiaro | GS | https://orcid.org/0000-0001-7502-2229
+p: R. G. Pizzone | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2436-6640
+p: R. Gandolfo | NCS | https://orcid.org/0009-0001-9793-6707
+p: S. Tudisco | NCS | https://orcid.org/0000-0002-9390-9912
+p: V. Soukeras | NCS | https://orcid.org/0000-0003-0819-3591
+p: Vincenzo Nugara | NCS | https://orcid.org/0009-0006-1939-8663
+p: A. A. Oliva | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8642-4028
+p: A. Bonasera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3653-7622
+p: A. Tumino | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6953-7725
+p: Antonio Panassiti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-8365-9604
+p: Arcangelo Pernace | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-6778-3053
+p: C. Agodi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1605-4022
+p: Carmelo Piazza | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-5248-1973
+p: D. Gambacurta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7546-4238
+p: D. Lattuada | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1073-1339
+p: E. Geraci | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5119-5889
+p: Filippo Contino | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-5922-4460
+p: G. A. Brischetto | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2609-3527
+p: G. D'Agata | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5261-8329
+p: G. G. Rapisarda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4064-2609
+p: G. L. Guardo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6834-1034
+p: I. Ciraldo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5005-3221
+p: I. Indelicato | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-2328-239X
+p: L. Roberti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0390-8770
+p: M. Cavallaro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1818-6774
+p: M. Costa | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0230-0309
+p: M. Fisichella | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1440-8210
+p: M. L. Sergi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6631-0015
+p: Maria Colonna | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1133-0905
+p: R. Spartà | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9986-1518
+p: Rui Wang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6465-6186
+p: S. M. R. Puglia | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6980-6174
+p: Salvatore Plumari | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3101-8196
+p: Stefano Burrello | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1132-4073
+p: Vincenzo Branchina | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1784-2517
+p: Vincenzo Greco | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4088-0810
+pp: Chưa rõ chức danh (nguồn không phân loại) | L. La Fauci; S. Cherubini; S. Romano

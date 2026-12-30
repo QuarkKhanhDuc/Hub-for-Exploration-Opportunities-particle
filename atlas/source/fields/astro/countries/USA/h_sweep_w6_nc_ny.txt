@@ -7,10 +7,10 @@ city: newark_nj
 type: university
 url: https://physics.njit.edu/people
 research: Vật lý Mặt Trời, nhật chấn học, bùng nổ Mặt Trời, thiên văn vô tuyến Mặt Trời (EOVSA), Big Bear Solar Observatory (BBSO), vật lý từ quyển–tầng điện ly, thời tiết không gian và thiên văn hồng ngoại.
-coverage: full
+coverage: partial
 structure: Trung tâm Nghiên cứu Mặt Trời–Trái Đất (CSTR) thuộc Khoa Vật lý NJIT, vận hành Big Bear Solar Observatory (BBSO) và Expanded Owens Valley Solar Array (EOVSA).
 structureUrl: https://research.njit.edu/cstr/people
-scope: Đã rà soát toàn bộ danh bạ physics.njit.edu/people và research.njit.edu/cstr/people (30/12/2026); chỉ giữ giảng viên, giáo sư nghiên cứu và hậu tiến sĩ mảng Mặt Trời, không gian và thiên văn (đã loại nhân sự vật liệu/quang học ngưng tụ, giảng viên bán thời gian, hành chính).
+scope: Đã rà danh bạ khoa, CSTR và nhóm OVSA. Nhân sự quan trắc OVSA làm việc tại California; vị trí trên bản đồ là trụ sở CSTR tại Newark. Còn rà các nhóm nghiên cứu sinh và nhân sự khác của CSTR.
 
 #unit Center for Solar-Terrestrial Research (CSTR) & Astronomy Faculty
 kind: Trung tâm nghiên cứu & khoa
@@ -42,3 +42,22 @@ p: Vasyl Yurchyshyn | GS | https://people.njit.edu/profile/yurchysh
 p: Ilya Kuzichev | TrGS | https://people.njit.edu/profile/ilya1987
 p: John Stefan | TrGS | https://people.njit.edu/profile/jts25
 p: Nian Liu | PD | https://people.njit.edu/profile/nl244
+
+#unit Owens Valley Solar Arrays (OVSA)
+kind: Nhóm dự án
+topics: Thiên văn vô tuyến Mặt Trời, vận hành EOVSA và quan sát Mặt Trời bằng OVRO-LWA.
+url: https://www.ovsa.njit.edu/people.html
+src: https://www.ovsa.njit.edu/people.html
+note: Các nhân sự mới từ danh bạ OVSA. Bin Chen, Sijie Yu, Gregory Fleishman và Gelu Nita đã có tại đơn vị CSTR. Nhóm quan trắc đặt tại California.
+tags: solar_space_physics; instrumentation_methods
+p: Peijin Zhang | Nhà khoa học dự án Mặt Trời OVRO-LWA
+p: Owen Giersch | Kỹ thuật viên quan trắc; phụ trách quan trắc OVSA
+p: Caius Selhorst | Kỹ thuật viên quan trắc; quản lý dữ liệu OVSA
+p: Yuqian Wei | PD
+p: Meiqi Wang | PD
+p: Stasia Kuske | NCS
+p: Ivan Oparin | NCS
+p: Anshika Singh | NCS
+p: Mallory Wickline | NCS
+p: Louis Seyfritz | NCS
+x: Pascal Saint-Hilaire | Nhà vật lý nghiên cứu cộng tác; đồng chủ nhiệm OVSA; UC Berkeley

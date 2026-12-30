@@ -1,0 +1,28 @@
+@inst National Center for Theoretical Sciences (NCTS)
+city: taipei
+type: institute
+url: https://www.ncts.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Center for Theoretical Sciences (NCTS).
+structureUrl: https://www.ncts.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: National Center for Theoretical Sciences (NCTS)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ncts.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Center%20for%20Theoretical%20Sciences%20Taiwan
+p: Chuan-Hung Chen | GS | https://orcid.org/0000-0002-2038-1803
+p: Martin Spinrath | PGS | https://orcid.org/0000-0003-3595-7980
+p: Hugues Beauchesne | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1625-1256
+
+#unit Theoretical particle physics
+parent: National Center for Theoretical Sciences (NCTS)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ncts.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Center%20for%20Theoretical%20Sciences%20Taiwan
+p: Chong-Sun Chu | GS | https://orcid.org/0000-0002-4831-8638
+p: Kuo-Wei Huang | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-8409-9460
+p: Po-Yan Tseng | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5469-478X
+p: Dimitrios Giataganas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2003-3902

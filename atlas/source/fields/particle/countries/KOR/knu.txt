@@ -7,7 +7,7 @@ research: CMS, COSINE, Theoretical particle physics, ePIC, Detector R&D và inst
 coverage: limited
 structure: Kyungpook National University — Department of Physics.
 structureUrl: https://physics.knu.ac.kr/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyungpook Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyungpook Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Kyungpook National University
@@ -21,21 +21,24 @@ parent: Kyungpook National University
 topics: COSINE
 url: https://physics.knu.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hongjoo Kim; Jaeyoung Cho; Nguyen Thanh Luan; Jungsic Park; Sedong Park; L.T. Truc
+p: Hongjoo Kim | GS | https://orcid.org/0000-0001-9787-4684
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jaeyoung Cho; Nguyen Thanh Luan; Jungsic Park; Sedong Park; L.T. Truc
 
 #unit Theoretical particle physics
 parent: Kyungpook National University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://physics.knu.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Changhyun Ahn; Ho-Meoyng Choi; Kyu Jung Bae; Minsu Kang; Seokhoon Yun; Kirill M. Semenov-Tian-Shansky; Yongwoo Choi; Bhoomika Pandya
+p: Kirill M. Semenov-Tian-Shansky | GS | https://orcid.org/0000-0001-8159-0900
+pp: Chưa rõ chức danh (nguồn không phân loại) | Changhyun Ahn; Ho-Meoyng Choi; Kyu Jung Bae; Minsu Kang; Seokhoon Yun; Yongwoo Choi; Bhoomika Pandya
 
 #unit ePIC
 parent: Kyungpook National University
 topics: ePIC
 url: https://physics.knu.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Shin Hyung Kim; Changhui Lee; T. Song
+p: Shin Hyung Kim | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-2673-9818
+pp: Chưa rõ chức danh (nguồn không phân loại) | Changhui Lee; T. Song
 
 #unit Detector R&D và instrumentation
 parent: Kyungpook National University
@@ -49,5 +52,5 @@ parent: Kyungpook National University
 topics: Belle II
 url: https://physics.knu.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Kookhyun Kang
+p: Kookhyun Kang | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-6816-0751
 

@@ -1,6 +1,380 @@
 {
  "cities": [
   {
+   "id": "valparaiso_playaancha",
+   "city": "Valparaíso (Playa Ancha)",
+   "coordinates": [
+    -71.64,
+    -33.03
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Valparaíso — Instituto de Física y Astronomía (IFA)",
+     "type": "university",
+     "research": "Sao và hệ sao đôi, thiên hà và nhân thiên hà hoạt động, hấp dẫn và vũ trụ học.",
+     "url": "https://ifa.uv.cl/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ifa.uv.cl/perfiles-profesores/",
+     "scopeNote": "Đã rà danh bạ giảng viên, sau tiến sĩ và học viên thiên văn của IFA. Danh sách học viên gồm các khóa đến năm 2026. Còn đối chiếu danh bạ theo nhóm và các hồ sơ sau tiến sĩ mới.",
+     "units": [
+      {
+       "name": "IFA — Profesores de astrofísica",
+       "kind": "Giảng viên",
+       "parent": "",
+       "topics": "Vật lý sao, thiên hà, hấp dẫn và vũ trụ học.",
+       "url": "https://ifa.uv.cl/perfiles-profesores/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Catalina Arcos",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/catalina-arcos/"
+         },
+         {
+          "name": "Claus Tappert",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/claus-tappert/"
+         },
+         {
+          "name": "Cristian Barrera Hinojosa",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/cristian-barrera-hinojosa/"
+         },
+         {
+          "name": "Daniela Grandón",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/daniela-grandon/"
+         },
+         {
+          "name": "Eduardo Ibar Plasser",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/eduardo-ibar/"
+         },
+         {
+          "name": "Graeme Candlish",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/graeme-candlish/"
+         },
+         {
+          "name": "Holly Preece",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/holly-preece/"
+         },
+         {
+          "name": "José Villanueva",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/nombre-20/"
+         },
+         {
+          "name": "Juan Molina Tobar",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/juan-molina/"
+         },
+         {
+          "name": "Jura Borissova",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/jura-borissova/"
+         },
+         {
+          "name": "Maja Vučković",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/maja-vuckovic/"
+         },
+         {
+          "name": "Michel Curé",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/michel-cure/"
+         },
+         {
+          "name": "Mónica Zorotovic",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/nombre-23/"
+         },
+         {
+          "name": "Nikolaus Vogt",
+          "role": "Giáo sư ưu tú (Profesor Distinguido)",
+          "url": "https://ifa.uv.cl/profesores/nikolaus-vogt/"
+         },
+         {
+          "name": "Patricia Arévalo",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/patricia-arevalo/"
+         },
+         {
+          "name": "Radostin Kurtev",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/radostin-kurtev/"
+         },
+         {
+          "name": "Verónica Motta",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/veronica-motta/"
+         },
+         {
+          "name": "Víctor Cárdenas",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/victor-cardenas/"
+         },
+         {
+          "name": "Zhen Guo",
+          "role": "Giảng viên (Profesor)",
+          "url": "https://ifa.uv.cl/profesores/zhen-guo/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Lorena Hernández-García",
+          "role": "Giảng viên cộng tác chương trình tiến sĩ; Universidad Diego Portales",
+          "url": "https://astronomia.udp.cl/es/researcher/lorena-hernandez-garcia/"
+         }
+        ],
+        "sources": [
+         "https://ifa.uv.cl/perfiles-profesores/",
+         "https://postgrados.uv.cl/doctorado/doctorado-en-astrofisica"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IFA — Investigadores postdoctorales",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Sao khối lượng lớn, vũ trụ học, thiên hà và lỗ đen siêu nặng.",
+       "url": "https://ifa.uv.cl/perfiles-investigadores/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Esteban Gutiérrez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/ana-esteban-gutierrez/"
+         },
+         {
+          "name": "Calum Morris",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/calum-morris/"
+         },
+         {
+          "name": "Elisson Saldanha da Gama de Almeida",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/elisson-de-almeida/"
+         },
+         {
+          "name": "Juan Calles",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/juan-calles/"
+         },
+         {
+          "name": "Malte Brinch",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/malte-brinch/"
+         },
+         {
+          "name": "Tiago Batista Souza",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/investigadores/tiago-batista-souza/"
+         },
+         {
+          "name": "Natalia Machuca",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ifa.uv.cl/perfiles-investigadores/",
+         "https://ifa.uv.cl/estudiantes-postgrado/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IFA — Doctorado en Astrofísica",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Nghiên cứu sau đại học về vật lý thiên văn.",
+       "url": "https://ifa.uv.cl/estudiantes-postgrado/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Javier Osses",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Jhon Cerón",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Francisco Valdivia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Vitor Freitas Fermiano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Philippe Neuville",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Alex Durán",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Diego Benitez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Felipe Figueroa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Diego Correa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "José Blanco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Diego Gómez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Felipe Ortiz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Filipe Da Silva Gois",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Consuelo Núñez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Vania Rodríguez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "José Barría",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Carla Cornil-Baïotto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Eduardo Arancibia-Rojas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Daniela Turis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Luis Ossa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Gonzalo Aravena",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ifa.uv.cl/estudiantes-postgrado/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "IFA — Magíster en Astrofísica",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Nghiên cứu sau đại học về vật lý thiên văn.",
+       "url": "https://ifa.uv.cl/estudiantes-postgrado/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Catalina Saez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Diego Torres",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Carolina Lizana",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Sebastián Aros",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Aldo Aliaga",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Camila Lopez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Pablo Fernandez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         },
+         {
+          "name": "Felipe Ahumada",
+          "role": "Học viên thạc sĩ",
+          "url": "https://ifa.uv.cl/estudiantes-postgrado/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ifa.uv.cl/estudiantes-postgrado/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "santiago",
    "city": "Santiago",
    "coordinates": [

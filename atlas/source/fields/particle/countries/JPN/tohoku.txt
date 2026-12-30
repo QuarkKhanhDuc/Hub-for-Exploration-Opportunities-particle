@@ -7,26 +7,40 @@ research: Hadron và hypernuclear physics (J-PARC E-experiments), Neutrino physi
 coverage: limited
 structure: Tohoku University — Department of Physics và Research Center for Neutrino Science.
 structureUrl: https://www.phys.tohoku.ac.jp/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tohoku University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tohoku University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Hadron và hypernuclear physics (J-PARC E-experiments)
 parent: Tohoku University
 topics: Hadron và hypernuclear physics (J-PARC E-experiments)
 url: https://www.phys.tohoku.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hirokazu Tamura; Koji Miwa; Mifuyu Ukai; Yudai Ichikawa; Kento Kamada; Shuhei Hayakawa; Ryuta J. Saito; Kohki Amemiya; Kaito Shimazaki; Y. Nakayama; R. Sasaki; Fumiya Oura; Yuji Ishikawa; Shunsuke Kajikawa; Tomomasa Kitaoka; Taito Morino; Tamao Sakao; Masayoshi Saito; Shunsuke Wada; Shoichi Sasaki; M. Tsuruta
+p: Koji Miwa | GS | https://orcid.org/0000-0001-6888-8518
+p: Shoichi Sasaki | PGS | https://orcid.org/0000-0002-7462-978X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hirokazu Tamura; Mifuyu Ukai; Yudai Ichikawa; Kento Kamada; Shuhei Hayakawa; Ryuta J. Saito; Kohki Amemiya; Kaito Shimazaki; Y. Nakayama; R. Sasaki; Fumiya Oura; Yuji Ishikawa; Shunsuke Kajikawa; Tomomasa Kitaoka; Taito Morino; Tamao Sakao; Masayoshi Saito; Shunsuke Wada; M. Tsuruta
 
 #unit Neutrino physics (RCNS — KamLAND, Super-K, T2K)
 parent: Tohoku University
 topics: Neutrino physics (RCNS — KamLAND, Super-K, T2K)
 url: https://www.phys.tohoku.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Atsuko K. Ichikawa; Kazuto Nakamura; Yosuke Ashida; S.R. Kobayashi; L. Berns; I. Heitkamp; T.H. Ishida; A. Nakano; S. Tairafune; D. Wakabayashi; Kairo Toho; Misaki Hosoya; William F. McDonough; Hiroko Watanabe; Zhihao Xu
+p: William F. McDonough | GS | https://tohoku.elsevierpure.com/en/persons/william-francis-mc-donough
+p: Yosuke Ashida | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-4136-2086
+p: Kairo Toho | NCS | https://orcid.org/0009-0001-3245-1418
+pp: Chưa rõ chức danh (nguồn không phân loại) | Atsuko K. Ichikawa; Kazuto Nakamura; S.R. Kobayashi; L. Berns; I. Heitkamp; T.H. Ishida; A. Nakano; S. Tairafune; D. Wakabayashi; Misaki Hosoya; Hiroko Watanabe; Zhihao Xu
 
 #unit Theoretical particle physics
 parent: Tohoku University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.phys.tohoku.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Fuminobu Takahashi; Yukinari Sumino; Kazunori Nakayama; Kazuya Yonekura; Masaki Yamada; Kai Murai; Kensuke Akita; Hiroki Wada; Yuto Sugimoto; Naoya Kitajima; Kamil Mudrunka; Junseok Lee; Nodoka Yamanaka; Juntaro Wada; Tsubasa Sugeno; Masato Nagatsuka; Kodai Sakurai
+p: Fuminobu Takahashi | GS | https://orcid.org/0000-0002-5989-2045
+p: Yukinari Sumino | GS | https://orcid.org/0000-0003-1921-8889
+p: Kazunori Nakayama | PGS | https://orcid.org/0000-0003-0187-6939
+p: Kazuya Yonekura | PGS | https://orcid.org/0000-0002-0198-6540
+p: Masaki Yamada | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-1110-4740
+p: Kai Murai | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-2879-1724
+p: Naoya Kitajima | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-9036-1605
+p: Junseok Lee | NCS | https://orcid.org/0009-0005-7434-2972
+p: Tsubasa Sugeno | NCS | https://orcid.org/0009-0003-3950-2067
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kensuke Akita; Hiroki Wada; Yuto Sugimoto; Kamil Mudrunka; Nodoka Yamanaka; Juntaro Wada; Masato Nagatsuka; Kodai Sakurai
 

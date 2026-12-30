@@ -1,0 +1,170 @@
+@city bengaluru | Bengaluru | 77.59, 12.97
+@inst Indian Institute of Science (IISc Bengaluru) — CHEP
+city: bengaluru
+type: university
+url: https://chep.iisc.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Science (IISc Bengaluru) — CHEP.
+structureUrl: https://chep.iisc.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit ATLAS
+parent: Indian Institute of Science (IISc Bengaluru)
+topics: ATLAS experiment: collider physics, Higgs, electroweak, BSM searches, detector upgrades.
+url: https://chep.iisc.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP
+p: Biswarup Mukhopadhyaya | GS | https://orcid.org/0009-0009-2279-9777
+p: Deep Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6674-9079
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Indian Institute of Science (IISc Bengaluru)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://chep.iisc.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP
+p: Asim Kumar Saha | NCS | https://orcid.org/0009-0000-8375-4833
+p: Deepak Kumar | PD | https://orcid.org/0000-0001-9292-3598
+p: Ritam Mallick | PGS | https://orcid.org/0000-0003-2943-6388
+p: Shamim Haque | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9335-5713
+p: Sourav Gope | PD | https://orcid.org/0000-0003-1165-9452
+p: Ujjal Kumar Dey | PGS | https://orcid.org/0000-0002-9620-7561
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Indian Institute of Science (IISc Bengaluru)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://chep.iisc.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP
+p: Abhishek Dubey | NCS | https://orcid.org/0000-0002-2788-5617
+p: Abhishek Kumar Jha | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3473-2464
+p: Akash Kumar Saha | NCS | https://orcid.org/0000-0002-3033-2589
+p: Ambresh Shivaji | PGS | https://orcid.org/0000-0001-9862-2219
+p: Anirban Majumdar | NCS | https://orcid.org/0000-0002-1229-7951
+p: Arijit Das | NCS | https://orcid.org/0000-0002-3116-0571
+p: Golam Mortuza Hossain | GS | https://orcid.org/0000-0002-8032-638X
+p: Hemant Kumar Prajapati | NCS | https://orcid.org/0000-0001-5104-9427
+p: Manish Tamta | NCS | https://orcid.org/0009-0006-7088-8705
+p: Mathew Thomas Arun | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3264-3628
+p: Nirmal Raj | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-4378-1201
+p: Prateek Sharma | GS | https://orcid.org/0000-0003-2635-4643
+p: Rahul Pandit | GS | https://orcid.org/0000-0003-0948-8834
+p: Rahul Srivastava | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-7023-5727
+p: Siddhartha Bandyopadhyay | NCS | https://orcid.org/0009-0002-3455-643X
+p: Subhadip Bouri | NCS | https://orcid.org/0000-0002-4971-8916
+p: Subhendra Mohanty | Khách mời / thỉnh giảng | https://orcid.org/0000-0003-0070-6647
+p: Sudhir K. Vempati | GS | https://orcid.org/0000-0001-6304-6514
+p: Tanumoy Mandal | PGS | https://orcid.org/0000-0001-7268-549X
+p: Ujjwal Basumatary | NCS | https://orcid.org/0009-0002-7256-940X
+p: Warsimakram Katapur | NCS | https://orcid.org/0009-0009-3668-8306
+p: Aadarsh Singh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-9261-8563
+p: Ayan Chattaraj | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-3561-7049
+p: Banibrata Mukhopadhyay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3020-9513
+p: Biprajit Mondal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-0844-2578
+p: Diptimoy Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1211-4107
+p: Mriganka Dutta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-3694-9240
+p: Ranjan Laha | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7104-5730
+p: Rinchen Sherpa | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-4611-1044
+p: Sushant Yadav | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5567-4094
+
+#unit Detector & Accelerator R&D
+parent: Indian Institute of Science (IISc Bengaluru)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://chep.iisc.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP
+p: Biplob Bhattacherjee | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3668-8305
+p: Harkirat Singh Sahota | PD | https://orcid.org/0000-0002-9389-0932
+p: Kinjalk Lochan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6543-8773
+p: Mayusree Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-6340-9337
+p: Nivedita Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8469-3227
+
+#unit Theoretical particle physics
+parent: Indian Institute of Science (IISc Bengaluru)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://chep.iisc.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP
+p: Aakash Kumar | NCS | https://orcid.org/0009-0008-1399-5787
+p: Abhinava Bhattacharjee | NCS | https://orcid.org/0009-0001-1119-2402
+p: Abhisek Praharaj | NCS | https://orcid.org/0009-0008-8246-8796
+p: Aninda Sinha | PGS | https://orcid.org/0000-0002-8857-4716
+p: Aradhana Panday | NCS | https://orcid.org/0000-0002-5616-9468
+p: Arhum Ansari | PD | https://orcid.org/0009-0004-3602-620X
+p: Arka Banerjee | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5209-1173
+p: Arnab Priya Saha | GS | https://orcid.org/0000-0002-4034-1147
+p: Arnab Rudra | Trợ lý giáo sư (assistant professor) | https://orcid.org/0009-0007-4742-6569
+p: Arnab Samanta | NCS | https://orcid.org/0009-0008-6120-082X
+p: Arun M. Thalapillil | PGS | https://orcid.org/0000-0003-1903-4174
+p: Aswini Bala | NCS | https://orcid.org/0009-0000-1888-5597
+p: Bindusar Sahoo | PGS | https://orcid.org/0000-0003-2968-4306
+p: Brijesh Kanodia | NCS | https://orcid.org/0000-0001-8999-8708
+p: C. M. Chandrashekar | GS | https://orcid.org/0000-0003-4820-2317
+p: Deep Mazumdar | NCS | https://orcid.org/0009-0000-7901-7697
+p: Dhruva K.S. | PD | https://orcid.org/0009-0000-8990-4855
+p: Elaf Ansari | Khách mời / thỉnh giảng | https://orcid.org/0009-0000-4565-0849
+p: Gaurav Niraj Rachh | NCS | https://orcid.org/0009-0004-3099-6731
+p: Justin R. David | GS | https://orcid.org/0009-0006-4154-1868
+p: K. Rajesh Nayak | GS | https://orcid.org/0000-0002-6814-7792
+p: Kadambini Menduli | NCS | https://orcid.org/0009-0009-2401-0792
+p: Lalit Singh Bhandari | NCS | https://orcid.org/0000-0003-4346-7236
+p: Madhukar Deb | NCS | https://orcid.org/0009-0001-9068-0980
+p: Md. Nasim | PGS | https://orcid.org/0000-0003-1071-7630
+p: Mohd Ali | NCS | https://orcid.org/0000-0003-1223-9409
+p: Nabamita Banerjee | PGS | https://orcid.org/0000-0002-5147-2898
+p: Natasha Sharma | PGS | https://orcid.org/0000-0001-8046-1752
+p: Navdeep Arya | NCS | https://orcid.org/0000-0003-0730-4835
+p: Nipun Bhave | NCS | https://orcid.org/0000-0003-3787-6762
+p: Pradipta S. Pathak | NCS | https://orcid.org/0009-0008-7793-3817
+p: Prajwal Shivanna | NCS | https://orcid.org/0009-0007-5672-7726
+p: Pranjal Barik | NCS | https://orcid.org/0009-0005-2490-8552
+p: Prasanjit Aich | NCS | https://orcid.org/0009-0007-6606-505X
+p: Raghotham A Kulkarni | NCS | https://orcid.org/0009-0005-0098-9327
+p: Rahul Shaw | NCS | https://orcid.org/0009-0000-7478-1514
+p: Rajeev Kumar Jain | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-1856-1258
+p: Rejish Nath | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7164-5741
+p: Ritesh K. Singh | PGS | https://orcid.org/0000-0001-7838-6191
+p: Rituparna Ghosh | PD | https://orcid.org/0000-0002-0187-4987
+p: S. R. Haridev | PD | https://orcid.org/0000-0001-9841-0590
+p: Sandeep K. Goyal | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-4337-6142
+p: Shruti Menon | NCS | https://orcid.org/0009-0007-8748-8086
+p: Shubhashis Mallik | NCS | https://orcid.org/0009-0005-4086-8685
+p: Siddharth Seetharaman | NCS | https://orcid.org/0009-0003-1811-4831
+p: Soumava Kundu | NCS | https://orcid.org/0009-0001-2491-9826
+p: Soureek Mitra | PD | https://orcid.org/0000-0002-3060-2278
+p: Suvashis Maity | NCS | https://orcid.org/0009-0004-9960-7802
+p: Tanmoy Modak | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4409-7767
+p: Vibhor Singh | NCS | https://orcid.org/0009-0007-9775-945X
+p: Vishal Gayari | NCS | https://orcid.org/0009-0000-2569-7287
+p: Abir Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-4951-7234
+p: Adinath Mahalingam | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-1224-9115
+p: Anirudh Verma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-6945-1909
+p: Ankit Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4953-1614
+p: Asit Karan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-3070-2729
+p: Brijesh Thakkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-3526-7383
+p: Camellia Bose | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5950-3380
+p: Chethan Krishnan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6760-4883
+p: Debapriyo Chowdhury | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7184-9883
+p: Eswar Krishnan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-4961-670X
+p: Gaurav Narain | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0079-0455
+p: Harsh Rathod | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-8325-8542
+p: Himanshu Sahu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9522-6592
+p: Indra Kumar Banerjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3900-735X
+p: Jay Desai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-5186-7156
+p: Joseph P. Johnson | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4618-2092
+p: Kaiser Shafi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-4306-8877
+p: Manishankar Ailiga | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-9534-500X
+p: Mohansai Balusu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-5737-8886
+p: Pingal Pratyush Nath | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5311-7729
+p: Ritik Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-5711-7094
+p: Rounak Mukherjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-4243-9555
+p: Sachin Jain | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-0934-4147
+p: Sachindeo Vaidya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9697-1869
+p: Sakil Khan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-0593-5768
+p: Sandeep Chatterjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3914-782X
+p: Sarthak Tripathy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-7635-4650
+p: Saurabh Pant | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3289-3275
+p: Sharun Shanmughan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-1378-4966
+p: Shivang Yadav | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5617-7479
+p: Shyam M | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-2541-5998
+p: Supritha Bhowmick | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-5411-1853
+p: Suvankar Dutta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8815-6787
+p: Ujjwal Upadhyay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-9657-331X
+p: Vardarajan Suneeta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8735-2361
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fayez Abu-Ajamieh

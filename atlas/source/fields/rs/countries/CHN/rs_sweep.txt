@@ -1,0 +1,105 @@
+// APAC Wave B RS sweep (2026-12-30): CHN (Hong Kong)
+
+@city hongkong | Hong Kong | 114.17, 22.32
+
+@inst The Hong Kong Polytechnic University (PolyU) — LSGS (Land Surveying & Geo-Informatics)
+city: hongkong
+type: university
+url: https://www.polyu.edu.hk/lsgs/people/academic-staff/
+research: Hàng đầu thế giới về địa tin học, viễn thám, SAR/InSAR, GeoAI, GNSS, trắc địa vũ trụ, đo ảnh hành tinh và thành phố thông minh.
+coverage: full
+structure: Department of Land Surveying and Geo-Informatics / Smart Cities (LSGS), PolyU Hong Kong.
+structureUrl: https://www.polyu.edu.hk/lsgs/people/academic-staff/
+scope: Đã rà soát toàn bộ danh bạ chính thức academic-staff và research-staff (30/12/2026); giữ giáo sư, RAP, lecturer và postdoc/research fellow (loại trừ Research Assistant, sinh viên MPhil/PhD, emeritus/adjunct và hành chính).
+
+#unit Academic Staff (LSGS)
+kind: Khoa
+parent: The Hong Kong Polytechnic University
+topics: Viễn thám, SAR/InSAR, GNSS, GeoAI, LiDAR, đo ảnh, GIS và trắc địa không gian.
+url: https://www.polyu.edu.hk/lsgs/people/academic-staff/
+src: https://www.polyu.edu.hk/lsgs/people/academic-staff/
+tags: sar_microwave; gnss_geodesy_gis; geoai_data_hazards; lidar_photogrammetry; land_forest_urban
+p: Wu Chen | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/
+p: Xiaoli Ding | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaoli-ding/
+p: John Wenzhong Shi | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/
+p: Qihao Weng | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/
+p: Jianli Chen | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/
+p: Charles Man Sing Wong | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/
+p: Wallace Wai Lok Lai | TN | https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/
+p: Bo Wu | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-bo-wu/
+p: Yang Xu | PGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/
+p: Joseph Awange | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/
+p: Diansheng Guo | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/
+p: George Zhizhao Liu | GS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/
+p: Xintao Liu | PGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/
+p: Robert Tenzer | PGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/
+p: Shuo Wang | PGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/
+p: Xiaolin Zhu | PGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/
+p: Jingcai Guo | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/
+p: Xiao Li | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/
+p: Xiaolong Mi | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/
+p: Guoqiang Shi | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/
+p: Tiangang Yin | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/
+p: Tony Chengxiang Zhuge | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/
+p: Mengyu Ding | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/
+p: Ran Duan | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/
+p: Weixiao Gao | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-weixiao-gao/
+p: Ali Ismaeel | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/
+p: Sergey Krasilnikov | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/
+p: Coco Yin Tung Kwok | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/
+p: Pir Mohammad | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/
+p: Majid Nazeer | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/
+p: Yufeng Nie | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/
+p: Dongju Peng | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/
+p: Xuanyu Qu | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/
+p: Farhan Saleem | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/
+p: Yangjie Sun | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/
+p: Xing Wang | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/
+p: Songbo Wu | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/
+p: Yan Xu | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/
+p: Yang Yang | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/
+p: Xinyu Yu | TrGS | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/
+p: Sissi Si Chen | GV | https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sissi-si-chen/
+p: Lawrence Lau | GV | https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/
+
+#unit Postdoctoral & Research Fellows (LSGS)
+kind: Nhóm nghiên cứu
+parent: The Hong Kong Polytechnic University
+topics: Viễn thám, địa tin học, định vị GNSS và quan sát Trái đất.
+url: https://www.polyu.edu.hk/lsgs/people/research-staff/
+src: https://www.polyu.edu.hk/lsgs/people/research-staff/
+tags: geoai_data_hazards; gnss_geodesy_gis; optical_hyperspectral; sar_microwave
+p: Junsheng Ding | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/junsheng-ding/
+p: Artur Fischer | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/artur-fischer/
+p: Qiangsheng Gao | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/qiangsheng-gao/
+p: Qizhi He | NCV | https://www.polyu.edu.hk/lsgs/people/research-staff/qizhi-he/
+p: Kalingga Titon Nur Ihsan | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/kalingga-titon-nur-ihsan/
+p: Kunpu Ji | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/kunpu-ji/
+p: Tong Liu | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/tong-liu/
+p: Xiaoyu Liu | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/xiaoyu-liu/
+p: Xiaoyan Lu | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/xiaoyan-lu/
+p: Yijie Wu | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/yijie-wu/
+p: Jie Yang | PD | https://www.polyu.edu.hk/lsgs/people/research-staff/jie-yang/
+
+@inst The Chinese University of Hong Kong (CUHK) — ISEIS (Space & Earth Information Science)
+city: hongkong
+type: university
+url: https://www.iseis.cuhk.edu.hk/en/teachingstaff.html
+research: Viện Khoa học Thông tin Vũ trụ và Trái đất (ISEIS, CUHK): viễn thám InSAR/SAR, biến dạng đất, băng quyển, GIS và quan sát môi trường.
+coverage: partial
+structure: Institute of Space and Earth Information Science (ISEIS), CUHK.
+structureUrl: https://www.iseis.cuhk.edu.hk/en/teachingstaff.html
+scope: Đã rà soát iseis.cuhk.edu.hk/en/teachingstaff.html (30/12/2026); loại trừ Geoffrey Shea (PolyU) và Lap-ah Tse (y tế công cộng).
+
+#unit ISEIS Teaching & Affiliated RS Faculty
+kind: Viện nghiên cứu
+parent: The Chinese University of Hong Kong
+topics: Viễn thám InSAR/SAR, GIS, quan sát Trái đất và khoa học địa không gian.
+url: https://www.iseis.cuhk.edu.hk/en/teachingstaff.html
+src: https://www.iseis.cuhk.edu.hk/en/teachingstaff.html
+tags: sar_microwave; gnss_geodesy_gis; land_forest_urban; water_ocean_cryo_eo
+p: Rongrong Li | TN | https://www.iseis.cuhk.edu.hk/en/lirongrong.html
+p: Peifeng Ma | GS | https://www.iseis.cuhk.edu.hk/en/mapeifeng.html
+p: Lingcao Huang | GS | https://yghlc.github.io/lingcaohuang/
+p: Lin Liu | GS | http://www.cuhk.edu.hk/sci/essc/people/liu.html
+p: Sylvia He | GS | https://www.grm.cuhk.edu.hk/eng/people/ppl/fac_HeSylvia.html

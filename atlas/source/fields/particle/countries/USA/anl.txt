@@ -7,14 +7,22 @@ research: ATLAS, STAR, theoretical particle physics, CLAS và ePIC, DUNE, MicroB
 coverage: limited
 structure: Argonne National Laboratory — High Energy Physics Division.
 structureUrl: https://www.anl.gov/hep
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Argonne (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Argonne (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Argonne
 topics: ATLAS
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Sergei Chekanov; Ian Dyckes; Walter Hopkins; Joaquin Hoya; Doyeong Kim; Nicholas Luongo; Jessica Metcalfe; Alaettin Serhan Mete; Polina Moskvitina; Alexander Paramonov; Jimmy Proudfoot; Liana Simpson; Peter Van Gemmeren; Luke Martin Vaughan; Runxuan Wang; Jinlong Zhang; Dewen Zhong; Christine Angela Mclean
+p: Sergei Chekanov | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7314-7247
+p: Ian Dyckes | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1464-0335
+p: Walter Hopkins | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7814-8740
+p: Doyeong Kim | PD | https://orcid.org/0000-0002-0331-6559
+p: Alaettin Serhan Mete | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-5508-530X
+p: Liana Simpson | PD | https://orcid.org/0000-0002-4689-3903
+p: Peter Van Gemmeren | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7227-4006
+p: Christine Angela Mclean | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7450-4805
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joaquin Hoya; Nicholas Luongo; Jessica Metcalfe; Polina Moskvitina; Alexander Paramonov; Jimmy Proudfoot; Luke Martin Vaughan; Runxuan Wang; Jinlong Zhang; Dewen Zhong
 
 #unit STAR
 parent: Argonne
@@ -28,40 +36,55 @@ parent: Argonne
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yong Zhao; Supratim Das Bakshi; Kyle Lee; Ian C. Cloët; Emil Constantinescu; Arkaprabha Ganguli; John Terry; T.J. Hobbs; Brandon Kriesten; Navin McGinnis; André L.C. de Gouvêa; Ian Low; Lian-Tao Wang; Patrick Barry; Subhojit Roy; Carlos E.M. Wagner; Yang Bai; Joseph Delmar; Rui Zhang
+p: Yong Zhao | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-2688-6415
+p: Supratim Das Bakshi | PD | https://orcid.org/0000-0002-7241-1699
+p: Kyle Lee | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1827-2958
+p: Arkaprabha Ganguli | PD | https://orcid.org/0000-0002-5588-2157
+p: Brandon Kriesten | PD | https://orcid.org/0000-0002-9587-8777
+p: Ian Low | GS | https://orcid.org/0000-0002-7570-9597
+p: Patrick Barry | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6933-9166
+p: Subhojit Roy | PD | https://orcid.org/0000-0001-6434-5268
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ian C. Cloët; Emil Constantinescu; John Terry; T.J. Hobbs; Navin McGinnis; André L.C. de Gouvêa; Lian-Tao Wang; Carlos E.M. Wagner; Yang Bai; Joseph Delmar; Rui Zhang
 
 #unit CLAS và ePIC
 parent: Argonne
 topics: CLAS và ePIC
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Zhiwan Xu; Whitney Armstrong; K. Hafidi; Sylvester Joosten; Henry T. Klest; V. Klimenko; Maria Zurek; Zein-Eddine Meziani; N. Pilleux
+p: Zhiwan Xu | PD | https://orcid.org/0000-0003-3999-0585
+p: Sylvester Joosten | GS | https://orcid.org/0000-0003-4947-877X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Whitney Armstrong; K. Hafidi; Henry T. Klest; V. Klimenko; Maria Zurek; Zein-Eddine Meziani; N. Pilleux
 
 #unit DUNE
 parent: Argonne
 topics: DUNE
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Barnali Chowdhury; Xiao-Yong Jin; Andrew Olivier; Peter Winter; John Anderson; Patrick De Lurgio; Victor Guarino; Michael Oberling
+p: John Anderson | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-7419-6283
+pp: Chưa rõ chức danh (nguồn không phân loại) | Barnali Chowdhury; Xiao-Yong Jin; Andrew Olivier; Peter Winter; Patrick De Lurgio; Victor Guarino; Michael Oberling
 
 #unit MicroBooNE và NOvA
 parent: Argonne
 topics: MicroBooNE và NOvA
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Zelimir Djurcic; Aleena Rafique; A. Papadopoulou; Maury Goodman; Steve Magill
+p: Aleena Rafique | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8057-4087
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zelimir Djurcic; A. Papadopoulou; Maury Goodman; Steve Magill
 
 #unit Accelerator physics
 parent: Argonne
 topics: Accelerator science và technology (arXiv physics.acc-ph)
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xueying Lu; Thomas Reid; P. Piot; Ben Guilfoyle
+p: Xueying Lu | GS | https://orcid.org/0000-0001-6336-3528
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Reid; P. Piot; Ben Guilfoyle
 
 #unit TESSERACT
 parent: Argonne
 topics: TESSERACT
 url: https://www.anl.gov/hep
 src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Clarence Chang; Gensheng Wang; Volodymyr Yefremenko
+p: Clarence Chang | Nghiên cứu viên | https://cpac.hep.anl.gov/people/
+p: Gensheng Wang | Nghiên cứu viên | https://cpac.hep.anl.gov/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Volodymyr Yefremenko
 

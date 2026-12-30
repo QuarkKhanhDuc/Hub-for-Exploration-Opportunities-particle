@@ -1,0 +1,54 @@
+// Wave 1 RS Europe sweep (2026-12-30): BEL
+
+@city liege | Liège | 5.57, 50.63
+@city leuven | Leuven | 4.70, 50.88
+
+@inst University of Liège (ULiège) — GeoScITY Laboratory (Geomatics)
+city: liege
+type: university
+url: https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+research: Địa tin học 3D, LiDAR, quang trắc, GeoAI, bản sao số đô thị (Urban Digital Twins) và viễn thám.
+coverage: full
+structure: Phòng thí nghiệm GeoScITY (Geospatial Data Science and City Information Modelling) thuộc Khoa Địa lý, Đại học Liège.
+structureUrl: https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+scope: Đã rà soát toàn bộ danh bạ team (30/12/2026); chỉ giữ giáo sư, nhà nghiên cứu cao cấp và cộng tác viên nghiên cứu (loại nghiên cứu sinh tiến sĩ, trợ giảng và thư ký).
+
+#unit Geospatial Data Science & 3D Geomatics
+kind: Phòng thí nghiệm
+parent: University of Liège
+topics: GIS, LiDAR, đo ảnh, dữ liệu không gian 3D, mô hình hóa đô thị và GeoAI.
+url: https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+src: https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+tags: lidar_photogrammetry; gnss_geodesy_gis; geoai_data_hazards; land_forest_urban
+p: Roland Billen | GD | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Jean-Paul Kasprzyk | TrGS | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Pierre-Henri Lefebvre | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Marc Binard | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Zouhair Ballouch | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Charline Dubois | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Rashid Haffadi | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Rafika Hajji | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Gilles-Antoine Nys | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Florent Poux | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Muriel Van Ruymbeke | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+p: Anass Yarroudh | NCV | https://www.geoscity.uliege.be/cms/c_4263307/en/geoscity-team
+
+@inst KU Leuven — EarthMapps & Dept. of Earth and Environmental Sciences (EO)
+city: leuven
+type: university
+url: https://earthmapps.io/people.html
+research: Quan sát Trái Đất (EO), GeoAI, mô hình hóa bề mặt đất, băng quyển, vi khí hậu và đa dạng sinh học.
+coverage: partial
+structure: Nhóm EarthMapps (Stef Lhermitte) thuộc Khoa Khoa học Trái Đất và Môi trường, KU Leuven.
+structureUrl: https://earthmapps.io/people.html
+scope: Xác minh trực tiếp từ earthmapps.io/people.html (30/12/2026); chỉ giữ giáo sư và hậu tiến sĩ (loại nghiên cứu sinh PhD).
+
+#unit EarthMapps — Earth Observation & GeoAI
+kind: Nhóm nghiên cứu
+parent: KU Leuven
+topics: Quan sát Trái Đất, GeoAI, băng quyển, vi khí hậu và mô hình hóa bề mặt đất.
+url: https://earthmapps.io/people.html
+src: https://earthmapps.io/people.html
+tags: geoai_data_hazards; water_ocean_cryo_eo; land_forest_urban
+p: Stef Lhermitte | GS | https://earthmapps.io/
+p: Stef Haesen | PD | https://earthmapps.io/people.html

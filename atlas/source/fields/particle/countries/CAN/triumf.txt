@@ -7,49 +7,59 @@ research: ATLAS, Rare decays (NA62, PIONEER), Neutrino physics (Hyper-K/Super-K,
 coverage: limited
 structure: TRIUMF — Canada's particle accelerator centre.
 structureUrl: https://www.triumf.ca/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation TRIUMF (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation TRIUMF (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: TRIUMF
 topics: ATLAS
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Isabel Trigger; Reda Tafirout; Oliver Stelzer-Chilton; Matthew Joseph Basso; Leesa Brown; Gregorio Falsetti; Emily Kathleen Filmer; Nigel Hessey; Leonid Kurchaninov; Katherine Pachal; Dilia Maria Portillo Quintero; Maximilian J. Swiatlowski; Stergios Tsigaridas; Laura Miller; Sergey Chekulaev; Anne-Luise Poley; Estel Perez Codina
+p: Matthew Joseph Basso | PD | https://orcid.org/0000-0001-9278-3863
+p: Maximilian J. Swiatlowski | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7287-0468
+p: Stergios Tsigaridas | NCS | https://orcid.org/0000-0002-6393-2302
+pp: Chưa rõ chức danh (nguồn không phân loại) | Isabel Trigger; Reda Tafirout; Oliver Stelzer-Chilton; Leesa Brown; Gregorio Falsetti; Emily Kathleen Filmer; Nigel Hessey; Leonid Kurchaninov; Katherine Pachal; Dilia Maria Portillo Quintero; Laura Miller; Sergey Chekulaev; Anne-Luise Poley; Estel Perez Codina
 
 #unit Rare decays (NA62, PIONEER)
 parent: TRIUMF
 topics: Rare decays (NA62, PIONEER)
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Douglas Bryman; Toshio Numao; Yevgeniy Petrov; Bob Velghe; Vincent Wai Sum Wong; Victor Shang
+p: Douglas Bryman | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9691-0775
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshio Numao; Yevgeniy Petrov; Bob Velghe; Vincent Wai Sum Wong; Victor Shang
 
 #unit Neutrino physics (Hyper-K/Super-K, T2K, SNO+)
 parent: TRIUMF
 topics: Neutrino physics (Hyper-K/Super-K, T2K, SNO+)
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Akira Konaka; M. Hartz; Felix Cormier; Xiang Li; B.W. Pointon; R. Gaur; B.R. Smithers; A. Ali; V. Gousy-Leblanc; J. Zhang; R.L. Helmer
+p: Xiang Li | NCS | https://orcid.org/0009-0006-0322-3017
+pp: Chưa rõ chức danh (nguồn không phân loại) | Akira Konaka; M. Hartz; Felix Cormier; B.W. Pointon; R. Gaur; B.R. Smithers; A. Ali; V. Gousy-Leblanc; J. Zhang; R.L. Helmer
 
 #unit Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)
 parent: TRIUMF
 topics: Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Fabrice Retiere; Pierre-André Amaudruz; Konstantin Olchanski; Ben Smith; J.B. McLaughlin; Wolfgang Rau; Eleanor Fascione; Ryan Underwood; M.F. Albakry; R. Soni; A.J. Mayer; T. Brunner; R. Gornea; H. Lewis; M. Marquis; D. Ray; Chloé Malbrunot
+p: Chloé Malbrunot | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-6193-6601
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fabrice Retiere; Pierre-André Amaudruz; Konstantin Olchanski; Ben Smith; J.B. McLaughlin; Wolfgang Rau; Eleanor Fascione; Ryan Underwood; M.F. Albakry; R. Soni; A.J. Mayer; T. Brunner; R. Gornea; H. Lewis; M. Marquis; D. Ray
 
 #unit Fundamental symmetries (TUCAN, ALPHA)
 parent: TRIUMF
 topics: Fundamental symmetries (TUCAN, ALPHA)
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | R. Picker; T. Momose; W.T.H. van Oers; T. Lindner; P. Giampa; A. Brossard; R. Matsumiya; W. Schreyer; S. Vanbergen; D. Anthony; J. Chak; C. Davis; K. Drury; D. Fujimoto; N. Lo; J. Malcolm; C. Marshall; S. Sidhu; N. Yazdandoost; Andrea Capra; Ina Carli
+p: Andrea Capra | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9499-0380
+p: Ina Carli | PD | https://orcid.org/0000-0002-0411-1141
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Picker; T. Momose; W.T.H. van Oers; T. Lindner; P. Giampa; A. Brossard; R. Matsumiya; W. Schreyer; S. Vanbergen; D. Anthony; J. Chak; C. Davis; K. Drury; D. Fujimoto; N. Lo; J. Malcolm; C. Marshall; S. Sidhu; N. Yazdandoost
 
 #unit Theoretical particle physics
 parent: TRIUMF
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.triumf.ca/
 src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | David McKeen; Douglas Tuckler; R.T. Kleiv; Javier F. Acevedo; Carlos Henrique de Lima; Afif Omar; Gopolang Mohlabeng
+p: David McKeen | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-2272-1170
+p: Afif Omar | NCS | https://orcid.org/0009-0006-6561-0928
+pp: Chưa rõ chức danh (nguồn không phân loại) | Douglas Tuckler; R.T. Kleiv; Javier F. Acevedo; Carlos Henrique de Lima; Gopolang Mohlabeng
 
 #unit Accelerator physics
 parent: TRIUMF

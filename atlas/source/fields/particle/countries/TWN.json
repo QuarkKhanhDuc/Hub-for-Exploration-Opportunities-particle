@@ -1,0 +1,1107 @@
+{
+ "cities": [
+  {
+   "id": "tainan",
+   "city": "Tainan",
+   "coordinates": [
+    120.22,
+    23.0
+   ],
+   "institutions": [
+    {
+     "name": "National Cheng Kung University (NCKU) — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.phys.ncku.edu.tw/",
+     "coverage": "limited",
+     "structure": "National Cheng Kung University (NCKU) — Department of Physics.",
+     "structureUrl": "https://www.phys.ncku.edu.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Cheng Kung University (NCKU)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.phys.ncku.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "I-non Chiu",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5819-6566"
+         },
+         {
+          "name": "Shun-Pei Miao",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-0754-6888"
+         },
+         {
+          "name": "Kwan-Lok Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8229-2024"
+         },
+         {
+          "name": "Lupin Chun-Che Lin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4083-9567"
+         },
+         {
+          "name": "Yi-Sheng Huang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-1693-4681"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Cheng%20Kung%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hsinchu",
+   "city": "Hsinchu",
+   "coordinates": [
+    120.97,
+    24.8
+   ],
+   "institutions": [
+    {
+     "name": "National Synchrotron Radiation Research Center (NSRRC)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.nsrrc.org.tw/",
+     "coverage": "limited",
+     "structure": "National Synchrotron Radiation Research Center (NSRRC).",
+     "structureUrl": "https://www.nsrrc.org.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Synchrotron Radiation Research Center (NSRRC)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.nsrrc.org.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ping-Shun Chuang",
+          "role": "Kỹ sư / nhân viên kỹ thuật",
+          "url": "https://orcid.org/0000-0003-2570-199X"
+         },
+         {
+          "name": "Yu-Chun Chuang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2879-5381"
+         },
+         {
+          "name": "Chih-Sheng Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1697-717X"
+         },
+         {
+          "name": "Jui-Che Huang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4943-1253"
+         },
+         {
+          "name": "Chih-Wei Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Synchrotron%20Radiation%20Research%20Center%20Taiwan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Synchrotron%20Radiation%20Research%20Center%20Taiwan"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Tsing Hua University (NTHU) — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://phys.site.nthu.edu.tw/",
+     "coverage": "limited",
+     "structure": "National Tsing Hua University (NTHU) — Department of Physics.",
+     "structureUrl": "https://phys.site.nthu.edu.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Tsing Hua University (NTHU)",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://phys.site.nthu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kingman Cheung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2176-4053"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Tsing Hua University (NTHU)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://phys.site.nthu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fei-Tung Chung",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-5247-3215"
+         },
+         {
+          "name": "Wanyon Hsiao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-2243-2035"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Tsing Hua University (NTHU)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://phys.site.nthu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shu-Wei Yeh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-8413-1795"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Tsing Hua University (NTHU)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://phys.site.nthu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Albert K. H. Kong",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5105-344X"
+         },
+         {
+          "name": "Kuo-Chuan Pan",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-1473-9880"
+         },
+         {
+          "name": "Norihiro Iizuka",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-4594-5927"
+         },
+         {
+          "name": "Po-Yao Chang",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3017-068X"
+         },
+         {
+          "name": "Priyanka Sarmah",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1696-0765"
+         },
+         {
+          "name": "Soojin Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2255-3709"
+         },
+         {
+          "name": "Yen-Chieh Huang",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8637-1299"
+         },
+         {
+          "name": "Yu-Chiung Lin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4939-1404"
+         },
+         {
+          "name": "A. Arhrib",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5619-7189"
+         },
+         {
+          "name": "Chih-Ying Lien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-6535-3474"
+         },
+         {
+          "name": "Siye Wu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3467-6768"
+         },
+         {
+          "name": "Abdesslam Arhrib",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Yang Ming Chiao Tung University (NYCU) — Institute of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.nycu.edu.tw/",
+     "coverage": "limited",
+     "structure": "National Yang Ming Chiao Tung University (NYCU) — Institute of Physics.",
+     "structureUrl": "https://www.nycu.edu.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Yang Ming Chiao Tung University (NYCU)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.nycu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C.-J. David Lin",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3743-0840"
+         },
+         {
+          "name": "Guey-Lin Lin",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3407-1777"
+         },
+         {
+          "name": "Hans B. Lao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-8267-1136"
+         },
+         {
+          "name": "Valentin Moos",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0002-4567-5194"
+         },
+         {
+          "name": "Anthony Francis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3303-9900"
+         },
+         {
+          "name": "Jen-Chi Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-4805-9578"
+         },
+         {
+          "name": "Sheng-Hong Lai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7108-6655"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Yang%20Ming%20Chiao%20Tung%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "taipei",
+   "city": "Taipei",
+   "coordinates": [
+    121.54,
+    25.02
+   ],
+   "institutions": [
+    {
+     "name": "National Center for Theoretical Sciences (NCTS)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ncts.tw/",
+     "coverage": "limited",
+     "structure": "National Center for Theoretical Sciences (NCTS).",
+     "structureUrl": "https://www.ncts.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Center for Theoretical Sciences (NCTS)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ncts.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chuan-Hung Chen",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2038-1803"
+         },
+         {
+          "name": "Martin Spinrath",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-3595-7980"
+         },
+         {
+          "name": "Hugues Beauchesne",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1625-1256"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Center%20for%20Theoretical%20Sciences%20Taiwan"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Center for Theoretical Sciences (NCTS)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ncts.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chong-Sun Chu",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4831-8638"
+         },
+         {
+          "name": "Kuo-Wei Huang",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-8409-9460"
+         },
+         {
+          "name": "Po-Yan Tseng",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5469-478X"
+         },
+         {
+          "name": "Dimitrios Giataganas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2003-3902"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Center%20for%20Theoretical%20Sciences%20Taiwan"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Taiwan Normal University (NTNU) — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www2.phy.ntnu.edu.tw/",
+     "coverage": "limited",
+     "structure": "National Taiwan Normal University (NTNU) — Department of Physics.",
+     "structureUrl": "https://www2.phy.ntnu.edu.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan Normal University (NTNU)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www2.phy.ntnu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chuan-Ren Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3220-2550"
+         },
+         {
+          "name": "Yuan-Feng Hsieh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-2194-2566"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20Normal%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan Normal University (NTNU)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www2.phy.ntnu.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Feng-Li Lin",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4277-7219"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20Normal%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Taiwan University (NTU) — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.phys.ntu.edu.tw/enphysics/",
+     "coverage": "limited",
+     "structure": "National Taiwan University (NTU) — Department of Physics.",
+     "structureUrl": "https://www.phys.ntu.edu.tw/enphysics/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan University (NTU)",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://www.phys.ntu.edu.tw/enphysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xiao-Gang He",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan University (NTU)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.phys.ntu.edu.tw/enphysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cheng-Wei Chiang",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1716-0169"
+         },
+         {
+          "name": "Chia-Hsien Shen",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5138-9971"
+         },
+         {
+          "name": "Mukesh K. Pandey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3923-6785"
+         },
+         {
+          "name": "Tzihong Chiueh",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2654-8763"
+         },
+         {
+          "name": "Jiunn-Wei Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8650-9371"
+         },
+         {
+          "name": "Ui-Han Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-9066-264X"
+         },
+         {
+          "name": "Van Que Tran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4643-4050"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan University (NTU)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.phys.ntu.edu.tw/enphysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mugdha Sarkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3494-7249"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Taiwan University (NTU)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.phys.ntu.edu.tw/enphysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Calvin Y.-R. Chen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4517-383X"
+         },
+         {
+          "name": "Henry Liao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-6845-0540"
+         },
+         {
+          "name": "James M. Nester",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0630-7623"
+         },
+         {
+          "name": "Kai-Feng Chen",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1304-3782"
+         },
+         {
+          "name": "Lukas W. Lindwasser",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2132-7710"
+         },
+         {
+          "name": "Mang Hei Gordon Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7077-3269"
+         },
+         {
+          "name": "Min-Yuan Liao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-3965-8059"
+         },
+         {
+          "name": "Mohamed Krab",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2366-0493"
+         },
+         {
+          "name": "Pei-Ming Ho",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0466-0351"
+         },
+         {
+          "name": "Pisin Chen",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5251-7210"
+         },
+         {
+          "name": "Reyhan D. Lambaga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-0864-5650"
+         },
+         {
+          "name": "Ting-Wai Chiu",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7371-1132"
+         },
+         {
+          "name": "Wei-Hsiang Shao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7164-3239"
+         },
+         {
+          "name": "Ying-Jer Kao",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3329-6018"
+         },
+         {
+          "name": "Yohan Liu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-4679-3237"
+         },
+         {
+          "name": "You-Peng Liao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-6297-4308"
+         },
+         {
+          "name": "Zi-Xun Huang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-1144-8030"
+         },
+         {
+          "name": "Andreas Schäfer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1171-0078"
+         },
+         {
+          "name": "Chia-Kai Kuo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1523-8025"
+         },
+         {
+          "name": "Chih-Hao Chang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-1698-5477"
+         },
+         {
+          "name": "Feng-Yang Hsieh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-2029-4212"
+         },
+         {
+          "name": "Feng-Yin Cheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-0959-0171"
+         },
+         {
+          "name": "Ghanashyam Meher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4549-7922"
+         },
+         {
+          "name": "Girish Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6051-2495"
+         },
+         {
+          "name": "Harry Goodhew",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-5916-4703"
+         },
+         {
+          "name": "Heng-Yu Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8445-9449"
+         },
+         {
+          "name": "Hikaru Kawai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9104-2211"
+         },
+         {
+          "name": "I-Kwan Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-6525-5367"
+         },
+         {
+          "name": "Jasper Roosmale Nepveu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9001-6775"
+         },
+         {
+          "name": "Michael R. R. Good",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0460-1941"
+         },
+         {
+          "name": "Norman Hsia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7510-3047"
+         },
+         {
+          "name": "Soner Albayrak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9223-0115"
+         },
+         {
+          "name": "Sven Teunissen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6199-1037"
+         },
+         {
+          "name": "Takuya Inoue",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-0956-6631"
+         },
+         {
+          "name": "Wei-Shu Hou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4260-5118"
+         },
+         {
+          "name": "Yang-Shuo Hsiung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-2132-0681"
+         },
+         {
+          "name": "Yi-An Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-9228-0853"
+         },
+         {
+          "name": "Yu-An Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-6855-1904"
+         },
+         {
+          "name": "Yu-Ting Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-0308-2545"
+         },
+         {
+          "name": "Yu-tin Huang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2256-968X"
+         },
+         {
+          "name": "Zong-En Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-2033-3763"
+         },
+         {
+          "name": "Dong-han Yeom",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+         },
+         {
+          "name": "He-Chen Weng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+         },
+         {
+          "name": "Li-Yuan Chiang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Physics, Academia Sinica (IoP-AS)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.phys.sinica.edu.tw/",
+     "coverage": "limited",
+     "structure": "Institute of Physics, Academia Sinica (IoP-AS).",
+     "structureUrl": "https://www.phys.sinica.edu.tw/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, Academia Sinica (IoP-AS)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.phys.sinica.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Di-Lun Yang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-7379-2577"
+         },
+         {
+          "name": "Meng-Ru Wu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4960-8706"
+         },
+         {
+          "name": "Haesom Sung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7239-6671"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, Academia Sinica (IoP-AS)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.phys.sinica.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Henry Tsz-King Wong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4145-4394"
+         },
+         {
+          "name": "Manoj Kumar Singh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5055-6128"
+         },
+         {
+          "name": "Ue-Li Pen",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2155-9578"
+         },
+         {
+          "name": "Yen-Hsun Lin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7911-7591"
+         },
+         {
+          "name": "Yuan-Hann Chang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2442-1403"
+         },
+         {
+          "name": "Anatoli Fedynitch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2837-3477"
+         },
+         {
+          "name": "H. B. Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3035-0776"
+         },
+         {
+          "name": "Heng-Hao Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3633-010X"
+         },
+         {
+          "name": "Tzu-Chiang Yuan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8546-5031"
+         },
+         {
+          "name": "Greeshma C.",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         },
+         {
+          "name": "L. Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         },
+         {
+          "name": "S. Karadaǧ",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         },
+         {
+          "name": "S. Karmakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         },
+         {
+          "name": "V. Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, Academia Sinica (IoP-AS)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.phys.sinica.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Baker",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7888-3470"
+         },
+         {
+          "name": "Teppei Okumura",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-8942-9772"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, Academia Sinica (IoP-AS)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.phys.sinica.edu.tw/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Avdhesh Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-1335-8880"
+         },
+         {
+          "name": "Chian-Chou Chen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3805-0789"
+         },
+         {
+          "name": "Geraint W. Evans",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6106-4567"
+         },
+         {
+          "name": "Junsup Shim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7352-6175"
+         },
+         {
+          "name": "Kin-Wang Ng",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5313-8781"
+         },
+         {
+          "name": "Ryuichiro Hada",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5959-9199"
+         },
+         {
+          "name": "Hai-Yang Cheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4664-697X"
+         },
+         {
+          "name": "Hsiang-nan Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4080-4022"
+         },
+         {
+          "name": "Satyajit Puhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9766-5005"
+         },
+         {
+          "name": "Tung-Han Hsieh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9439-9945"
+         },
+         {
+          "name": "Yen-Ting Lin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7146-4687"
+         },
+         {
+          "name": "Yi Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4459-933X"
+         },
+         {
+          "name": "Tomomi Sunayama",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TWN",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.phys.sinica.edu.tw/"
+}

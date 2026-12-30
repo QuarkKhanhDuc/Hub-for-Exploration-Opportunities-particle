@@ -6,40 +6,62 @@ research: BESIII, Theoretical particle physics, Heavy-ion physics (ALICE, STAR, 
 coverage: limited
 structure: Fudan University — Department of Physics và Institute of Modern Physics.
 structureUrl: https://phys.fudan.edu.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Fudan U., Shanghai (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Fudan U., Shanghai (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit BESIII
 parent: Fudan University
 topics: BESIII
 url: https://phys.fudan.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xinyu Chen; Xiao Chu; Shaoxu Du; Xiaolong Du; Jianing Guo; Yuping Guo; Shengliang Hu; Xinxiang Liu; Tao Luo; WenDi Niu; Cheng-Ping Shen; Xiaolong Wang; Zheng-Qing Wang; YunLong Xiao; Yiming Xu; Liang Yan; Xueqiang Yan; Ying Yang; Liwen Yu; Mingkuan Yuan; Jiyuan Zhang; Kangshuai Zhu; Wending Zhu; Xiangdong Zeng; Ting Wang; Jing-Zong Zhang; Tengjiao Zhu; Jian-Hao Shi; Suxian Li; X.W. Wu; Ming-Jun Liu; Keyu Shan
+p: Yuping Guo | PGS | https://orcid.org/0000-0003-2185-9714
+p: Shengliang Hu | NCS | https://orcid.org/0009-0009-4340-077X
+p: Xiaolong Wang | PGS | https://orcid.org/0000-0001-5805-1255
+p: Yiming Xu | NCS | https://orcid.org/0009-0003-9610-9616
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xinyu Chen; Xiao Chu; Shaoxu Du; Xiaolong Du; Jianing Guo; Xinxiang Liu; Tao Luo; WenDi Niu; Cheng-Ping Shen; Zheng-Qing Wang; YunLong Xiao; Liang Yan; Xueqiang Yan; Ying Yang; Liwen Yu; Mingkuan Yuan; Jiyuan Zhang; Kangshuai Zhu; Wending Zhu; Xiangdong Zeng; Ting Wang; Jing-Zong Zhang; Tengjiao Zhu; Jian-Hao Shi; Suxian Li; X.W. Wu; Ming-Jun Liu; Keyu Shan
 
 #unit Theoretical particle physics
 parent: Fudan University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://phys.fudan.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Rong-Jun Fu; Yu Xuan Sun; Antonino Marciano; Yi-Yu Lin; Satoshi Nawata; Wenlong Li; Fang Xu; Yuan-Hao Zheng; Tomoki Nosaka; Jingxuan Bu; Runqing Wang; Yermek Aldabergenov; L.Y. Wu; Shen Fang; Mykola Dedushenko; Hamed Adami; Hongliang Jiang; Xin-Li Sheng; Yuan Xin; Hao Zou
+p: Antonino Marciano | GS | https://astro.fudan.edu.cn/astro_en/7d/73/c45747a687475/page.htm
+p: Satoshi Nawata | PGS | https://orcid.org/0000-0002-1179-0437
+p: Jingxuan Bu | NCS | https://orcid.org/0009-0005-4642-4604
+p: Yermek Aldabergenov | PD | https://orcid.org/0000-0001-6021-9707
+p: Shen Fang | NCS | https://orcid.org/0009-0001-1129-3430
+p: Yuan Xin | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-9083-5025
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rong-Jun Fu; Yu Xuan Sun; Yi-Yu Lin; Wenlong Li; Fang Xu; Yuan-Hao Zheng; Tomoki Nosaka; Runqing Wang; L.Y. Wu; Mykola Dedushenko; Hamed Adami; Hongliang Jiang; Xin-Li Sheng; Hao Zou
 
 #unit Heavy-ion physics (ALICE, STAR, sPHENIX)
 parent: Fudan University
 topics: Heavy-ion physics (ALICE, STAR, sPHENIX)
 url: https://phys.fudan.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Gang Ma; Jin-Hui Chen; Song Zhang; Qi-Ye Shou; Long Ma; Chunjian Zhang; Shuai-Chun Wang; Liuyao Zhang; Zichun Zhou; Jianhui Zhu; Meiyi Chen; Wang Liao; Jiaqi Luo; Ran Tu; Jie Wan; Chunzheng Wang; Yuanzhe Wang; Kegang Xiong; Ruiqi Yin; Dongfang Wang; Wenya Wu; Sameer Aslam; Z. Chen; Prabhupada Dixit; Yu-Han Gao; Jiayin Gu; Yiming Huang; Lu-Meng Liu; Zijian Liu; N. Magdy; Siyuan Ping; Tianhao Shao; M. Wu; Baoshan Xi; Junwen Zhao; G. Zheng; Xiaozhou Yu; Wan-Bing He; Wen-Jie Ma
+p: Chunjian Zhang | PGS | https://orcid.org/0000-0002-5425-7130
+p: Zichun Zhou | NCS | https://orcid.org/0009-0008-4916-7991
+p: Jianhui Zhu | GS | https://orcid.org/0000-0001-9358-5762
+p: Wang Liao | NCS | https://orcid.org/0009-0002-7570-9543
+p: Kegang Xiong | NCS | https://orcid.org/0009-0009-0548-3228
+p: Ruiqi Yin | NCS | https://orcid.org/0009-0009-6754-1008
+p: Sameer Aslam | PD | https://orcid.org/0000-0002-2143-1665
+p: Prabhupada Dixit | NCS | https://orcid.org/0000-0001-8508-4087
+p: Yiming Huang | NCS | https://orcid.org/0009-0001-1135-4387
+p: Tianhao Shao | PD | https://orcid.org/0000-0002-0398-2519
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Gang Ma; Jin-Hui Chen; Song Zhang; Qi-Ye Shou; Long Ma; Shuai-Chun Wang; Liuyao Zhang; Meiyi Chen; Jiaqi Luo; Ran Tu; Jie Wan; Chunzheng Wang; Yuanzhe Wang; Dongfang Wang; Wenya Wu; Z. Chen; Yu-Han Gao; Jiayin Gu; Lu-Meng Liu; Zijian Liu; N. Magdy; Siyuan Ping; M. Wu; Baoshan Xi; Junwen Zhao; G. Zheng; Xiaozhou Yu; Wan-Bing He; Wen-Jie Ma
 
 #unit CMS
 parent: Fudan University
 topics: CMS
 url: https://phys.fudan.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yingzhou Li; Yuntong Zhou; Lourdes Urda Gomez
+p: Yingzhou Li | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1852-3750
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuntong Zhou; Lourdes Urda Gomez
 
 #unit PandaX
 parent: Fudan University
 topics: PandaX
 url: https://phys.fudan.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Dong-Yu Fang; Qiuhong Wang; Zhe Yuan
+p: Qiuhong Wang | PD | https://orcid.org/0009-0006-3789-445X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dong-Yu Fang; Zhe Yuan
 

@@ -1,0 +1,22 @@
+@inst National Yang Ming Chiao Tung University (NYCU) — Institute of Physics
+city: hsinchu
+type: university
+url: https://www.nycu.edu.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Yang Ming Chiao Tung University (NYCU) — Institute of Physics.
+structureUrl: https://www.nycu.edu.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Theoretical particle physics
+parent: National Yang Ming Chiao Tung University (NYCU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.nycu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Yang%20Ming%20Chiao%20Tung%20University%20physics
+p: C.-J. David Lin | GS | https://orcid.org/0000-0003-3743-0840
+p: Guey-Lin Lin | GS | https://orcid.org/0000-0002-3407-1777
+p: Hans B. Lao | NCS | https://orcid.org/0000-0002-8267-1136
+p: Valentin Moos | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0002-4567-5194
+p: Anthony Francis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3303-9900
+p: Jen-Chi Lee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-4805-9578
+p: Sheng-Hong Lai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7108-6655

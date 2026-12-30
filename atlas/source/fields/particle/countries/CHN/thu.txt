@@ -6,28 +6,46 @@ research: Theoretical particle physics, BESIII, LHCb, ATLAS, CMS, FASER, XENON, 
 coverage: limited
 structure: Tsinghua University — Department of Physics và Department of Engineering Physics.
 structureUrl: https://www.phys.tsinghua.edu.cn/phyen/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tsinghua U., Beijing (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tsinghua U., Beijing (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: Tsinghua University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Babak Haghighat; Chi-Ming Chang; Keyu Han; Zhenyu Chen; Baptiste Filoche; Zhong-Zhi Xianyu; Jiaju Zang; Kai Xu; Qiang Wen; Shuzhe Shi; Ricardo Espíndola; Dachen Zhang; Boyang Chen; Bing-Song Zou; Jie Sun; Hewei Frederic Jia; Yi-Xiao Tao; Pengfei Zhuang; Mingchen Liu; Xin-Xiang Ju; Bartlomiej Czech; Daria Prokhorova; Zhijin Li; Zhi-Hong Ye; Sarthak Duary; Ke Wang; Xingjian Lu; Gabriel Luz Almeida; Hong-Tao An; Yichen Feng; Isabella Yin; Kaoru Yagi; Kevin Yifan Jiang; Tingyu Li; Haoming Nie
+p: Babak Haghighat | PGS | https://orcid.org/0000-0002-6688-7076
+p: Zhenyu Chen | PD | https://orcid.org/0009-0004-7221-3598
+p: Baptiste Filoche | PD | https://orcid.org/0000-0001-5530-3082
+p: Kai Xu | GS | https://orcid.org/0000-0003-1690-3370
+p: Qiang Wen | PGS | https://orcid.org/0000-0001-8113-7591
+p: Shuzhe Shi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-3042-3093
+p: Boyang Chen | NCS | https://orcid.org/0009-0000-1043-0977
+p: Pengfei Zhuang | GS | https://orcid.org/0000-0002-9639-1493
+p: Daria Prokhorova | PD | https://orcid.org/0000-0003-3726-9196
+p: Isabella Yin | NCS | https://orcid.org/0009-0004-8732-5015
+p: Haoming Nie | PD | https://orcid.org/0009-0008-0347-1234
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chi-Ming Chang; Keyu Han; Zhong-Zhi Xianyu; Jiaju Zang; Ricardo Espíndola; Dachen Zhang; Bing-Song Zou; Jie Sun; Hewei Frederic Jia; Yi-Xiao Tao; Mingchen Liu; Xin-Xiang Ju; Bartlomiej Czech; Zhijin Li; Zhi-Hong Ye; Sarthak Duary; Ke Wang; Xingjian Lu; Gabriel Luz Almeida; Hong-Tao An; Yichen Feng; Kaoru Yagi; Kevin Yifan Jiang; Tingyu Li
 
 #unit BESIII
 parent: Tsinghua University
 topics: BESIII
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Shaomin Chen; Hongrong Qi; Kai Sun; Yin-Jie Wang; Jiarong Li
+p: Shaomin Chen | GS | https://orcid.org/0000-0002-2376-8413
+p: Hongrong Qi | NCS | https://orcid.org/0000-0002-9325-2308
+p: Kai Sun | NCS | https://orcid.org/0009-0004-3493-2567
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yin-Jie Wang; Jiarong Li
 
 #unit LHCb
 parent: Tsinghua University
 topics: LHCb
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xinchen Dai; Liming Zhang; Yuxuan Zhang; Ching-Hua Li; Zhaocheng Wang; Zhenbin Yang; Xiang-Bin Wang; Zhongchi Zhang; Xiaoxuan Pan; Da Yu Tou; Yiming Li; Guanghua Gong; Yanbo Chu; Chenzhi Dong; Xiaofan Hu; Youen Kang; Anfeng Li; Zhengchen Lian; Fanjie Meng; Ning Qin; Yuxiang Song; Jianqiao Wang; Liangjun Xu; Ming Zeng; Xutao Zheng; Xianglei Zhu; Hao Chang; G.M. Ma; Hongjie Mu; Sanqiang Qu; Yinghua Tan; Di Yang
+p: Xiaofan Hu | NCS | https://orcid.org/0000-0002-5924-2683
+p: Fanjie Meng | NCS | https://orcid.org/0009-0004-1533-6014
+p: Ming Zeng | GS | https://orcid.org/0000-0001-9717-1751
+p: Xianglei Zhu | PGS | https://orcid.org/0000-0002-9573-4570
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xinchen Dai; Liming Zhang; Yuxuan Zhang; Ching-Hua Li; Zhaocheng Wang; Zhenbin Yang; Xiang-Bin Wang; Zhongchi Zhang; Xiaoxuan Pan; Da Yu Tou; Yiming Li; Guanghua Gong; Yanbo Chu; Chenzhi Dong; Youen Kang; Anfeng Li; Zhengchen Lian; Ning Qin; Yuxiang Song; Jianqiao Wang; Liangjun Xu; Xutao Zheng; Hao Chang; G.M. Ma; Hongjie Mu; Sanqiang Qu; Yinghua Tan; Di Yang
 
 #unit ATLAS
 parent: Tsinghua University
@@ -41,7 +59,8 @@ parent: Tsinghua University
 topics: CMS
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Jinjing Gu; Zhen Hu; Zhengchen Liang; Jin-Peng Liu; Haoyan Yang; Shunliang Zhang; Yuanchen Zhao; Vladimir Sergeychik
+p: Zhen Hu | PGS | https://orcid.org/0000-0001-8209-4343
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jinjing Gu; Zhengchen Liang; Jin-Peng Liu; Haoyan Yang; Shunliang Zhang; Yuanchen Zhao; Vladimir Sergeychik
 
 #unit FASER
 parent: Tsinghua University
@@ -62,7 +81,9 @@ parent: Tsinghua University
 topics: Super-Kamiokande
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Benda Xu; Yiyang Wu; Aiqiang Zhang; Borui Zhang; H. Adhikary
+p: Benda Xu | PGS | https://orcid.org/0000-0001-5135-1319
+p: Borui Zhang | NCS | https://orcid.org/0009-0003-7135-1043
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yiyang Wu; Aiqiang Zhang; H. Adhikary
 
 #unit STAR
 parent: Tsinghua University
@@ -76,7 +97,8 @@ parent: Tsinghua University
 topics: Detector development, instrumentation
 url: https://www.phys.tsinghua.edu.cn/phyen/
 src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xu Han; Yanzhou Hao; Yang Lei; Yuhuang Wan; Ling-Feng Xie; Li-Tao Yang; Qian Yue; Huaizhong Gao; Chengjie Jia; Mingzhuo Song
+p: Huaizhong Gao | PD | https://orcid.org/0000-0001-8082-893X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xu Han; Yanzhou Hao; Yang Lei; Yuhuang Wan; Ling-Feng Xie; Li-Tao Yang; Qian Yue; Chengjie Jia; Mingzhuo Song
 
 #unit Accelerator physics
 parent: Tsinghua University

@@ -1402,6 +1402,559 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "shanghai",
+   "city": "Shanghai",
+   "coordinates": [
+    121.47,
+    31.23
+   ],
+   "institutions": [
+    {
+     "name": "Innovation Academy for Microsatellites, Chinese Academy of Sciences (IAMCAS)",
+     "type": "institute",
+     "research": "Thiết kế vệ tinh nhỏ, truyền thông và dẫn đường vệ tinh, điện tử tích hợp và phần mềm trên vệ tinh.",
+     "url": "https://microsate.cas.cn/",
+     "coverage": "partial",
+     "structure": "Viện Vi vệ tinh CAS tại Shanghai, gồm các đơn vị thiết kế vệ tinh và nghiên cứu hệ thống nhiệm vụ.",
+     "structureUrl": "https://microsate.cas.cn/lxwm/",
+     "scopeNote": "Đã rà danh bạ người hướng dẫn sau đại học của ba ngành, đối chiếu chức danh và hồ sơ cá nhân. Còn rà nhân sự ngoài ba danh bạ và tình trạng hiện tại của nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Aeronautical and Astronautical Science and Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế nền tảng, tải trọng, tích hợp và vận hành nhiệm vụ vệ tinh.",
+       "url": "https://microsate.cas.cn/yajsjy/dsjs/hkyhkxyjs/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Farid Gamgami",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202507/t20250704_7880141.html"
+         },
+         {
+          "name": "Chang Liang",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692459.html"
+         },
+         {
+          "name": "Chen Kun",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692585.html"
+         },
+         {
+          "name": "Chen Wen",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220575.html"
+         },
+         {
+          "name": "Cui Shuai",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230310_6692772.html"
+         },
+         {
+          "name": "Deng Lei",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220561.html"
+         },
+         {
+          "name": "Dong Lei",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220572.html"
+         },
+         {
+          "name": "Fu Bihong",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202402/t20240229_7006644.html"
+         },
+         {
+          "name": "Gao Shuang",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220571.html"
+         },
+         {
+          "name": "Guo Chongbin",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220570.html"
+         },
+         {
+          "name": "Guo Dengshuai",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202402/t20240229_7006647.html"
+         },
+         {
+          "name": "Hu Haiying",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220562.html"
+         },
+         {
+          "name": "Jiang Guizhong",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202402/t20240229_7006650.html"
+         },
+         {
+          "name": "Jiang Jun",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230310_6692787.html"
+         },
+         {
+          "name": "Lin Baojun",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220556.html"
+         },
+         {
+          "name": "Liu Guohua",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220569.html"
+         },
+         {
+          "name": "Ma Chengyu",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202507/t20250704_7880112.html"
+         },
+         {
+          "name": "Shi Xingjian",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230314_6697056.html"
+         },
+         {
+          "name": "Shu Rong",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202406/t20240621_7193509.html"
+         },
+         {
+          "name": "Wang Bin",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230313_6696617.html"
+         },
+         {
+          "name": "Wang Jianping",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202402/t20240229_7006653.html"
+         },
+         {
+          "name": "Wang Pengcheng",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230310_6692797.html"
+         },
+         {
+          "name": "Wang Yamin",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202202/t20220228_6379074.html"
+         },
+         {
+          "name": "Wu Huiying",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230310_6692801.html"
+         },
+         {
+          "name": "Xia Xiwang",
+          "role": "Kỹ sư cao cấp (高级工程师); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220568.html"
+         },
+         {
+          "name": "Yin Zengshan",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220553.html"
+         },
+         {
+          "name": "Zhang Keke",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692485.html"
+         },
+         {
+          "name": "Zhang Xiaofeng",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220566.html"
+         },
+         {
+          "name": "Zhang Yonghe",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220567.html"
+         },
+         {
+          "name": "Zheng Zhenzhen",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220564.html"
+         },
+         {
+          "name": "Zhu Zhencai",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220550.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://microsate.cas.cn/yajsjy/dsjs/hkyhkxyjs/",
+         "https://www.microsate.cas.cn/yajsjy/zsjz/202611/t20261102_8301562.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Information and Communication Engineering",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Truyền thông vệ tinh, dẫn đường, anten và điện tử nhiệm vụ.",
+       "url": "https://microsate.cas.cn/yajsjy/dsjs/xxytxgc/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ding Guopeng",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692510.html"
+         },
+         {
+          "name": "Dong Richang",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692534.html"
+         },
+         {
+          "name": "Gong Wenbin",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220560.html"
+         },
+         {
+          "name": "He Lianxing",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220563.html"
+         },
+         {
+          "name": "Hou Huiling",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230313_6696578.html"
+         },
+         {
+          "name": "Jiang Quanjiang",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220583.html"
+         },
+         {
+          "name": "Li Guotong",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220558.html"
+         },
+         {
+          "name": "Li Huawang",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220557.html"
+         },
+         {
+          "name": "Li Li",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202507/t20250704_7880131.html"
+         },
+         {
+          "name": "Liang Guang",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202203/t20220317_6399796.html"
+         },
+         {
+          "name": "Liang Xuwen",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220559.html"
+         },
+         {
+          "name": "Liu Huijie",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220555.html"
+         },
+         {
+          "name": "Liu Yang",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220582.html"
+         },
+         {
+          "name": "Ren Qianyi",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220580.html"
+         },
+         {
+          "name": "Shen Yuan",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692502.html"
+         },
+         {
+          "name": "Sun Siyue",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220578.html"
+         },
+         {
+          "name": "Tian Feng",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202203/t20220317_6399800.html"
+         },
+         {
+          "name": "Wang Xinping",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692551.html"
+         },
+         {
+          "name": "Xie Xianghua",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692557.html"
+         },
+         {
+          "name": "Xie Zhuochen",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220576.html"
+         },
+         {
+          "name": "Yao Ye",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202406/t20240618_7191757.html"
+         },
+         {
+          "name": "Ye Kai",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692560.html"
+         },
+         {
+          "name": "Zhang Jun",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692562.html"
+         },
+         {
+          "name": "Zhang Chengyu",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202202/t20220210_6353655.html"
+         },
+         {
+          "name": "Zheng Wen",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202404/t20240403_7075517.html"
+         },
+         {
+          "name": "Zhu Ye",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn nghiên cứu sinh",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202203/t20220326_6408329.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://microsate.cas.cn/yajsjy/dsjs/xxytxgc/",
+         "https://www.microsate.cas.cn/yajsjy/zsjz/202611/t20261102_8301562.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Computer Science and Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Phần mềm trên vệ tinh, dữ liệu, mô phỏng và xử lý tín hiệu.",
+       "url": "https://microsate.cas.cn/yajsjy/dsjs/jsjkxyjs/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bao Haichao",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202203/t20220329_6409479.html"
+         },
+         {
+          "name": "Chen Zui",
+          "role": "Kỹ sư cao cấp (高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692566.html"
+         },
+         {
+          "name": "Lin Xia",
+          "role": "Phó nghiên cứu viên (副研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202503/t20250326_7565434.html"
+         },
+         {
+          "name": "Shi Minhua",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230309_6692568.html"
+         },
+         {
+          "name": "Wan Zhiqiang",
+          "role": "Kỹ sư cao cấp (正高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202303/t20230313_6696573.html"
+         },
+         {
+          "name": "Wang Mingliang",
+          "role": "Kỹ sư cao cấp (高级工程师); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202203/t20220301_6379971.html"
+         },
+         {
+          "name": "Wang Xueliang",
+          "role": "Nghiên cứu viên (研究员); hướng dẫn bậc cao học (硕导)",
+          "url": "https://microsate.cas.cn/sourcedb/zw/gbzjrc/jcqn/202110/t20211011_6220573.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://microsate.cas.cn/yajsjy/dsjs/jsjkxyjs/",
+         "https://www.microsate.cas.cn/yajsjy/zsjz/202611/t20261102_8301562.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Shanghai Jiao Tong University — School of Aeronautics and Astronautics",
+     "type": "university",
+     "research": "Thiết kế vệ tinh nhỏ, động lực học tàu vũ trụ, dẫn đường vệ tinh, tải trọng và động cơ điện không gian.",
+     "url": "https://www.aero.sjtu.edu.cn/",
+     "coverage": "partial",
+     "structure": "Khoa Hàng không và Du hành vũ trụ ở cơ sở Minhang, gồm các nhóm thiết kế và điều khiển, cùng Trung tâm Công nghệ Vệ tinh Thông minh.",
+     "structureUrl": "https://www.aero.sjtu.edu.cn/kxyj/yjfx/237",
+     "scopeNote": "Đã rà 94 hồ sơ giảng viên và nghiên cứu viên trong danh bạ khoa, chọn 17 người có nghiên cứu hoặc dự án trực tiếp về vệ tinh, tàu vũ trụ hoặc GNSS. Còn rà nhân sự ngoài danh bạ khoa và học viên.",
+     "units": [
+      {
+       "name": "Department of Aircraft Design",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cơ học và mô phỏng kết cấu tàu vũ trụ.",
+       "url": "https://www.aero.sjtu.edu.cn/szdw/szml",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yu Yin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/14"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aero.sjtu.edu.cn/szdw/szml",
+         "https://www.aero.sjtu.edu.cn/kxyj/yjfx/237",
+         "https://www.aero.sjtu.edu.cn/xygk/jgsz/xs/35"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Aerospace Information and Control",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hệ thống vệ tinh, robot không gian, dẫn đường GNSS, động lực học và điều khiển tàu vũ trụ.",
+       "url": "https://www.aero.sjtu.edu.cn/szdw/szml",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chen Xi",
+          "role": "Trợ lý nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/45200"
+         },
+         {
+          "name": "Fang Yi",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/46210"
+         },
+         {
+          "name": "Huang Yixin",
+          "role": "Trợ lý nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/246"
+         },
+         {
+          "name": "Liu Fucheng",
+          "role": "Giáo sư (Chair Professor)",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/40800"
+         },
+         {
+          "name": "Liu Meilin",
+          "role": "Phó nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/43014"
+         },
+         {
+          "name": "Mu Zhongcheng",
+          "role": "Phó nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/48"
+         },
+         {
+          "name": "Shao Xiaowei",
+          "role": "Nghiên cứu viên thường trực (长聘研究员)",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/42"
+         },
+         {
+          "name": "Wang Wei",
+          "role": "Phó giáo sư",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/59"
+         },
+         {
+          "name": "Wang Xiaoliang",
+          "role": "Trợ lý nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/73"
+         },
+         {
+          "name": "Wu Shufan",
+          "role": "Giáo sư (Chair Professor); giám đốc Trung tâm Công nghệ Vệ tinh Thông minh",
+          "url": "https://www.aero.sjtu.edu.cn/en/faculty/165"
+         },
+         {
+          "name": "Yang Rong",
+          "role": "Phó giáo sư",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/60"
+         },
+         {
+          "name": "Zhan Xingqun",
+          "role": "Giáo sư",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/39"
+         },
+         {
+          "name": "Zhang Xin",
+          "role": "Phó nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/63"
+         },
+         {
+          "name": "Zhu Kangwu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/44921"
+         }
+        ],
+        "external": [
+         {
+          "name": "Sun Jun",
+          "role": "Giáo sư đặc biệt liên kết (特聘教授); Shanghai Aerospace Control Technology Institute",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/45196"
+         }
+        ],
+        "sources": [
+         "https://www.aero.sjtu.edu.cn/szdw/szml",
+         "https://www.aero.sjtu.edu.cn/kxyj/yjfx/237",
+         "https://www.aero.sjtu.edu.cn/xygk/jgsz/xs/35"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Aerospace Systems Engineering Research Center",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô phỏng hệ thống và thiết bị hỗ trợ nghiên cứu tàu vũ trụ.",
+       "url": "https://www.aero.sjtu.edu.cn/szdw/szml",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gong Deren",
+          "role": "Kỹ sư cao cấp",
+          "url": "https://www.aero.sjtu.edu.cn/szdw/szml/72"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.aero.sjtu.edu.cn/szdw/szml",
+         "https://www.aero.sjtu.edu.cn/kxyj/yjfx/237",
+         "https://www.aero.sjtu.edu.cn/xygk/jgsz/xs/35"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

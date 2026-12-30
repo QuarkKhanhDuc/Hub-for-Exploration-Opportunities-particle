@@ -6,26 +6,41 @@ research: ATLAS, Belle II, SuperCDMS và T2K, Theoretical particle physics.
 coverage: limited
 structure: University of British Columbia — Department of Physics and Astronomy.
 structureUrl: https://phas.ubc.ca/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UBC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UBC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: UBC
 topics: ATLAS
 url: https://phas.ubc.ca/
 src: https://inspirehep.net/literature?q=aff%20%22UBC%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Colin Warren Gay; Alison Lister; Russell Bate; Alexander Taras Bunka; Jenna Lori Chisholm; Cole Michael Helling; Hao Jia; Callum Christopher McCracken; Ryan Patrick Quinn; Abhishek Sharma; Surya Sundar Raman; Zhengcheng Tao
+p: Colin Warren Gay | GS | https://orcid.org/0000-0002-9354-9507
+p: Alison Lister | GS | https://orcid.org/0000-0002-1552-3651
+p: Alexander Taras Bunka | NCS | https://orcid.org/0000-0001-6876-0178
+p: Jenna Lori Chisholm | NCS | https://orcid.org/0009-0004-9262-6015
+p: Hao Jia | NCS | https://orcid.org/0000-0002-7391-4423
+p: Ryan Patrick Quinn | NCS | https://orcid.org/0000-0002-0879-6045
+p: Abhishek Sharma | PD | https://orcid.org/0000-0003-2250-4181
+p: Surya Sundar Raman | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0009-0004-2784-1499
+p: Zhengcheng Tao | PD | https://orcid.org/0000-0003-0362-8795
+pp: Chưa rõ chức danh (nguồn không phân loại) | Russell Bate; Cole Michael Helling; Callum Christopher McCracken
 
 #unit Belle II, SuperCDMS và T2K
 parent: UBC
 topics: Belle II, SuperCDMS và T2K
 url: https://phas.ubc.ca/
 src: https://inspirehep.net/literature?q=aff%20%22UBC%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Janis Anne McKenna; S.M. Oser; Robin Leboucher; Miho Wakai; M.F. Albakry; S. Dharani; S. Salehi; J. Zhang; Douglas Bryman
+p: Janis Anne McKenna | GS | https://orcid.org/0000-0001-9871-9002
+p: Robin Leboucher | PD | https://orcid.org/0000-0003-3097-6613
+p: Douglas Bryman | GS | https://orcid.org/0000-0002-9691-0775
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.M. Oser; Miho Wakai; M.F. Albakry; S. Dharani; S. Salehi; J. Zhang
 
 #unit Theoretical particle physics
 parent: UBC
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://phas.ubc.ca/
 src: https://inspirehep.net/literature?q=aff%20%22UBC%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Moshe Rozali; Ariel Zhitnitsky; Gordon W. Semenoff; R.T. Kleiv; Jeremy van der Heijden; Jonah Berean-Dutcher; Alejandro Vilar López; Abhisek Sahu; Rana Zibakhsh
+p: Gordon W. Semenoff | GS | https://orcid.org/0000-0003-2400-1748
+p: Alejandro Vilar López | PD | https://orcid.org/0000-0003-1364-3251
+p: Abhisek Sahu | NCS | https://orcid.org/0000-0003-0909-2346
+pp: Chưa rõ chức danh (nguồn không phân loại) | Moshe Rozali; Ariel Zhitnitsky; R.T. Kleiv; Jeremy van der Heijden; Jonah Berean-Dutcher; Rana Zibakhsh
 

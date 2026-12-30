@@ -2854,6 +2854,514 @@
    ]
   },
   {
+   "id": "laplainedescafres",
+   "city": "La Plaine des Cafres (La Réunion)",
+   "coordinates": [
+    55.57,
+    -21.22
+   ],
+   "institutions": [
+    {
+     "name": "Institut de physique du globe de Paris — Observatoire volcanologique du Piton de la Fournaise (OVPF)",
+     "type": "institute",
+     "research": "Núi lửa học, địa chấn, biến dạng bề mặt và thiết bị quan trắc núi lửa.",
+     "url": "https://www.ipgp.fr/observation/observatoires/ovpf/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ipgp.fr/observation/observatoires/ovpf/",
+     "scopeNote": "Danh sách nhóm khoa học và kỹ thuật tại La Plaine des Cafres theo báo cáo hoạt động 2025 công bố năm 2026. Còn rà danh bạ 2026 và các nhóm IPGP ở cơ sở khác.",
+     "units": [
+      {
+       "name": "OVPF — Équipe scientifique",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Núi lửa học, địa chấn, biến dạng bề mặt và thiết bị quan trắc núi lửa.",
+       "url": "https://www.ipgp.fr/en/ovpf-ipgp-members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "François Beauducel",
+          "role": "Nhà vật lý địa cầu (Physicien CNAP/IPGP)",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Zacharie Duputel",
+          "role": "Nghiên cứu viên CNRS; phó giám đốc OVPF",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Grégory Etangsale",
+          "role": "Nghiên cứu sau tiến sĩ về địa vật lý",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Fabrice Fontaine",
+          "role": "Nghiên cứu viên CNRS (Chargé de recherche)",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Angèle Laurent",
+          "role": "Nghiên cứu sau tiến sĩ về địa vật lý",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Aline Peltier",
+          "role": "Giám đốc OVPF; nhà vật lý CNAP/IPGP",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9",
+         "https://www.ipgp.fr/en/ovpf-ipgp-members/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "OVPF — Équipe technique",
+       "kind": "Hỗ trợ nghiên cứu",
+       "parent": "",
+       "topics": "Núi lửa học, địa chấn, biến dạng bề mặt và thiết bị quan trắc núi lửa.",
+       "url": "https://www.ipgp.fr/en/ovpf-ipgp-members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrice Boissier",
+          "role": "Kỹ sư nghiên cứu; phụ trách tin học",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Christophe Brunet",
+          "role": "Kỹ sư nghiên cứu CNRS; đồng phụ trách kỹ thuật",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Kevin Canjamalé",
+          "role": "Kỹ sư thiết bị quan trắc",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Philippe Catherine",
+          "role": "Kỹ sư thiết bị quan trắc",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Nicolas Desfete",
+          "role": "Trợ lý kỹ sư thiết bị quan trắc",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Cyprien Griot",
+          "role": "Kỹ sư tin học",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Philippe Kowalski",
+          "role": "Kỹ sư nghiên cứu CNRS; phụ trách di sản OVPF",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Frédéric Lauret",
+          "role": "Kỹ sư thiết bị quan trắc; đồng phụ trách kỹ thuật",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         },
+         {
+          "name": "Frédérick Pesqueira",
+          "role": "Trợ lý kỹ sư thiết bị quan trắc",
+          "url": "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9",
+         "https://www.ipgp.fr/en/ovpf-ipgp-members/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "neuvillesuroise",
+   "city": "Neuville-sur-Oise",
+   "coordinates": [
+    2.06,
+    49.01
+   ],
+   "institutions": [
+    {
+     "name": "ISTeP — Équipe PRISME, site de CY Cergy Paris Université",
+     "type": "university",
+     "research": "Địa kiến tạo, thạch học vật lý, cơ học đá, địa nhiệt và tương tác đá–chất lưu.",
+     "url": "https://istep.cyu.fr/navigation",
+     "coverage": "partial",
+     "structure": "Nhóm PRISME thuộc UMR 7193 ISTeP tại cơ sở CY Cergy Paris Université. GEC đã sáp nhập vào ISTeP.",
+     "structureUrl": "https://istep.cyu.fr/navigation/recherche",
+     "scopeNote": "Đã đối chiếu danh bạ tại cơ sở Neuville-sur-Oise và hồ sơ sáp nhập GEC vào ISTeP. Chuyển 7 hồ sơ đã có từ bản ghi ở Paris. Danh bạ còn gộp nghiên cứu sinh với sau tiến sĩ, và một hồ sơ cần xác minh cách viết tên.",
+     "units": [
+      {
+       "name": "PRISME — Équipe de recherche",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa kiến tạo, thạch học vật lý, cơ học đá, địa nhiệt và tương tác đá–chất lưu.",
+       "url": "https://istep.cyu.fr/navigation/recherche",
+       "researchers": {
+        "people": [
+         {
+          "name": "Béatrice Ledésert",
+          "role": "Giáo sư; phó giám đốc ISTeP",
+          "url": "https://fondation.cyu.fr/les-chaires/chaire-eco-quartiers/"
+         },
+         {
+          "name": "Franck Bourdelle",
+          "role": "Giáo sư; trưởng nhóm PRISME",
+          "url": "https://www.cyu.fr/recherche-innovation/annuaire-chercheurs/franck-bourdelle"
+         },
+         {
+          "name": "Philippe Robion",
+          "role": "Giảng viên; trưởng bộ môn Géosciences et Environnement",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Geoffroy Mohn",
+          "role": "Giảng viên; phó trưởng bộ môn Géosciences et Environnement",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Dominique Frizon de Lamotte",
+          "role": "Giáo sư danh dự; phụ trách nền tảng U-Maker",
+          "url": "https://www.cyu.fr/recherche-et-innovation/trouver-une-structure-de-recherche/u-maker"
+         },
+         {
+          "name": "Ronan Hébert",
+          "role": "Giảng viên–nghiên cứu viên (Enseignant-chercheur)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Rémi Leprêtre",
+          "role": "Phó giáo sư (Maître de conférences)",
+          "url": "https://www.cyu.fr/actualites/atanet-formations-geologiques-maghreb"
+         },
+         {
+          "name": "Pascale Leturmy",
+          "role": "Giảng viên–nghiên cứu viên (Enseignante-chercheuse)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Beatriz Menéndez Villar",
+          "role": "Giáo sư",
+          "url": "https://www.cyu.fr/recherche-innovation/annuaire-chercheurs/menendez-villar-beatriz"
+         },
+         {
+          "name": "Bertrand Maillot",
+          "role": "Giáo sư",
+          "url": "https://www.cyu.fr/recherche-et-innovation/annuaire-des-chercheurs/maillot-bertrand"
+         },
+         {
+          "name": "Jean-Baptiste Regnet",
+          "role": "Giảng viên–nghiên cứu viên (Enseignant-chercheur)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Pauline Souloumiac",
+          "role": "Giảng viên–nghiên cứu viên (Enseignante-chercheuse)",
+          "url": "https://www.cyu.fr/recherche-innovation/annuaire-chercheurs/souloumiac-pauline"
+         },
+         {
+          "name": "Anvar Farkhutdinov",
+          "role": "Nghiên cứu viên (Chercheur)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Jean-Christian Colombier",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://istep.cyu.fr/jean-christian-colombier"
+         },
+         {
+          "name": "Adrien Frizon de Lamotte",
+          "role": "Kỹ thuật viên thiết kế và bản vẽ (Dessinateur-projeteur)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Fabien Humbert",
+          "role": "Giảng viên–nghiên cứu viên (Enseignant-chercheur)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Julie Tugend",
+          "role": "Giáo sư theo ngạch tuyển dụng trẻ (Professeur junior)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         }
+        ],
+        "external": [
+         {
+          "name": "Christophe Barnes",
+          "role": "Giảng viên kiêm nhiệm (PAST)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Jean-Pierre Pissarra",
+          "role": "Giảng viên kiêm nhiệm (Professeur associé)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Guillaume Quevarec",
+          "role": "Giảng viên kiêm nhiệm (Professeur associé)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         }
+        ],
+        "sources": [
+         "https://istep.cyu.fr/navigation/personnel",
+         "https://istep.cyu.fr/navigation/recherche",
+         "https://www.cyu.fr/medias/fichier/delib-5-ce-11-03-25-integration-gec-istep-et-avenant-n-2-conv-de-site-cy-cnrs_1741946204119-pdf?ID_FICHE=158446&INLINE=FALSE"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PRISME — Doctorants et postdoctorants",
+       "kind": "Nghiên cứu sau đại học",
+       "parent": "",
+       "topics": "Địa kiến tạo, thạch học vật lý, cơ học đá, địa nhiệt và tương tác đá–chất lưu.",
+       "url": "https://istep.cyu.fr/navigation/personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrien Couillard",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Louis Demange",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://www.cyu.fr/recherche-et-innovation/annuaire-des-chercheurs/demange-louis"
+         },
+         {
+          "name": "Julien Doucot",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Maxime Guillou",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Benjamin Heudes",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Titouan Miloïkovitch",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cyu.fr/recherche-et-innovation/annuaire-des-chercheurs/miloikovitch-titouan"
+         },
+         {
+          "name": "Leila Alili Noah",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://www.cyu.fr/recherche-innovation/annuaire-chercheurs/leila-alili-noah"
+         },
+         {
+          "name": "Margot Patry",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         },
+         {
+          "name": "Léa Pilloy",
+          "role": "NCS / postdoc (danh bạ chưa tách)",
+          "url": "https://istep.cyu.fr/navigation/personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://istep.cyu.fr/navigation/personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "chatou",
+   "city": "Chatou",
+   "coordinates": [
+    2.16,
+    48.89
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire d’Hydraulique Saint-Venant (LHSV)",
+     "type": "institute",
+     "research": "Thủy lực sông và ven biển, sóng, vận chuyển trầm tích, dự báo lũ và mô hình thủy động lực.",
+     "url": "https://www.saint-venant-lab.fr",
+     "coverage": "partial",
+     "structure": "Phòng thí nghiệm École nationale des ponts et chaussées, EDF R&D và Cerema tại EDF Lab Chatou.",
+     "structureUrl": "https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=200820608V",
+     "scopeNote": "Đã đối chiếu 27 hồ sơ trên danh sách thành viên với trang cựu thành viên và hồ sơ luận án. Bỏ một hồ sơ có bằng chứng đã bảo vệ và một hồ sơ có trạng thái cũ cần xác minh. Một số hồ sơ thành viên chưa ghi rõ chức danh.",
+     "units": [
+      {
+       "name": "Équipe de recherche du LHSV",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thủy lực sông và ven biển, sóng, vận chuyển trầm tích, dự báo lũ và mô hình thủy động lực.",
+       "url": "https://www.saint-venant-lab.fr/membres",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc Andreevsky",
+          "role": "Nghiên cứu viên (EDF R&D; hướng dẫn nghiên cứu theo hồ sơ LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/andreevsky_marc"
+         },
+         {
+          "name": "Michel Benoit",
+          "role": "Nhà nghiên cứu; hướng dẫn nghiên cứu sinh (LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/benoit_michel"
+         },
+         {
+          "name": "Yvan Bercovitz",
+          "role": "Chưa rõ vai trò (danh bạ LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/bercovitz_yvan"
+         },
+         {
+          "name": "Sébastien Boyaval",
+          "role": "Giám đốc phòng thí nghiệm; nhà nghiên cứu",
+          "url": "https://www.saint-venant-lab.fr/membres/boyaval_sébastien"
+         },
+         {
+          "name": "Guillaume Brousse",
+          "role": "Kỹ sư nghiên cứu (Ingénieur-chercheur, EDF R&D)",
+          "url": "https://www.saint-venant-lab.fr/membres/brousse_guillaume"
+         },
+         {
+          "name": "Rémi Carmigniani",
+          "role": "Nghiên cứu viên (Chercheur, École des Ponts)",
+          "url": "https://www.saint-venant-lab.fr/membres/carmigniani_rémi"
+         },
+         {
+          "name": "Yoann Cartier",
+          "role": "Chưa rõ vai trò (danh bạ LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/cartier_yoann"
+         },
+         {
+          "name": "Clément Dif",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/dif_clément"
+         },
+         {
+          "name": "Cédric Goeury",
+          "role": "Kỹ sư nghiên cứu (EDF R&D)",
+          "url": "https://www.saint-venant-lab.fr/membres/goeury_cedric"
+         },
+         {
+          "name": "Alessandro Guerri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/guerri_alessandro"
+         },
+         {
+          "name": "Jeffrey Harris",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.saint-venant-lab.fr/membres/harris_jeffrey"
+         },
+         {
+          "name": "Francisco Jacome",
+          "role": "Chưa rõ vai trò (danh bạ LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/jacome_francisco"
+         },
+         {
+          "name": "Minh Hoang Le",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://www.saint-venant-lab.fr/membres/le_minh hoang"
+         },
+         {
+          "name": "Franck Lebert",
+          "role": "Thành viên nhóm nghiên cứu (EDF R&D)",
+          "url": "https://www.saint-venant-lab.fr/membres/lebert_franck"
+         },
+         {
+          "name": "Christophe Peyrard",
+          "role": "Kỹ sư nghiên cứu (Ingénieur-chercheur)",
+          "url": "https://www.saint-venant-lab.fr/membres/peyrard_christophe"
+         },
+         {
+          "name": "Arthur Sacher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/sacher_arthur"
+         },
+         {
+          "name": "Valentin Samson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/samson_valentin"
+         },
+         {
+          "name": "Nicolas Simon",
+          "role": "Chưa rõ vai trò (danh bạ LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/simon_nicolas"
+         },
+         {
+          "name": "Pablo Tassi",
+          "role": "Kỹ sư nghiên cứu (Ingénieur-chercheur)",
+          "url": "https://www.saint-venant-lab.fr/membres/tassi_pablo"
+         },
+         {
+          "name": "Damien Violeau",
+          "role": "Nghiên cứu viên cấp cao; giáo sư (Senior scientist, Professor)",
+          "url": "https://www.saint-venant-lab.fr/membres/violeau_damien"
+         },
+         {
+          "name": "Jiankai Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/wang_jiankai"
+         },
+         {
+          "name": "Marissa Yates",
+          "role": "Nghiên cứu viên (Chercheuse, École des Ponts)",
+          "url": "https://www.saint-venant-lab.fr/membres/yates_marissa"
+         },
+         {
+          "name": "Wenhao Zhang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.saint-venant-lab.fr/membres/zhang_wenhao"
+         }
+        ],
+        "external": [
+         {
+          "name": "Frédérique Larrarte",
+          "role": "Nghiên cứu viên liên kết (Chercheure associée; Université Gustave Eiffel)",
+          "url": "https://www.saint-venant-lab.fr/membres/larrarte_frédérique"
+         },
+         {
+          "name": "Alice Marquet",
+          "role": "Nghiên cứu sinh liên kết (LEESU và LHSV)",
+          "url": "https://www.saint-venant-lab.fr/membres/marquet_alice"
+         }
+        ],
+        "sources": [
+         "https://www.saint-venant-lab.fr/membres",
+         "https://www.saint-venant-lab.fr/membres/anciensmembres",
+         "https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=200820608V",
+         "https://www.leesu.fr/IMG/pdf/leesu-guillot-legoff-these-abstract-2025-11-20.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "paris",
    "city": "Paris",
    "coordinates": [
@@ -2861,6 +3369,487 @@
     48.8566
    ],
    "institutions": [
+    {
+     "name": "Centre de recherche en paléontologie – Paris (CR2P)",
+     "type": "institute",
+     "research": "Cổ sinh vật học, cổ môi trường, địa tầng, hình thái và tiến hóa sinh giới.",
+     "url": "https://paleo.mnhn.fr/fr",
+     "coverage": "partial",
+     "structure": "UMR 7207 của MNHN, CNRS và Sorbonne Université.",
+     "structureUrl": "https://paleo.mnhn.fr/fr/organisation-347",
+     "scopeNote": "Đã rà năm trang danh bạ hiện hành và giữ các chức danh nghiên cứu, đào tạo và kỹ thuật khoa học. Các hồ sơ có danh hiệu danh dự hoặc chỉ ghi đã có bằng tiến sĩ cần kiểm tra hoạt động hiện tại.",
+     "units": [
+      {
+       "name": "PALFORS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hóa thạch, cổ môi trường, địa tầng và biến đổi sinh giới.",
+       "url": "https://paleo.mnhn.fr/fr/equipe-palfors-7276",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ronan Allain",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/ronan-allain-384"
+         },
+         {
+          "name": "Annachiara Bartolini",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/annachiara-bartolini-394"
+         },
+         {
+          "name": "Olivier Béthoux",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/olivier-bethoux-400"
+         },
+         {
+          "name": "Simon Beurel",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/simon-beurel-7144"
+         },
+         {
+          "name": "Anaïs Boura",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/anais-boura-404"
+         },
+         {
+          "name": "Sylvain Charbonnier",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/sylvain-charbonnier-408"
+         },
+         {
+          "name": "Yiyun Chen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/yiyun-chen-7119"
+         },
+         {
+          "name": "Yanou Crenne",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/yanou-crenne-7139"
+         },
+         {
+          "name": "Cédric Del Rio",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/cedric-del-rio-423"
+         },
+         {
+          "name": "Delphine Desmares",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/delphine-desmares-426"
+         },
+         {
+          "name": "Marie-Béatrice Forel",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         },
+         {
+          "name": "Emmanuel Gheerbrant",
+          "role": "Nghiên cứu viên cấp cao (Directeur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/emmanuel-gheerbrant-438"
+         },
+         {
+          "name": "Dominique Gommery",
+          "role": "Nghiên cứu viên cấp cao (Directeur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Nour-Eddine Jalil",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/nour-eddine-jalil-443"
+         },
+         {
+          "name": "Romain Jattiot",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/romain-jattiot-7113"
+         },
+         {
+          "name": "Grégoire Métais",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/gregoire-metais-459"
+         },
+         {
+          "name": "Lucie Partout",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/lucie-partout-7140"
+         },
+         {
+          "name": "Robin Piguet-Ruinet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/robin-piguet-ruinet-7131"
+         },
+         {
+          "name": "Tristan Pradels",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/tristan-pradels-7137"
+         },
+         {
+          "name": "Carine Randon",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/carine-randon-465"
+         },
+         {
+          "name": "Benjamin Raynaud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/benjamin-raynaud-7117"
+         },
+         {
+          "name": "Valentin Rineau",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Christopher Smith",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/christopher-smith-7136"
+         },
+         {
+          "name": "Jean-Sébastien Steyer",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/j-sebastien-steyer-478"
+         },
+         {
+          "name": "Loïc Villier",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4"
+         },
+         {
+          "name": "Quentin Wackenheim",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/quentin-wackenheim-7128"
+         },
+         {
+          "name": "Valéry Zeitoun",
+          "role": "Nghiên cứu viên cấp cao (Directeur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4"
+         },
+         {
+          "name": "Silvia Gardin",
+          "role": "Nghiên cứu viên cấp cao (Directrice de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4",
+         "https://paleo.mnhn.fr/fr/equipe-palfors-7276",
+         "https://paleo.mnhn.fr/sites/cr2p/files/2025-04/NG%20organigramme%20mars%202025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ÉVOMORPH",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Tiến hóa hình thái, đa dạng sinh học quá khứ và cơ sinh học.",
+       "url": "https://paleo.mnhn.fr/fr/equipe-evomorph-7277",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nathalie Bardet",
+          "role": "Nghiên cứu viên cấp cao (Directrice de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0"
+         },
+         {
+          "name": "Christine Argot",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/christine-argot-388"
+         },
+         {
+          "name": "Denis Audo",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/denis-audo-6912"
+         },
+         {
+          "name": "Véronique Barriel",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/veronique-barriel-393"
+         },
+         {
+          "name": "Guillaume Billet",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/guillaume-billet-401"
+         },
+         {
+          "name": "Romain Burlot",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0"
+         },
+         {
+          "name": "Cassandra Cheyron",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/cassandra-cheyron-7138"
+         },
+         {
+          "name": "François Clarac",
+          "role": "Giảng viên và nghiên cứu viên hợp đồng (ATER)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/francois-clarac-7122"
+         },
+         {
+          "name": "Gaël Clément",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/gael-clement-409"
+         },
+         {
+          "name": "Jorge Cubo",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/jorge-cubo-5889"
+         },
+         {
+          "name": "Aimie Doriath Döhler",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         },
+         {
+          "name": "Vincent Dupret",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/vincent-dupret-7148"
+         },
+         {
+          "name": "Tom Forêt",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         },
+         {
+          "name": "Damien Germain",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Helder Gomes Rodrigues",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Emma Guyonneau",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/emma-guyonneau-7118"
+         },
+         {
+          "name": "Isabelle Kruta",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/isabelle-kruta-447"
+         },
+         {
+          "name": "Sandrine Ladevèze",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/sandrine-ladeveze-448"
+         },
+         {
+          "name": "Michel Laurin",
+          "role": "Nghiên cứu viên cấp cao (Directeur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Vincent Luccisano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/vincent-luccisano-7145"
+         },
+         {
+          "name": "Alice Melekian",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/alice-melekian-7143"
+         },
+         {
+          "name": "Émile Pageau",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Alan Pradel",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Alexandra Quilhac",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/alexandra-quilhac-5888"
+         },
+         {
+          "name": "Maxime Renaud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/maxime-renaud-7142"
+         },
+         {
+          "name": "Isabelle Rouget",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Lee Rozada",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/lee-rozada-7127"
+         },
+         {
+          "name": "Alicia Sánchez Gimeno",
+          "role": "Nghiên cứu sinh",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/alicia-sanchez-gimeno-7132"
+         },
+         {
+          "name": "Séverine Toussaint",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/severine-toussaint-7121"
+         },
+         {
+          "name": "Peggy Vincent",
+          "role": "Nghiên cứu viên (Chargé de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/peggy-vincent-486"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4",
+         "https://paleo.mnhn.fr/fr/equipe-evomorph-7277",
+         "https://paleo.mnhn.fr/sites/cr2p/files/2025-04/NG%20organigramme%20mars%202025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Plateformes et appui scientifique",
+       "kind": "Hỗ trợ nghiên cứu",
+       "parent": "",
+       "topics": "Chuẩn bị mẫu, hình ảnh 3D, minh họa và lưu trữ mẫu hóa thạch.",
+       "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jérémie Bardin",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/jeremie-bardin-392"
+         },
+         {
+          "name": "Colas Bouillet",
+          "role": "Kỹ thuật viên (Technicien)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/colas-bouillet-403"
+         },
+         {
+          "name": "Lilian Cazes",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/lilian-cazes-407"
+         },
+         {
+          "name": "Yohan Després",
+          "role": "Kỹ thuật viên (Technicien)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         },
+         {
+          "name": "Grégoire Egoroff",
+          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/gregoire-egoroff-429"
+         },
+         {
+          "name": "Sophie Fernandez",
+          "role": "Trợ lý kỹ thuật (Assistant ingénieur)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1"
+         },
+         {
+          "name": "Florent Goussard",
+          "role": "Kỹ sư nghiên cứu (Ingénieur de recherche)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/florent-goussard-441"
+         },
+         {
+          "name": "Hayat Lamrous",
+          "role": "Kỹ thuật viên (Technicien)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Charlène Letenneur",
+          "role": "Trợ lý kỹ thuật (Assistant ingénieur)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2"
+         },
+         {
+          "name": "Alexandre Lethiers",
+          "role": "Trợ lý kỹ thuật (Assistant ingénieur)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/alexandre-lethiers-455"
+         },
+         {
+          "name": "Philippe Loubry",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/philippe-loubry-456"
+         },
+         {
+          "name": "Séverin Morel",
+          "role": "Kỹ thuật viên (Technicien)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Nathalie Poulet-Crovisier",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Vincent Rommevaux",
+          "role": "Trợ lý kỹ thuật (Assistant ingénieur)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3"
+         },
+         {
+          "name": "Frank Sénégas",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/frank-senegas-476"
+         },
+         {
+          "name": "Renaud Vacant",
+          "role": "Kỹ sư nghiên cứu (Ingénieur d’études)",
+          "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Chercheurs postdoctoraux",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nghiên cứu sau tiến sĩ về cổ sinh vật học.",
+       "url": "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carrillo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/juan-carrillo-7146"
+         },
+         {
+          "name": "Matthieu Civel-Mazens",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://paleo.mnhn.fr/fr/annuaire/matthieu-civel-mazens-7147"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=0",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=1",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=2",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=3",
+         "https://paleo.mnhn.fr/fr/recherche/type/participant?page=4"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "LMD — Laboratoire de Météorologie Dynamique (IPSL / Sorbonne Université / ENS-PSL / École polytechnique / CNRS)",
      "type": "institute",
@@ -4148,16 +5137,6 @@
           "url": "https://www.istep.sorbonne-universite.fr/"
          },
          {
-          "name": "Béatrice Ledesert",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
-          "name": "Beatriz Menendez Villar",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
           "name": "Benoît Dubacq",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
@@ -4308,11 +5287,6 @@
           "url": "https://www.istep.sorbonne-universite.fr/"
          },
          {
-          "name": "Franck Bourdelle",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
           "name": "François Baudin",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
@@ -4334,11 +5308,6 @@
          },
          {
           "name": "Frédérique Rolandone",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
-          "name": "Geoffroy Mohn",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
          },
@@ -4373,11 +5342,6 @@
           "url": "https://www.istep.sorbonne-universite.fr/"
          },
          {
-          "name": "Jean-Baptiste Regnet",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
           "name": "Jean-Loup Rubino",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
@@ -4404,11 +5368,6 @@
          },
          {
           "name": "Jorge Cubo",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
-          "name": "Julie Tugend",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
          },
@@ -4579,11 +5538,6 @@
          },
          {
           "name": "Philippe d'Arco",
-          "role": "Directeur de thèse — ISTeP",
-          "url": "https://www.istep.sorbonne-universite.fr/"
-         },
-         {
-          "name": "Philippe Robion",
           "role": "Directeur de thèse — ISTeP",
           "url": "https://www.istep.sorbonne-universite.fr/"
          },

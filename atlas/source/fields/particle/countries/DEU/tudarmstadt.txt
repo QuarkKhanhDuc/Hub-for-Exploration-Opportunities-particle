@@ -1,0 +1,89 @@
+@inst Technische Universität Darmstadt — Institut für Kernphysik (IKP) và Vật lý hạt nhân/hạt
+city: darmstadt
+type: university
+url: https://www.ikp.tu-darmstadt.de/
+research: Nuclear physics, hadron và quark-gluon plasma theory, heavy-ion experiments (FAIR/CBM/HADES), accelerator physics (S-DALINAC), astroparticle physics.
+coverage: limited
+structure: Technische Universität Darmstadt — Institut für Kernphysik (IKP) và Vật lý hạt nhân/hạt.
+structureUrl: https://www.ikp.tu-darmstadt.de/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: TU Darmstadt
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ikp.tu-darmstadt.de/
+src: https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik
+p: Ritesh Ghosh | PD | https://orcid.org/0000-0002-6740-7038
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: TU Darmstadt
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ikp.tu-darmstadt.de/
+src: https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik
+p: Marco Hofmann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4947-1693
+
+#unit Detector & Accelerator R&D
+parent: TU Darmstadt
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.ikp.tu-darmstadt.de/
+src: https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik
+p: Andreas Geißel | PD | https://orcid.org/0009-0007-9283-4211
+p: Tobias Wolfgruber | NCS | https://orcid.org/0000-0003-0933-0682
+p: Henrik Flörsheimer | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-7641-6045
+p: Hosein Gholami | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-3194-926X
+p: I. Brandherm | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3357-9487
+p: Marc L. Agel | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-9915-3123
+p: Marco Knöll | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-6023-8657
+p: P. von Neumann-Cosel | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0256-5940
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Richter
+
+#unit Theoretical particle physics
+parent: TU Darmstadt
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ikp.tu-darmstadt.de/
+src: https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik
+p: An T. Le | NCS | https://orcid.org/0000-0003-0929-3316
+p: Benjamin Bally | PD | https://orcid.org/0000-0002-1802-6802
+p: C. M. Nickel | NCS | https://orcid.org/0009-0004-9381-2776
+p: Daniel C. E. Dewitt | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0002-9798-8715
+p: Enno Giese | GS | https://orcid.org/0000-0002-1126-6352
+p: Guy D. Moore | GS | https://orcid.org/0000-0001-6394-6969
+p: J. Hauf | NCS | https://orcid.org/0009-0009-5915-6089
+p: J. Isaak | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-4735-8320
+p: Joachim Enders | GS | https://orcid.org/0000-0002-8441-378X
+p: K. Albe | GS | https://orcid.org/0000-0003-4669-8056
+p: M. Beuschlein | NCS | https://orcid.org/0009-0001-3183-7503
+p: Markus Engart | NCS | https://orcid.org/0009-0004-6081-576X
+p: Simon Stendebach | NCS | https://orcid.org/0000-0002-9664-1528
+p: T. G. Backert | NCS | https://orcid.org/0000-0002-5701-0280
+p: Th. Kröll | GS | https://orcid.org/0000-0001-7151-9190
+p: D. Symochko | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6826-553X
+p: David de la Cruz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6804-3002
+p: F. Wienholtz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4367-7420
+p: H. Mayr | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7368-5176
+p: H. Scheit | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8937-1101
+p: J. Kleemann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2596-3762
+p: J. Wiederhold | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6229-0945
+p: Jonas Stoll | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8204-9876
+p: K. E. Ide | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2405-329X
+p: K. Prifti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-0909-3852
+p: Lennart Kurth | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-2723-6405
+p: M. Baumann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-2518-4143
+p: M. Companys Franzke | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-8623-5235
+p: Martin J. Steil | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8465-9803
+p: Maximilian Herbert | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4103-6547
+p: Maximilian Meier | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-4021-1720
+p: Michaela Arnold | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9491-6524
+p: N. Pietralla | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4797-3032
+p: Nicolas Wink | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2811-454X
+p: Niklas Zorbach | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8434-5641
+p: O. Papst | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1037-4183
+p: R. Zidarova | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-1677-9262
+p: Sebastian Töpfel | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0459-4382
+p: Sergei Glukhov | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1353-0652
+p: T. Gesser | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-5401-7045
+p: T. Stetz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3568-2681
+p: Tanja Kirchner | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-3735-058X
+p: U. Ahmed | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0971-939X
+p: Vincent Wende | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-6082-3949
+pp: Chưa rõ chức danh (nguồn không phân loại) | P. R. John; R. Kern; Theo F. Motta

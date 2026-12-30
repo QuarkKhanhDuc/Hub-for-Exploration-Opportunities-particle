@@ -1,0 +1,83 @@
+// APAC Wave A RS sweep (2026-12-30): SGP
+
+@city singapore | Singapore | 103.82, 1.35
+
+@inst Earth Observatory of Singapore (EOS, NTU)
+city: singapore
+type: institute
+url: https://earthobservatory.sg/about-us/our-people
+research: Đài Quan sát Trái đất Singapore (EOS, đặt tại NTU — trụ sở phòng thí nghiệm EOS-RS): SAR/InSAR, trắc địa vệ tinh GNSS, tai biến địa chất, mực nước biển, biến dạng vỏ Trái đất và quan sát Trái đất Đông Nam Á.
+coverage: full
+structure: Đài Quan sát Trái đất Singapore (EOS), NTU Singapore.
+structureUrl: https://earthobservatory.sg/about-us/our-people
+scope: Đã rà soát toàn bộ danh bạ chính thức earthobservatory.sg/about-us/our-people (30/12/2026); chỉ giữ PI, Giám đốc trung tâm, Principal/Senior Research Fellow và Research Fellow đang hoạt động (đã loại PhD student, Research Associate, Research Assistant, admin/IT/kỹ sư, emeritus và người trùng với NTU ASE).
+
+#unit Earth Observation, Geohazards & Geodesy
+kind: Viện nghiên cứu
+parent: Nanyang Technological University (NTU)
+topics: SAR/InSAR, trắc địa GNSS, tai biến địa chất, quan sát mực nước biển và biến đổi môi trường.
+url: https://earthobservatory.sg/about-us/our-people
+src: https://earthobservatory.sg/about-us/our-people
+tags: sar_microwave; gnss_geodesy_gis; geoai_data_hazards; water_ocean_cryo_eo; land_forest_urban
+p: Feng Lujia | GS | https://earthobservatory.sg/about-us/our-people/feng-lujia
+p: Benoit Taisne | GD | https://earthobservatory.sg/about-us/our-people/benoit-taisne
+p: Steve Yim | GS | https://earthobservatory.sg/about-us/our-people/steve-yim
+p: Stephen Chua | GS | https://earthobservatory.sg/about-us/our-people/stephen-chua
+p: Luca Dal Zilio | GS | https://earthobservatory.sg/about-us/our-people/luca-dal-zilio
+p: Susanna Jenkins | GS | https://earthobservatory.sg/about-us/our-people/susanna-jenkins
+p: David Lallemant | GS | https://earthobservatory.sg/about-us/our-people/david-lallemant
+p: Janice Ser Huay Lee | GS | https://earthobservatory.sg/about-us/our-people/janice-lee
+p: Aron Meltzner | GS | https://earthobservatory.sg/about-us/our-people/aron-meltzner
+p: Euan Mutch | GS | https://earthobservatory.sg/about-us/our-people/euan-mutch
+p: Edward Park | GS | https://earthobservatory.sg/about-us/our-people/edward-park
+p: Adam Switzer | GS | https://earthobservatory.sg/about-us/our-people/adam-switzer
+p: Tong Ping | GS | https://earthobservatory.sg/about-us/our-people/ping-tong
+p: Wang Xianfeng | GS | https://earthobservatory.sg/about-us/our-people/xianfeng-wang
+p: Eleanor Ainscoe | PD | https://earthobservatory.sg/about-us/our-people/eleanor-ainscoe
+p: Charlotte Cordova Barrington | PD | https://earthobservatory.sg/about-us/our-people/charlotte-cordova-barrington-cordova-barrington
+p: Cao Yang | PD | https://earthobservatory.sg/about-us/our-people/cao-yang
+p: Pawan Kumar Chaubey | PD | https://earthobservatory.sg/about-us/our-people/pawan-kumar-chaubey
+p: Chen Guan | PD | https://earthobservatory.sg/about-us/our-people/chen-guan
+p: Moong Li Chu | PD | https://earthobservatory.sg/about-us/our-people/moong-li-chu
+p: Eng Ong Hui | PD | https://earthobservatory.sg/about-us/our-people/eng-ong-hui
+p: Tania Espinosa-ortega | PD | https://earthobservatory.sg/about-us/our-people/tania-espinosa-ortega
+p: Fang Tingting | PD | https://earthobservatory.sg/about-us/our-people/fang-tingting
+p: Feng Mingye | PD | https://earthobservatory.sg/about-us/our-people/feng-mingye
+p: Henrique Miguel Bravo Gouveia | PD | https://earthobservatory.sg/about-us/our-people/henrique-miguel-bravo-gouveia
+p: Venkata Sai Gulakaram | PD | https://earthobservatory.sg/about-us/our-people/venkata-sai-gulakaram
+p: Lijia He | PD | https://earthobservatory.sg/about-us/our-people/lijia-he
+p: He Shaoneng River | NCV | https://earthobservatory.sg/about-us/our-people/he-shaoneng-river
+p: Iwan Hermawan | PD | https://earthobservatory.sg/about-us/our-people/iwan-hermawan
+p: Adrien Jean Jacques Mourey | PD | https://earthobservatory.sg/about-us/our-people/adrien-jean-jacques-mourey
+p: Indraneel Kasmalkar | PD | https://earthobservatory.sg/about-us/our-people/indraneel-kasmalkar-kasmalkar
+p: Masaru Nagaso | PD | https://earthobservatory.sg/about-us/our-people/masaru-nagaso
+p: Seunghee Lee | PD | https://earthobservatory.sg/about-us/our-people/seunghee-lee
+p: Li Tanghua | NCV | https://earthobservatory.sg/about-us/our-people/tanghua-li
+p: Luo Haipeng | PD | https://earthobservatory.sg/about-us/our-people/luo-haipeng
+p: Ma Zhangfeng | PD | https://earthobservatory.sg/about-us/our-people/ma-zhangfeng-ma
+p: Markmann Thorsten Andreas | PD | https://earthobservatory.sg/about-us/our-people/markmann-thorsten-andreas
+p: Ailsa Katharine Naismith | PD | https://earthobservatory.sg/about-us/our-people/ailsa-katharine-naismith
+p: Khairun Nisha | PD | https://earthobservatory.sg/about-us/our-people/khairun-nisha
+p: Abang Nugraha | PD | https://earthobservatory.sg/about-us/our-people/abang-nugraha
+p: Raju Pathak | PD | https://earthobservatory.sg/about-us/our-people/raju-pathak
+p: Mason Perry | PD | https://earthobservatory.sg/about-us/our-people/mason-perry-perry
+p: Maricar Rabonza | PD | https://earthobservatory.sg/about-us/our-people/maricar-rabonza
+p: Riovie Ramos | PD | https://earthobservatory.sg/about-us/our-people/riovie-ramos
+p: Rino Salman | PD | https://earthobservatory.sg/about-us/our-people/rino-salman
+p: Dhrubajyoti Samanta | NCV | https://earthobservatory.sg/about-us/our-people/dhrubajyoti-samanta
+p: Sharadha Sathiakumar | PD | https://earthobservatory.sg/about-us/our-people/sharadha-sathiakumar
+p: Eyup Sopaci | PD | https://earthobservatory.sg/about-us/our-people/eyup-sopaci
+p: Dienle Tan | PD | https://earthobservatory.sg/about-us/our-people/dienle-tan
+p: Iuna Tsyrulneva | PD | https://earthobservatory.sg/about-us/our-people/iuna-tsyrulneva
+p: Juniator Tulius | PD | https://earthobservatory.sg/about-us/our-people/juniator-tulius
+p: Wang Kai | PD | https://earthobservatory.sg/about-us/our-people/wang-kai-wang
+p: Wang Yiran | PD | https://earthobservatory.sg/about-us/our-people/wang-yiran
+p: Erandani Lakshani Widana Arachchige | PD | https://earthobservatory.sg/about-us/our-people/erandani-lakshani-widana-arachchige
+p: Christina Widiwijayanti | NCV | https://earthobservatory.sg/about-us/our-people/christina-widiwijayanti
+p: Dennis Wagenaar | PD | https://earthobservatory.sg/about-us/our-people/dennis-wagenaar-wagenaar
+p: Xu Mijian | PD | https://earthobservatory.sg/about-us/our-people/xu-mijian
+p: Yan Yu Ting | PD | https://earthobservatory.sg/about-us/our-people/yan-yu-ting
+p: Yap Wenshu | PD | https://earthobservatory.sg/about-us/our-people/yap-wenshu
+p: Yuan Shufang | PD | https://earthobservatory.sg/about-us/our-people/yuan-shufang
+p: Zeng Guobing | PD | https://earthobservatory.sg/about-us/our-people/zeng-guobing
+p: Zeng Hongyu | PD | https://earthobservatory.sg/about-us/our-people/zeng-hongyu

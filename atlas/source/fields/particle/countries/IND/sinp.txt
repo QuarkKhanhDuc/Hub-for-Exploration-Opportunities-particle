@@ -1,0 +1,65 @@
+@city mohanpur | Kolkata | 88.36, 22.57
+@inst Saha Institute of Nuclear Physics (SINP)
+city: mohanpur
+type: institute
+url: https://www.saha.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Saha Institute of Nuclear Physics (SINP).
+structureUrl: https://www.saha.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Saha Institute of Nuclear Physics (SINP)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.saha.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata
+p: B. K. Agrawal | GS | https://orcid.org/0000-0001-5032-9435
+p: Pradip Roy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-7233-4408
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Saha Institute of Nuclear Physics (SINP)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.saha.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata
+p: Anil Kumar | PD | https://orcid.org/0000-0002-8367-8401
+p: Anirban Das | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7880-9454
+p: Arunava Mukherjee | GS | https://orcid.org/0000-0003-1274-5846
+p: Md. Emanuel Hoque | NCS | https://orcid.org/0009-0002-8488-8758
+p: Vimal Kumar | NCS | https://orcid.org/0000-0002-8972-2645
+p: Nilanjan Biswas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-1636-9488
+p: Susmita Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-5062-2325
+p: Utkarsh Patel | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9368-1180
+
+#unit Detector & Accelerator R&D
+parent: Saha Institute of Nuclear Physics (SINP)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.saha.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata
+p: Nayana Majumdar | GS | https://orcid.org/0000-0002-4178-3000
+
+#unit Theoretical particle physics
+parent: Saha Institute of Nuclear Physics (SINP)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.saha.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata
+p: A. Banerjee | Khách mời / thỉnh giảng | https://orcid.org/0000-0001-8284-8838
+p: A. Karmakar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8409-503X
+p: Ashish Shukla | PGS | https://orcid.org/0000-0002-4315-3424
+p: Gourab Banerjee | NCS | https://orcid.org/0009-0008-1773-6168
+p: Hemant Rathi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0009-0006-9444-6987
+p: M. Shareef | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7217-331X
+p: Parthajit Biswas | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-7354-842X
+p: S. Ali | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5595-0092
+p: Sukhendu Saha | NCS | https://orcid.org/0000-0001-9053-146X
+p: Tanmoy Bar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9680-0165
+p: U. Datta | GS | https://orcid.org/0000-0001-8192-1407
+p: A. Mukherjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2479-2191
+p: Arnab Kundu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1994-3346
+p: Chiranjeeb Singha | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0441-318X
+p: Debodirna Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1258-1071
+p: Jayashish Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-8199-8901
+p: Nemai Chandra Sarkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0275-7705
+p: Pabitra Tripathy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-4786-6897
+p: S. Chattopadhyay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8789-0004
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Goswami; A. Gupta; A. K. Verma; M. Twisha

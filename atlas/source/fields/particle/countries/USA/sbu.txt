@@ -7,33 +7,55 @@ research: ATLAS, Neutrino physics (DUNE, T2K, Super-K, IceCube), Heavy-ion và n
 coverage: limited
 structure: Stony Brook University — Department of Physics and Astronomy và YITP.
 structureUrl: https://www.physics.stonybrook.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stony Brook (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stony Brook (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Stony Brook
 topics: ATLAS
 url: https://www.physics.stonybrook.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | John David Hobbs; Dmitri Tsybychev; Michael Rijssenbeek; Robert Dean Schamberger; Giacinto Piacquadio; Jiangyong Jia; Neal Patrick Anderson; Egor Antipov; Hannah Arnold; Chris Bee; Somadutta Bhatta; Keyi Chen; Valerio Dao; Aman Dimri; Minori Fujimoto; Yeonju Go; Yesenia Hernandez Jimenez; Storm Lin; Mars Lyukova; Martino Tanasini; Chamathka Nirmani Thotamuna Wijewardhana; Fang-Ying Tsai; Yufeng Wang; Shanjia Liu; Andrei Akimov; Etienne Marie Fortin
+p: John David Hobbs | GS | https://orcid.org/0000-0001-5404-7857
+p: Michael Rijssenbeek | GS | https://orcid.org/0000-0002-3476-1575
+p: Giacinto Piacquadio | GS | https://orcid.org/0000-0002-4531-2900
+p: Jiangyong Jia | GS | https://orcid.org/0000-0002-5725-3397
+p: Egor Antipov | PD | https://orcid.org/0000-0002-6678-7665
+p: Hannah Arnold | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3578-2228
+p: Valerio Dao | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1645-8393
+p: Yeonju Go | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1253-1223
+p: Storm Lin | NCS | https://orcid.org/0009-0003-2529-0817
+p: Yufeng Wang | NCS | https://orcid.org/0000-0003-0640-8536
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dmitri Tsybychev; Robert Dean Schamberger; Neal Patrick Anderson; Chris Bee; Somadutta Bhatta; Keyi Chen; Aman Dimri; Minori Fujimoto; Yesenia Hernandez Jimenez; Mars Lyukova; Martino Tanasini; Chamathka Nirmani Thotamuna Wijewardhana; Fang-Ying Tsai; Shanjia Liu; Andrei Akimov; Etienne Marie Fortin
 
 #unit Neutrino physics (DUNE, T2K, Super-K, IceCube)
 parent: Stony Brook
 topics: Neutrino physics (DUNE, T2K, Super-K, IceCube)
 url: https://www.physics.stonybrook.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Chang Kee Jung; Clark McGrew; Robert Shrock; C. Yanagisawa; J. Kiryluk; Flynn Guo; Alex Heindel; Rado Fanantenana Razakamiandra; Ciro Riccio; Jacob Smith; Guang Yang; Uladzislava Yevarouskaya; Kyle Conway; Tristan Doyle; Wei Shi; Junjie Jiang; M. Jia; Shivam Joshi; J.Y. Ji; K.K. Mahtani; Abraham Meles Teklu; H. Zheng; Z. Chen; Z. Zhang
+p: Clark McGrew | PGS | https://orcid.org/0000-0003-2053-3739
+p: Robert Shrock | GS | https://orcid.org/0000-0001-6541-0893
+p: Rado Fanantenana Razakamiandra | NCS | https://orcid.org/0000-0002-8320-3422
+p: Ciro Riccio | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5997-1635
+p: Wei Shi | PD | https://orcid.org/0000-0002-8102-9002
+p: Shivam Joshi | PD | https://orcid.org/0009-0009-0713-7361
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chang Kee Jung; C. Yanagisawa; J. Kiryluk; Flynn Guo; Alex Heindel; Jacob Smith; Guang Yang; Uladzislava Yevarouskaya; Kyle Conway; Tristan Doyle; Junjie Jiang; M. Jia; J.Y. Ji; K.K. Mahtani; Abraham Meles Teklu; H. Zheng; Z. Chen; Z. Zhang
 
 #unit Heavy-ion và nuclear physics (STAR, PHENIX, sPHENIX, EIC)
 parent: Stony Brook
 topics: Heavy-ion và nuclear physics (STAR, PHENIX, sPHENIX, EIC)
 url: https://www.physics.stonybrook.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Abhay Deshpande; Roy Lacey; Axel Drees; T.K. Hemmick; Shengli Huang; Peifeng Liu; Charles Naim; Souvik Paul; Benjamin Schweid; Zhengxi Yan; Roli Esha; D. Chen; R. Corliss; G. David; D. Firak; M. Mitrankova; Iu. Mitrankov; Ethan Cline
+p: Abhay Deshpande | GS | https://orcid.org/0000-0003-3724-4749
+p: Axel Drees | GS | https://orcid.org/0000-0003-3672-1259
+p: Zhengxi Yan | NCS | https://orcid.org/0000-0002-5691-5096
+p: Roli Esha | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-8146-4856
+pp: Chưa rõ chức danh (nguồn không phân loại) | Roy Lacey; T.K. Hemmick; Shengli Huang; Peifeng Liu; Charles Naim; Souvik Paul; Benjamin Schweid; D. Chen; R. Corliss; G. David; D. Firak; M. Mitrankova; Iu. Mitrankov; Ethan Cline
 
 #unit TH (incl. YITP, Simons Center)
 parent: Stony Brook
 topics: TH (incl. YITP, Simons Center)
 url: https://www.physics.stonybrook.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Zohar Komargodski; Ismail Zahed; Zhong-Bo Kang; Ahmed Almheiri; Kazuki Ikeda; Haotian Cao; Fedor K. Popov; Alexander Frenkel; Megan H. McDuffie; Andrey Tarasov; Víctor Martínez-Fernández
+p: Kazuki Ikeda | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3821-2669
+p: Megan H. McDuffie | NCS | https://orcid.org/0009-0004-7635-7513
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zohar Komargodski; Ismail Zahed; Zhong-Bo Kang; Ahmed Almheiri; Haotian Cao; Fedor K. Popov; Alexander Frenkel; Andrey Tarasov; Víctor Martínez-Fernández
 

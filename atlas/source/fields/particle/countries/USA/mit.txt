@@ -7,7 +7,7 @@ research: CMS, LHCb, Neutrino physics (DUNE, MicroBooNE, CUORE, CCM), Nuclear v�
 coverage: limited
 structure: Massachusetts Institute of Technology — Laboratory for Nuclear Science và Center for Theoretical Physics.
 structureUrl: https://lns.mit.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation MIT (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation MIT (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: MIT
@@ -21,7 +21,8 @@ parent: MIT
 topics: LHCb
 url: https://lns.mit.edu/
 src: https://inspirehep.net/literature?q=aff%20%22MIT%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Mike Williams; Michele Atzeni; Anja Beck; Leon David Carus; Matteo Fulghieri; Julián García Pardiñas; Ekaterina Govorkova; Nattapat Muangkod; Kate Abigail Richardson; Sebastian Schmitt; Eluned Smith; Adrian Casais Vidal; Blaise Delaney
+p: Julián García Pardiñas | PD | https://orcid.org/0000-0003-2316-8829
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mike Williams; Michele Atzeni; Anja Beck; Leon David Carus; Matteo Fulghieri; Ekaterina Govorkova; Nattapat Muangkod; Kate Abigail Richardson; Sebastian Schmitt; Eluned Smith; Adrian Casais Vidal; Blaise Delaney
 
 #unit Neutrino physics (DUNE, MicroBooNE, CUORE, CCM)
 parent: MIT
@@ -42,5 +43,6 @@ parent: MIT
 topics: TH (CTP)
 url: https://lns.mit.edu/
 src: https://inspirehep.net/literature?q=aff%20%22MIT%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Jesse Thaler; Krishna Rajagopal; Gonzalo Herrera
+p: Gonzalo Herrera | PD | https://orcid.org/0000-0001-9250-8597
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jesse Thaler; Krishna Rajagopal
 

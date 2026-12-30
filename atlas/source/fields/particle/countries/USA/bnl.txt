@@ -7,49 +7,99 @@ research: MicroBooNE, DUNE, ATLAS, STAR, accelerator physics, theoretical partic
 coverage: limited
 structure: Brookhaven National Laboratory — Physics Department.
 structureUrl: https://www.bnl.gov/physics/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation BNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation BNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit MicroBooNE
 parent: BNL
 topics: MicroBooNE
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Mary Bishai; Wenqiang Gu; Yichen Li; Sergey Martynenko; Xin Qian; Haiwang Yu; Chao Zhang; Jay Hyun Jo; Michael Kirby; Nitish Nayak; Veljko Radeka; Brett Viren; Yousen Zhang; Dmitri Torbunov
+p: Mary Bishai | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-1829-0969
+p: Xin Qian | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7903-7935
+p: Chao Zhang | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-2298-6272
+p: Jay Hyun Jo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4102-3674
+p: Michael Kirby | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-5234-6308
+p: Brett Viren | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4880-6308
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wenqiang Gu; Yichen Li; Sergey Martynenko; Haiwang Yu; Nitish Nayak; Veljko Radeka; Yousen Zhang; Dmitri Torbunov
 
 #unit DUNE
 parent: BNL
 topics: DUNE
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Mateus Carneiro; Milind Diwan; Niccolo Gallice; Shanshan Gao; Diana Méndez; James Stewart; Matteo Vicenzi; Elizabeth Worcester; Matthew Worcester; B. Yu; Amit Bashyal; Douglas Benjamin; Jacob Calcutt; Gabriella Carini; Peter B. Denton; Grzegorz Deptuch; Lingyun Ke; Steve Kettell; Steven Linden; Xuyang Ning; Giovanni Pinaroli; Sergio Rescia; Wei Shi; Shaochun Tang; Karla Tellez Giron Flores; Vladimir Tishchenko; Guang Yang; Jack Fried; M. Potekhin; Manhong Zhao
+p: Milind Diwan | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-7194-5827
+p: Matteo Vicenzi | PD | https://orcid.org/0000-0002-5674-9294
+p: Steven Linden | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0007-5235-3800
+p: Xuyang Ning | PD | https://orcid.org/0009-0002-1072-2157
+p: Giovanni Pinaroli | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0000-6569-8145
+p: Wei Shi | PD | https://orcid.org/0000-0002-8102-9002
+p: Karla Tellez Giron Flores | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0001-6266-1862
+p: Vladimir Tishchenko | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9637-8769
+p: Manhong Zhao | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-7443-7294
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mateus Carneiro; Niccolo Gallice; Shanshan Gao; Diana Méndez; James Stewart; Elizabeth Worcester; Matthew Worcester; B. Yu; Amit Bashyal; Douglas Benjamin; Jacob Calcutt; Gabriella Carini; Peter B. Denton; Grzegorz Deptuch; Lingyun Ke; Steve Kettell; Sergio Rescia; Shaochun Tang; Guang Yang; Jack Fried; M. Potekhin
 
 #unit ATLAS
 parent: BNL
 topics: ATLAS
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hucheng Chen; Haider Abidi; Ketevi Adikle Assamagan; Michael Begel; Liza Brost; Sofia Cella; Gabriele D'Amen; Johannes Elmsheuser; Georgios Iakovidis; Raees Ahmad Khan; Alexei Klimentov; Mounia Laassiri; Ang Li; David Lynn; Hong Ma; Tadashi Maeno; Jamie Nagle; Paul Nilsson; Denis Oliveira Damazio; Dennis Perepelitsa; Marc-Andre Pleier; Srinivasan Rajagopalan; Andrea Sciandra; Punit Sharma; Marcos Vinicius Silva Oliveira; Sahibjeet Singh; Scott Snyder; Peter Alan Steinberg; Stefania Antonia Stucci; R.E. Thornberry; Abraham Tishelman-Charny; Alessandro Tricoli; Alexander Undrus; Iza Veliscek; Christian Weber; Torre Wenaus; Shuwei Ye; Diallo Boye; Viviana Cavaliere; Yeonju Go; Eric Lancon; Hongbin Liu; Sruthy Jyothi Das; Ejiro Naomi Umaka
+p: Michael Begel | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1634-4399
+p: Gabriele D'Amen | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-9742-3709
+p: Raees Ahmad Khan | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0005-8074-6156
+p: Mounia Laassiri | PD | https://orcid.org/0000-0001-7146-4468
+p: Ang Li | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4317-3342
+p: Hong Ma | GS | https://orcid.org/0000-0002-8916-6220
+p: Srinivasan Rajagopalan | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-6543-1520
+p: Andrea Sciandra | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7163-501X
+p: Peter Alan Steinberg | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-5349-8370
+p: R.E. Thornberry | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0006-4037-0972
+p: Abraham Tishelman-Charny | PD | https://orcid.org/0000-0002-7332-5098
+p: Torre Wenaus | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8678-893X
+p: Viviana Cavaliere | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4297-8539
+p: Yeonju Go | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1253-1223
+p: Ejiro Naomi Umaka | PD | https://orcid.org/0000-0001-7725-8227
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hucheng Chen; Haider Abidi; Ketevi Adikle Assamagan; Liza Brost; Sofia Cella; Johannes Elmsheuser; Georgios Iakovidis; Alexei Klimentov; David Lynn; Tadashi Maeno; Jamie Nagle; Paul Nilsson; Denis Oliveira Damazio; Dennis Perepelitsa; Marc-Andre Pleier; Punit Sharma; Marcos Vinicius Silva Oliveira; Sahibjeet Singh; Scott Snyder; Stefania Antonia Stucci; Alessandro Tricoli; Alexander Undrus; Iza Veliscek; Christian Weber; Shuwei Ye; Diallo Boye; Eric Lancon; Hongbin Liu; Sruthy Jyothi Das
 
 #unit STAR
 parent: BNL
 topics: STAR
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Elke-Caroline Aschenauer; W. Christie; Xiaoxuan Chu; Dener De Souza Lemos; James Dunlop; Oleg Eyser; Yuri Fisyak; G. Reis Garcia; Jiangyong Jia; Ankush Reddy Kanuganti; Kolja Kauder; Jihee Kim; Alexander Kiselev; Jeffery Landgraf; Alexei Lebedev; Jeong-Hun Lee; Rongrong Ma; Akio Ogawa; Brian Page; Lijuan Ruan; Prashanth Shanmuganathan; Evgeny Shulga; Aihong Tang; O.D. Tsai; Chun Yuen Tsang; Zhoudunming Tu; Thomas Ullrich; Gene Van Buren; Flemming Videbæk; Jason Webb; Cheuk-Ping Wong; Zhengqiao Zhang; Alexander Jentsch; Jerome Lauret; Prithwish Tribedy; Jan Vanek
+p: Dener De Souza Lemos | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1982-8978
+p: Ankush Reddy Kanuganti | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-0789-1200
+p: Jihee Kim | PD | https://orcid.org/0000-0003-1018-810X
+p: Akio Ogawa | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0000-9659-0196
+p: Zhoudunming Tu | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8784-5134
+p: Thomas Ullrich | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-6196-7368
+p: Gene Van Buren | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8210-3860
+p: Jerome Lauret | GS | https://orcid.org/0000-0002-1758-081X
+p: Prithwish Tribedy | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7654-6021
+p: Jan Vanek | PD | https://orcid.org/0000-0002-3410-038X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elke-Caroline Aschenauer; W. Christie; Xiaoxuan Chu; James Dunlop; Oleg Eyser; Yuri Fisyak; G. Reis Garcia; Jiangyong Jia; Kolja Kauder; Alexander Kiselev; Jeffery Landgraf; Alexei Lebedev; Jeong-Hun Lee; Rongrong Ma; Brian Page; Lijuan Ruan; Prashanth Shanmuganathan; Evgeny Shulga; Aihong Tang; O.D. Tsai; Chun Yuen Tsang; Flemming Videbæk; Jason Webb; Cheuk-Ping Wong; Zhengqiao Zhang; Alexander Jentsch
 
 #unit Accelerator physics
 parent: BNL
 topics: Accelerator science và technology (arXiv physics.acc-ph)
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Georg H. Hoffstaetter; Alexei Blednykh; Derong Xu; William Bergan
+p: Alexei Blednykh | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9391-1820
+pp: Chưa rõ chức danh (nguồn không phân loại) | Georg H. Hoffstaetter; Derong Xu; William Bergan
 
 #unit Theoretical particle physics
 parent: BNL
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Swagato Mukherjee; Fei Yao; João Barata; Xiang Gao; Peter Petreczky; Hooman Davoudiasl; Zhite Yu; Farid Salazar; Shaswat Tiwari; Clara Del Pio; Robert Szafron; Abhay Deshpande; Robert D. Pisarski; Sally Dawson; Peter A. Boyle; Taku Izubuchi; Dmitri E. Kharzeev
+p: Fei Yao | PD | https://orcid.org/0000-0002-7227-0996
+p: Xiang Gao | PD | https://orcid.org/0000-0002-0567-4456
+p: Peter Petreczky | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0285-2066
+p: Shaswat Tiwari | PD | https://orcid.org/0009-0002-5111-8511
+p: Abhay Deshpande | GS | https://orcid.org/0000-0003-3724-4749
+p: Robert D. Pisarski | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7862-4759
+p: Sally Dawson | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-5598-695X
+p: Peter A. Boyle | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-8960-1587
+p: Taku Izubuchi | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-0457-5322
+pp: Chưa rõ chức danh (nguồn không phân loại) | Swagato Mukherjee; João Barata; Hooman Davoudiasl; Zhite Yu; Farid Salazar; Clara Del Pio; Robert Szafron; Dmitri E. Kharzeev
 
 #unit Detector R&D và instrumentation
 parent: BNL
@@ -63,12 +113,15 @@ parent: BNL
 topics: sPHENIX và ePIC
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | R. Nouicer; R.P. Pisani; Christopher Pinkenburg; Jin Huang; Joseph D. Osborn; Andrii Natochii; C.L. Woody; B. Azmoun; A. Bazilevsky; J.S. Haggerty; D.P. Morrison; E. O'Brien; M.L. Purschke; Frank Rathmann; T. Sakaguchi; S.P. Stoll; M. Chiu; E. Mannel
+p: Jin Huang | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-6261-6172
+p: Frank Rathmann | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0824-2103
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Nouicer; R.P. Pisani; Christopher Pinkenburg; Joseph D. Osborn; Andrii Natochii; C.L. Woody; B. Azmoun; A. Bazilevsky; J.S. Haggerty; D.P. Morrison; E. O'Brien; M.L. Purschke; T. Sakaguchi; S.P. Stoll; M. Chiu; E. Mannel
 
 #unit PROSPECT
 parent: BNL
 topics: PROSPECT
 url: https://www.bnl.gov/physics/
 src: https://inspirehep.net/literature?q=aff%20%22BNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Minfang Yeh; R. Rosero
+p: Minfang Yeh | GS | https://orcid.org/0000-0003-2244-0499
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Rosero
 

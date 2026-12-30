@@ -1,0 +1,21 @@
+@city tainan | Tainan | 120.22, 23.0
+@inst National Cheng Kung University (NCKU) — Department of Physics
+city: tainan
+type: university
+url: https://www.phys.ncku.edu.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Cheng Kung University (NCKU) — Department of Physics.
+structureUrl: https://www.phys.ncku.edu.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Theoretical particle physics
+parent: National Cheng Kung University (NCKU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.phys.ncku.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Cheng%20Kung%20University%20physics
+p: I-non Chiu | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5819-6566
+p: Shun-Pei Miao | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-0754-6888
+p: Kwan-Lok Li | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8229-2024
+p: Lupin Chun-Che Lin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4083-9567
+p: Yi-Sheng Huang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-1693-4681

@@ -1,0 +1,26 @@
+@city slp | San Luis Potosí | -100.98, 22.16
+@inst Universidad Autónoma de San Luis Potosí (UASLP) — IF
+city: slp
+type: university
+url: https://www.ifisica.uaslp.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidad Autónoma de San Luis Potosí (UASLP) — IF.
+structureUrl: https://www.ifisica.uaslp.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidad Autónoma de San Luis Potosí (UASLP)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ifisica.uaslp.mx/
+src: https://api.crossref.org/works?query.affiliation=UASLP%20San%20Luis%20Potos%C3%AD%20physics
+p: Victor Miguel Banda Guzmán | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7508-5905
+
+#unit Theoretical particle physics
+parent: Universidad Autónoma de San Luis Potosí (UASLP)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ifisica.uaslp.mx/
+src: https://api.crossref.org/works?query.affiliation=UASLP%20San%20Luis%20Potos%C3%AD%20physics
+p: Rubén Flores-Mendieta | GS | https://orcid.org/0000-0002-3536-3149
+p: Francisco Alberto Torres-Bautista | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-4200-0736
+p: Sergio Alejandro García-Monreal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-4482-4177

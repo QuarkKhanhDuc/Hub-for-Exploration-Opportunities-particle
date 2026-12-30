@@ -6,26 +6,45 @@ research: ALICE và STAR, Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide
 coverage: limited
 structure: University of Houston — Department of Physics.
 structureUrl: https://www.uh.edu/nsm/physics/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Houston (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Houston (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ALICE và STAR
 parent: Houston
 topics: ALICE và STAR
 url: https://www.uh.edu/nsm/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Houston%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Rene Bellwied; Anthony Robert Timmins; Lawrence Pinsky; Adel Bensaoula; Ibrahim Jaser Abualrob; Maria Fernanda Torres Cabrera; Fabio Catalano; Justin Wei Ong Chan; Wenqing Fan; Sabrina Gabrielle Hernandez; Iris Likmeta; Adam Rafa Sharhan; Omar Vazquez Rueda; Adisa Wobogo; Alek Hutson; Marianna Mazzilli; Fernando Antonio Flor; Dhevan Raja Gangadharan; Anjaly Sasikumar Menon; Caleb Broodo; Aranya Giri; Mark C. Harvey; X. Liang; Niseem Magdy; Rutik Manikandhan; Tapan Nayak
+p: Lawrence Pinsky | GS | https://www.uh.edu/nsm/physics/
+p: Adel Bensaoula | NCS | https://orcid.org/0000-0002-5681-2927
+p: Ibrahim Jaser Abualrob | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0009-0005-3519-5631
+p: Fabio Catalano | PD | https://orcid.org/0000-0002-0722-7692
+p: Wenqing Fan | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-0844-3282
+p: Adam Rafa Sharhan | NCS | https://orcid.org/0009-0006-5540-4645
+p: Omar Vazquez Rueda | PD | https://orcid.org/0000-0002-6365-3258
+p: Alek Hutson | GS | https://orcid.org/0009-0008-7787-9304
+p: Dhevan Raja Gangadharan | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8698-3647
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rene Bellwied; Anthony Robert Timmins; Maria Fernanda Torres Cabrera; Justin Wei Ong Chan; Sabrina Gabrielle Hernandez; Iris Likmeta; Adisa Wobogo; Marianna Mazzilli; Fernando Antonio Flor; Anjaly Sasikumar Menon; Caleb Broodo; Aranya Giri; Mark C. Harvey; X. Liang; Niseem Magdy; Rutik Manikandhan; Tapan Nayak
 
 #unit Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide)
 parent: Houston
 topics: Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide)
 url: https://www.uh.edu/nsm/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Houston%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Lisa Koerner; Andrew Lee Renshaw; Daniel Cherdack; E.V. Hungerford; Fatima Abd Alrahman; Akshay Anilkumar; Karim Hassinin; Nathan Hughes; Donnie C. Munford; Lars Walker; Anthony Wood; Casandra Morris; Kristen Dobbs; Tai Huynh; Travis Olson; Muyuan He; Dat Quoc Tran; James Ryan Lesmeister; A. Aduszkiewicz; Daniel Thomas Plog Huff; Alejandro Ramirez; Sanjay Sharma Poudel; Sebastian Torres-Lara
+p: Lisa Koerner | PGS | https://www.uh.edu/nsm/physics/
+p: Daniel Cherdack | PGS | https://www.uh.edu/nsm/physics/
+p: Andrew Lee Renshaw | PGS | https://orcid.org/0000-0003-2913-8057
+p: Nathan Hughes | NCS | https://orcid.org/0009-0005-5932-9702
+p: Muyuan He | PD | https://orcid.org/0000-0001-5303-2506
+p: Dat Quoc Tran | PD | https://orcid.org/0000-0001-6249-3689
+p: Daniel Thomas Plog Huff | PD | https://orcid.org/0009-0008-5502-6220
+p: Alejandro Ramirez | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0005-4953-5916
+pp: Chưa rõ chức danh (nguồn không phân loại) | E.V. Hungerford; Fatima Abd Alrahman; Akshay Anilkumar; Karim Hassinin; Donnie C. Munford; Lars Walker; Anthony Wood; Casandra Morris; Kristen Dobbs; Tai Huynh; Travis Olson; James Ryan Lesmeister; A. Aduszkiewicz; Sanjay Sharma Poudel; Sebastian Torres-Lara
 
 #unit Theoretical particle physics
 parent: Houston
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.uh.edu/nsm/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Houston%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Carlos R. Ordóñez; Volodymyr Vovchenko; Grégoire Pihan; Hitansh Shah; Volodymyr A. Kuznietsov; Lorenzo Formaggio; Gustavo Valdivia-Mera; Nada Eissa
+p: Volodymyr Vovchenko | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2189-4766
+p: Lorenzo Formaggio | NCS | https://orcid.org/0009-0008-1726-0964
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carlos R. Ordóñez; Grégoire Pihan; Hitansh Shah; Volodymyr A. Kuznietsov; Gustavo Valdivia-Mera; Nada Eissa
 

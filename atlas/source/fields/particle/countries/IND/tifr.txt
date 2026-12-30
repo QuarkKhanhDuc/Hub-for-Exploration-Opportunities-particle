@@ -1,0 +1,160 @@
+@city mumbai | Mumbai | 72.88, 19.08
+@inst Tata Institute of Fundamental Research (TIFR)
+city: mumbai
+type: institute
+url: https://www.tifr.res.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Tata Institute of Fundamental Research (TIFR).
+structureUrl: https://www.tifr.res.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit CMS
+parent: Tata Institute of Fundamental Research (TIFR)
+topics: CMS experiment: collider physics, Higgs, electroweak, BSM searches, detector upgrades.
+url: https://www.tifr.res.in/
+src: https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai
+p: Aravind Thacahayath Sugunan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6545-0350
+p: Pranav Keshav Govekar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-7255-9417
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Tata Institute of Fundamental Research (TIFR)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.tifr.res.in/
+src: https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai
+p: Naosad Alam | PD | https://orcid.org/0000-0002-3654-1680
+p: Rishi Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8774-3138
+p: Subrata Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5969-6001
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Tata Institute of Fundamental Research (TIFR)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.tifr.res.in/
+src: https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai
+p: Amol Dighe | GS | https://orcid.org/0000-0001-6639-0951
+p: Aniket Nath | NCS | https://orcid.org/0000-0002-9429-8973
+p: Girish Kulkarni | PGS | https://orcid.org/0000-0001-5829-4716
+p: Monoranjan Guchait | GS | https://orcid.org/0009-0004-0928-7922
+p: Poulami Mondal | PD | https://orcid.org/0000-0002-4164-6057
+p: Pritam Sen | PD | https://orcid.org/0000-0003-0751-5560
+p: Prolay Chanda | PD | https://orcid.org/0000-0002-3940-6062
+p: Rick S. Gupta | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4398-4698
+p: Samik Mitra | PD | https://orcid.org/0000-0002-5730-0376
+p: Siddhartha Karmakar | PD | https://orcid.org/0009-0003-0609-9689
+p: Susobhan Chattopadhyay | NCS | https://orcid.org/0009-0000-2346-2273
+p: Suvam Maharana | PD | https://orcid.org/0000-0001-9313-4064
+p: Tripurari Srivastava | GS | https://orcid.org/0000-0001-6856-9517
+p: B. Hariharan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4496-7163
+p: Basudeb Dasgupta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6714-0014
+p: Dwaipayan Mukherjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-2204-2249
+p: Nabendu Kumar Khan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-7052-3012
+p: Sudip Bhattacharyya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6351-5808
+p: Sulagna Bhattacharya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4034-177X
+p: Tuhin S. Roy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1291-426X
+pp: Chưa rõ chức danh (nguồn không phân loại) | K. Ramesh; M. Rameez; P. Jagadeesan; Rishi Khatri
+
+#unit Detector & Accelerator R&D
+parent: Tata Institute of Fundamental Research (TIFR)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.tifr.res.in/
+src: https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai
+p: Ashoke Sen | GS | https://orcid.org/0000-0003-0449-8312
+p: R. Palit | GS | https://orcid.org/0000-0001-9564-5431
+p: Sayantan Bhattacharya | PD | https://orcid.org/0000-0001-8572-8241
+p: Babli Khatun | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-2463-7423
+p: Debanjan Karan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2105-0951
+p: Omkar Shetye | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-3786-6142
+p: R. Loganayagam | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5240-3077
+pp: Chưa rõ chức danh (nguồn không phân loại) | F. S. Babra
+
+#unit Theoretical particle physics
+parent: Tata Institute of Fundamental Research (TIFR)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.tifr.res.in/
+src: https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai
+p: Abhijit Gadde | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-0784-9616
+p: Abhimanyu Susobhanan | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2820-0931
+p: Achamveedu Gopakumar | GS | https://orcid.org/0000-0003-4274-4369
+p: Ajay Mohan | NCS | https://orcid.org/0009-0003-4015-0062
+p: Ajit Kumar Mehta | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7351-6724
+p: Amiya Mishra | PD | https://orcid.org/0000-0002-2418-3863
+p: Ankur Barsode | NCS | https://orcid.org/0009-0002-3054-7237
+p: Anuj Mishra | NCS | https://orcid.org/0000-0002-2580-2339
+p: Anurag Kaushal | PD | https://orcid.org/0000-0002-9028-4451
+p: Archana Radhakrishnan | PD | https://orcid.org/0000-0001-9357-1360
+p: Ashik H | NCS | https://orcid.org/0009-0008-9113-2936
+p: Avi Wadhwa | NCS | https://orcid.org/0000-0002-6724-0872
+p: B. Das | PGS | https://orcid.org/0000-0002-6133-9820
+p: D. Negi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3513-1177
+p: Gargi Shaw | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4615-8009
+p: Gautam Mandal | GS | https://orcid.org/0000-0002-8065-8931
+p: J. S. Bagla | GS | https://orcid.org/0000-0002-7749-4155
+p: Joydeep Chakravarty | NCS | https://orcid.org/0000-0003-4244-1966
+p: M. V. S. Saketh | PD | https://orcid.org/0000-0003-2777-7891
+p: Muktajyoti Saha | PD | https://orcid.org/0000-0002-7342-3616
+p: Nathan McStay | PD | https://orcid.org/0000-0001-5295-1463
+p: Navdeep Singh Dhindsa | PD | https://orcid.org/0000-0002-3133-6979
+p: Neha Sharma | NCS | https://orcid.org/0009-0005-2928-5411
+p: Nilmani Mathur | GS | https://orcid.org/0000-0003-2422-7317
+p: P. V. Athira | PD | https://orcid.org/0000-0002-8672-2746
+p: Pranaba K. Nayak | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6223-4385
+p: Pratik Rath | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1450-7753
+p: Pravata K. Mohanty | GS | https://orcid.org/0000-0002-3435-7492
+p: Prayush Kumar | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5523-4603
+p: Priyadarshini Pandit | PD | https://orcid.org/0000-0002-5513-8600
+p: R. Prasad | NCS | https://orcid.org/0000-0002-6602-3913
+p: Rajat Raj | NCS | https://orcid.org/0000-0002-9727-3405
+p: Rajesh Gopakumar | GS | https://orcid.org/0000-0003-4944-3403
+p: S. Alam | PGS | https://orcid.org/0000-0002-3757-6359
+p: S. Thorat | NCS | https://orcid.org/0000-0002-9287-7082
+p: Samadrita Mukherjee | PD | https://orcid.org/0000-0002-2373-6614
+p: Samanwaya Mukherjee | PD | https://orcid.org/0000-0002-9055-5784
+p: Sandip P. Trivedi | GS | https://orcid.org/0000-0002-1106-2165
+p: Sarthak Duary | PD | https://orcid.org/0000-0002-4535-3198
+p: Shreyansh S. Dave | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-0717-9037
+p: Sourav Chatterjee | PGS | https://orcid.org/0000-0002-3680-2684
+p: Sriram Akella | NCS | https://orcid.org/0000-0003-1557-8019
+p: Suvodip Mukherjee | PGS | https://orcid.org/0000-0002-3373-5236
+p: A. Kundu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4802-0580
+p: Akash Maurya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-9399-9168
+p: Akashdeep Roy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-1028-6977
+p: Anirban Ganguly | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4716-3347
+p: Chandramouli Chowdhury | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4893-4948
+p: Debsubhra Chakraborty | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5815-4182
+p: Dhruv Sood | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-5555-9723
+p: Diksha Jain | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7405-631X
+p: Eunwoo Lee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-4993-1021
+p: Farman Ullah | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1491-3041
+p: Godwin Martin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-6616-1411
+p: Harshit Rajgadia | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-8685-1734
+p: Indranil Dey | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-2688-972X
+p: Kanhu Kishore Nanda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2802-1896
+p: Kaustubh Singhi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-1062-8567
+p: Koustav N. Maity | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0624-5096
+p: Lalit Pathak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9523-7945
+p: Md. S. R. Laskar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2250-6649
+p: Mrinmoy Basak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8965-0824
+p: Naveen S. Prabhakar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9470-7143
+p: Onkar Parrikar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0435-2217
+p: P. Shanmugapriya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6936-5767
+p: Rahul Metya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-4101-7648
+p: Rajes Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1264-938X
+p: Rishabh Kaushik | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-7616-1835
+p: Ritam Basu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-6281-9390
+p: Rushikesh Suroshe | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-7840-831X
+p: Sanjoy Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-9515-9515
+p: Shivam K. Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2743-7275
+p: Shivansh Tomar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-3080-391X
+p: Siddharth G. Prabhu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6216-8229
+p: Souparna Nath | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-4562-6068
+p: Sourav Bera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-3206-9970
+p: Subhajit Dandapat | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4965-9220
+p: Suprakash Paul | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-4075-7911
+p: Suvrat Raju | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0675-5661
+p: Tuneer Chakraborty | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2365-4723
+p: Upasana Gupta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-4538-402X
+p: V. Nanal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2122-5191
+p: Vaishak Prasad | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6712-2457
+p: Vedant Bhutra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-9517-6430
+p: Vyshakh B. R. | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-3862-6661
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. V. Thomas; A.H. Anupam; B. S. Naidu; S. Pal; S. V. Jadhav; Spenta R. Wadia

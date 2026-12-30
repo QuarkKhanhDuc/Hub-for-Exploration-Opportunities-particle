@@ -1,0 +1,65 @@
+@city campinas | Campinas | -47.06, -22.9
+@inst Universidade Estadual de Campinas (UNICAMP) — IFGW
+city: campinas
+type: university
+url: https://portal.ifi.unicamp.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade Estadual de Campinas (UNICAMP) — IFGW.
+structureUrl: https://portal.ifi.unicamp.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidade Estadual de Campinas (UNICAMP)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://portal.ifi.unicamp.br/
+src: https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics
+p: Giorgio Torrieri | GS | https://orcid.org/0000-0002-0611-766X
+p: Jun Takahashi | GS | https://orcid.org/0000-0002-4091-1779
+p: M. N. Ferreira | GS | https://orcid.org/0000-0003-2802-5296
+p: A. V. Giannini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0123-6472
+p: Kayman J. Gonçalves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9004-2321
+pp: Chưa rõ chức danh (nguồn không phân loại) | D. D. Chinellato
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade Estadual de Campinas (UNICAMP)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://portal.ifi.unicamp.br/
+src: https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics
+p: Adriano Cherchiglia | GS | https://orcid.org/0000-0002-2457-1671
+p: AmirFarzan Esmaeili | PD | https://orcid.org/0000-0002-5960-8868
+p: Ernesto Kemp | GS | https://orcid.org/0000-0001-5311-1300
+p: Leonardo J. Ferreira Leite | NCS | https://orcid.org/0000-0002-4574-9336
+p: O. L. G. Peres | GS | https://orcid.org/0000-0003-2104-8460
+p: Yago Porto | NCS | https://orcid.org/0000-0003-3278-0948
+p: Diego R. Gratieri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3358-2396
+p: E. S. Souza | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4406-2951
+p: Pedro Cunha de Holanda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9852-8900
+p: Pedro Pasquini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1689-442X
+p: R. R. Rossi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9516-1565
+p: Ricardo A. Mosna | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1736-1297
+p: Tiago S. Amancio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-7532-9045
+
+#unit Detector & Accelerator R&D
+parent: Universidade Estadual de Campinas (UNICAMP)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://portal.ifi.unicamp.br/
+src: https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics
+p: Alberto Saa | GS | https://orcid.org/0000-0003-1520-4076
+p: João Paulo M. Pitelli | GS | https://orcid.org/0000-0002-5728-5014
+p: Bruno S. Felipe | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9107-0228
+
+#unit Theoretical particle physics
+parent: Universidade Estadual de Campinas (UNICAMP)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://portal.ifi.unicamp.br/
+src: https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics
+p: A. A. Machado | PGS | https://orcid.org/0000-0003-3769-7991
+p: E. Segreto | PGS | https://orcid.org/0000-0003-3166-5307
+p: Lucas A. M. Rattighieri | NCS | https://orcid.org/0009-0008-9627-6357
+p: Marcos L. W. Basso | PD | https://orcid.org/0000-0001-5456-7772
+p: P. C. Magalhães | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3641-8110
+p: Varese S. Timóteo | GS | https://orcid.org/0000-0003-0873-7309
+p: G. M. Sampaio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6309-322X
+p: Gabriel Rabelo-Soares | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3843-4747
+p: Murilo B. Alves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4356-8248

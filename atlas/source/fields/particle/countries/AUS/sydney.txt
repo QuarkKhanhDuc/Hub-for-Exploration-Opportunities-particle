@@ -1,0 +1,28 @@
+@city sydney | Sydney | 151.21, -33.87
+@inst University of Sydney — School of Physics
+city: sydney
+type: university
+url: https://www.sydney.edu.au/science/schools/school-of-physics.html
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: University of Sydney — School of Physics.
+structureUrl: https://www.sydney.edu.au/science/schools/school-of-physics.html
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: University of Sydney
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.sydney.edu.au/science/schools/school-of-physics.html
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Sydney%20physics
+p: Chiara Lisotti | NCS | https://orcid.org/0009-0009-6062-2083
+p: Ciaran A. J. O’Hare | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3803-9384
+p: Tarak Nath Maity | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1069-6358
+
+#unit Theoretical particle physics
+parent: University of Sydney
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.sydney.edu.au/science/schools/school-of-physics.html
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Sydney%20physics
+p: Archil Kobakhidze | PGS | https://orcid.org/0000-0001-7931-7921
+p: Céline Bœhm | GS | https://orcid.org/0000-0002-5074-9998
+p: Otari Sakhelashvili | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0547-3600

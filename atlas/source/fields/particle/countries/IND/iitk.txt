@@ -1,0 +1,61 @@
+@city kanpur | Kanpur | 80.33, 26.45
+@inst Indian Institute of Technology Kanpur (IIT Kanpur)
+city: kanpur
+type: university
+url: https://www.iitk.ac.in/phy/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Technology Kanpur (IIT Kanpur).
+structureUrl: https://www.iitk.ac.in/phy/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Indian Institute of Technology Kanpur (IIT Kanpur)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.iitk.ac.in/phy/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics
+p: Arjun Bagchi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6481-5933
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Indian Institute of Technology Kanpur (IIT Kanpur)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.iitk.ac.in/phy/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics
+p: Debashis Pachhar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6387-0941
+p: Debtosh Chowdhury | PGS | https://orcid.org/0000-0002-4302-7356
+p: Arpan Hait | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7540-0111
+p: Md Sariful Islam | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-7174-7369
+p: Sudipta Show | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0436-6483
+
+#unit Theoretical particle physics
+parent: Indian Institute of Technology Kanpur (IIT Kanpur)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.iitk.ac.in/phy/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics
+p: Amartya Saha | NCS | https://orcid.org/0000-0002-4576-6208
+p: Bheemsehan Gurjar | NCS | https://orcid.org/0000-0001-7388-3455
+p: Debanjan Balui | NCS | https://orcid.org/0009-0007-0917-2078
+p: Debmalya Dey | NCS | https://orcid.org/0009-0004-7475-9850
+p: Deepanshu Bisht | NCS | https://orcid.org/0009-0009-7047-773X
+p: Dipankar Chakrabarti | GS | https://orcid.org/0000-0002-0558-3132
+p: Gautam Sengupta | GS | https://orcid.org/0000-0002-1118-6926
+p: Kaushik Bhattacharya | PGS | https://orcid.org/0000-0002-2014-551X
+p: Nilay Kundu | PGS | https://orcid.org/0000-0003-2070-6257
+p: Prateksh Dhivakar | NCS | https://orcid.org/0000-0002-4209-846X
+p: Pushkar Soni | NCS | https://orcid.org/0009-0001-8514-0859
+p: Ritwika Ghoshal | NCS | https://orcid.org/0009-0001-1651-0457
+p: Sabyasachi Chakraborty | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5356-7607
+p: Sabyasachi Maulik | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4132-2666
+p: Sachin Grover | PD | https://orcid.org/0000-0001-8309-3588
+p: Saikat Mondal | NCS | https://orcid.org/0000-0002-1645-1477
+p: Sharang Rajesh Iyer | NCS | https://orcid.org/0000-0001-5080-3117
+p: Subrata Samanta | NCS | https://orcid.org/0000-0002-9256-7762
+p: Supratik Biswas | NCS | https://orcid.org/0009-0000-9313-1752
+p: Tisa Biswas | PD | https://orcid.org/0000-0001-5034-2680
+p: Ankit Anand | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8832-3212
+p: Arkachur Bhattacharya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-3153-6470
+p: Debanjan Debnath | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-5341-2506
+p: Debarshi Basu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3315-2708
+p: Himanshu Chourasiya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2774-7660
+p: Joydeep Chakrabortty | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8709-916X
+p: Shibam Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2733-7603

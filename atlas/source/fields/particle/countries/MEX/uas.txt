@@ -1,0 +1,37 @@
+@city culiacan | Culiacán | -107.39, 24.81
+@inst Universidad Autónoma de Sinaloa (UAS) — FCFM
+city: culiacan
+type: university
+url: https://www.uas.edu.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidad Autónoma de Sinaloa (UAS) — FCFM.
+structureUrl: https://www.uas.edu.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidad Autónoma de Sinaloa (UAS)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.uas.edu.mx/
+src: https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics
+p: Isabel Domínguez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6831-3159
+
+#unit Detector & Accelerator R&D
+parent: Universidad Autónoma de Sinaloa (UAS)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.uas.edu.mx/
+src: https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics
+p: Roger J. Hernández-Pinto | GS | https://orcid.org/0000-0003-1516-6524
+
+#unit Theoretical particle physics
+parent: Universidad Autónoma de Sinaloa (UAS)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.uas.edu.mx/
+src: https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics
+p: C. A. Valerio-Lizarraga | GS | https://orcid.org/0000-0002-1316-3576
+p: J. P. Uribe-Ramírez | NCS | https://orcid.org/0009-0001-7095-1667
+p: M. A. Pérez de León | GS | https://orcid.org/0000-0003-3708-8109
+p: M. A. Ramírez-Garrido | NCS | https://orcid.org/0009-0007-5675-6359
+p: J. A. Alvarado-Morales | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-1450-6936
+p: M. C. Díaz-Lucas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-5166-4240
+p: Selomit Ramírez-Uribe | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3875-4951

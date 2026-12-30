@@ -6,7 +6,7 @@ research: ATLAS, TH (CCPP).
 coverage: limited
 structure: New York University — Center for Cosmology and Particle Physics.
 structureUrl: https://physics.as.nyu.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation NYU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation NYU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: NYU
@@ -20,5 +20,15 @@ parent: NYU
 topics: TH (CCPP)
 url: https://physics.as.nyu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22NYU%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Neal Weiner; Massimo Porrati; Matthew Kleban; Gaston Giribet; Monica Pate; Grant N. Remmen; Subir Sachdev; Luis A. Anchordoqui; Marius Kongsore; Yifan Wang; Joshua N. Benabou; Shadi Ali Ahmad; Ahmed Almheiri; Cameron Norton; Oleksandr Diatlyk; Anna M. Suliga; Qianshu Lu; Hannah Banks
+p: Neal Weiner | GS | https://cosmo.nyu.edu/index.php/people/
+p: Massimo Porrati | GS | https://cosmo.nyu.edu/index.php/people/
+p: Matthew Kleban | GS | https://cosmo.nyu.edu/index.php/people/
+p: Monica Pate | Trợ lý giáo sư | https://cosmo.nyu.edu/index.php/people/
+p: Yifan Wang | Trợ lý giáo sư | https://cosmo.nyu.edu/index.php/people/
+p: Shadi Ali Ahmad | NCS | https://cosmo.nyu.edu/index.php/people/
+p: Cameron Norton | NCS | https://cosmo.nyu.edu/index.php/people/
+p: Oleksandr Diatlyk | NCS | https://cosmo.nyu.edu/index.php/people/
+p: Qianshu Lu | PD | https://cosmo.nyu.edu/index.php/people/
+p: Hannah Banks | PD | https://cosmo.nyu.edu/index.php/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gaston Giribet; Grant N. Remmen; Subir Sachdev; Luis A. Anchordoqui; Marius Kongsore; Joshua N. Benabou; Ahmed Almheiri; Anna M. Suliga
 

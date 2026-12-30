@@ -1,0 +1,1920 @@
+{
+ "cities": [
+  {
+   "id": "rio",
+   "city": "Rio de Janeiro",
+   "coordinates": [
+    -43.22,
+    -22.9
+   ],
+   "institutions": [
+    {
+     "name": "CBPF — Centro Brasileiro de Pesquisas Físicas",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.gov.br/cbpf/",
+     "coverage": "limited",
+     "structure": "CBPF — Centro Brasileiro de Pesquisas Físicas.",
+     "structureUrl": "https://www.gov.br/cbpf/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CBPF",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.gov.br/cbpf/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Raissa F. P. Mendes",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4071-7316"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CBPF",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.gov.br/cbpf/",
+       "researchers": {
+        "people": [
+         {
+          "name": "José A. Helayël-Neto",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8310-518X"
+         },
+         {
+          "name": "Philipe De Fabritiis",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-5455-6889"
+         },
+         {
+          "name": "I. Roditi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2363-5626"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CBPF",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.gov.br/cbpf/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amanda Guerrieri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3304-8372"
+         },
+         {
+          "name": "Davi C. Rodrigues",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1683-5443"
+         },
+         {
+          "name": "Felipe T. Falciano",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2263-1252"
+         },
+         {
+          "name": "J. C. Rodríguez-Ramírez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-9980-5973"
+         },
+         {
+          "name": "José C. Jiménez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-7535-4060"
+         },
+         {
+          "name": "Juan M. Z. Pretel",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0883-3851"
+         },
+         {
+          "name": "Marc Casals",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8914-4072"
+         },
+         {
+          "name": "Mauricio Hippert",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-5802-3908"
+         },
+         {
+          "name": "U. Ribeiro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-7826-3682"
+         },
+         {
+          "name": "Vanessa N. Xavier",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-4651-6382"
+         },
+         {
+          "name": "C. R. Bom",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4383-2969"
+         },
+         {
+          "name": "Nelson Pinto-Neto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6713-5290"
+         },
+         {
+          "name": "Rodrigo F. Pinheiro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-0026-5723"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidade do Estado do Rio de Janeiro (UERJ)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.fisica.uerj.br/",
+     "coverage": "limited",
+     "structure": "Universidade do Estado do Rio de Janeiro (UERJ).",
+     "structureUrl": "https://www.fisica.uerj.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade do Estado do Rio de Janeiro (UERJ)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.fisica.uerj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "F. M. Guedes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-1455-0845"
+         },
+         {
+          "name": "Letícia F. Palhares",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-3290-8358"
+         },
+         {
+          "name": "M. S. Guimaraes",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0057-148X"
+         },
+         {
+          "name": "S. P. Sorella",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6051-6960"
+         },
+         {
+          "name": "William R. Tavares",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6145-3391"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UERJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade do Estado do Rio de Janeiro (UERJ)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.fisica.uerj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno W. Mintz",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2097-4668"
+         },
+         {
+          "name": "Enrique Arias",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5064-8401"
+         },
+         {
+          "name": "Gustavo S. Vicente",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0002-5025-3642"
+         },
+         {
+          "name": "J. Rangel",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7649-6725"
+         },
+         {
+          "name": "Lucas G. Câmara",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0002-8635-4979"
+         },
+         {
+          "name": "Rudnei O. Ramos",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8781-4928"
+         },
+         {
+          "name": "V. E. R. Lemes",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9312-6029"
+         },
+         {
+          "name": "H. P. de Oliveira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1996-5016"
+         },
+         {
+          "name": "J. G. A. Caribé",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7418-5149"
+         },
+         {
+          "name": "Rodrigo Maier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0706-4595"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UERJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidade Federal do Rio de Janeiro (UFRJ) — Instituto de Física",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.if.ufrj.br/",
+     "coverage": "limited",
+     "structure": "Universidade Federal do Rio de Janeiro (UFRJ) — Instituto de Física.",
+     "structureUrl": "https://www.if.ufrj.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio de Janeiro (UFRJ)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.if.ufrj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C. E. Aguiar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6890-3519"
+         },
+         {
+          "name": "L. F. Canto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3030-6572"
+         },
+         {
+          "name": "Nelson R. F. Braga",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9487-6817"
+         },
+         {
+          "name": "Alexsandre L. Ferreira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4996-6503"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio de Janeiro (UFRJ)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.if.ufrj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alfonso Ballon-Bayona",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5237-3456"
+         },
+         {
+          "name": "João R. T. de Mello Neto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3234-6634"
+         },
+         {
+          "name": "Sarah Soares Sippert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-7468-8591"
+         },
+         {
+          "name": "Rogerio M. de Almeida",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3104-2724"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio de Janeiro (UFRJ)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.if.ufrj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Augusto Domingues Zarro",
+          "role": "Giảng viên (chưa xác nhận hướng dẫn TS)",
+          "url": "https://orcid.org/0000-0002-4357-5168"
+         },
+         {
+          "name": "Eduardo S. Fraga",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5340-156X"
+         },
+         {
+          "name": "J.M. Seixas",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5148-7363"
+         },
+         {
+          "name": "N.N. Moura Junior",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0003-0828-6085"
+         },
+         {
+          "name": "Osvaldo Ferreira",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6711-8308"
+         },
+         {
+          "name": "G. F. de Carvalho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio de Janeiro (UFRJ)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.if.ufrj.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Cortesi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0620-136X"
+         },
+         {
+          "name": "Ayrton Nascimento",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0009-0004-3119-8758"
+         },
+         {
+          "name": "Fabiano F. Santos",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5473-8797"
+         },
+         {
+          "name": "Gabriel Camacho de Pinho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-9323-7933"
+         },
+         {
+          "name": "Henrique Boschi-Filho",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5569-3372"
+         },
+         {
+          "name": "João C. Lobato",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-8339-6108"
+         },
+         {
+          "name": "Maurício O. Calvão",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1748-1731"
+         },
+         {
+          "name": "Ribamar R. R. Reis",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1339-2106"
+         },
+         {
+          "name": "S. R. Souza",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2145-5197"
+         },
+         {
+          "name": "Takeshi Kodama",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7718-9874"
+         },
+         {
+          "name": "Thales Azevedo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0007-6195-4798"
+         },
+         {
+          "name": "Thiago S. Pereira",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-6479-364X"
+         },
+         {
+          "name": "William S. Cunha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-6129-7998"
+         },
+         {
+          "name": "Yan F. Ferreira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1311-7078"
+         },
+         {
+          "name": "Yara do Amaral Coutinho",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-1798-7230"
+         },
+         {
+          "name": "Leonardo Pazito",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-9814-9886"
+         },
+         {
+          "name": "Pedro Nogarolli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4635-1055"
+         },
+         {
+          "name": "Rafael A. Costa-Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1809-739X"
+         },
+         {
+          "name": "Úrsula Fonseca",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-9449-8080"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "santoandre",
+   "city": "Santo André (ABC)",
+   "coordinates": [
+    -46.53,
+    -23.66
+   ],
+   "institutions": [
+    {
+     "name": "Universidade Federal do ABC (UFABC)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ufabc.edu.br/",
+     "coverage": "limited",
+     "structure": "Universidade Federal do ABC (UFABC).",
+     "structureUrl": "https://www.ufabc.edu.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do ABC (UFABC)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ufabc.edu.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Germán Lugones",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2978-8079"
+         },
+         {
+          "name": "Maximiliano Ujevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2869-4449"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do ABC (UFABC)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ufabc.edu.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alex G. Dias",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4882-938X"
+         },
+         {
+          "name": "Alexander Zhidenko",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6838-3309"
+         },
+         {
+          "name": "C. A. Moura",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7991-9025"
+         },
+         {
+          "name": "Chee Sheng Fong",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7693-6057"
+         },
+         {
+          "name": "Ronaldo S. S. Vieira",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0995-1385"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do ABC (UFABC)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.ufabc.edu.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "André G. S. Landulfo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3717-4966"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do ABC (UFABC)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ufabc.edu.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alan Maciel",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1919-2140"
+         },
+         {
+          "name": "Alexandre Alves",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2454-7874"
+         },
+         {
+          "name": "Camila Ramos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-1267-2202"
+         },
+         {
+          "name": "Celso C. Nishi",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8109-4509"
+         },
+         {
+          "name": "Dmitri Vassilevich",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2894-4121"
+         },
+         {
+          "name": "E. L. F. de Lima",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-5684-5064"
+         },
+         {
+          "name": "G. Teruya",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-5909-4905"
+         },
+         {
+          "name": "Gustavo H. S. Alves",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-7483-3394"
+         },
+         {
+          "name": "J. P. A. Paula",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-5595-8810"
+         },
+         {
+          "name": "Rodrigo Fresneda",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1512-0799"
+         },
+         {
+          "name": "Sergio Manuel Cubides Pérez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1992-1673"
+         },
+         {
+          "name": "Vilson T. Zanchin",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8499-1515"
+         },
+         {
+          "name": "Vladislav G. Kupriyanov",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0105-8418"
+         },
+         {
+          "name": "Diego S. V. Gonçalves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7815-1499"
+         },
+         {
+          "name": "Felipe Portales-Oliva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2593-3734"
+         },
+         {
+          "name": "Geovanna Yamanaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-0595-0395"
+         },
+         {
+          "name": "Hengameh R. Dehkordi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1738-3373"
+         },
+         {
+          "name": "João Paulo Cavalcante",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1094-9132"
+         },
+         {
+          "name": "Lucas Tobias de Paula",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-1192-3532"
+         },
+         {
+          "name": "Lucas de Souza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6147-5056"
+         },
+         {
+          "name": "Maurício Richartz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5190-469X"
+         },
+         {
+          "name": "Pedro Henrique Croti Siqueira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5411-6859"
+         },
+         {
+          "name": "R. E. A. Bringas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1134-6277"
+         },
+         {
+          "name": "Sergio Barbosa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-0644-4790"
+         },
+         {
+          "name": "Willians Barreto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9750-2637"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "belohorizonte",
+   "city": "Belo Horizonte",
+   "coordinates": [
+    -43.94,
+    -19.92
+   ],
+   "institutions": [
+    {
+     "name": "Universidade Federal de Minas Gerais (UFMG) — Departamento de Física",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.fisica.ufmg.br/",
+     "coverage": "limited",
+     "structure": "Universidade Federal de Minas Gerais (UFMG) — Departamento de Física.",
+     "structureUrl": "https://www.fisica.ufmg.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal de Minas Gerais (UFMG)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.fisica.ufmg.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruce L. Sánchez-Vega",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6735-5813"
+         },
+         {
+          "name": "Bruno A. Couto e Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4357-0786"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal de Minas Gerais (UFMG)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.fisica.ufmg.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. B. Pavan",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-0487-0690"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal de Minas Gerais (UFMG)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.fisica.ufmg.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Beatriz M. D. Sena",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-2387-4361"
+         },
+         {
+          "name": "Gláuber C. Dorsch",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6177-366X"
+         },
+         {
+          "name": "Luiz L. Lopes",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0982-9774"
+         },
+         {
+          "name": "Nelson Yokomizo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0732-8733"
+         },
+         {
+          "name": "Giovanna F. do Valle",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-3791-1153"
+         },
+         {
+          "name": "L. S. Lima",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3011-9171"
+         },
+         {
+          "name": "Lucas M. V. Montese",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-4503-7329"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "portoalegre",
+   "city": "Porto Alegre",
+   "coordinates": [
+    -51.22,
+    -30.03
+   ],
+   "institutions": [
+    {
+     "name": "Universidade Federal do Rio Grande do Sul (UFRGS) — IF",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.if.ufrgs.br/",
+     "coverage": "limited",
+     "structure": "Universidade Federal do Rio Grande do Sul (UFRGS) — IF.",
+     "structureUrl": "https://www.if.ufrgs.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio Grande do Sul (UFRGS)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.if.ufrgs.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel Moyses",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-0910-5953"
+         },
+         {
+          "name": "Rafael C. Nunes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8432-5616"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio Grande do Sul (UFRGS)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.if.ufrgs.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Artur Ladeira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7176-3064"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio Grande do Sul (UFRGS)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.if.ufrgs.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. D. B. Fontana",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8835-7447"
+         },
+         {
+          "name": "Ricardo L. S. Farias",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4461-7494"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Federal do Rio Grande do Sul (UFRGS)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.if.ufrgs.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Angela Foerster",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6486-4164"
+         },
+         {
+          "name": "Cesar A. Bernardes",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-5790-9563"
+         },
+         {
+          "name": "Emanuelly Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-3798-1643"
+         },
+         {
+          "name": "M. V. T. Machado",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2821-8266"
+         },
+         {
+          "name": "Marcia Tenser",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2275-8774"
+         },
+         {
+          "name": "Mateus Scherer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-1602-7172"
+         },
+         {
+          "name": "E. G. S. Luna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0134-2638"
+         },
+         {
+          "name": "Gabriel Hartmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-3655-1482"
+         },
+         {
+          "name": "Miguel A. Sabogal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9109-9442"
+         },
+         {
+          "name": "Rodrigo Fraga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-7717-4693"
+         },
+         {
+          "name": "T. V. Iser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-7268-3343"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "campinas",
+   "city": "Campinas",
+   "coordinates": [
+    -47.06,
+    -22.9
+   ],
+   "institutions": [
+    {
+     "name": "Universidade Estadual de Campinas (UNICAMP) — IFGW",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://portal.ifi.unicamp.br/",
+     "coverage": "limited",
+     "structure": "Universidade Estadual de Campinas (UNICAMP) — IFGW.",
+     "structureUrl": "https://portal.ifi.unicamp.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Estadual de Campinas (UNICAMP)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://portal.ifi.unicamp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giorgio Torrieri",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0611-766X"
+         },
+         {
+          "name": "Jun Takahashi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4091-1779"
+         },
+         {
+          "name": "M. N. Ferreira",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2802-5296"
+         },
+         {
+          "name": "A. V. Giannini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0123-6472"
+         },
+         {
+          "name": "Kayman J. Gonçalves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9004-2321"
+         },
+         {
+          "name": "D. D. Chinellato",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Estadual de Campinas (UNICAMP)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://portal.ifi.unicamp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adriano Cherchiglia",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2457-1671"
+         },
+         {
+          "name": "AmirFarzan Esmaeili",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5960-8868"
+         },
+         {
+          "name": "Ernesto Kemp",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5311-1300"
+         },
+         {
+          "name": "Leonardo J. Ferreira Leite",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4574-9336"
+         },
+         {
+          "name": "O. L. G. Peres",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2104-8460"
+         },
+         {
+          "name": "Yago Porto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-3278-0948"
+         },
+         {
+          "name": "Diego R. Gratieri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3358-2396"
+         },
+         {
+          "name": "E. S. Souza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4406-2951"
+         },
+         {
+          "name": "Pedro Cunha de Holanda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9852-8900"
+         },
+         {
+          "name": "Pedro Pasquini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1689-442X"
+         },
+         {
+          "name": "R. R. Rossi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9516-1565"
+         },
+         {
+          "name": "Ricardo A. Mosna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1736-1297"
+         },
+         {
+          "name": "Tiago S. Amancio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-7532-9045"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Estadual de Campinas (UNICAMP)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://portal.ifi.unicamp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Saa",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1520-4076"
+         },
+         {
+          "name": "João Paulo M. Pitelli",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5728-5014"
+         },
+         {
+          "name": "Bruno S. Felipe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9107-0228"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade Estadual de Campinas (UNICAMP)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://portal.ifi.unicamp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. A. Machado",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-3769-7991"
+         },
+         {
+          "name": "E. Segreto",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-3166-5307"
+         },
+         {
+          "name": "Lucas A. M. Rattighieri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-9627-6357"
+         },
+         {
+          "name": "Marcos L. W. Basso",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5456-7772"
+         },
+         {
+          "name": "P. C. Magalhães",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-3641-8110"
+         },
+         {
+          "name": "Varese S. Timóteo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0873-7309"
+         },
+         {
+          "name": "G. M. Sampaio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6309-322X"
+         },
+         {
+          "name": "Gabriel Rabelo-Soares",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3843-4747"
+         },
+         {
+          "name": "Murilo B. Alves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4356-8248"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNICAMP%20Campinas%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "saopaulo",
+   "city": "São Paulo",
+   "coordinates": [
+    -46.73,
+    -23.56
+   ],
+   "institutions": [
+    {
+     "name": "IFT-UNESP — Instituto de Física Teórica",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ift.unesp.br/",
+     "coverage": "limited",
+     "structure": "IFT-UNESP — Instituto de Física Teórica.",
+     "structureUrl": "https://www.ift.unesp.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFT-UNESP",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ift.unesp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno El-Bennich",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7050-0148"
+         },
+         {
+          "name": "Felipe F. Fanchini",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-3297-905X"
+         },
+         {
+          "name": "Gabriel Menezes",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7838-3759"
+         },
+         {
+          "name": "Gastão Krein",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1713-8578"
+         },
+         {
+          "name": "Horatiu Nastase",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9383-6047"
+         },
+         {
+          "name": "P. Meert",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0245-2441"
+         },
+         {
+          "name": "Riccardo Sturani",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2157-4401"
+         },
+         {
+          "name": "Rodrigo S. Pitombo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7573-1551"
+         },
+         {
+          "name": "S. H. Pereira",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9471-583X"
+         },
+         {
+          "name": "Samim Akhtar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0038-3924"
+         },
+         {
+          "name": "Sandra S. Padula",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3071-0559"
+         },
+         {
+          "name": "Andrés Anabalón",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-9438-6750"
+         },
+         {
+          "name": "Connor Behan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2244-6391"
+         },
+         {
+          "name": "Eggon Viana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2758-9965"
+         },
+         {
+          "name": "J. F. Jesus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0917-5216"
+         },
+         {
+          "name": "Leonardo Pipolo de Gioia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4149-1718"
+         },
+         {
+          "name": "Marcelo dos Santos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3315-5888"
+         },
+         {
+          "name": "Matheus Cravo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9795-1256"
+         },
+         {
+          "name": "Nathan Berkovits",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5603-1127"
+         },
+         {
+          "name": "Pedro Vieira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4084-3737"
+         },
+         {
+          "name": "Roberto Correa da Silveira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9676-7326"
+         },
+         {
+          "name": "Sylvain Fichet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9093-1914"
+         },
+         {
+          "name": "Ulisses M. Portugal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3587-267X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IFT%20UNESP%20S%C3%A3o%20Paulo"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidade de São Paulo (USP) — Instituto de Física",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://portal.if.usp.br/",
+     "coverage": "limited",
+     "structure": "Universidade de São Paulo (USP) — Instituto de Física.",
+     "structureUrl": "https://portal.if.usp.br/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de São Paulo (USP)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://portal.if.usp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elcio Abdalla",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9814-1690"
+         },
+         {
+          "name": "Fernando S. Navarra",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8250-1671"
+         },
+         {
+          "name": "Frédérique Grassi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0932-5998"
+         },
+         {
+          "name": "J. A. S. Lima",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5426-3197"
+         },
+         {
+          "name": "Jonas P. Pereira",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-9385-5176"
+         },
+         {
+          "name": "Jorge E. Horvath",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4089-3440"
+         },
+         {
+          "name": "Kai Lin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9631-3586"
+         },
+         {
+          "name": "L. R. Gasques",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-0963-1816"
+         },
+         {
+          "name": "Matthew Luzum",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-0367-7055"
+         },
+         {
+          "name": "V. Scarduelli",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-9993-0659"
+         },
+         {
+          "name": "W. A. Y. Hatano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4650-3098"
+         },
+         {
+          "name": "A. Martínez Torres",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3656-5834"
+         },
+         {
+          "name": "Ana Julia Mizher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9502-9815"
+         },
+         {
+          "name": "F. C. Sobrinho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4138-6790"
+         },
+         {
+          "name": "J. K. L. Chaves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6070-7997"
+         },
+         {
+          "name": "L. C. Chamon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9624-0882"
+         },
+         {
+          "name": "L. F. Araújo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1749-8354"
+         },
+         {
+          "name": "L. M. Abreu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7408-1913"
+         },
+         {
+          "name": "L. M. Martinis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3815-2052"
+         },
+         {
+          "name": "Marcelo Gameiro Munhoz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3695-3180"
+         },
+         {
+          "name": "Thiago S. Domingues",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6756-8600"
+         },
+         {
+          "name": "Wei-Liang Qian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3450-1984"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de São Paulo (USP)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://portal.if.usp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aion Viana",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-9253-1850"
+         },
+         {
+          "name": "Ana Luisa Foguel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4130-1200"
+         },
+         {
+          "name": "Disha Bhatia",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8758-8799"
+         },
+         {
+          "name": "Luighi P. S. Leal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4786-8013"
+         },
+         {
+          "name": "Pedro Dedin Neto",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1831-3801"
+         },
+         {
+          "name": "Renata Zukanovich Funchal",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6749-0022"
+         },
+         {
+          "name": "Gabriel M. Salla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4283-6637"
+         },
+         {
+          "name": "Gustavo F. S. Alves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8269-5365"
+         },
+         {
+          "name": "Igor Reis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0771-3332"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de São Paulo (USP)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://portal.if.usp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bertha Cuadros-Melgar",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-8111-2431"
+         },
+         {
+          "name": "C. Molina",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2916-4415"
+         },
+         {
+          "name": "João C. A. Barata",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8576-4939"
+         },
+         {
+          "name": "Daniel A. T. Vanzella",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2512-1290"
+         },
+         {
+          "name": "Victor Hugo M. Ramos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1763-8663"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de São Paulo (USP)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://portal.if.usp.br/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Lépine-Szily",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6640-8824"
+         },
+         {
+          "name": "A. S. de Jesus",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4749-9107"
+         },
+         {
+          "name": "Andre Lessa",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5251-7891"
+         },
+         {
+          "name": "Eduardo Casali",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5840-6498"
+         },
+         {
+          "name": "Elisabete M. de Gouveia Dal Pino",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8058-4752"
+         },
+         {
+          "name": "J. R. B. Oliveira",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1362-7382"
+         },
+         {
+          "name": "K. C. C. Pires",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7966-2570"
+         },
+         {
+          "name": "Luiz A. Ferreira",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3679-4722"
+         },
+         {
+          "name": "O. C. B. Santos",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0516-6953"
+         },
+         {
+          "name": "Oscar J. P. Éboli",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4107-6012"
+         },
+         {
+          "name": "Parth Bambhaniya",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8424-3357"
+         },
+         {
+          "name": "Paulo A. Faria da Veiga",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0739-069X"
+         },
+         {
+          "name": "R. Lichtenthäler Filho",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8317-2630"
+         },
+         {
+          "name": "Rafiqul Rahaman",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3907-829X"
+         },
+         {
+          "name": "Riccardo Giordana Pozzi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-3297-3347"
+         },
+         {
+          "name": "S. Martins-Filho",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4195-2713"
+         },
+         {
+          "name": "T. L. Campos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6417-8367"
+         },
+         {
+          "name": "A. S. Serra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7631-8803"
+         },
+         {
+          "name": "B. P. Monteiro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7721-9313"
+         },
+         {
+          "name": "D. Apolonio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-9421-7742"
+         },
+         {
+          "name": "Diogo Boito",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4426-7984"
+         },
+         {
+          "name": "F. R. Loureiro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4532-5963"
+         },
+         {
+          "name": "F. T. Brandt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7873-7684"
+         },
+         {
+          "name": "G. S. Gonçalves",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2681-2257"
+         },
+         {
+          "name": "H. F. G. Arruda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2685-0674"
+         },
+         {
+          "name": "Henrique Malavazzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7676-825X"
+         },
+         {
+          "name": "L. R. Livramento",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0228-388X"
+         },
+         {
+          "name": "M. Gomes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8892-0749"
+         },
+         {
+          "name": "Matheus Martines",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4106-4882"
+         },
+         {
+          "name": "S. D. Olorunfunmi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1116-7995"
+         },
+         {
+          "name": "U. Umbelino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1867-6319"
+         },
+         {
+          "name": "Yuri N. Lima",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8560-5222"
+         },
+         {
+          "name": "A. J. da Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+         },
+         {
+          "name": "J. Frenkel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BRA",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.sbfisica.org.br/"
+}

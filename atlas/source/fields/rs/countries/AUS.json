@@ -1,197 +1,288 @@
 {
- "cities": [
-  {
-   "id": "sydney",
-   "city": "Sydney",
-   "coordinates": [
-    151.21,
-    -33.87
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "UNSW Sydney — Surveying and Geospatial Engineering (SAGE)",
-     "type": "university",
-     "research": "Viễn thám, LiDAR, SAR, GNSS, đo đạc và kỹ thuật địa không gian (GIS).",
-     "url": "https://www.unsw.edu.au/engineering/sage/our-people",
-     "coverage": "full",
-     "structure": "Nhóm Đo đạc và Kỹ thuật Địa không gian (SAGE), Khoa Kỹ thuật Xây dựng và Môi trường, UNSW Sydney.",
-     "structureUrl": "https://www.unsw.edu.au/engineering/sage/our-people",
-     "scopeNote": "Trích xuất trực tiếp từ unsw.edu.au/engineering/sage/our-people (giữ giảng viên/nghiên cứu viên và nghiên cứu sinh HDR; loại Emeritus, Honorary và Professional Officer).",
-     "units": [
-      {
-       "name": "SAGE Academic Staff",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Viễn thám, LiDAR, SAR, GNSS và địa không gian.",
-       "url": "https://www.unsw.edu.au/engineering/sage/our-people",
-       "researchers": {
-        "people": [
-         {
-          "name": "Linlin Ge",
-          "role": "Giáo sư (Professor)",
-          "url": "https://www.unsw.edu.au/staff/linlin-ge"
-         },
-         {
-          "name": "Samsung Lim",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.unsw.edu.au/staff/samsung-lim"
-         },
-         {
-          "name": "Jinling Wang",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.unsw.edu.au/staff/jinling-wang"
-         },
-         {
-          "name": "Craig Roberts",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.unsw.edu.au/staff/craig-roberts"
-         },
-         {
-          "name": "Yi Liu",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.unsw.edu.au/staff/yi-liu"
-         },
-         {
-          "name": "Mohsen Kalantari",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://www.unsw.edu.au/staff/mohsen-kalantari"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.unsw.edu.au/engineering/sage/our-people"
-        ],
-        "note": "",
-        "checked": "2026-12-28"
-       }
-      },
-      {
-       "name": "SAGE HDR / PhD Researchers",
-       "kind": "Nghiên cứu sinh",
-       "parent": "",
-       "topics": "Các đề tài tiến sĩ về viễn thám, định vị và địa không gian.",
-       "url": "https://www.unsw.edu.au/engineering/sage/our-people",
-       "researchers": {
-        "people": [
-         {
-          "name": "Donglin Chen",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Shuhan Liu",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Yunhao Wu",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Carl Wang",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Shady Abduljawad",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Shokoufeh Farhadi",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Pavan Godu",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Jiacheng Liu",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Zhu, Hongbo",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Victoria Murrant",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Hashani A. Abeygunasekara",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Jidnyasa Patil",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Atalay Muluneh",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Song, Zimu",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Jindal, Mehak",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Sheng, Ziheng",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Bai, Ting",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Cui, Can",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Zuo, Dunren",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         },
-         {
-          "name": "Alqurashi, Khalid",
-          "role": "Nghiên cứu sinh (PhD Student)",
-          "url": "https://www.unsw.edu.au/engineering/sage/our-people"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.unsw.edu.au/engineering/sage/our-people"
-        ],
-        "note": "",
-        "checked": "2026-12-28"
-       }
-      }
-     ],
-     "networks": []
+      "id": "sydney",
+      "city": "Sydney",
+      "coordinates": [
+        151.21,
+        -33.87
+      ],
+      "institutions": [
+        {
+          "name": "UNSW Sydney — Surveying and Geospatial Engineering (SAGE)",
+          "type": "university",
+          "research": "Viễn thám, LiDAR, SAR, GNSS, đo đạc và kỹ thuật địa không gian (GIS).",
+          "url": "https://www.unsw.edu.au/engineering/sage/our-people",
+          "coverage": "full",
+          "structure": "Nhóm Đo đạc và Kỹ thuật Địa không gian (SAGE), Khoa Kỹ thuật Xây dựng và Môi trường, UNSW Sydney.",
+          "structureUrl": "https://www.unsw.edu.au/engineering/sage/our-people",
+          "scopeNote": "Trích xuất trực tiếp từ unsw.edu.au/engineering/sage/our-people (giữ giảng viên/nghiên cứu viên và nghiên cứu sinh HDR; loại Emeritus, Honorary và Professional Officer).",
+          "units": [
+            {
+              "name": "SAGE Academic Staff",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "",
+              "topics": "Viễn thám, LiDAR, SAR, GNSS và địa không gian.",
+              "url": "https://www.unsw.edu.au/engineering/sage/our-people",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Linlin Ge",
+                    "role": "Giáo sư (Professor)",
+                    "url": "https://www.unsw.edu.au/staff/linlin-ge"
+                  },
+                  {
+                    "name": "Samsung Lim",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://www.unsw.edu.au/staff/samsung-lim"
+                  },
+                  {
+                    "name": "Jinling Wang",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://www.unsw.edu.au/staff/jinling-wang"
+                  },
+                  {
+                    "name": "Craig Roberts",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://www.unsw.edu.au/staff/craig-roberts"
+                  },
+                  {
+                    "name": "Yi Liu",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://www.unsw.edu.au/staff/yi-liu"
+                  },
+                  {
+                    "name": "Mohsen Kalantari",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://www.unsw.edu.au/staff/mohsen-kalantari"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.unsw.edu.au/engineering/sage/our-people"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            },
+            {
+              "name": "SAGE HDR / PhD Researchers",
+              "kind": "Nghiên cứu sinh",
+              "parent": "",
+              "topics": "Các đề tài tiến sĩ về viễn thám, định vị và địa không gian.",
+              "url": "https://www.unsw.edu.au/engineering/sage/our-people",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Donglin Chen",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Shuhan Liu",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Yunhao Wu",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Carl Wang",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Shady Abduljawad",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Shokoufeh Farhadi",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Pavan Godu",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Jiacheng Liu",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Zhu, Hongbo",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Victoria Murrant",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Hashani A. Abeygunasekara",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Jidnyasa Patil",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Atalay Muluneh",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Song, Zimu",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Jindal, Mehak",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Sheng, Ziheng",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Bai, Ting",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Cui, Can",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Zuo, Dunren",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  },
+                  {
+                    "name": "Alqurashi, Khalid",
+                    "role": "Nghiên cứu sinh (PhD Student)",
+                    "url": "https://www.unsw.edu.au/engineering/sage/our-people"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.unsw.edu.au/engineering/sage/our-people"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "brisbane",
+      "city": "Brisbane",
+      "coordinates": [
+        153.03,
+        -27.47
+      ],
+      "institutions": [
+        {
+          "name": "University of Queensland — Earth Observation Research Centre (EORC / RSRC)",
+          "type": "university",
+          "research": "Trung tâm Nghiên cứu Quan sát Trái đất (EORC / RSRC, Đại học Queensland): viễn thám ven biển và rạn san hô, LiDAR, quang phổ, giám sát rừng–thực vật, dữ liệu vệ tinh và sinh thái cảnh quan.",
+          "url": "https://www.eorc.org.au/people",
+          "coverage": "full",
+          "structure": "Earth Observation Research Centre (EORC), School of the Environment, The University of Queensland.",
+          "structureUrl": "https://www.eorc.org.au/people",
+          "scopeNote": "Đã rà soát toàn bộ mục Academic và Research Academic trên eorc.org.au/people (30/12/2026); loại trừ adjunct/honorary/visiting, hỗ trợ và sinh viên.",
+          "units": [
+            {
+              "name": "Earth Observation Research Centre (EORC) — Academic & Research Faculty",
+              "kind": "Trung tâm nghiên cứu",
+              "parent": "The University of Queensland",
+              "topics": "Viễn thám biển–ven bờ, LiDAR, siêu phổ, giám sát hệ sinh thái và dữ liệu quan sát Trái đất.",
+              "url": "https://www.eorc.org.au/people",
+              "tags": [
+                "optical_hyperspectral",
+                "lidar_photogrammetry",
+                "water_ocean_cryo_eo",
+                "land_forest_urban"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Stuart Phinn",
+                    "role": "Giáo sư",
+                    "url": "https://researchers.uq.edu.au/researcher/56"
+                  },
+                  {
+                    "name": "Noam Levin",
+                    "role": "Giáo sư",
+                    "url": "https://researchers.uq.edu.au/researcher/11270"
+                  },
+                  {
+                    "name": "Daniel Harris",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://about.uq.edu.au/experts/16758"
+                  },
+                  {
+                    "name": "William Woodgate",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://researchers.uq.edu.au/researcher/24890"
+                  },
+                  {
+                    "name": "Dylan Cowley",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://researchers.uq.edu.au/researcher/41627"
+                  },
+                  {
+                    "name": "Robert Denham",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://researchers.uq.edu.au/researcher/24712"
+                  },
+                  {
+                    "name": "Nick Goodwin",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://researchers.uq.edu.au/researcher/17649"
+                  },
+                  {
+                    "name": "Leo Hardtke",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://researchers.uq.edu.au/researcher/21552"
+                  },
+                  {
+                    "name": "Anthea Mitchell",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://researchers.uq.edu.au/researcher/21993"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.eorc.org.au/people"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "AUS",
- "checked": "2026-12-28",
- "pin": 3,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "AUS",
+  "checked": "2026-12-28",
+  "pin": 3,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

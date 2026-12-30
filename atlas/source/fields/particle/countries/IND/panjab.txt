@@ -1,0 +1,39 @@
+@city chandigarh | Chandigarh | 76.78, 30.73
+@inst Panjab University — Department of Physics
+city: chandigarh
+type: university
+url: https://physics.puchd.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Panjab University — Department of Physics.
+structureUrl: https://physics.puchd.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Panjab University
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://physics.puchd.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics
+p: M. Kaur | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3440-2767
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Panjab University
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://physics.puchd.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics
+p: Sakshi Gautam | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2811-1859
+
+#unit Theoretical particle physics
+parent: Panjab University
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://physics.puchd.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics
+p: Amandeep Kaur | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0002-8084-2883
+p: I. Aggarwal | NCS | https://orcid.org/0000-0003-4646-9683
+p: Lokesh Kumar | GS | https://orcid.org/0000-0002-2746-9840
+p: Meenu Thakur | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-6463-9597
+p: B. R. Behera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9156-6397
+p: Bharti Rohila | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-2514-9565
+p: J. Tanwar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-8372-6280
+p: Raghav Aggarwal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2524-7101
+p: S. Sihotra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3353-0545

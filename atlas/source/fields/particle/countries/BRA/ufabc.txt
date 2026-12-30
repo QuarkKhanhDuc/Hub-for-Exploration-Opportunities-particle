@@ -1,0 +1,67 @@
+@city santoandre | Santo André (ABC) | -46.53, -23.66
+@inst Universidade Federal do ABC (UFABC)
+city: santoandre
+type: university
+url: https://www.ufabc.edu.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade Federal do ABC (UFABC).
+structureUrl: https://www.ufabc.edu.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidade Federal do ABC (UFABC)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ufabc.edu.br/
+src: https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics
+p: Germán Lugones | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2978-8079
+p: Maximiliano Ujevic | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2869-4449
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade Federal do ABC (UFABC)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ufabc.edu.br/
+src: https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics
+p: Alex G. Dias | PGS | https://orcid.org/0000-0003-4882-938X
+p: Alexander Zhidenko | GS | https://orcid.org/0000-0001-6838-3309
+p: C. A. Moura | GS | https://orcid.org/0000-0001-7991-9025
+p: Chee Sheng Fong | GS | https://orcid.org/0000-0001-7693-6057
+p: Ronaldo S. S. Vieira | GS | https://orcid.org/0000-0002-0995-1385
+
+#unit Detector & Accelerator R&D
+parent: Universidade Federal do ABC (UFABC)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.ufabc.edu.br/
+src: https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics
+p: André G. S. Landulfo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3717-4966
+
+#unit Theoretical particle physics
+parent: Universidade Federal do ABC (UFABC)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ufabc.edu.br/
+src: https://api.crossref.org/works?query.affiliation=UFABC%20Santo%20Andr%C3%A9%20physics
+p: Alan Maciel | GS | https://orcid.org/0000-0002-1919-2140
+p: Alexandre Alves | PGS | https://orcid.org/0000-0002-2454-7874
+p: Camila Ramos | NCS | https://orcid.org/0000-0003-1267-2202
+p: Celso C. Nishi | PGS | https://orcid.org/0000-0002-8109-4509
+p: Dmitri Vassilevich | GS | https://orcid.org/0000-0002-2894-4121
+p: E. L. F. de Lima | NCS | https://orcid.org/0009-0002-5684-5064
+p: G. Teruya | NCS | https://orcid.org/0009-0002-5909-4905
+p: Gustavo H. S. Alves | NCS | https://orcid.org/0009-0008-7483-3394
+p: J. P. A. Paula | NCS | https://orcid.org/0009-0008-5595-8810
+p: Rodrigo Fresneda | GS | https://orcid.org/0000-0002-1512-0799
+p: Sergio Manuel Cubides Pérez | NCS | https://orcid.org/0000-0002-1992-1673
+p: Vilson T. Zanchin | GS | https://orcid.org/0000-0001-8499-1515
+p: Vladislav G. Kupriyanov | GS | https://orcid.org/0000-0003-0105-8418
+p: Diego S. V. Gonçalves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7815-1499
+p: Felipe Portales-Oliva | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2593-3734
+p: Geovanna Yamanaki | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-0595-0395
+p: Hengameh R. Dehkordi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1738-3373
+p: João Paulo Cavalcante | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1094-9132
+p: Lucas Tobias de Paula | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-1192-3532
+p: Lucas de Souza | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6147-5056
+p: Maurício Richartz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5190-469X
+p: Pedro Henrique Croti Siqueira | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5411-6859
+p: R. E. A. Bringas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1134-6277
+p: Sergio Barbosa | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-0644-4790
+p: Willians Barreto | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9750-2637

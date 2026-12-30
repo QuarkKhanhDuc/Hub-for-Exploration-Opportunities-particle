@@ -7,42 +7,57 @@ research: ALICE, STAR, LHCb, Theoretical particle physics, BESIII, Detector R&D 
 coverage: limited
 structure: Central China Normal University (CCNU) — Institute of Particle Physics.
 structureUrl: https://iopp.ccnu.edu.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hua-Zhong Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hua-Zhong Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ALICE
 parent: CCNU
 topics: ALICE
 url: https://iopp.ccnu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xiangming Sun; Dai-Mei Zhou; Yaxian Mao; Hua Pei; Ben-Liang Zhang; Yunfan Liu; Ya-Ping Wang; Tiantian Cheng; Fuchun Cui; Yanchun Ding; Yixin Fan; Tao Fang; Wenhui Feng; Wenda Guo; Mingze Li; Ya-zhen Lin; Duanqing Liu; Weijian Lu; Youpeng Su; Qiaomu Tong; Chuntai Wu; Lang Xu; Xufei Xue; Jie Yi; Zhengning Yin; Maolin Zhang; Xiao-Ming Zhang; Zuman Zhang; Zixuan Zhou; Ran Xu; Ping Yang; Guang-ming Huang; Ya Zhu; Chaosong Gao; Feng Fan; Yongzhen Hou; Wenjing Deng
+p: Xiangming Sun | GS | https://orcid.org/0009-0000-7953-2664
+p: Zhengning Yin | NCS | https://orcid.org/0009-0003-8907-9121
+p: Feng Fan | NCS | https://orcid.org/0000-0003-3573-3389
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dai-Mei Zhou; Yaxian Mao; Hua Pei; Ben-Liang Zhang; Yunfan Liu; Ya-Ping Wang; Tiantian Cheng; Fuchun Cui; Yanchun Ding; Yixin Fan; Tao Fang; Wenhui Feng; Wenda Guo; Mingze Li; Ya-zhen Lin; Duanqing Liu; Weijian Lu; Youpeng Su; Qiaomu Tong; Chuntai Wu; Lang Xu; Xufei Xue; Jie Yi; Maolin Zhang; Xiao-Ming Zhang; Zuman Zhang; Zixuan Zhou; Ran Xu; Ping Yang; Guang-ming Huang; Ya Zhu; Chaosong Gao; Yongzhen Hou; Wenjing Deng
 
 #unit STAR
 parent: CCNU
 topics: STAR
 url: https://iopp.ccnu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xiao-Feng Luo; N. Xu; Shusu Shi; Liubing Chen; Bijun Fan; Hanwen Feng; Boyang Fu; Junyi Han; Xialei Jiang; Yixuan Jin; Yuli Kong; Changfeng Li; Wencan Li; Youquan Qi; Chensheng Wang; Xing Wu; Yongcong Xu; Ke-Long Zhang; Chenghao Zhu; Yicheng Feng; Yingjie Zhou; Hongcan Li; Debasish Mallick; Zeren Simon Wang; Zuowen Liu
+p: Bijun Fan | NCS | https://orcid.org/0009-0002-4978-2210
+p: Yongcong Xu | NCS | https://orcid.org/0000-0002-9160-0479
+p: Chenghao Zhu | NCS | https://orcid.org/0009-0003-4419-4433
+p: Yicheng Feng | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6901-0870
+p: Debasish Mallick | PD | https://orcid.org/0000-0002-5414-2421
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiao-Feng Luo; N. Xu; Shusu Shi; Liubing Chen; Hanwen Feng; Boyang Fu; Junyi Han; Xialei Jiang; Yixuan Jin; Yuli Kong; Changfeng Li; Wencan Li; Youquan Qi; Chensheng Wang; Xing Wu; Ke-Long Zhang; Yingjie Zhou; Hongcan Li; Zeren Simon Wang; Zuowen Liu
 
 #unit LHCb
 parent: CCNU
 topics: LHCb
 url: https://iopp.ccnu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xiang-Peng Wang; Shulei Zhang; Gan-Rong Wang; Sheng-Tai Li; Dongliang Zhang; Jiuzhao Li; Qing-Fei Han; Junlin Wu; Hang Yin; Ziyu Bai; Jianqiao Deng; Ruiwen Hou; Qiming Liang; Weijie Liu; Ruitian Zhang; Kechen Li; Tiange Li; Heng Ma; Jiesheng Yu; Lingyun Dai; Kunal Garg
+p: Hang Yin | GS | https://orcid.org/0000-0001-6977-8257
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiang-Peng Wang; Shulei Zhang; Gan-Rong Wang; Sheng-Tai Li; Dongliang Zhang; Jiuzhao Li; Qing-Fei Han; Junlin Wu; Ziyu Bai; Jianqiao Deng; Ruiwen Hou; Qiming Liang; Weijie Liu; Ruitian Zhang; Kechen Li; Tiange Li; Heng Ma; Jiesheng Yu; Lingyun Dai; Kunal Garg
 
 #unit Theoretical particle physics
 parent: CCNU
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://iopp.ccnu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Heng-Tong Ding; De-Fu Hou; Guang-You Qin; Long-Gang Pang; Ya-Dong Yang; Han-Zhong Zhang; Si-Wei Dai; Haowu Duan; Qiang Wang; Cong Yi; Wenbin Zhao; De-Xing Zhu; Hai-Tao Shu; Kai-Fan Ye; Xin Yan; Li-Qiang Zhu; José Javier Hernández Hernández; Yuxiang Zhao; Jun-Kang He; Ben-Hao Sa; Fu-Peng Li; Wenyang Qian; Sheng-Qin Feng; Arpith Kumar; Jin-Biao Gu; Xun Chen; Mohammad Yousuf Jamal; Cheng Zhang; Liang Zheng; Yuan-He Zou; Jia Ni; Weiyao Ke; Wen-Feng Duan; Xuan-Zhen He; Yiwei Qiu; Meng-Chao Gao; Duan She; Ria Sain; Zhanyuan Gao; Zhaohui Feng; Pi Duan; Cai-E Liu; Tong-Kai Liu; Yan Shi; Man Xie; Jian Cao; Yun-Han Gui; Ajaharul Islam; Sheng Wang; Ran Luo; Lei Wang; Wen-Sheng Fang; Tripurari Srivastava; Chao-Jie Fan; Jin-Wen Kang; Zhong Yang; Xin-Qiang Li; Xing-Bo Yuan
+p: Mohammad Yousuf Jamal | PD | https://orcid.org/0000-0003-2386-5755
+p: Liang Zheng | PGS | https://orcid.org/0000-0003-2619-8003
+p: Zhaohui Feng | NCS | https://orcid.org/0009-0009-8161-6758
+p: Pi Duan | NCS | https://orcid.org/0009-0008-7523-8124
+p: Yan Shi | NCS | https://orcid.org/0009-0003-9505-0077
+pp: Chưa rõ chức danh (nguồn không phân loại) | Heng-Tong Ding; De-Fu Hou; Guang-You Qin; Long-Gang Pang; Ya-Dong Yang; Han-Zhong Zhang; Si-Wei Dai; Haowu Duan; Qiang Wang; Cong Yi; Wenbin Zhao; De-Xing Zhu; Hai-Tao Shu; Kai-Fan Ye; Xin Yan; Li-Qiang Zhu; José Javier Hernández Hernández; Yuxiang Zhao; Jun-Kang He; Ben-Hao Sa; Fu-Peng Li; Wenyang Qian; Sheng-Qin Feng; Arpith Kumar; Jin-Biao Gu; Xun Chen; Cheng Zhang; Yuan-He Zou; Jia Ni; Weiyao Ke; Wen-Feng Duan; Xuan-Zhen He; Yiwei Qiu; Meng-Chao Gao; Duan She; Ria Sain; Zhanyuan Gao; Cai-E Liu; Tong-Kai Liu; Man Xie; Jian Cao; Yun-Han Gui; Ajaharul Islam; Sheng Wang; Ran Luo; Lei Wang; Wen-Sheng Fang; Tripurari Srivastava; Chao-Jie Fan; Jin-Wen Kang; Zhong Yang; Xin-Qiang Li; Xing-Bo Yuan
 
 #unit BESIII
 parent: CCNU
 topics: BESIII
 url: https://iopp.ccnu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Feng Liu; Yuehong Xie; Wenhao Yan; Wenjing Yao; Shiqiang Zhou; Xiao-Kang Zhou
+p: Yuehong Xie | GS | https://orcid.org/0000-0001-5012-4069
+pp: Chưa rõ chức danh (nguồn không phân loại) | Feng Liu; Wenhao Yan; Wenjing Yao; Shiqiang Zhou; Xiao-Kang Zhou
 
 #unit Detector R&D và instrumentation
 parent: CCNU

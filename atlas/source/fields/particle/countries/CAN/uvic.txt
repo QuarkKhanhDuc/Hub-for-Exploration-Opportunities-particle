@@ -7,21 +7,37 @@ research: ATLAS, Belle II và LHCb, P-ONE (Ocean Networks Canada), Theoretical p
 coverage: limited
 structure: University of Victoria — Department of Physics and Astronomy.
 structureUrl: https://www.uvic.ca/science/physics/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UVic (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UVic (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: UVic
 topics: ATLAS
 url: https://www.uvic.ca/science/physics/
 src: https://inspirehep.net/literature?q=aff%20%22UVic%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Randall Sobie; Michel Lefebvre; R.A. McPherson; Richard Keeler; Justin Albert; Heather Russell; Kees Benkendorfer; Leesa Brown; Maxwell Cui; Mitch Kelly; Ho Chun Lau; Juliette Martin; John Patrick Mc Gowan; Robert Paul McGovern; Jose Pretel; Juan Cristobal Rivera Vergara; Dominique Trischuk; Evan Michael Carlson; Joseph Earl Lambert; Kenji Hamano; Clement Camincher; Charlie Chen; Maheyer Jamshed Shroff; Margaret Lutz; Boping Chen
+p: Justin Albert | GS | https://www.uvic.ca/science/physics/
+p: Dominique Trischuk | Trợ lý giáo sư | https://www.uvic.ca/science/physics/
+p: Michel Lefebvre | GS | https://orcid.org/0000-0002-5560-0586
+p: Heather Russell | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4181-0678
+p: Kees Benkendorfer | PD | https://orcid.org/0000-0003-4466-1196
+p: Leesa Brown | NCS | https://orcid.org/0000-0002-5485-7419
+p: Juliette Martin | PD | https://orcid.org/0000-0002-3083-8782
+p: Robert Paul McGovern | PD | https://orcid.org/0000-0001-9139-6896
+p: Juan Cristobal Rivera Vergara | NCS | https://orcid.org/0000-0002-8149-4561
+p: Charlie Chen | NCS | https://orcid.org/0000-0002-7985-9023
+p: Maheyer Jamshed Shroff | NCS | https://orcid.org/0000-0002-0456-786X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Randall Sobie; R.A. McPherson; Richard Keeler; Maxwell Cui; Mitch Kelly; Ho Chun Lau; John Patrick Mc Gowan; Jose Pretel; Evan Michael Carlson; Joseph Earl Lambert; Kenji Hamano; Clement Camincher; Margaret Lutz; Boping Chen
 
 #unit Belle II và LHCb
 parent: UVic
 topics: Belle II và LHCb
 url: https://www.uvic.ca/science/physics/
 src: https://inspirehep.net/literature?q=aff%20%22UVic%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Kowalewski; John Michael Roney; Caleb Miller; Philipp Horak; Alexandre Beaubien; Thomas Blake
+p: Robert Kowalewski | GS | https://orcid.org/0000-0002-7314-0990
+p: Caleb Miller | PD | https://orcid.org/0000-0003-2631-1790
+p: Philipp Horak | PD | https://orcid.org/0000-0001-9979-6501
+p: Alexandre Beaubien | NCS | https://orcid.org/0000-0001-9438-089X
+p: Thomas Blake | PGS | https://orcid.org/0000-0002-0259-5891
+pp: Chưa rõ chức danh (nguồn không phân loại) | John Michael Roney
 
 #unit P-ONE (Ocean Networks Canada)
 parent: UVic
@@ -35,5 +51,10 @@ parent: UVic
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.uvic.ca/science/physics/
 src: https://inspirehep.net/literature?q=aff%20%22UVic%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Ritz; Pavel K. Kovtun; Kristan Jensen; Prateksh Dhivakar; Javier F. Acevedo; Afif Omar; Raphael E. Hoult; Peter Reimitz
+p: Adam Ritz | GS | https://orcid.org/0000-0002-5913-2660
+p: Kristan Jensen | PGS | https://orcid.org/0000-0002-5864-6416
+p: Javier F. Acevedo | PD | https://orcid.org/0000-0003-3666-0951
+p: Afif Omar | NCS | https://orcid.org/0009-0006-6561-0928
+p: Peter Reimitz | PD | https://orcid.org/0000-0002-4967-8344
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pavel K. Kovtun; Prateksh Dhivakar; Raphael E. Hoult
 

@@ -1,0 +1,66 @@
+// APAC Wave C RS sweep (2026-12-30): IDN (new country)
+
+@city yogyakarta | Yogyakarta | 110.37, -7.79
+@city surabaya | Surabaya | 112.75, -7.26
+
+@inst Universitas Gadjah Mada (UGM) — Department of Geographic Information Science (Kartografi & Penginderaan Jauh)
+city: yogyakarta
+type: university
+url: https://geo.ugm.ac.id/direktoridosen/
+research: Viễn thám quang học và ven biển, bản đồ học, GeoAI / Geo Big Data, hệ thống thông tin địa lý (GIS) và giám sát môi trường–đô thị Đông Nam Á.
+coverage: partial
+structure: Departemen Sains Informasi Geografi (Kartografi dan Penginderaan Jauh), Fakultas Geografi, UGM Yogyakarta.
+structureUrl: https://geo.ugm.ac.id/direktoridosen/
+scope: Đã rà soát danh bạ chính thức geo.ugm.ac.id/direktoridosen/ (30/12/2026); chỉ giữ 12 giảng viên Tiến sĩ/Giáo sư (Dr./Prof.) đúng chuyên môn viễn thám, bản đồ học, GeoAI và GIS (đã loại các chuyên ngành địa lý kinh tế/phát triển vùng).
+
+#unit Departemen Sains Informasi Geografi (Kartografi & Penginderaan Jauh)
+kind: Khoa
+parent: Universitas Gadjah Mada — Fakultas Geografi
+topics: Viễn thám, bản đồ học, GeoAI, GIS, giám sát ven biển và đô thị.
+url: https://geo.ugm.ac.id/direktoridosen/
+src: https://geo.ugm.ac.id/direktoridosen/
+tags: optical_hyperspectral; gnss_geodesy_gis; geoai_data_hazards; land_forest_urban; water_ocean_cryo_eo
+p: R. Suharyadi | GS | https://geo.ugm.ac.id/direktoridosen/
+p: Pramaditya Wicaksono | GS | https://geo.ugm.ac.id/direktoridosen/
+p: Bowo Susilo | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Noorhadi Rahardjo | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Sigit Heru Murti | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Iswari Nur Hidayati | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Nur Mohammad Farda | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Prima Widayani | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Sudaryatno | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Taufik Hery Purwanto | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Sanjiwana Arjasakusuma | TN | https://geo.ugm.ac.id/direktoridosen/
+p: Barandi Sapta Widartono | TN | https://geo.ugm.ac.id/direktoridosen/
+
+@inst Institut Teknologi Sepuluh Nopember (ITS) — Department of Geomatics Engineering
+city: surabaya
+type: university
+url: https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+research: Kỹ thuật địa tin học, viễn thám, trắc địa và địa động lực, thủy đạc/geomarine, đo ảnh số và khảo sát địa chính.
+coverage: partial
+structure: Departemen Teknik Geomatika, FTSPK, Kampus ITS Sukolilo, Surabaya.
+structureUrl: https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+scope: Đã rà soát danh bạ chính thức its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/ (30/12/2026); chỉ giữ 14 giảng viên có bằng Tiến sĩ/Giáo sư (Prof./Dr./Dr.-Ing./Ph.D.); đã loại giảng viên M.T./M.Sc./M.Eng. chưa có bằng Tiến sĩ và nhân sự hành chính.
+
+#unit Departemen Teknik Geomatika (PhD+ Faculty)
+kind: Khoa
+parent: Institut Teknologi Sepuluh Nopember (ITS)
+topics: Viễn thám, địa tin học, trắc địa vệ tinh, địa động lực và thủy đạc.
+url: https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+src: https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+tags: gnss_geodesy_gis; optical_hyperspectral; sar_microwave; water_ocean_cryo_eo; lidar_photogrammetry
+p: Bangun Muljo Sukojo | GS | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Lalu Muhamad Jaelani | GS | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Eko Yuli Handoko | GS | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Mokhamad Nurcahyadi | GS | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Noorlaila Hayati | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Filsa Bioresita | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Hepi Hapsari Handayani | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Teguh Hariyanto | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Danar Guruh Pratomo | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Khomsin | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Muhammad Aldila Syariz | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Ira Mutiara Anjasmara | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Putra Maulida | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/
+p: Udiana Wahyu Deviantari | TN | https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/

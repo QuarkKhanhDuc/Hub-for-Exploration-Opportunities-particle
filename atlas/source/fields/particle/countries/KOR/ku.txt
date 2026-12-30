@@ -6,14 +6,17 @@ research: CMS, Hadron physics (J-PARC E-experiments), Theoretical particle physi
 coverage: limited
 structure: Korea University — Department of Physics.
 structureUrl: https://physics.korea.ac.kr/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Korea University
 topics: CMS
 url: https://physics.korea.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Sung Wook Choi; Sang-Wook Han; Seungkyu Ha; Byeong Jin Hong; Joongheon Kim; Kyong Sei Lee; Seungkwon Lee; Jayashri Padmanaban; Bayu Adi Nugraha Putra; Jae Hyeok Yoo; Hoyong Jeong; Sungwoong Cho
+p: Jayashri Padmanaban | NCS | https://orcid.org/0000-0002-5057-864X
+p: Bayu Adi Nugraha Putra | NCS | https://orcid.org/0000-0001-9863-2839
+p: Sungwoong Cho | GS | https://orcid.org/0000-0003-4358-7342
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sung Wook Choi; Sang-Wook Han; Seungkyu Ha; Byeong Jin Hong; Joongheon Kim; Kyong Sei Lee; Seungkwon Lee; Jae Hyeok Yoo; Hoyong Jeong
 
 #unit Hadron physics (J-PARC E-experiments)
 parent: Korea University
@@ -27,14 +30,17 @@ parent: Korea University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://physics.korea.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Junegone Chay; Hyukjung Kim; Soo-hyeon Nam; Alexander Rothkopf
+p: Junegone Chay | GS | https://orcid.org/0000-0002-6105-7997
+p: Alexander Rothkopf | GS | https://orcid.org/0000-0002-5526-0809
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hyukjung Kim; Soo-hyeon Nam
 
 #unit Belle II
 parent: Korea University
 topics: Belle II
 url: https://physics.korea.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Eunil Won; YongHeon Ahn
+p: Eunil Won | GS | https://orcid.org/0000-0002-4245-7442
+p: YongHeon Ahn | NCS | https://orcid.org/0000-0001-6820-0576
 
 #unit ALICE
 parent: Korea University

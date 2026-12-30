@@ -4858,6 +4858,275 @@
    ]
   },
   {
+   "id": "frankfurt",
+   "city": "Frankfurt am Main",
+   "coordinates": [
+    8.68,
+    50.12
+   ],
+   "institutions": [
+    {
+     "name": "Goethe-Universität Frankfurt — ITP, IKF và Vật lý hạt/hạt nhân",
+     "type": "university",
+     "research": "Heavy-ion physics (ALICE, CBM, HADES), quark-gluon plasma, nuclear astrophysics, lattice QCD, particle phenomenology và accelerator physics.",
+     "url": "https://www.uni-frankfurt.de/",
+     "coverage": "limited",
+     "structure": "Goethe-Universität Frankfurt — ITP, IKF và Vật lý hạt/hạt nhân.",
+     "structureUrl": "https://www.uni-frankfurt.de/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Goethe-Universität Frankfurt",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.uni-frankfurt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Armen Sedrakian",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9626-2643"
+         },
+         {
+          "name": "Carlo Musolino",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9955-3451"
+         },
+         {
+          "name": "Dirk H. Rischke",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8110-3209"
+         },
+         {
+          "name": "Georgios Doulis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2849-4105"
+         },
+         {
+          "name": "Luciano Rezzolla",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1330-7103"
+         },
+         {
+          "name": "R. Reifarth",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3855-5816"
+         },
+         {
+          "name": "Ashutosh Dash",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2769-085X"
+         },
+         {
+          "name": "B. Brückner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2145-8363"
+         },
+         {
+          "name": "Benjamin Dönigus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0739-0120"
+         },
+         {
+          "name": "Christian Ecker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8669-4300"
+         },
+         {
+          "name": "Ilia Grishmanovskii",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2129-8363"
+         },
+         {
+          "name": "M. Ege",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-4390-5209"
+         },
+         {
+          "name": "Jan Hammelmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics"
+         },
+         {
+          "name": "Markus Mayer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Goethe-Universität Frankfurt",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.uni-frankfurt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jürgen Schaffner-Bielich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0079-6841"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Goethe-Universität Frankfurt",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.uni-frankfurt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C. Blume",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6800-3465"
+         },
+         {
+          "name": "Daniel Schmitt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3369-2253"
+         },
+         {
+          "name": "Hendrik Hähnel",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8908-4121"
+         },
+         {
+          "name": "Jan Philipp Klinger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-8626-6322"
+         },
+         {
+          "name": "Laura Sagunski",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3506-3306"
+         },
+         {
+          "name": "Marc Wagner",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8005-5073"
+         },
+         {
+          "name": "Marc Winstel",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3470-9926"
+         },
+         {
+          "name": "Marie Cassing",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-0244-2983"
+         },
+         {
+          "name": "Masoud Shokri",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3645-5675"
+         },
+         {
+          "name": "Niklas Götz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5992-1643"
+         },
+         {
+          "name": "Carolin Schlosser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5883-453X"
+         },
+         {
+          "name": "D. Vasak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0493-3137"
+         },
+         {
+          "name": "David Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7727-3301"
+         },
+         {
+          "name": "Etele Molnár",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2716-5732"
+         },
+         {
+          "name": "Francesca Cuteri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9339-8892"
+         },
+         {
+          "name": "Jakob Hoffmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-8584-2517"
+         },
+         {
+          "name": "Jan Dominik Kaiser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-0614-1058"
+         },
+         {
+          "name": "Leonie Bauer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-5436-8299"
+         },
+         {
+          "name": "Lucas Constantin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-8310-1933"
+         },
+         {
+          "name": "Peter Lowdon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4204-1164"
+         },
+         {
+          "name": "Philipp Müller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-2635-4033"
+         },
+         {
+          "name": "Roman Poberezhniuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5559-3718"
+         },
+         {
+          "name": "Sahila Chopra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5967-8321"
+         },
+         {
+          "name": "Volodymyr Chelnokov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7757-4254"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "freiburg",
    "city": "Freiburg im Breisgau",
    "coordinates": [
@@ -5215,6 +5484,1343 @@
         ],
         "sources": [
          "https://www.uni-goettingen.de/de/mitarbeiter/550261.html"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "darmstadt",
+   "city": "Darmstadt",
+   "coordinates": [
+    8.65,
+    49.87
+   ],
+   "institutions": [
+    {
+     "name": "GSI Helmholtzzentrum für Schwerionenforschung (và FAIR)",
+     "type": "institute",
+     "research": "Heavy-ion physics, nuclear structure và reactions, quark-gluon plasma, hadron physics (FAIR, CBM, HADES, PANDA), accelerator và detector R&D.",
+     "url": "https://www.gsi.de/",
+     "coverage": "limited",
+     "structure": "GSI Helmholtzzentrum für Schwerionenforschung (và FAIR).",
+     "structureUrl": "https://www.gsi.de/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GSI / FAIR",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.gsi.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrian William Romero Jorge",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-3831-9043"
+         },
+         {
+          "name": "B. Lorentz",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0007-5943-8911"
+         },
+         {
+          "name": "Christoph Blume",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6800-3465"
+         },
+         {
+          "name": "Daler Amanbayev",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1425-2474"
+         },
+         {
+          "name": "Hannah Elfner",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6213-3613"
+         },
+         {
+          "name": "Horst Stoecker",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3282-3664"
+         },
+         {
+          "name": "J. Glorius",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-1785-3221"
+         },
+         {
+          "name": "M. S. Sanjari",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-7321-0429"
+         },
+         {
+          "name": "Marcus Bleicher",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2926-642X"
+         },
+         {
+          "name": "Tom Reichert",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4353-5024"
+         },
+         {
+          "name": "U. Spillmann",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-7281-5063"
+         },
+         {
+          "name": "Vimal Vijayan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4690-2515"
+         },
+         {
+          "name": "Yingjie Zhou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0797-4954"
+         },
+         {
+          "name": "A. Tichai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0618-0685"
+         },
+         {
+          "name": "Achim Schwenk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8027-4076"
+         },
+         {
+          "name": "Amine Chabane",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5066-9314"
+         },
+         {
+          "name": "Andrea Dubla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9582-8948"
+         },
+         {
+          "name": "Andreas Bauswein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6798-3572"
+         },
+         {
+          "name": "Carsten Greiner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8933-1321"
+         },
+         {
+          "name": "Elena Bratkovskaya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8228-3811"
+         },
+         {
+          "name": "Gabriel Martínez-Pinedo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3825-0131"
+         },
+         {
+          "name": "Gabriele Inghirami",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4059-120X"
+         },
+         {
+          "name": "Georgios Lioutas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1434-3712"
+         },
+         {
+          "name": "H. Göttling",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-7454-5956"
+         },
+         {
+          "name": "Isak Svensson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9211-5555"
+         },
+         {
+          "name": "Jan Steinheimer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2565-7503"
+         },
+         {
+          "name": "Kai Hebeler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0640-1801"
+         },
+         {
+          "name": "N. Kurz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5128-3491"
+         },
+         {
+          "name": "Norbert Herrmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0970-2968"
+         },
+         {
+          "name": "O. Forstner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3636-4669"
+         },
+         {
+          "name": "Olga Soloveva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8833-4384"
+         },
+         {
+          "name": "Oliver Just",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3126-9913"
+         },
+         {
+          "name": "R. Hess",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1239-2585"
+         },
+         {
+          "name": "S. Litvinov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7055-6763"
+         },
+         {
+          "name": "Sebastian Blacker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1892-9032"
+         },
+         {
+          "name": "Silvia Masciocchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2064-6517"
+         },
+         {
+          "name": "Taesoo Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5321-7869"
+         },
+         {
+          "name": "Theodoros Soultanis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7405-6184"
+         },
+         {
+          "name": "Timo Dickel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5965-8689"
+         },
+         {
+          "name": "Victor Varentsov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1428-2593"
+         },
+         {
+          "name": "Wolfgang R. Plaß",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2744-2645"
+         },
+         {
+          "name": "Yuri A. Litvinov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7043-4993"
+         },
+         {
+          "name": "Zewei Xiong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2385-6771"
+         },
+         {
+          "name": "A. Le Fèvre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GSI / FAIR",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.gsi.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Gavilan-Martin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-9321-1876"
+         },
+         {
+          "name": "Dmitry Budker",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7356-4814"
+         },
+         {
+          "name": "Julian Walter",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-5213-9143"
+         },
+         {
+          "name": "L. Jokiniemi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9327-5868"
+         },
+         {
+          "name": "Arian Dogan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9235-0581"
+         },
+         {
+          "name": "Arne Wickenbrock",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5540-7519"
+         },
+         {
+          "name": "Hector Masia-Roig",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8481-7602"
+         },
+         {
+          "name": "Hendrik Bekker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6535-696X"
+         },
+         {
+          "name": "Michael Buballa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3747-6865"
+         },
+         {
+          "name": "Nataniel L. Figueroa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7703-1129"
+         },
+         {
+          "name": "Olympia Maliaka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-7245-2403"
+         },
+         {
+          "name": "Younggeun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7297-8110"
+         },
+         {
+          "name": "Yuzhe Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-6082-9066"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GSI / FAIR",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.gsi.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Henning Heggen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6530-1061"
+         },
+         {
+          "name": "Jens Braun",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4655-9072"
+         },
+         {
+          "name": "Oliver Boine-Frankenheim",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3225-078X"
+         },
+         {
+          "name": "Sivaji Purushothaman",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0003-0526-4913"
+         },
+         {
+          "name": "Tetyana Galatyuk",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2753-307X"
+         },
+         {
+          "name": "Alessandro De Santis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2674-4222"
+         },
+         {
+          "name": "Christian Joachim Schmidt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2295-6199"
+         },
+         {
+          "name": "Chuan Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6108-7942"
+         },
+         {
+          "name": "Dalibor Djukanovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2137-045X"
+         },
+         {
+          "name": "Dominik Smith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7422-1477"
+         },
+         {
+          "name": "Jan Hetzel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4665-3034"
+         },
+         {
+          "name": "Jerzy Pietraszko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-9521-8920"
+         },
+         {
+          "name": "Jochen Frühauf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-5377-9830"
+         },
+         {
+          "name": "Michael Traxler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2424-9516"
+         },
+         {
+          "name": "Ralf Gebel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5290-4237"
+         },
+         {
+          "name": "Sergey Linev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4711-9327"
+         },
+         {
+          "name": "G. Schepers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "J. Schwiening",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "R. Dzhygadlo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "R. Mancino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GSI / FAIR",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.gsi.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Seidel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0071-8517"
+         },
+         {
+          "name": "Abel Blažević",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6431-3493"
+         },
+         {
+          "name": "Anar Rustamov",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-8678-6400"
+         },
+         {
+          "name": "Andreas Flörs",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2024-2819"
+         },
+         {
+          "name": "B. Lommel",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3920-8314"
+         },
+         {
+          "name": "C. Brase",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5876-7621"
+         },
+         {
+          "name": "Carl B. Rosenkvist",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-8384-2806"
+         },
+         {
+          "name": "Ch. E. Düllmann",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1194-0423"
+         },
+         {
+          "name": "Christian S. Fischer",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8780-7031"
+         },
+         {
+          "name": "Chun-Ming Yip",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3311-5387"
+         },
+         {
+          "name": "D. Das",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0000-8031-1543"
+         },
+         {
+          "name": "D. Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2669-3151"
+         },
+         {
+          "name": "H. M. Albers",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-0971-1197"
+         },
+         {
+          "name": "Hans-Werner Hammer",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2318-0644"
+         },
+         {
+          "name": "Hartmut Wittig",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5580-1900"
+         },
+         {
+          "name": "Harvey B. Meyer",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5056-3977"
+         },
+         {
+          "name": "Holger Gies",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3114-4889"
+         },
+         {
+          "name": "Jianing Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7193-7237"
+         },
+         {
+          "name": "Julian Bernhardt",
+          "role": "Kỹ sư / nhân viên kỹ thuật",
+          "url": "https://orcid.org/0000-0003-3786-5270"
+         },
+         {
+          "name": "K. Hermainski",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-8996-6665"
+         },
+         {
+          "name": "K. Wimmer",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8178-0405"
+         },
+         {
+          "name": "L. Atar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6919-8869"
+         },
+         {
+          "name": "Lars Maiwald",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-8087-2400"
+         },
+         {
+          "name": "Lei Cong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0002-1840"
+         },
+         {
+          "name": "Nikita Larin",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9813-7077"
+         },
+         {
+          "name": "P. Forck",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-0067-7164"
+         },
+         {
+          "name": "Peter Braun-Munzinger",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2527-0720"
+         },
+         {
+          "name": "Reinhold Kaiser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-3168-3214"
+         },
+         {
+          "name": "Renan Góes-Hirayama",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2403-8073"
+         },
+         {
+          "name": "T. Aumann",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1660-9294"
+         },
+         {
+          "name": "Urban Vernik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3717-945X"
+         },
+         {
+          "name": "V. Werner",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-4001-0150"
+         },
+         {
+          "name": "Y. Dietz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-8049-2005"
+         },
+         {
+          "name": "Z. Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2786-7272"
+         },
+         {
+          "name": "A. K. Mistry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0951-0475"
+         },
+         {
+          "name": "A. Kozan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-7824-4029"
+         },
+         {
+          "name": "A. Porro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9828-546X"
+         },
+         {
+          "name": "A. Yakushev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3882-6265"
+         },
+         {
+          "name": "Alessandro Conigli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3625-5369"
+         },
+         {
+          "name": "Alexander Botvina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9803-4847"
+         },
+         {
+          "name": "Ana Marin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9069-0353"
+         },
+         {
+          "name": "B. Kindler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4778-4159"
+         },
+         {
+          "name": "Bernd-Jochen Schaefer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0659-2679"
+         },
+         {
+          "name": "C. Xiao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1014-2147"
+         },
+         {
+          "name": "Caroline E. P. Robin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5487-270X"
+         },
+         {
+          "name": "D. Miśkowiec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8627-9721"
+         },
+         {
+          "name": "D. Neidherr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7332-9144"
+         },
+         {
+          "name": "D. Savran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2685-5600"
+         },
+         {
+          "name": "D. Ullmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9598-1483"
+         },
+         {
+          "name": "Daniel Seipt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3695-0051"
+         },
+         {
+          "name": "David Ondreka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-0158-1486"
+         },
+         {
+          "name": "F. Alp",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-1513-1436"
+         },
+         {
+          "name": "F. C. Salgado",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9109-9370"
+         },
+         {
+          "name": "F. P. Heßberger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0469-3129"
+         },
+         {
+          "name": "Fabian Schütze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-2615-604X"
+         },
+         {
+          "name": "Felix Karbstein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2239-1789"
+         },
+         {
+          "name": "Giuliano Franchetti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9792-5234"
+         },
+         {
+          "name": "Hendrik van Hees",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0729-2117"
+         },
+         {
+          "name": "I. Kojouharov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7057-8199"
+         },
+         {
+          "name": "I. Kulikov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2617-5020"
+         },
+         {
+          "name": "I. Mukha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3072-5670"
+         },
+         {
+          "name": "Iouri Vassiliev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0225-6638"
+         },
+         {
+          "name": "J. Khuyagbaatar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1371-2384"
+         },
+         {
+          "name": "J. Ritman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1005-6230"
+         },
+         {
+          "name": "Lars Groening",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5725-2597"
+         },
+         {
+          "name": "Lorenz von Smekal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6739-1390"
+         },
+         {
+          "name": "M. Górska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5475-7223"
+         },
+         {
+          "name": "Matthias F. M. Lutz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5813-8235"
+         },
+         {
+          "name": "O. Kiselev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2918-8599"
+         },
+         {
+          "name": "Owe Philipsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2046-7292"
+         },
+         {
+          "name": "P. Mošať",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2760-8003"
+         },
+         {
+          "name": "Philipp Niedermayer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4722-6619"
+         },
+         {
+          "name": "Rahul Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7427-8000"
+         },
+         {
+          "name": "Renwick J. Hudspith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7420-2233"
+         },
+         {
+          "name": "Robert Roth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4991-712X"
+         },
+         {
+          "name": "S. Löchner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1011-5389"
+         },
+         {
+          "name": "S. Udrea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2696-2614"
+         },
+         {
+          "name": "T. Plies",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-7767-9659"
+         },
+         {
+          "name": "Tobias Isken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2067-7353"
+         },
+         {
+          "name": "Ulrich Ratzinger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3300-1010"
+         },
+         {
+          "name": "V. Kamerdzhiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8996-994X"
+         },
+         {
+          "name": "Xiaonan Du",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8088-1252"
+         },
+         {
+          "name": "Y. Zhao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5169-5661"
+         },
+         {
+          "name": "A. Sävert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "B. Schausten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "C. Nociforo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "C. Scheidenberger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "D. Hollatz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "H. Geissel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "H. Schaffner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "H. Simon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "H. Weick",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "J. Krier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "K. Sümmerer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "M. Zepf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "Matt Zepf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "P. Hilz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         },
+         {
+          "name": "R. A. Cantemir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=GSI%20Helmholtzzentrum%20Darmstadt"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technische Universität Darmstadt — Institut für Kernphysik (IKP) và Vật lý hạt nhân/hạt",
+     "type": "university",
+     "research": "Nuclear physics, hadron và quark-gluon plasma theory, heavy-ion experiments (FAIR/CBM/HADES), accelerator physics (S-DALINAC), astroparticle physics.",
+     "url": "https://www.ikp.tu-darmstadt.de/",
+     "coverage": "limited",
+     "structure": "Technische Universität Darmstadt — Institut für Kernphysik (IKP) và Vật lý hạt nhân/hạt.",
+     "structureUrl": "https://www.ikp.tu-darmstadt.de/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Darmstadt",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ikp.tu-darmstadt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ritesh Ghosh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6740-7038"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Darmstadt",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ikp.tu-darmstadt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Hofmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4947-1693"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Darmstadt",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.ikp.tu-darmstadt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Geißel",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0007-9283-4211"
+         },
+         {
+          "name": "Tobias Wolfgruber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0933-0682"
+         },
+         {
+          "name": "Henrik Flörsheimer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7641-6045"
+         },
+         {
+          "name": "Hosein Gholami",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-3194-926X"
+         },
+         {
+          "name": "I. Brandherm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3357-9487"
+         },
+         {
+          "name": "Marc L. Agel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-9915-3123"
+         },
+         {
+          "name": "Marco Knöll",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-6023-8657"
+         },
+         {
+          "name": "P. von Neumann-Cosel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0256-5940"
+         },
+         {
+          "name": "A. Richter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+        ],
+        "note": "",
+        "checked": "2026-12-17"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Darmstadt",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ikp.tu-darmstadt.de/",
+       "researchers": {
+        "people": [
+         {
+          "name": "An T. Le",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0929-3316"
+         },
+         {
+          "name": "Benjamin Bally",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1802-6802"
+         },
+         {
+          "name": "C. M. Nickel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-9381-2776"
+         },
+         {
+          "name": "Daniel C. E. Dewitt",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0002-9798-8715"
+         },
+         {
+          "name": "Enno Giese",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1126-6352"
+         },
+         {
+          "name": "Guy D. Moore",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6394-6969"
+         },
+         {
+          "name": "J. Hauf",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-5915-6089"
+         },
+         {
+          "name": "J. Isaak",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-4735-8320"
+         },
+         {
+          "name": "Joachim Enders",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8441-378X"
+         },
+         {
+          "name": "K. Albe",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4669-8056"
+         },
+         {
+          "name": "M. Beuschlein",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-3183-7503"
+         },
+         {
+          "name": "Markus Engart",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-6081-576X"
+         },
+         {
+          "name": "Simon Stendebach",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9664-1528"
+         },
+         {
+          "name": "T. G. Backert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5701-0280"
+         },
+         {
+          "name": "Th. Kröll",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7151-9190"
+         },
+         {
+          "name": "D. Symochko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6826-553X"
+         },
+         {
+          "name": "David de la Cruz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6804-3002"
+         },
+         {
+          "name": "F. Wienholtz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4367-7420"
+         },
+         {
+          "name": "H. Mayr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7368-5176"
+         },
+         {
+          "name": "H. Scheit",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8937-1101"
+         },
+         {
+          "name": "J. Kleemann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2596-3762"
+         },
+         {
+          "name": "J. Wiederhold",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6229-0945"
+         },
+         {
+          "name": "Jonas Stoll",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8204-9876"
+         },
+         {
+          "name": "K. E. Ide",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2405-329X"
+         },
+         {
+          "name": "K. Prifti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-0909-3852"
+         },
+         {
+          "name": "Lennart Kurth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-2723-6405"
+         },
+         {
+          "name": "M. Baumann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-2518-4143"
+         },
+         {
+          "name": "M. Companys Franzke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-8623-5235"
+         },
+         {
+          "name": "Martin J. Steil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8465-9803"
+         },
+         {
+          "name": "Maximilian Herbert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4103-6547"
+         },
+         {
+          "name": "Maximilian Meier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-4021-1720"
+         },
+         {
+          "name": "Michaela Arnold",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9491-6524"
+         },
+         {
+          "name": "N. Pietralla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4797-3032"
+         },
+         {
+          "name": "Nicolas Wink",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2811-454X"
+         },
+         {
+          "name": "Niklas Zorbach",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8434-5641"
+         },
+         {
+          "name": "O. Papst",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1037-4183"
+         },
+         {
+          "name": "R. Zidarova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-1677-9262"
+         },
+         {
+          "name": "Sebastian Töpfel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0459-4382"
+         },
+         {
+          "name": "Sergei Glukhov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1353-0652"
+         },
+         {
+          "name": "T. Gesser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-5401-7045"
+         },
+         {
+          "name": "T. Stetz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3568-2681"
+         },
+         {
+          "name": "Tanja Kirchner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-3735-058X"
+         },
+         {
+          "name": "U. Ahmed",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-0971-939X"
+         },
+         {
+          "name": "Vincent Wende",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-6082-3949"
+         },
+         {
+          "name": "P. R. John",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+         },
+         {
+          "name": "R. Kern",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+         },
+         {
+          "name": "Theo F. Motta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technische%20Universit%C3%A4t%20Darmstadt%20Kernphysik"
         ],
         "note": "",
         "checked": "2026-12-17"

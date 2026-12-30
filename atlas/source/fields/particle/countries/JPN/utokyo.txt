@@ -7,21 +7,36 @@ research: ATLAS (ICEPP), MEG II và muon physics (ICEPP), Neutrino physics (T2K,
 coverage: limited
 structure: University of Tokyo — Department of Physics và ICEPP.
 structureUrl: https://www.icepp.s.u-tokyo.ac.jp/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS (ICEPP)
 parent: University of Tokyo
 topics: ATLAS (ICEPP)
 url: https://www.icepp.s.u-tokyo.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Shoji Asai; Junichi Tanaka; Koji Terashi; Yasuyuki Okumura; Masaya Ishino; Tomoyuki Saito; Yuichiro Hayashi; Kohei Yorita; Toshinori Mori; Martin Habedank; Arely Cortes-Gonzalez; Marin Furukawa; Yutaro Iiyama; Tomoya Iizawa; Wonho Jang; Toshiaki Kaji; Sayuka Kita; Shota Kondo; Airu Makita; Masahiro Morinaga; Ren Nagasaka; Yoshifumi Narukawa; Daniel Nishimura; Takuya Nobe; Masahiko Saito; Ryu Sawada; Aoto Tanaka; Jian Wu; Erika Yamashita; Yi-Lin Yang; Jiaqi Zang; Takumi Aoki; Ryunosuke Iguchi; Wai Yuen Chan; Sanmay Ganguly; Zhelun Li; Tingyu Zhang; Gen Tateno; Reiyo Oishi
+p: Yasuyuki Okumura | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-7613-5572
+p: Masaya Ishino | GS | https://orcid.org/0000-0002-7185-1334
+p: Yuichiro Hayashi | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9870-0053
+p: Toshinori Mori | GS | https://orcid.org/0000-0002-5907-7091
+p: Yutaro Iiyama | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-8297-5930
+p: Tomoya Iizawa | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0001-5312-4865
+p: Toshiaki Kaji | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6532-7501
+p: Shota Kondo | NCS | https://orcid.org/0009-0003-8924-2486
+p: Airu Makita | NCS | https://orcid.org/0009-0006-0158-5081
+p: Yoshifumi Narukawa | NCS | https://orcid.org/0009-0001-7726-8983
+p: Ryu Sawada | PGS | https://orcid.org/0000-0002-2226-9874
+p: Aoto Tanaka | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9166-7083
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shoji Asai; Junichi Tanaka; Koji Terashi; Tomoyuki Saito; Kohei Yorita; Martin Habedank; Arely Cortes-Gonzalez; Marin Furukawa; Wonho Jang; Sayuka Kita; Masahiro Morinaga; Ren Nagasaka; Daniel Nishimura; Takuya Nobe; Masahiko Saito; Jian Wu; Erika Yamashita; Yi-Lin Yang; Jiaqi Zang; Takumi Aoki; Ryunosuke Iguchi; Wai Yuen Chan; Sanmay Ganguly; Zhelun Li; Tingyu Zhang; Gen Tateno; Reiyo Oishi
 
 #unit MEG II và muon physics (ICEPP)
 parent: University of Tokyo
 topics: MEG II và muon physics (ICEPP)
 url: https://www.icepp.s.u-tokyo.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Iwamoto; Wataru Ootani; Hiroyuki A. Torii; Atsushi Oya; Meng Lyu; Sei Ban; Lukas Gerritzen; Rei Sakakibara; Rintaro Yokota
+p: Wataru Ootani | GS | https://orcid.org/0000-0003-4939-1850
+p: Hiroyuki A. Torii | PGS | https://orcid.org/0009-0000-7200-4017
+p: Sei Ban | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-0869-2243
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Iwamoto; Atsushi Oya; Meng Lyu; Lukas Gerritzen; Rei Sakakibara; Rintaro Yokota
 
 #unit Neutrino physics (T2K, Super-K/Hyper-K)
 parent: University of Tokyo
@@ -35,7 +50,8 @@ parent: University of Tokyo
 topics: ALICE (CNS)
 url: https://www.icepp.s.u-tokyo.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Taku Gunji; Hitoshi Baba; Ren Ejima; Ryotaro Kohara; Bong-Hwi Lim
+p: Taku Gunji | GS | https://orcid.org/0000-0002-6769-599X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hitoshi Baba; Ren Ejima; Ryotaro Kohara; Bong-Hwi Lim
 
 #unit Belle II
 parent: University of Tokyo
@@ -49,5 +65,12 @@ parent: University of Tokyo
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.icepp.s.u-tokyo.ac.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Takeo Moroi; Kenji Fukushima; Masahito Yamazaki; Natsumi Nagata; Yang-yang Tan; Lingxiao Wang; Anamaria Hell; Dongao Zhou; Tomoya Uji; Masataka Watanabe; Josuke Minamiguchi; Kensuke Akita; Hajime Fukuda; Tsuyoshi Okubo; Kei Kaneda; Yutaka Yoshida; Jiakang Bao; Lento Nagano; Fumika Suzuki; Shinichiro Akiyama
+p: Anamaria Hell | Nghiên cứu sau tiến sĩ (Project Researcher) | https://db.ipmu.jp/member/personal/7380en.html
+p: Natsumi Nagata | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0002-3075-3500
+p: Lingxiao Wang | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-3757-3403
+p: Josuke Minamiguchi | NCS | https://orcid.org/0009-0008-6753-9971
+p: Tsuyoshi Okubo | PGS | https://orcid.org/0000-0003-4334-7293
+p: Lento Nagano | PD | https://orcid.org/0000-0003-4515-2115
+p: Shinichiro Akiyama | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-1415-5620
+pp: Chưa rõ chức danh (nguồn không phân loại) | Takeo Moroi; Kenji Fukushima; Masahito Yamazaki; Yang-yang Tan; Dongao Zhou; Tomoya Uji; Masataka Watanabe; Kensuke Akita; Hajime Fukuda; Kei Kaneda; Yutaka Yoshida; Jiakang Bao; Fumika Suzuki
 

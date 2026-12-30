@@ -1,0 +1,74 @@
+{
+  "cities": [
+    {
+      "id": "los_angeles_cl",
+      "city": "Los Ángeles",
+      "coordinates": [
+        -72.35,
+        -37.47
+      ],
+      "institutions": [
+        {
+          "name": "Universidad de Concepción (UdeC) — Departamento de Ciencias Geodésicas y Geomática (DCGG)",
+          "type": "university",
+          "research": "Khoa Khoa học Trắc địa và Địa tin học (Campus Los Ángeles): trắc địa vệ tinh, GNSS, địa động lực, đo ảnh số, viễn thám và địa tin học.",
+          "url": "https://www.dcgg-udec.cl/personas/",
+          "coverage": "partial",
+          "structure": "Escuela de Ciencias y Tecnologías, Universidad de Concepción (Campus Los Ángeles).",
+          "structureUrl": "https://www.dcgg-udec.cl/personas/",
+          "scopeNote": "Đã rà soát danh bạ chính thức dcgg-udec.cl/personas/ (30/12/2026); chỉ giữ 4 giảng viên có bằng Tiến sĩ (Dr./PhD) đang hoạt động (đã loại 4 nhân sự Mg./M.Sc./Ing. và 3 nhân sự hành chính/phòng thí nghiệm).",
+          "units": [
+            {
+              "name": "Departamento de Ciencias Geodésicas y Geomática (DCGG)",
+              "kind": "Khoa",
+              "parent": "Universidad de Concepción",
+              "topics": "Trắc địa vệ tinh, địa động lực, khoa học Trái Đất và địa tin học.",
+              "url": "https://www.dcgg-udec.cl/personas/",
+              "tags": [
+                "gnss_geodesy_gis",
+                "geoai_data_hazards"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Guido Staub",
+                    "role": "Giáo sư",
+                    "url": "https://www.dcgg-udec.cl/personas/"
+                  },
+                  {
+                    "name": "Henry Montecino Castro",
+                    "role": "Giáo sư",
+                    "url": "https://www.dcgg-udec.cl/personas/"
+                  },
+                  {
+                    "name": "Jesús Piña Valdés",
+                    "role": "Giáo sư",
+                    "url": "https://www.dcgg-udec.cl/personas/"
+                  },
+                  {
+                    "name": "Yellinson de Moura Almeida",
+                    "role": "Giáo sư",
+                    "url": "https://www.dcgg-udec.cl/personas/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.dcgg-udec.cl/personas/"
+                ],
+                "note": "",
+                "checked": "2026-12-30"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    }
+  ],
+  "networks": {},
+  "country": "CHL",
+  "checked": "2026-12-30",
+  "pin": 5,
+  "coordinateNote": "Approximate city center coordinates.",
+  "listSource": "https://www.dcgg-udec.cl/personas/"
+}

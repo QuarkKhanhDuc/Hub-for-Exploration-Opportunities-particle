@@ -1,0 +1,38 @@
+@city belohorizonte | Belo Horizonte | -43.94, -19.92
+@inst Universidade Federal de Minas Gerais (UFMG) — Departamento de Física
+city: belohorizonte
+type: university
+url: https://www.fisica.ufmg.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade Federal de Minas Gerais (UFMG) — Departamento de Física.
+structureUrl: https://www.fisica.ufmg.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade Federal de Minas Gerais (UFMG)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.fisica.ufmg.br/
+src: https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics
+p: Bruce L. Sánchez-Vega | GS | https://orcid.org/0000-0002-6735-5813
+p: Bruno A. Couto e Silva | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4357-0786
+
+#unit Detector & Accelerator R&D
+parent: Universidade Federal de Minas Gerais (UFMG)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.fisica.ufmg.br/
+src: https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics
+p: A. B. Pavan | PGS | https://orcid.org/0000-0002-0487-0690
+
+#unit Theoretical particle physics
+parent: Universidade Federal de Minas Gerais (UFMG)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.fisica.ufmg.br/
+src: https://api.crossref.org/works?query.affiliation=UFMG%20Belo%20Horizonte%20physics
+p: Beatriz M. D. Sena | NCS | https://orcid.org/0009-0009-2387-4361
+p: Gláuber C. Dorsch | GS | https://orcid.org/0000-0002-6177-366X
+p: Luiz L. Lopes | GS | https://orcid.org/0000-0003-0982-9774
+p: Nelson Yokomizo | GS | https://orcid.org/0000-0002-0732-8733
+p: Giovanna F. do Valle | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-3791-1153
+p: L. S. Lima | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3011-9171
+p: Lucas M. V. Montese | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-4503-7329

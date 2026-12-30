@@ -7,21 +7,24 @@ research: CMS, ALICE, Neutrino physics (Super-K/Hyper-K), Theoretical particle p
 coverage: limited
 structure: Seoul National University — Department of Physics and Astronomy.
 structureUrl: https://physics.snu.ac.kr/en
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Seoul National University
 topics: CMS
 url: https://physics.snu.ac.kr/en
 src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Un Ki Yang; Inkyu Park; Ian James Watson; Jaehyeok Choi; Won Jun; Hyunyong Kim; Jae Sung Kim; Taehyun Kim; Young Wan Kim; Sang Hyun Ko; Jason Sang Hun Lee; Byung Hun Oh; Jongwon Shin; Inseok Yoon; Seung-Sup B. Lee; John Leslie Almond; Ji Hwan Bhyun; Sung Bin Oh; Hyon San Seo; Sungjung Kim; Dong Hyun Kim; Woohyeon Heo; Wonseok Jang; Youn Jung Roh; Hyukjoon Kwon; Minseok Oh; Da Young Kang; Byeonghak Ko; Younghoon Lee
+p: Un Ki Yang | GS | https://orcid.org/0000-0003-3944-6766
+p: Hyukjoon Kwon | GS | https://orcid.org/0000-0001-5520-0905
+pp: Chưa rõ chức danh (nguồn không phân loại) | Inkyu Park; Ian James Watson; Jaehyeok Choi; Won Jun; Hyunyong Kim; Jae Sung Kim; Taehyun Kim; Young Wan Kim; Sang Hyun Ko; Jason Sang Hun Lee; Byung Hun Oh; Jongwon Shin; Inseok Yoon; Seung-Sup B. Lee; John Leslie Almond; Ji Hwan Bhyun; Sung Bin Oh; Hyon San Seo; Sungjung Kim; Dong Hyun Kim; Woohyeon Heo; Wonseok Jang; Youn Jung Roh; Minseok Oh; Da Young Kang; Byeonghak Ko; Younghoon Lee
 
 #unit ALICE
 parent: Seoul National University
 topics: ALICE
 url: https://physics.snu.ac.kr/en
 src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | In Kwon Yoo; Eun Joo Kim; Junghoon Justin Park; Minwoo James Kim; Changhwan Choi; Meike Charlotte Danisch; Su-Jeong Ji; Hyeongbin Kang; Hyunji Lim; Seong-Yeop Lim; Seoyoung Noh; Jongho Oh; Jaehyeok Ryu; Krista Lizbeth Smith; Hyeong Won Yu
+p: In Kwon Yoo | GS | https://orcid.org/0000-0002-2835-5941
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eun Joo Kim; Junghoon Justin Park; Minwoo James Kim; Changhwan Choi; Meike Charlotte Danisch; Su-Jeong Ji; Hyeongbin Kang; Hyunji Lim; Seong-Yeop Lim; Seoyoung Noh; Jongho Oh; Jaehyeok Ryu; Krista Lizbeth Smith; Hyeong Won Yu
 
 #unit Neutrino physics (Super-K/Hyper-K)
 parent: Seoul National University
@@ -35,14 +38,20 @@ parent: Seoul National University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://physics.snu.ac.kr/en
 src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Sin Kyu Kang; Soo-Jong Rey; Kabgyun Jeong; Hyunwoo Oh; Huijoon Sohn; Dongmin Gang; Byoungyoon Park; Seokhyeon Song; Seungjoo Baek; Jae Hyeok Chang; Augniva Ray
+p: Sin Kyu Kang | GS | https://orcid.org/0000-0001-7508-3881
+p: Kabgyun Jeong | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7628-7835
+p: Huijoon Sohn | NCS | https://orcid.org/0009-0006-4280-6282
+p: Byoungyoon Park | NCS | https://orcid.org/0009-0005-1182-8465
+p: Seokhyeon Song | NCS | https://orcid.org/0009-0004-6578-1933
+pp: Chưa rõ chức danh (nguồn không phân loại) | Soo-Jong Rey; Hyunwoo Oh; Dongmin Gang; Seungjoo Baek; Jae Hyeok Chang; Augniva Ray
 
 #unit COSINE
 parent: Seoul National University
 topics: COSINE
 url: https://physics.snu.ac.kr/en
 src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Seunghwan Choi; H.W. Joo
+p: H.W. Joo | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4668-3225
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seunghwan Choi
 
 #unit Detector R&D và instrumentation
 parent: Seoul National University

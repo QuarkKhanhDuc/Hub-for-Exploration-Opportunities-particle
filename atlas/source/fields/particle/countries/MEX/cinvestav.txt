@@ -1,0 +1,40 @@
+@inst CINVESTAV — Departamento de Física (IPN)
+city: cdmx
+type: institute
+url: https://www.fis.cinvestav.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: CINVESTAV — Departamento de Física (IPN).
+structureUrl: https://www.fis.cinvestav.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: CINVESTAV
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.fis.cinvestav.mx/
+src: https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics
+p: Jesús Miguel Celestino-Ramírez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-1990-786X
+p: Laura Duque | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-6109-7946
+p: O. G. Miranda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0310-7060
+p: R. Sánchez-Vélez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7232-458X
+
+#unit Detector & Accelerator R&D
+parent: CINVESTAV
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.fis.cinvestav.mx/
+src: https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics
+p: Nora Breton | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1237-7134
+p: Oscar Galindo-Uriarte | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-9321-1336
+
+#unit Theoretical particle physics
+parent: CINVESTAV
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.fis.cinvestav.mx/
+src: https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics
+p: Borja Diez | NCS | https://orcid.org/0009-0004-3805-4036
+p: Eloy Ayón-Beato | GS | https://orcid.org/0000-0002-4498-3147
+p: Hugo García-Compeán | GS | https://orcid.org/0000-0001-6247-6774
+p: Merced Montesinos | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4936-9170
+p: Pablo Roig | GS | https://orcid.org/0000-0002-6612-7157
+p: C. Ramos | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-7249-6444
+p: Diego Gonzalez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0206-7378

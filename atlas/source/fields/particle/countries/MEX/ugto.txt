@@ -1,0 +1,46 @@
+@city guanajuato | Guanajuato | -101.26, 21.02
+@inst Universidad de Guanajuato — División de Ciencias e Ingenierías
+city: guanajuato
+type: university
+url: https://www.ugto.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidad de Guanajuato — División de Ciencias e Ingenierías.
+structureUrl: https://www.ugto.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidad de Guanajuato
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ugto.mx/
+src: https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics
+p: Carlos Alberto Vaquera-Araujo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8578-9263
+p: J. Barranco | GS | https://orcid.org/0000-0002-9511-6772
+p: L. Arturo Ureña-López | GS | https://orcid.org/0000-0001-9752-2830
+p: A. Yebra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-0610-090X
+p: Andrés Enríquez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-3176-0208
+p: David Delepine | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5211-9976
+p: Fabian Hernandez-Gutierrez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-3253-9197
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Granados; E. Valencia; J. Felix; J. L. Bonilla; M. A. Ramírez; O. Moreno
+
+#unit Theoretical particle physics
+parent: Universidad de Guanajuato
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ugto.mx/
+src: https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics
+p: Alberto Diez-Tejedor | GS | https://orcid.org/0000-0001-9322-3083
+p: Armando A. Roque | PD | https://orcid.org/0000-0002-3290-6072
+p: Cesar Damian | GS | https://orcid.org/0000-0003-4515-6570
+p: Edgar Preciado-Govea | NCS | https://orcid.org/0009-0001-5716-0721
+p: G. Niz | GS | https://orcid.org/0000-0002-1544-8946
+p: Galo Diaz-Andrade | NCS | https://orcid.org/0009-0000-8371-599X
+p: Israel Quiros | GS | https://orcid.org/0000-0002-0120-0624
+p: Jose Luis Medina-Garcia | NCS | https://orcid.org/0009-0009-2388-9600
+p: Julio Olmos | NCS | https://orcid.org/0009-0001-1383-2629
+p: M. Sabido | GS | https://orcid.org/0000-0002-5396-1433
+p: Nana Geraldine Cabo Bizet | PGS | https://orcid.org/0000-0003-0862-059X
+p: A. D. López-Hernández | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-0392-1584
+p: A. Silva-García | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2617-7843
+p: Ailier Rivero-Acosta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7651-3927
+p: M. Napsuciale | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0596-9884
+p: Oscar Loaiza-Brito | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9951-3030

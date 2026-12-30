@@ -1,0 +1,36 @@
+@inst Universidade do Estado do Rio de Janeiro (UERJ)
+city: rio
+type: university
+url: https://www.fisica.uerj.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade do Estado do Rio de Janeiro (UERJ).
+structureUrl: https://www.fisica.uerj.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Detector & Accelerator R&D
+parent: Universidade do Estado do Rio de Janeiro (UERJ)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.fisica.uerj.br/
+src: https://api.crossref.org/works?query.affiliation=UERJ%20Rio%20de%20Janeiro%20physics
+p: F. M. Guedes | NCS | https://orcid.org/0009-0000-1455-0845
+p: Letícia F. Palhares | PGS | https://orcid.org/0000-0003-3290-8358
+p: M. S. Guimaraes | GS | https://orcid.org/0000-0003-0057-148X
+p: S. P. Sorella | GS | https://orcid.org/0000-0002-6051-6960
+p: William R. Tavares | PD | https://orcid.org/0000-0002-6145-3391
+
+#unit Theoretical particle physics
+parent: Universidade do Estado do Rio de Janeiro (UERJ)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.fisica.uerj.br/
+src: https://api.crossref.org/works?query.affiliation=UERJ%20Rio%20de%20Janeiro%20physics
+p: Bruno W. Mintz | GS | https://orcid.org/0000-0002-2097-4668
+p: Enrique Arias | GS | https://orcid.org/0000-0001-5064-8401
+p: Gustavo S. Vicente | Khách mời / thỉnh giảng | https://orcid.org/0000-0002-5025-3642
+p: J. Rangel | GS | https://orcid.org/0000-0001-7649-6725
+p: Lucas G. Câmara | GS | https://orcid.org/0009-0002-8635-4979
+p: Rudnei O. Ramos | GS | https://orcid.org/0000-0001-8781-4928
+p: V. E. R. Lemes | GS | https://orcid.org/0000-0002-9312-6029
+p: H. P. de Oliveira | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1996-5016
+p: J. G. A. Caribé | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7418-5149
+p: Rodrigo Maier | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0706-4595

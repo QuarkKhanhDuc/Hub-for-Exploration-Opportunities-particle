@@ -7,40 +7,63 @@ research: ATLAS, IceCube, Neutrino physics (DUNE, T2K, NOvA), TH (CTEQ, lattice)
 coverage: limited
 structure: Michigan State University — Department of Physics and Astronomy.
 structureUrl: https://pa.msu.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Michigan State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Michigan State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Michigan State
 topics: ATLAS
 url: https://pa.msu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Joey Huston; Reinhard Schwienhorst; Wade Cameron Fisher; Reiner Hauser; Raymond Brock; Maximilian Amerl; Binbin Dong; Yao Fu; Daniel Hayden; Julia Rose Hinds; Cecilia Vanesa Imthurn; Pratik Kafle; Stergios Kazakos; Kyle Stuart Krowpman; Rongqian Qian; Jason Peter Gombas; H.D.M. Le; Carlos Josue Buxo Vazquez; Trisha Farooque; Robert Les
+p: Joey Huston | GS | https://orcid.org/0000-0001-9097-3014
+p: Reinhard Schwienhorst | GS | https://orcid.org/0000-0001-6348-5410
+p: Wade Cameron Fisher | GS | https://orcid.org/0000-0003-3043-3045
+p: Raymond Brock | GS | https://orcid.org/0000-0002-4556-9212
+p: Maximilian Amerl | PD | https://orcid.org/0000-0003-1155-7982
+p: Binbin Dong | PD | https://orcid.org/0000-0002-6075-0191
+p: Cecilia Vanesa Imthurn | NCS | https://orcid.org/0009-0006-7322-4541
+p: Pratik Kafle | NCS | https://orcid.org/0009-0001-4401-3132
+p: Stergios Kazakos | PD | https://orcid.org/0000-0002-7252-3201
+pp: Chưa rõ chức danh (nguồn không phân loại) | Reiner Hauser; Yao Fu; Daniel Hayden; Julia Rose Hinds; Kyle Stuart Krowpman; Rongqian Qian; Jason Peter Gombas; H.D.M. Le; Carlos Josue Buxo Vazquez; Trisha Farooque; Robert Les
 
 #unit IceCube
 parent: Michigan State
 topics: IceCube
 url: https://pa.msu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | T. DeYoung; K. Tollefson; Nathan Whitehorn; R. Babu; S. DiKerby; A. Granados; A.A. Harnisch; B. Henke; Alina Kochocki; E. Krupczak; F. Mayhew; M. Un Nisa; V. Parrish; B. Pries; D. Salazar-Gallegos; G. Sanger-Johnson; Chris Weaver; Shuo Zhang; H. Niederhausen
+p: Nathan Whitehorn | PGS | https://astro.msu.edu/people/faculty.php
+p: Shuo Zhang | Trợ lý giáo sư | https://astro.msu.edu/people/faculty.php
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. DeYoung; K. Tollefson; R. Babu; S. DiKerby; A. Granados; A.A. Harnisch; B. Henke; Alina Kochocki; E. Krupczak; F. Mayhew; M. Un Nisa; V. Parrish; B. Pries; D. Salazar-Gallegos; G. Sanger-Johnson; Chris Weaver; H. Niederhausen
 
 #unit Neutrino physics (DUNE, T2K, NOvA)
 parent: Michigan State
 topics: Neutrino physics (DUNE, T2K, NOvA)
 url: https://pa.msu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Kendall Mahn; Carl Bromberg; Sophie Berkman; Sarah Hawkins; Lucile Mellet; Katherine Pletcher; DeMario Ross; Elizabeth Triller; Maya Wallach; Joseph Walsh; Daniel Edmunds; Danielle Seppala; Dean Shooltz
+p: Kendall Mahn | GS | https://orcid.org/0000-0002-0579-5928
+p: Carl Bromberg | GS | https://orcid.org/0000-0003-1745-2495
+p: Maya Wallach | NCS | https://orcid.org/0000-0002-9671-1530
+p: Joseph Walsh | PD | https://orcid.org/0000-0003-1964-5215
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sophie Berkman; Sarah Hawkins; Lucile Mellet; Katherine Pletcher; DeMario Ross; Elizabeth Triller; Daniel Edmunds; Danielle Seppala; Dean Shooltz
 
 #unit TH (CTEQ, lattice)
 parent: Michigan State
 topics: TH (CTEQ, lattice)
 url: https://pa.msu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | C.-P. Yuan; Pavel Nadolsky; Huey-Wen Lin; Kirtimaan A. Mohan; Stephen D.H. Hsu; Heiko Hergert; Keping Xie; Peng-Cheng Lu; Daniel Adamiak; William Good; Joshua Isaacson; Alex NieMiera; Maximiliano Ponce-Chavez; Tanishq Sharma
+p: Pavel Nadolsky | GS | https://orcid.org/0000-0003-3732-0860
+p: Kirtimaan A. Mohan | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2538-6275
+p: Heiko Hergert | PGS | https://orcid.org/0000-0003-0520-0856
+p: Daniel Adamiak | PD | https://orcid.org/0000-0001-5556-4952
+p: Joshua Isaacson | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-6164-1707
+p: Tanishq Sharma | PD | https://orcid.org/0000-0001-9371-902X
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.-P. Yuan; Huey-Wen Lin; Stephen D.H. Hsu; Keping Xie; Peng-Cheng Lu; William Good; Alex NieMiera; Maximiliano Ponce-Chavez
 
 #unit Muon g-2 (beam dynamics) và STAR
 parent: Michigan State
 topics: Muon g-2 (beam dynamics) và STAR
 url: https://pa.msu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Berz; Kyoko Makino; Eremey Valetov; Adrian Weisskopf; T. Tarnowsky; G.D. Westfall
+p: Kyoko Makino | GS | https://orcid.org/0000-0001-5327-6367
+p: Eremey Valetov | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4341-0379
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Berz; Adrian Weisskopf; T. Tarnowsky; G.D. Westfall
 

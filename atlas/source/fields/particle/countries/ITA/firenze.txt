@@ -1,0 +1,96 @@
+@city firenze | Firenze | 11.25, 43.77
+@inst Università di Firenze, INFN Sezione di Firenze và GGI
+city: firenze
+type: institute
+url: https://www.fi.infn.it/
+research: CMS, LHCb, dark matter và astroparticle physics, detector R&D, theoretical particle physics, lattice QCD và Galileo Galilei Institute (GGI).
+coverage: limited
+structure: Università di Firenze, INFN Sezione di Firenze và GGI.
+structureUrl: https://www.fi.infn.it/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: Uni Firenze / INFN Firenze
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://www.fi.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Firenze
+p: Michele Tammaro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0330-411X
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Uni Firenze / INFN Firenze
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.fi.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Firenze
+p: Eduardo Grossi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2799-7755
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Uni Firenze / INFN Firenze
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.fi.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Firenze
+p: Matteo Borrello | NCS | https://orcid.org/0009-0000-4610-4313
+p: Michele Redi | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6747-832X
+p: Pierfrancesco Di Cintio | PD | https://orcid.org/0000-0001-5651-7779
+p: Andrea Tesi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3583-4991
+p: Stefano Palmisano | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4099-7397
+
+#unit Detector & Accelerator R&D
+parent: Uni Firenze / INFN Firenze
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.fi.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Firenze
+p: Anna Vinattieri | GS | https://orcid.org/0000-0002-0781-4002
+p: Federico Castellani | NCS | https://orcid.org/0009-0001-6014-8213
+p: Mara Bruzzi | PGS | https://orcid.org/0000-0001-7344-8365
+p: Carlo Civinini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4952-3799
+p: F. Piergiovanni | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8063-828X
+p: L. Sestini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1127-5144
+p: Leonardo Forcieri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-9233-3096
+p: M. Montani | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3453-5671
+p: Xin-Li Sheng | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0128-5170
+
+#unit Theoretical particle physics
+parent: Uni Firenze / INFN Firenze
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.fi.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Firenze
+p: Alessandro Longo | PD | https://orcid.org/0000-0003-4254-8579
+p: C. Buti | NCS | https://orcid.org/0009-0009-2488-5548
+p: Domenico Seminara | GS | https://orcid.org/0000-0003-1065-9995
+p: Federico Galli | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9156-2011
+p: Francesco Marino | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1532-9584
+p: G. Casini | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8828-341X
+p: L. Anderlini | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-6808-2418
+p: Lorenzo Mobilia | NCS | https://orcid.org/0009-0000-3022-2358
+p: Lorenzo Russo | NCS | https://orcid.org/0009-0008-1699-427X
+p: M. Rocchini | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6869-0181
+p: Riccardo Villa | NCS | https://orcid.org/0009-0006-9187-5030
+p: S. Barlini | PGS | https://orcid.org/0000-0001-5991-2280
+p: S. Valdré | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3629-6408
+p: Stefania Caggioli | NCS | https://orcid.org/0009-0005-7317-7629
+p: A. Camaiani | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0417-0045
+p: A. Nannini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0659-7648
+p: Aldo L. Cotrone | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1521-2554
+p: Andrea Cappelli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1306-4698
+p: Andrea Olzi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2143-1902
+p: C. Frosin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6314-7390
+p: Daniele Roselli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-2638-1574
+p: David Wagner | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7727-3301
+p: Dimitri Colferai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2336-4643
+p: Francesco Becattini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9956-9114
+p: Francesco Bigazzi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4254-4893
+p: Francesco Bonechi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3221-2633
+p: Fulvio Piccinini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4378-7870
+p: G. Pasquali | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3166-3857
+p: G. Poggi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5026-3322
+p: Gianluca Maria Guidi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3061-9870
+p: Giuliano Panico | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5749-4046
+p: Jacopo Papalini | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4849-6565
+p: José Manuel Penín | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7394-2678
+p: L. Baldesi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-2164-615X
+p: Natalia Pinzani-Fokeeva | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0251-3163
+p: Roberto Bonciani | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1662-4953
+p: S. Piantelli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0669-2787
+p: Stefania De Curtis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9676-136X
+p: Tommaso Trabocchi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-9285-7944
+pp: Chưa rõ chức danh (nguồn không phân loại) | B. Melon

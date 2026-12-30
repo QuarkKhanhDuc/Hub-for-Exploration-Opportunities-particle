@@ -1,0 +1,43 @@
+// Wave 2 RS Europe sweep (2026-12-30): FIN
+
+@inst Finnish Meteorological Institute (FMI) — Earth Observation Research Unit
+city: helsinki
+type: government
+url: https://en.ilmatieteenlaitos.fi/earth-observation-research
+research: Quan sát Trái Đất bằng vệ tinh, viễn thám khí quyển, khí nhà kính, băng quyển và vùng Bắc Cực (Sodankylä Arctic Space Centre).
+coverage: partial
+structure: Đơn vị Nghiên cứu Quan sát Trái Đất (Earth Observation Research) thuộc Viện Khí tượng Phần Lan (FMI).
+structureUrl: https://en.ilmatieteenlaitos.fi/earth-observation-research
+scope: Ghi nhận trưởng đơn vị và trưởng các nhóm nghiên cứu được công bố trực tiếp trên trang en.ilmatieteenlaitos.fi/earth-observation-research (30/12/2026); trang không liệt kê toàn bộ nhân sự dưới nhóm nên đánh dấu partial.
+
+#unit Earth Observation Research Leadership
+kind: Đơn vị nghiên cứu
+parent: Finnish Meteorological Institute
+topics: Viễn thám khí quyển, khí nhà kính vệ tinh, băng quyển và dữ liệu quan sát Trái Đất.
+url: https://en.ilmatieteenlaitos.fi/earth-observation-research
+src: https://en.ilmatieteenlaitos.fi/earth-observation-research
+tags: atmos_climate_eo; water_ocean_cryo_eo
+p: Johanna Tamminen | GD | https://en.ilmatieteenlaitos.fi/earth-observation-research
+p: Hannakaisa Lindqvist | TN | https://en.ilmatieteenlaitos.fi/earth-observation-research
+p: Seppo Hassinen | TN | https://en.ilmatieteenlaitos.fi/earth-observation-research
+p: Juha Lemmetyinen | TN | https://en.ilmatieteenlaitos.fi/earth-observation-research
+
+@inst Aalto University — Department of Built Environment (Geoinformatics & Remote Sensing)
+city: espoo
+type: university
+url: https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+research: Địa tin học, viễn thám rừng và quang học, phân tích không gian địa lý và bền vững đô thị.
+coverage: partial
+structure: Nhóm Địa tin học và Viễn thám thuộc Khoa Môi trường Xây dựng, Đại học Aalto (Espoo).
+structureUrl: https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+scope: Ghi nhận các giáo sư được nêu trực tiếp trên trang chính thức Geoinformatics (30/12/2026); chưa gồm toàn bộ postdoc và nghiên cứu sinh.
+
+#unit Geoinformatics & Remote Sensing
+kind: Nhóm nghiên cứu
+parent: Aalto University
+topics: Viễn thám quang học, rừng, địa tin học và phân tích không gian.
+url: https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+src: https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+tags: gnss_geodesy_gis; optical_hyperspectral; land_forest_urban
+p: Miina Rautiainen | GS | https://www.aalto.fi/en/department-of-built-environment/geoinformatics
+p: Henrikki Tenkanen | PGS | https://www.aalto.fi/en/department-of-built-environment/geoinformatics

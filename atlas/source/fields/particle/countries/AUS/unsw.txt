@@ -1,0 +1,47 @@
+@inst UNSW Sydney — School of Physics
+city: sydney
+type: university
+url: https://www.unsw.edu.au/science/our-schools/physics
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: UNSW Sydney — School of Physics.
+structureUrl: https://www.unsw.edu.au/science/our-schools/physics
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: UNSW Sydney
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://www.unsw.edu.au/science/our-schools/physics
+src: https://api.crossref.org/works?query.affiliation=UNSW%20Sydney%20physics
+p: Michael A. Schmidt | PGS | https://orcid.org/0000-0002-8792-5537
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: UNSW Sydney
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.unsw.edu.au/science/our-schools/physics
+src: https://api.crossref.org/works?query.affiliation=UNSW%20Sydney%20physics
+p: I. B. Samsonov | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8883-6894
+p: Susan N. Coppersmith | GS | https://orcid.org/0000-0002-5630-4893
+p: V. V. Flambaum | GS | https://orcid.org/0000-0001-8643-7374
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: UNSW Sydney
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.unsw.edu.au/science/our-schools/physics
+src: https://api.crossref.org/works?query.affiliation=UNSW%20Sydney%20physics
+p: Dipan Sengupta | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0002-5107-0098
+p: Yeray Garcia del Castillo | NCS | https://orcid.org/0009-0005-9159-205X
+p: James Vandeleur | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-9505-5460
+p: V. A. Dzuba | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2758-5574
+p: Zhanning Wang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0794-6310
+
+#unit Theoretical particle physics
+parent: UNSW Sydney
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.unsw.edu.au/science/our-schools/physics
+src: https://api.crossref.org/works?query.affiliation=UNSW%20Sydney%20physics
+p: D. Khadka | NCS | https://orcid.org/0009-0008-9345-6205
+p: O. P. Sushkov | GS | https://orcid.org/0000-0001-7828-5569
+p: Udit K. Tyagi | NCS | https://orcid.org/0009-0009-9118-7686
+p: A. J. Mansour | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2599-0034
+p: G. K. Vong | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-2065-7861

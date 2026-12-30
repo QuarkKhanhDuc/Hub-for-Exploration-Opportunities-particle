@@ -1,0 +1,55 @@
+@city adelaide | Adelaide | 138.6, -34.93
+@inst University of Adelaide — CSSM & Particle Physics
+city: adelaide
+type: university
+url: https://www.adelaide.edu.au/physics/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: University of Adelaide — CSSM & Particle Physics.
+structureUrl: https://www.adelaide.edu.au/physics/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: University of Adelaide
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.adelaide.edu.au/physics/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Adelaide%20physics
+p: Giorgio Busoni | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0002-8527-0768
+p: X. G. Wang | PD | https://orcid.org/0000-0001-9164-0027
+p: Anthony W. Thomas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0026-499X
+p: Jesper Leong | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8115-2182
+p: John Gargalionis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0745-7121
+
+#unit Detector & Accelerator R&D
+parent: University of Adelaide
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.adelaide.edu.au/physics/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Adelaide%20physics
+p: Benjamin J. Owen | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0001-4676-0748
+p: Finn M. Stokes | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1763-8847
+p: Daniel Brown | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7851-3939
+p: Derek B. Leinweber | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4745-6027
+p: Kamiel Janssens | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8760-4429
+p: Thomas Kabelitz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3962-0691
+p: Waseem Kamleh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6177-5366
+
+#unit Theoretical particle physics
+parent: University of Adelaide
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.adelaide.edu.au/physics/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Adelaide%20physics
+p: Anthony G. Williams | GS | https://orcid.org/0000-0002-1472-1592
+p: J. M. Zanotti | GS | https://orcid.org/0000-0002-3936-1597
+p: J. R. Felix | NCS | https://orcid.org/0009-0007-8753-3473
+p: K. U. Can | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7052-1421
+p: A. Hannaford-Gunn | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1816-3137
+p: Ewan N. V. Wallace | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-9092-8029
+p: J. A. Crawford | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0691-0198
+p: Jackson A. Mickley | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5294-2823
+p: Kenn Goh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5991-2704
+p: Martin J. White | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5474-4580
+p: N. T. Hunt-Smith | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0932-870X
+p: R. D. Young | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4527-1811
+p: S. Owa | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3757-4342
+p: T. G. Schar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8318-273X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Virgili

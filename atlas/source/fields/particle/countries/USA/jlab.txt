@@ -7,7 +7,7 @@ research: CLAS, GlueX, Hall C, ePIC, theoretical particle physics, accelerator p
 coverage: limited
 structure: Thomas Jefferson National Accelerator Facility (Jefferson Lab).
 structureUrl: https://www.jlab.org/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Jefferson Lab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Jefferson Lab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CLAS
 parent: Jefferson Lab
@@ -42,7 +42,8 @@ parent: Jefferson Lab
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.jlab.org/
 src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Wei Qiu; Robert G. Edwards; David Richards; Wally Melnitchouk; Alexei Prokudin; Christian Weiss; Nobuo Sato; Joseph Karpie; Zhite Yu; Marco Zaccheddu; Jia-Yue Zhang; Peter Risse; Sanghwa Park; Lin Qiu; Gloria Montaña; June-Young Kim
+p: Robert G. Edwards | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-5667-291X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Wei Qiu; David Richards; Wally Melnitchouk; Alexei Prokudin; Christian Weiss; Nobuo Sato; Joseph Karpie; Zhite Yu; Marco Zaccheddu; Jia-Yue Zhang; Peter Risse; Sanghwa Park; Lin Qiu; Gloria Montaña; June-Young Kim
 
 #unit Accelerator physics
 parent: Jefferson Lab

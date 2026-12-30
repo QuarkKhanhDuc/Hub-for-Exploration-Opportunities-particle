@@ -7,26 +7,51 @@ research: ATLAS, Neutrino physics (DUNE, SNO+, ICARUS, MINERvA), theoretical par
 coverage: limited
 structure: University of Pennsylvania — Department of Physics and Astronomy.
 structureUrl: https://www.physics.upenn.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Penn (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Penn (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Penn
 topics: ATLAS
 url: https://www.physics.upenn.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Penn%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Elliot Lipeles; Evelyn Jean Thomson; Ira Joseph Kroll; Nandor Dressnandt; Prachi Atmasiddha; Hayden Bronson; Michael Andrew Cairo; Max Michael Cohen; Thomas Christopher Gosart; Luis Felipe Gutierrez Zagazeta; Michael Donald Hank; Rebecca Jane Hicks; Abraham Kahn; Sicong Lu; Benji Lunday; Nadezhda Proklova; Dylan Sheldon Rankin; Kaito Sugizaki; Ho Fung Tsoi; Andie Nicole Wall; Gwen Gardner; Jeff Shahinian; Riley Xu; Hugh Williams; Jiri Kroll; Robert Paul McGovern; James Geddy Heinlein; Lauren Melissa Osojnak
+p: Nandor Dressnandt | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-1506-7278
+p: Thomas Christopher Gosart | NCS | https://orcid.org/0000-0002-8867-2551
+p: Michael Donald Hank | PD | https://orcid.org/0000-0002-4731-6120
+p: Rebecca Jane Hicks | NCS | https://orcid.org/0000-0001-5688-4405
+p: Abraham Kahn | NCS | https://orcid.org/0000-0001-7131-3029
+p: Sicong Lu | NCS | https://orcid.org/0000-0002-8814-1670
+p: Dylan Sheldon Rankin | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-8411-9620
+p: Kaito Sugizaki | PD | https://orcid.org/0000-0003-4364-006X
+p: Ho Fung Tsoi | PD | https://orcid.org/0000-0002-2550-2184
+p: Gwen Gardner | PD | https://orcid.org/0000-0002-8980-3314
+p: Riley Xu | NCS | https://orcid.org/0000-0002-1928-1717
+p: James Geddy Heinlein | NCS | https://orcid.org/0000-0001-6878-9405
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elliot Lipeles; Evelyn Jean Thomson; Ira Joseph Kroll; Prachi Atmasiddha; Hayden Bronson; Michael Andrew Cairo; Max Michael Cohen; Luis Felipe Gutierrez Zagazeta; Benji Lunday; Nadezhda Proklova; Andie Nicole Wall; Jeff Shahinian; Hugh Williams; Jiri Kroll; Robert Paul McGovern; Lauren Melissa Osojnak
 
 #unit Neutrino physics (DUNE, SNO+, ICARUS, MINERvA)
 parent: Penn
 topics: Neutrino physics (DUNE, SNO+, ICARUS, MINERvA)
 url: https://www.physics.upenn.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Penn%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Joshua Klein; Christopher Mauger; Mitchel Newcomer; Rick Van Berg; Paul Keener; Benjamin Harris; Tereza Kroupova; David Drobner; Benjamin Land; Adrian Nikolica; Manuel Alejandro Ramirez Delgado; Jieran Shen; Jon Sensenig; J. Kaspar; M. Dubnowski; D. Last; Carrie Davis; A.C. Germer
+p: Paul Keener | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-0878-3356
+p: Benjamin Harris | NCS | https://orcid.org/0009-0008-9741-3130
+p: Tereza Kroupova | PD | https://orcid.org/0000-0002-5219-2468
+p: David Drobner | NCS | https://orcid.org/0009-0009-0511-2363
+p: Benjamin Land | PD | https://orcid.org/0000-0002-1775-6969
+p: Adrian Nikolica | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0001-6042-2502
+p: Manuel Alejandro Ramirez Delgado | PD | https://orcid.org/0000-0002-7580-9491
+p: Jieran Shen | NCS | https://orcid.org/0009-0009-3229-609X
+p: Carrie Davis | NCS | https://orcid.org/0009-0002-7610-401X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joshua Klein; Christopher Mauger; Mitchel Newcomer; Rick Van Berg; Jon Sensenig; J. Kaspar; M. Dubnowski; D. Last; A.C. Germer
 
 #unit Theoretical particle physics
 parent: Penn
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.physics.upenn.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Penn%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Vijay Balasubramanian; Mirjam Cvetič; Jonathan J. Heckman; Ron Donagi; John Staunton; Francisco Vazão; Farid Salazar; Shani Nadir Meynet; Charlie Cummings; Shounak De; Hayden Lee; Alice Garoffolo
+p: Shounak De | PD | https://www.physics.upenn.edu/index.php/people/standing-faculty
+p: Hayden Lee | Trợ lý giáo sư | https://www.physics.upenn.edu/index.php/people/standing-faculty
+p: John Staunton | PD | https://orcid.org/0009-0004-1661-9577
+p: Charlie Cummings | NCS | https://orcid.org/0000-0002-0203-7187
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vijay Balasubramanian; Mirjam Cvetič; Jonathan J. Heckman; Ron Donagi; Francisco Vazão; Farid Salazar; Shani Nadir Meynet; Alice Garoffolo
 

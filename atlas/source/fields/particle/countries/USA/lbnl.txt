@@ -7,42 +7,78 @@ research: theoretical particle physics, DUNE, ATLAS, ALICE và STAR, LZ, IceCube
 coverage: limited
 structure: Lawrence Berkeley National Laboratory — Physics Division.
 structureUrl: https://physics.lbl.gov/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation LBNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation LBNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: LBNL
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Christian W. Bauer; Simon Knapen; Nicholas L. Rodd; Benjamin R. Safdi; Bea Noether; Hitoshi Murayama; Zhiquan Sun; Elisa Todarello; André Walker-Loud; Dean J. Robinson; Manthos Karydas; Lawrence J. Hall; Joey Takach; Kevin Zhou; Jesse R. Stryker; Aishik Ghosh
+p: Christian W. Bauer | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-9820-5810
+p: Simon Knapen | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-6733-9231
+p: Nicholas L. Rodd | PD | https://orcid.org/0000-0003-3472-7606
+p: Aishik Ghosh | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-0819-1553
+pp: Chưa rõ chức danh (nguồn không phân loại) | Benjamin R. Safdi; Bea Noether; Hitoshi Murayama; Zhiquan Sun; Elisa Todarello; André Walker-Loud; Dean J. Robinson; Manthos Karydas; Lawrence J. Hall; Joey Takach; Kevin Zhou; Jesse R. Stryker
 
 #unit DUNE
 parent: LBNL
 topics: DUNE
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew Lambert; Jaafar Chakrani; Gordon Cline; Daniel A. Dwyer; Amy Flather; Dario Gnani; Carl Grace; Stephen Greenberg; Roger G. Huang; Armin Karcher; Matthew Kramer; Shion Kubota; Wim Lavrijsen; Matthaeus Leitner; Cheng-Ju Stephen Lin; Kam-Biu Luk; Fabrice Matichard; Cynthia McNulty; Tarun Prakash; John Smedley; Herbert M. Steiner; Peter Tennessen; Callum Wilkinson; Kevin Wood
+p: Andrew Lambert | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0009-0003-5658-2601
+p: Jaafar Chakrani | PD | https://orcid.org/0000-0002-5175-1010
+p: Gordon Cline | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0001-9254-2904
+p: Daniel A. Dwyer | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-1914-5069
+p: Dario Gnani | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-0464-9176
+p: Shion Kubota | PD | https://orcid.org/0000-0001-8247-0265
+p: Tarun Prakash | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-2687-1931
+pp: Chưa rõ chức danh (nguồn không phân loại) | Amy Flather; Carl Grace; Stephen Greenberg; Roger G. Huang; Armin Karcher; Matthew Kramer; Wim Lavrijsen; Matthaeus Leitner; Cheng-Ju Stephen Lin; Kam-Biu Luk; Fabrice Matichard; Cynthia McNulty; John Smedley; Herbert M. Steiner; Peter Tennessen; Callum Wilkinson; Kevin Wood
 
 #unit ATLAS
 parent: LBNL
 topics: ATLAS
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Juerg Beringer; Paolo Calafiura; Fabio Cerutti; Jay Chan; Alessandra Ciocio; Kevin Frank Einsweiler; Deion Elgin Fellers; Anne Winifred Fortman; Liam Foster; Maurice Garcia-Sciveres; Heather Gray; Carl Haber; Timon Heim; Miao Hu; Charles Elliott Hultquist; Xiangyang Ju; Luc Tomas Le Pottier; Charles Leggett; Zachary Marshall; Maria Mironova; Alexis Elizabeth Mulski; Laura Clare Nosler; Simone Pagan Griso; Botho Paschen; Elisabetta Pianori; Angira Rastogi; Marjorie Shapiro; Beojan Stanislaus; Emily Anne Thompson; Vakhtang Tsulaia; Johannes Michael Wagner; Haichen Wang; Chengxi Yang; Wei-Ming Yao; Zhirong Zhang; Daniel Murnane; Mariel Pettee; Tomohiro Yamazaki; Steven Andrew Farrell; Sascha Daniel Diefenbacher; Junwen Xiong; Giorgio Vallone; George Ian Dyckes; Joshua Anthony Ho; Julien Esseiva
+p: Juerg Beringer | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-9975-1781
+p: Kevin Frank Einsweiler | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-4391-9100
+p: Maurice Garcia-Sciveres | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-5800-4210
+p: Heather Gray | PD | https://orcid.org/0000-0002-5293-4716
+p: Carl Haber | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-0155-1360
+p: Timon Heim | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-7669-5318
+p: Xiangyang Ju | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-9745-1638
+p: Zachary Marshall | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-0786-2570
+p: Simone Pagan Griso | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-0999-5019
+p: Beojan Stanislaus | PD | https://orcid.org/0000-0001-9007-7658
+p: Steven Andrew Farrell | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-1854-4113
+p: George Ian Dyckes | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1464-0335
+p: Julien Esseiva | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0009-0002-1119-4851
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paolo Calafiura; Fabio Cerutti; Jay Chan; Alessandra Ciocio; Deion Elgin Fellers; Anne Winifred Fortman; Liam Foster; Miao Hu; Charles Elliott Hultquist; Luc Tomas Le Pottier; Charles Leggett; Maria Mironova; Alexis Elizabeth Mulski; Laura Clare Nosler; Botho Paschen; Elisabetta Pianori; Angira Rastogi; Marjorie Shapiro; Emily Anne Thompson; Vakhtang Tsulaia; Johannes Michael Wagner; Haichen Wang; Chengxi Yang; Wei-Ming Yao; Zhirong Zhang; Daniel Murnane; Mariel Pettee; Tomohiro Yamazaki; Sascha Daniel Diefenbacher; Junwen Xiong; Giorgio Vallone; Joshua Anthony Ho
 
 #unit ALICE và STAR
 parent: LBNL
 topics: ALICE và STAR
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Irakli Chakaberia; Zhenyu Ye; Spencer Robert Klein; Nicole Apadula; Luisa Bergmann; Raymond James Ehlers; Barbara Jacak; Peter Martin Jacobs; Mateusz Andrzej Ploskon; Rita Sadek; Florian Jonas; Zhengwei Xue; Xin Dong; Y. Hu; Grazyna Odyniec; Ashish Pandav; J.H. Thomas; Howard Wieman
+p: Irakli Chakaberia | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9614-4046
+p: Zhenyu Ye | PD | https://orcid.org/0000-0001-6091-6772
+p: Spencer Robert Klein | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-2841-6553
+p: Peter Martin Jacobs | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-9980-5199
+p: Mateusz Andrzej Ploskon | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-3161-9183
+p: Xin Dong | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-9083-5906
+p: Grazyna Odyniec | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0009-0002-4103-9705
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nicole Apadula; Luisa Bergmann; Raymond James Ehlers; Barbara Jacak; Rita Sadek; Florian Jonas; Zhengwei Xue; Y. Hu; Ashish Pandav; J.H. Thomas; Howard Wieman
 
 #unit LZ
 parent: LBNL
 topics: LZ
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | K. Beattie; S. Dey; Simon Fiorucci; Ryan Gibbons; Daniel Kodroff; H. Kraus; K.T. Lesko; Junsong Lin; A. Manalaysay; Daniel McKinsey; I. Olcina; K.J. Palladino; S.J. Patton; E. Perry; N.J. Rowe; Peter Sorensen; J. Soria; V. Velan; Yue Wang; Michael R. Williams; D. Woodward; T. Zhang; Madan Timalsina; Q. Xia; Ryan J. Smith; H. Chen
+p: Daniel McKinsey | GS | https://astro.berkeley.edu/people/faculty
+p: Peter Sorensen | Nghiên cứu viên | https://cosmology.lbl.gov/
+p: Daniel Kodroff | PD | https://orcid.org/0000-0001-6095-2714
+p: Yue Wang | NCS | https://orcid.org/0000-0002-1887-2451
+p: Madan Timalsina | PD | https://orcid.org/0000-0001-6207-3406
+pp: Chưa rõ chức danh (nguồn không phân loại) | K. Beattie; S. Dey; Simon Fiorucci; Ryan Gibbons; H. Kraus; K.T. Lesko; Junsong Lin; A. Manalaysay; I. Olcina; K.J. Palladino; S.J. Patton; E. Perry; N.J. Rowe; J. Soria; V. Velan; Michael R. Williams; D. Woodward; T. Zhang; Q. Xia; Ryan J. Smith; H. Chen
 
 #unit IceCube
 parent: LBNL
@@ -56,21 +92,26 @@ parent: LBNL
 topics: Accelerator science và technology (arXiv physics.acc-ph)
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Arianna Formenti; Remi Lehe; Jean-Luc Vay; Ji Qiang; Paolo Ferracin; Soren O. Prestemon; Stepan S. Bulanov
+p: Remi Lehe | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3656-9659
+pp: Chưa rõ chức danh (nguồn không phân loại) | Arianna Formenti; Jean-Luc Vay; Ji Qiang; Paolo Ferracin; Soren O. Prestemon; Stepan S. Bulanov
 
 #unit TESSERACT
 parent: LBNL
 topics: TESSERACT
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaoye S. Li; William J. Matava; M. Pyle; Samara Steinfeld; Aritoki Suzuki
+p: Aritoki Suzuki | Trưởng nhóm nghiên cứu | https://cosmology.lbl.gov/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaoye S. Li; William J. Matava; M. Pyle; Samara Steinfeld
 
 #unit ePIC và ANNIE
 parent: LBNL
 topics: ePIC và ANNIE
 url: https://physics.lbl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LBNL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Shujie Li; John Arrington; Eric Christopher Anderssen; G.D. Orebi Gann; L. Pickard
+p: Shujie Li | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1252-5392
+p: John Arrington | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-0702-1328
+p: Eric Christopher Anderssen | GS | https://orcid.org/0000-0002-2582-5020
+pp: Chưa rõ chức danh (nguồn không phân loại) | G.D. Orebi Gann; L. Pickard
 
 #unit Detector R&D và instrumentation
 parent: LBNL

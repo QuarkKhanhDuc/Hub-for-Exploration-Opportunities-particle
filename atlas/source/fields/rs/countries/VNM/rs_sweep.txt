@@ -1,0 +1,23 @@
+// APAC Wave C RS sweep (2026-12-30): VNM
+
+@city hanoi | Hanoi | 105.85, 21.03
+
+@inst Vietnam National Space Center (VNSC, VAST) — Earth Observation & Remote Sensing
+city: hanoi
+type: institute
+url: https://vnsc.org.vn/en/about-vnsc/department-of-remote-sensing-technology-gis-and-gps/
+research: Khai thác dữ liệu vệ tinh quan sát Trái đất, công nghệ viễn thám quang học và SAR (ALOS-2, LOTUSat), GIS và GNSS tại Trung tâm Vũ trụ Việt Nam (VAST).
+coverage: partial
+structure: Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST) — Trung tâm Vũ trụ Việt Nam (VNSC), 18 Hoàng Quốc Việt, Hà Nội.
+structureUrl: https://vnsc.org.vn/en/about-vnsc/satellite-data-exploration-and-utilization/
+scope: Đã rà soát các trang phòng ban chính thức trên vnsc.org.vn/en/ (30/12/2026); chỉ có thông tin ban lãnh đạo công khai (TS. Vũ Anh Tuấn đã có ở mục USTH nên không ghi lặp lại).
+
+#unit Center for Satellite Data Exploration & Dept. of Remote Sensing Technology
+kind: Viện nghiên cứu
+parent: Vietnam National Space Center (VNSC / VAST)
+topics: Viễn thám quang học và SAR, khai thác dữ liệu vệ tinh quan sát Trái đất, GIS và GPS/GNSS.
+url: https://vnsc.org.vn/en/about-vnsc/department-of-remote-sensing-technology-gis-and-gps/
+src: https://vnsc.org.vn/en/about-vnsc/department-of-remote-sensing-technology-gis-and-gps/
+tags: sar_microwave; optical_hyperspectral; gnss_geodesy_gis; geoai_data_hazards
+p: Nguyen Viet Luong | GD | https://vnsc.org.vn/en/about-vnsc/department-of-remote-sensing-technology-gis-and-gps/
+p: Nguyen Tien Cong | NCV | https://vnsc.org.vn/en/about-vnsc/satellite-data-exploration-and-utilization/

@@ -1,0 +1,45 @@
+@city rio | Rio de Janeiro | -43.22, -22.9
+@inst CBPF — Centro Brasileiro de Pesquisas Físicas
+city: rio
+type: institute
+url: https://www.gov.br/cbpf/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: CBPF — Centro Brasileiro de Pesquisas Físicas.
+structureUrl: https://www.gov.br/cbpf/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: CBPF
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.gov.br/cbpf/
+src: https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro
+p: Raissa F. P. Mendes | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4071-7316
+
+#unit Detector & Accelerator R&D
+parent: CBPF
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.gov.br/cbpf/
+src: https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro
+p: José A. Helayël-Neto | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8310-518X
+p: Philipe De Fabritiis | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-5455-6889
+p: I. Roditi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2363-5626
+
+#unit Theoretical particle physics
+parent: CBPF
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.gov.br/cbpf/
+src: https://api.crossref.org/works?query.affiliation=CBPF%20Rio%20de%20Janeiro
+p: Amanda Guerrieri | NCS | https://orcid.org/0000-0002-3304-8372
+p: Davi C. Rodrigues | GS | https://orcid.org/0000-0003-1683-5443
+p: Felipe T. Falciano | GS | https://orcid.org/0000-0003-2263-1252
+p: J. C. Rodríguez-Ramírez | NCS | https://orcid.org/0000-0001-9980-5973
+p: José C. Jiménez | PD | https://orcid.org/0000-0002-7535-4060
+p: Juan M. Z. Pretel | PD | https://orcid.org/0000-0003-0883-3851
+p: Marc Casals | GS | https://orcid.org/0000-0002-8914-4072
+p: Mauricio Hippert | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-5802-3908
+p: U. Ribeiro | NCS | https://orcid.org/0009-0001-7826-3682
+p: Vanessa N. Xavier | NCS | https://orcid.org/0009-0001-4651-6382
+p: C. R. Bom | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4383-2969
+p: Nelson Pinto-Neto | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6713-5290
+p: Rodrigo F. Pinheiro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0026-5723

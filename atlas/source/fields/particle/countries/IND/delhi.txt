@@ -1,0 +1,33 @@
+@city newdelhi | New Delhi | 77.21, 28.61
+@inst University of Delhi — Department of Physics and Astrophysics
+city: newdelhi
+type: university
+url: https://www.physics.du.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: University of Delhi — Department of Physics and Astrophysics.
+structureUrl: https://www.physics.du.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: University of Delhi
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.physics.du.ac.in/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Delhi%20physics
+p: Debajyoti Choudhury | GS | https://orcid.org/0000-0002-8124-0043
+p: Vineet K. Jha | NCS | https://orcid.org/0009-0000-2605-2544
+
+#unit Theoretical particle physics
+parent: University of Delhi
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.physics.du.ac.in/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Delhi%20physics
+p: A. Parihari | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4879-6020
+p: Astha Kakkar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0009-2464-8446
+p: Hrishabh Bharadwaj | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-9410-182X
+p: Sarvesh Kumar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0663-2482
+p: Sourav Sur | GS | https://orcid.org/0000-0002-7911-4451
+p: Sukanta Dutta | GS | https://orcid.org/0000-0002-9925-2085
+p: Narayan Singh Yadav | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-7461-3061
+p: Phurba Sherpa | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0060-0300
+p: Vandana Sahdev | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7020-0126

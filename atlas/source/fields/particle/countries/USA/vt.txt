@@ -7,21 +7,34 @@ research: Neutrino physics (Center for Neutrino Physics: DUNE, ICARUS, CUORE, CO
 coverage: limited
 structure: Virginia Tech — Center for Neutrino Physics và Department of Physics.
 structureUrl: https://www.phys.vt.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Virginia Tech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Virginia Tech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Neutrino physics (Center for Neutrino Physics: DUNE, ICARUS, CUORE, COHERENT)
 parent: Virginia Tech
 topics: Neutrino physics (Center for Neutrino Physics: DUNE, ICARUS, CUORE, COHERENT)
 url: https://www.phys.vt.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Virginia%20Tech%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Patrick Huber; Camillo Mariani; J.M. Link; Bruce Vogelaar; T. O'Donnell; Ian M. Shoemaker; Shunsaku Horiuchi; Kevin Pitts; Guadalupe Moreno-Granados; Matt Murphy; Promita Roy; Esra Barlas Yucel; Harrison Combs; Axel Manuel Campos Benitez; Rijeesh Keloth; Joseph Camilleri; A. Torres; C.J.W.A. Wengappuliarachchige; K. Alfonso; O. Kyzylova; K. Walkup; Harrison Coombes; Stephen Pordes; Vincenzo Camillo; Vsevolod Ivanov
+p: Patrick Huber | Giám đốc | https://www.phys.vt.edu/About/people/Faculty/patrick-huber.html
+p: Camillo Mariani | GS | https://www.phys.vt.edu/About/people/Faculty/camillo-mariani.html
+p: Shunsaku Horiuchi | PGS | https://www.phys.vt.edu/
+p: Kevin Pitts | GS | https://www.phys.vt.edu/About/people/Faculty/kevin-pitts.html
+p: Guadalupe Moreno-Granados | PD | https://www.phys.vt.edu/About/people/ResearchFacultyandInstructors/moreno-granados-guadalupe.html
+p: Promita Roy | PD | https://www.phys.vt.edu/About/people/ResearchFacultyandInstructors/promita-roy.html
+p: Joseph Camilleri | NCS | https://www.phys.vt.edu/About/people/Graduate_Students.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.M. Link; Bruce Vogelaar; T. O'Donnell; Ian M. Shoemaker; Matt Murphy; Esra Barlas Yucel; Harrison Combs; Axel Manuel Campos Benitez; Rijeesh Keloth; A. Torres; C.J.W.A. Wengappuliarachchige; K. Alfonso; O. Kyzylova; K. Walkup; Harrison Coombes; Stephen Pordes; Vincenzo Camillo; Vsevolod Ivanov
 
 #unit Theoretical particle physics
 parent: Virginia Tech
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.phys.vt.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Virginia%20Tech%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Eric Sharpe; Djordje Minic; Xingyang Yu; Pinak Banerjee; R. Andrew Gustafson; Innes Bigaran; Xiaolin Qi; Hao Zhang; Gong Cheng; Gonzalo Herrera; Alonso Perez-Lona
+p: Eric Sharpe | GS | https://www.phys.vt.edu/About/people/Faculty/eric-sharpe.html
+p: Djordje Minic | GS | https://www.phys.vt.edu/About/people/Faculty/djordje-minic.html
+p: Xingyang Yu | PD | https://www.phys.vt.edu/About/people/ResearchFacultyandInstructors/xingyang-yu.html
+p: Pinak Banerjee | NCS | https://www.phys.vt.edu/About/people/Graduate_Students.html
+p: Xiaolin Qi | NCS | https://www.phys.vt.edu/About/people/Graduate_Students.html
+p: Gong Cheng | PD | https://www.phys.vt.edu/About/people/ResearchFacultyandInstructors/gong-cheng.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Andrew Gustafson; Innes Bigaran; Hao Zhang; Gonzalo Herrera; Alonso Perez-Lona
 
 #unit Belle II và GlueX
 parent: Virginia Tech

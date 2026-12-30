@@ -6,14 +6,23 @@ research: Theoretical particle physics, BESIII.
 coverage: limited
 structure: Institute of Theoretical Physics (ITP), Chinese Academy of Sciences.
 structureUrl: https://english.itp.cas.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beijing, Inst. Theor. Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beijing, Inst. Theor. Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: ITP-CAS
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://english.itp.cas.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Theor.%20Phys.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yugen Lin; Yongjun Xu; Ji-Hao Wang; Li Li; De-liang Zhong; Yu-Cheng Wang; Zhe Feng; Jie-qiang Wu; Song He; Xuhang Jiang; Ningqiang Song; Feng-Kun Guo; Yuyu Mo; Sheng-Lin Liu; Pirzada; Haotian Huangfu; Zi-Qiang Chen; Jiahao Liu; Limin Zeng; Matti Järvinen; Xiao-Nan Zhang; Zhiming Cai; Gang Yang; Jiang Yan; Jian-Ping Ma; Yong-Xiang Su; Jiang-Hao Yu; Zheng Gong; Cheng-Jun Fang; Yong-Kang Li; Fan Zhu; Chandramouli Chowdhury; Xiong-Hui Cao; Xiaomei Li; Cheng Peng; Jin Min Yang; Ali Muhammad; Chao Wu; Oleksandr Tomalak; Chushun Tian; Bing-Song Zou
+p: Li Li | GS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/201904/t20190418_392624.html
+p: Song He | GS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/201509/t20150910_392613.html
+p: Ningqiang Song | PGS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/202302/t20230211_392638.html
+p: Matti Järvinen | PGS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/202511/t20251106_1096490.html
+p: Gang Yang | GS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/201602/t20160226_392617.html
+p: Zheng Gong | PGS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/202406/t20240606_664824.html
+p: Chao Wu | Nghiên cứu viên | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/202511/t20251114_1115560.html
+p: Oleksandr Tomalak | PGS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/202507/t20250723_1048437.html
+p: Chushun Tian | GS | http://english.itp.cas.cn/sourcedb/people2020_30481/faculty2020/201701/t20170113_392618.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yugen Lin; Yongjun Xu; Ji-Hao Wang; De-liang Zhong; Yu-Cheng Wang; Zhe Feng; Jie-qiang Wu; Xuhang Jiang; Feng-Kun Guo; Yuyu Mo; Sheng-Lin Liu; Pirzada; Haotian Huangfu; Zi-Qiang Chen; Jiahao Liu; Limin Zeng; Xiao-Nan Zhang; Zhiming Cai; Jiang Yan; Jian-Ping Ma; Yong-Xiang Su; Jiang-Hao Yu; Cheng-Jun Fang; Yong-Kang Li; Fan Zhu; Chandramouli Chowdhury; Xiong-Hui Cao; Xiaomei Li; Cheng Peng; Jin Min Yang; Ali Muhammad; Bing-Song Zou
 
 #unit BESIII
 parent: ITP-CAS

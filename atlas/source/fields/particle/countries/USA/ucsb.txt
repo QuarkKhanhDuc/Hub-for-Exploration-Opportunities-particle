@@ -7,33 +7,51 @@ research: CMS, Neutrino physics (MicroBooNE, SBND), LZ và LDMX, TH (incl. KITP)
 coverage: limited
 structure: University of California, Santa Barbara — Department of Physics và KITP.
 structureUrl: https://www.physics.ucsb.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Santa Barbara (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Santa Barbara (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: UC Santa Barbara
 topics: CMS
 url: https://www.physics.ucsb.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Joseph Incandela; Claudio Campagnari; Jeffrey Richman; David Stuart; Anders Gytis Barzdukas; Liam Robert Brennan; Sebastian Fernando Carron Montero; Keegan Everett Downham; Chiara Grieco; Jason Situ Guo; Mohd Meraj Hussain; Dariush Garvin Imani; Amrutha Krishna; Man Wai Katherine Lai; Jeremiah Jin Hwan Ockenfuss; Sai Neha Santpur; Tamas Almos Vami; Xuli Yan; Danyi Zhang; Phillip Tyler Masterson; Jeonghwa Kim; Amina Jinzi Li; Hualin Mei; Ulascan Sarica; Ryan Schmitz; Francesco Setti; James Thomas Sheplock; Shannon Wang; Prasanna Siddireddy
+p: Claudio Campagnari | GS | https://www.physics.ucsb.edu/people/claudio-campagnari
+p: Jeffrey Richman | GS | https://www.physics.ucsb.edu/people/jeffrey-richman
+p: David Stuart | GS | https://www.physics.ucsb.edu/people/david-stuart
+p: Chiara Grieco | PD | https://www.physics.ucsb.edu/people/chiara-grieco
+p: Sai Neha Santpur | PD | https://www.physics.ucsb.edu/people/sai-neha-santpur
+p: Tamas Almos Vami | PD | https://www.physics.ucsb.edu/people/tamas-vami
+p: Jeonghwa Kim | NCS | https://www.physics.ucsb.edu/people/jeonghwa-kim
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joseph Incandela; Anders Gytis Barzdukas; Liam Robert Brennan; Sebastian Fernando Carron Montero; Keegan Everett Downham; Jason Situ Guo; Mohd Meraj Hussain; Dariush Garvin Imani; Amrutha Krishna; Man Wai Katherine Lai; Jeremiah Jin Hwan Ockenfuss; Xuli Yan; Danyi Zhang; Phillip Tyler Masterson; Amina Jinzi Li; Hualin Mei; Ulascan Sarica; Ryan Schmitz; Francesco Setti; James Thomas Sheplock; Shannon Wang; Prasanna Siddireddy
 
 #unit Neutrino physics (MicroBooNE, SBND)
 parent: UC Santa Barbara
 topics: Neutrino physics (MicroBooNE, SBND)
 url: https://www.physics.ucsb.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | David Caratelli; Xiao Luo; Alexander Antonakis; Sabrina Brickner; V.C.L. Nguyen; Chuyue Fang; Fan Gao; Lan Nguyen; Christopher Sauer; D. Totani; E. Yandel
+p: David Caratelli | Trợ lý giáo sư | https://www.physics.ucsb.edu/people/david-caratelli
+p: Xiao Luo | PGS | https://www.physics.ucsb.edu/people/xiao-luo
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander Antonakis; Sabrina Brickner; V.C.L. Nguyen; Chuyue Fang; Fan Gao; Lan Nguyen; Christopher Sauer; D. Totani; E. Yandel
 
 #unit LZ và LDMX
 parent: UC Santa Barbara
 topics: LZ và LDMX
 url: https://www.physics.ucsb.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Walter Hugh Lippincott; H.N. Nelson; C.S. Amarasinghe; J.W. Bargemann; M. Trask; L. Weeldreyer; T.J. Whitis; Jihoon Yoo
+p: Walter Hugh Lippincott | GS | https://www.physics.ucsb.edu/people/hugh-lippincott
+pp: Chưa rõ chức danh (nguồn không phân loại) | H.N. Nelson; C.S. Amarasinghe; J.W. Bargemann; M. Trask; L. Weeldreyer; T.J. Whitis; Jihoon Yoo
 
 #unit TH (incl. KITP)
 parent: UC Santa Barbara
 topics: TH (incl. KITP)
 url: https://www.physics.ucsb.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Nathaniel Craig; Donald Marolf; Gary T. Horowitz; Steven B. Giddings; David Berenstein; Xi Dong; Clifford Johnson; Prateek Agrawal; Victor A. Rodriguez; Zhenghan Wang; Wasif Ahmed; Krishan Saraswat; Hiroki Kawai; Timothy Trott; Jiuci Xu; P.N. Thomas Lloyd; Maciej Kolanowski; João Rodrigues; Jesse Held; Mai Qi; Bruno Scheihing-Hitschfeld; Xiaoyi Liu
+p: Nathaniel Craig | GS | https://astro.physics.ucsb.edu/people/
+p: Donald Marolf | GS | https://www.physics.ucsb.edu/people/donald-marolf
+p: David Berenstein | GS | https://www.physics.ucsb.edu/people/david-berenstein
+p: Xi Dong | PGS | https://www.physics.ucsb.edu/people/xi-dong
+p: Clifford Johnson | GS | https://www.physics.ucsb.edu/people/clifford-johnson
+p: Prateek Agrawal | PGS | https://www.physics.ucsb.edu/people
+p: Victor A. Rodriguez | PD | https://www.physics.ucsb.edu/people/victor-rodriguez
+p: Maciej Kolanowski | PD | https://www.physics.ucsb.edu/people/maciej-kolanowski
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gary T. Horowitz; Steven B. Giddings; Zhenghan Wang; Wasif Ahmed; Krishan Saraswat; Hiroki Kawai; Timothy Trott; Jiuci Xu; P.N. Thomas Lloyd; João Rodrigues; Jesse Held; Mai Qi; Bruno Scheihing-Hitschfeld; Xiaoyi Liu
 

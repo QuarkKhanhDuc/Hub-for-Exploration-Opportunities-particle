@@ -7,7 +7,7 @@ research: CMS, ATLAS, Neutrino và astroparticle (CCAPP: IceCube, NOvA, DUNE), H
 coverage: limited
 structure: Ohio State University — Department of Physics (CCAPP).
 structureUrl: https://physics.osu.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ohio State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ohio State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Ohio State
@@ -21,14 +21,16 @@ parent: Ohio State
 topics: ATLAS
 url: https://physics.osu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Harris Kagan; Kock Kiam Gan; Antonio Boveia; Alex Gekow; Roshan Joshi; Marco Montella; Neil Andrew Pohl; Zachary Pollock; Alessandro Sala; Suyog Shrestha; Osip Surdutovich; Rachel Christine Rosten; Benjamin Cote; Natalie Harrison
+p: Osip Surdutovich | NCS | https://astronomy.osu.edu/people
+pp: Chưa rõ chức danh (nguồn không phân loại) | Harris Kagan; Kock Kiam Gan; Antonio Boveia; Alex Gekow; Roshan Joshi; Marco Montella; Neil Andrew Pohl; Zachary Pollock; Alessandro Sala; Suyog Shrestha; Rachel Christine Rosten; Benjamin Cote; Natalie Harrison
 
 #unit Neutrino và astroparticle (CCAPP: IceCube, NOvA, DUNE)
 parent: Ohio State
 topics: Neutrino và astroparticle (CCAPP: IceCube, NOvA, DUNE)
 url: https://physics.osu.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | John F. Beacom; J.J. Beatty; A. Connolly; W. Luszczak; Zoya Vallari; K.J. Vockerodt
+p: John F. Beacom | GS | https://astronomy.osu.edu/people
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.J. Beatty; A. Connolly; W. Luszczak; Zoya Vallari; K.J. Vockerodt
 
 #unit Heavy-ion (STAR, ALICE)
 parent: Ohio State

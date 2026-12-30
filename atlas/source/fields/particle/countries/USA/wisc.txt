@@ -7,40 +7,79 @@ research: CMS, ATLAS, IceCube (WIPAC), Neutrino physics (NOvA, DUNE, PROSPECT), 
 coverage: limited
 structure: University of Wisconsin–Madison — Department of Physics (WIPAC, Pheno).
 structureUrl: https://www.physics.wisc.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UW–Madison (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UW–Madison (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: UW–Madison
 topics: CMS
 url: https://www.physics.wisc.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Sridhara Dasu; Wesley H. Smith; Tulika Bose; Matthew Herndon; Kevin Black; Sunanda Banerjee; Richard Loveless; Alain Herve; Alexander Savin; Pieter Everaerts; Anagha Aravind; Elise Marianna Chavez; Roy Cruz Candelaria; Camilla Galloni; Charis Kleio Koraka; Shivani Sanjay Lomte; Justin Marquez; Abdollah Mohammadi; Susmita Mondal; Trevor Nelson; Ganesh Parida; Deborah Pinna; Varun Sharma; Ryan Patrick Simeon; Dylan Oliver Teague; Mitanshu Thakore; Ameya Thete; Lael Verace; Abigail Catherine Warden; Muhammad Ansar Iqbal; He He; Abhishikth Mallampalli; Laurent Petre; Victor Shang; Ho Fung Tsoi; Wren Vetens
+p: Wesley H. Smith | GS | https://orcid.org/0000-0003-3195-0909
+p: Matthew Herndon | GS | https://orcid.org/0000-0003-3043-1090
+p: Kevin Black | GS | https://orcid.org/0000-0001-7320-5080
+p: Elise Marianna Chavez | NCS | https://orcid.org/0009-0000-7446-7429
+p: Charis Kleio Koraka | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4548-9992
+p: Justin Marquez | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6161-268X
+p: Abdollah Mohammadi | GS | https://orcid.org/0000-0001-8152-927X
+p: Trevor Nelson | NCS | https://orcid.org/0009-0009-4911-7350
+p: Ganesh Parida | PD | https://orcid.org/0000-0001-9665-4575
+p: Varun Sharma | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1287-1471
+p: Ryan Patrick Simeon | NCS | https://orcid.org/0009-0002-3372-5668
+p: Ameya Thete | NCS | https://orcid.org/0000-0002-8089-5945
+p: Lael Verace | NCS | https://orcid.org/0009-0007-9720-9706
+p: Ho Fung Tsoi | PD | https://orcid.org/0000-0002-2550-2184
+p: Wren Vetens | PD | https://orcid.org/0000-0003-1058-1163
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sridhara Dasu; Tulika Bose; Sunanda Banerjee; Richard Loveless; Alain Herve; Alexander Savin; Pieter Everaerts; Anagha Aravind; Roy Cruz Candelaria; Camilla Galloni; Shivani Sanjay Lomte; Susmita Mondal; Deborah Pinna; Dylan Oliver Teague; Mitanshu Thakore; Abigail Catherine Warden; Muhammad Ansar Iqbal; He He; Abhishikth Mallampalli; Laurent Petre; Victor Shang
 
 #unit ATLAS
 parent: UW–Madison
 topics: ATLAS
 url: https://www.physics.wisc.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Sau Lan Wu; Kyle Stuart Cranmer; Werner Wiedenmann; Matthew Feickert; Alexander Held; Wasikul Islam; Minh Tuan Pham; Jay Ajitbhai Sandesara; Shaojun Sun; Alkaid Cheng
+p: Kyle Stuart Cranmer | GS | https://orcid.org/0000-0002-5769-7094
+p: Matthew Feickert | PD | https://orcid.org/0000-0003-4124-7862
+p: Jay Ajitbhai Sandesara | PD | https://orcid.org/0000-0002-6016-8011
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sau Lan Wu; Werner Wiedenmann; Alexander Held; Wasikul Islam; Minh Tuan Pham; Shaojun Sun; Alkaid Cheng
 
 #unit IceCube (WIPAC)
 parent: UW–Madison
 topics: IceCube (WIPAC)
 url: https://www.physics.wisc.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | F. Halzen; Albrecht Karle; J. Vandenbroucke; K. Hanson; John L. Kelley; Dan Hooper; Paolo Desiati; D. Chirkin; J. Braun; D. Butterfield; M.A. DuVernois; H. Erpenbeck; K. Fang; J. Gallagher; S. Griffin; S. Griswold; D. Guevel; S. Hori; K. Hoshina; Samyak Jain; M. Kauer; Arifa Khatee Zathul; C. Li; L. Lu; Y. Makino; A. Mand; K. Meagher; M. Nakos; V. O'Dell; J. Osborn; C. Parisel; J. Peterson; Z. Rechav; B. Riedel; Leo W. Seen; R. Snihur; M. Thiesmeyer; Delia Tosi; C. Wendt; Y. Yao; E. Yildizci; T. Yuan; Perri Zilberman; Juan Carlos Díaz-Vélez; W. Tian; S. Coutino de Leon
+p: Albrecht Karle | GS | https://wipac.wisc.edu/people/faculty/
+p: Dan Hooper | Giám đốc | https://wipac.wisc.edu/people/faculty/
+p: Paolo Desiati | Nghiên cứu viên | https://wipac.wisc.edu/people/faculty/
+p: Samyak Jain | GS | https://wipac.wisc.edu/member/jain-samyak/
+p: Arifa Khatee Zathul | NCS | https://www.astro.wisc.edu/people/
+p: Delia Tosi | Nghiên cứu viên | https://wipac.wisc.edu/people/faculty/
+p: Perri Zilberman | GS | https://wipac.wisc.edu/member/zilberman-perri/
+p: Juan Carlos Díaz-Vélez | Nghiên cứu viên | https://wipac.wisc.edu/people/faculty/
+p: John L. Kelley | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-0846-4542
+pp: Chưa rõ chức danh (nguồn không phân loại) | F. Halzen; J. Vandenbroucke; K. Hanson; D. Chirkin; J. Braun; D. Butterfield; M.A. DuVernois; H. Erpenbeck; K. Fang; J. Gallagher; S. Griffin; S. Griswold; D. Guevel; S. Hori; K. Hoshina; M. Kauer; C. Li; L. Lu; Y. Makino; A. Mand; K. Meagher; M. Nakos; V. O'Dell; J. Osborn; C. Parisel; J. Peterson; Z. Rechav; B. Riedel; Leo W. Seen; R. Snihur; M. Thiesmeyer; C. Wendt; Y. Yao; E. Yildizci; T. Yuan; W. Tian; S. Coutino de Leon
 
 #unit Neutrino physics (NOvA, DUNE, PROSPECT)
 parent: UW–Madison
 topics: Neutrino physics (NOvA, DUNE, PROSPECT)
 url: https://www.physics.wisc.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Brian Rebel; A. Baha Balantekin; Adam Lister; Jozef Trokan-Tenorio; T.J. Carroll; A. Cooleybeck; Franklin Miller; Jake Nesbit
+p: Brian Rebel | PGS | https://orcid.org/0000-0001-6791-8703
+p: Jozef Trokan-Tenorio | PD | https://orcid.org/0000-0003-2946-7133
+p: Franklin Miller | PGS | https://orcid.org/0000-0001-5942-1991
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Baha Balantekin; Adam Lister; T.J. Carroll; A. Cooleybeck; Jake Nesbit
 
 #unit TH (Pheno)
 parent: UW–Madison
 topics: TH (Pheno)
 url: https://www.physics.wisc.edu/
 src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Vernon Barger; Gary Shiu; Yang Bai; Daniel J.H. Chung; Joshua W. Foster; Alessandro Mininno; Jakob Moritz; Bjoern Hassfeld; Nidhi Sudhir; Caleb Gemmell; Fabrizio Vassallo; Robert Wiley Deal
+p: Caleb Gemmell | GS | https://wipac.wisc.edu/member/gemmell-caleb/
+p: Fabrizio Vassallo | NCS | https://www.astro.wisc.edu/people/
+p: Vernon Barger | GS | https://orcid.org/0000-0003-1010-2150
+p: Gary Shiu | GS | https://orcid.org/0000-0003-1308-5202
+p: Yang Bai | GS | https://orcid.org/0000-0002-2957-7319
+p: Joshua W. Foster | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7399-2608
+p: Jakob Moritz | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-8949-8084
+p: Bjoern Hassfeld | PD | https://orcid.org/0000-0002-0364-3226
+p: Robert Wiley Deal | PD | https://orcid.org/0000-0002-3266-3584
+pp: Chưa rõ chức danh (nguồn không phân loại) | Daniel J.H. Chung; Alessandro Mininno; Nidhi Sudhir
 

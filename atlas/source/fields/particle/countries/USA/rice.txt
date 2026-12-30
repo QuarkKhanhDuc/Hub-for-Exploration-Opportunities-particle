@@ -7,7 +7,7 @@ research: CMS, XENON, STAR và DUNE, theoretical particle physics.
 coverage: limited
 structure: Rice University — Department of Physics and Astronomy.
 structureUrl: https://physics.rice.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rice (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rice (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Rice
@@ -21,7 +21,8 @@ parent: Rice
 topics: XENON, STAR và DUNE
 url: https://physics.rice.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Rice%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Christopher D. Tunnell; Ivy Li; Luis Sanchez; Juehang Qin; Shixiao Liang; Geary Eppley; Chenliang Jin; Tonko Ljubicic; Daniel Torres-Valladares; Aaron Higuera
+p: Juehang Qin | NCS | https://physics.rice.edu/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christopher D. Tunnell; Ivy Li; Luis Sanchez; Shixiao Liang; Geary Eppley; Chenliang Jin; Tonko Ljubicic; Daniel Torres-Valladares; Aaron Higuera
 
 #unit Theoretical particle physics
 parent: Rice

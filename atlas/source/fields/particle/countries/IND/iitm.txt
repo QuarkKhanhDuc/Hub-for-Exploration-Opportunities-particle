@@ -1,0 +1,48 @@
+@city chennai | Chennai | 80.27, 13.08
+@inst Indian Institute of Technology Madras (IIT Madras)
+city: chennai
+type: university
+url: https://physics.iitm.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Technology Madras (IIT Madras).
+structureUrl: https://physics.iitm.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Indian Institute of Technology Madras (IIT Madras)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://physics.iitm.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics
+p: Md Riajul Haque | PD | https://orcid.org/0000-0002-6618-4899
+
+#unit Detector & Accelerator R&D
+parent: Indian Institute of Technology Madras (IIT Madras)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://physics.iitm.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics
+p: Dawood Kothawala | GS | https://orcid.org/0000-0001-6540-6405
+p: L. Sriramkumar | GS | https://orcid.org/0000-0003-1168-990X
+
+#unit Theoretical particle physics
+parent: Indian Institute of Technology Madras (IIT Madras)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://physics.iitm.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics
+p: Akhila Sadanandan | NCS | https://orcid.org/0009-0001-3320-5761
+p: Dibya Chakraborty | PD | https://orcid.org/0000-0002-0001-1645
+p: Hareram Swain | PD | https://orcid.org/0000-0002-4878-4524
+p: Ipsita Saha | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2108-9134
+p: Jagannath Santara | PD | https://orcid.org/0000-0002-2458-1730
+p: Prasanta K. Tripathy | GS | https://orcid.org/0000-0001-6265-2301
+p: Raghuveer Garani | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-7553-9914
+p: S. Ramanan | PGS | https://orcid.org/0000-0001-9316-874X
+p: Soham Bhattacharyya | GS | https://orcid.org/0000-0001-8753-7799
+p: Subhajit Barman | NCS | https://orcid.org/0000-0002-9941-9957
+p: Sukrut Mondkar | PD | https://orcid.org/0000-0001-9212-4366
+p: Suresh Govindarajan | GS | https://orcid.org/0000-0002-0702-0288
+p: Chandra Kant Mishra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8115-8728
+p: Hardik Vamshi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-4635-7078
+p: Pavan Dharanipragada | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8228-7364
+p: Rimo Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-8388-0922
+p: Tanay Kibe | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0571-1712

@@ -1,0 +1,1079 @@
+{
+ "cities": [
+  {
+   "id": "beersheva",
+   "city": "Beer-Sheva",
+   "coordinates": [
+    34.8,
+    31.26
+   ],
+   "institutions": [
+    {
+     "name": "Ben-Gurion University of the Negev — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://in.bgu.ac.il/en/natural_science/physics/",
+     "coverage": "limited",
+     "structure": "Ben-Gurion University of the Negev — Department of Physics.",
+     "structureUrl": "https://in.bgu.ac.il/en/natural_science/physics/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ben-Gurion University of the Negev",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://in.bgu.ac.il/en/natural_science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eduardo Guendelman",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1044-8055"
+         },
+         {
+          "name": "Ely D. Kovetz",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-9256-1144"
+         },
+         {
+          "name": "Hovav Lazare",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-0107-2993"
+         },
+         {
+          "name": "Menachem Givon",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3545-7249"
+         },
+         {
+          "name": "Tal Adi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5763-9353"
+         },
+         {
+          "name": "Yossi Rosenzweig",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-1706-5663"
+         },
+         {
+          "name": "Ron Folman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3449-2563"
+         },
+         {
+          "name": "Yevgeny Kats",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5040-5132"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ben-Gurion University of the Negev",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://in.bgu.ac.il/en/natural_science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Uri Keshet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7405-6280"
+         },
+         {
+          "name": "Yuri Lyubarsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2316-8899"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ben-Gurion University of the Negev",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://in.bgu.ac.il/en/natural_science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aharon Davidson",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6586-5705"
+         },
+         {
+          "name": "David Uzan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-9105-2315"
+         },
+         {
+          "name": "Dimitrios Toulikas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-7646-0201"
+         },
+         {
+          "name": "Gabriele Casagrande",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8329-6000"
+         },
+         {
+          "name": "Hagar Ariela Meir",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-7158-779X"
+         },
+         {
+          "name": "Igor Rogachevskii",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7308-4768"
+         },
+         {
+          "name": "Jarod Hattab",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-4223-5784"
+         },
+         {
+          "name": "Maxim Nefedov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1046-9625"
+         },
+         {
+          "name": "Osher Shoval",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2584-6801"
+         },
+         {
+          "name": "Ram Brustein",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4673-2085"
+         },
+         {
+          "name": "Shira Chapman",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-9624-5488"
+         },
+         {
+          "name": "Tamar Simhon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9134-2131"
+         },
+         {
+          "name": "Eran Palti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9945-8358"
+         },
+         {
+          "name": "Joan Quirant",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6573-4297"
+         },
+         {
+          "name": "Michael Lublinsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3594-2543"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "jerusalem",
+   "city": "Jerusalem",
+   "coordinates": [
+    35.2,
+    31.77
+   ],
+   "institutions": [
+    {
+     "name": "Hebrew University of Jerusalem — Racah Institute of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://phys.huji.ac.il/",
+     "coverage": "limited",
+     "structure": "Hebrew University of Jerusalem — Racah Institute of Physics.",
+     "structureUrl": "https://phys.huji.ac.il/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hebrew University of Jerusalem",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://phys.huji.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dmitry D. Ofengeim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2596-196X"
+         },
+         {
+          "name": "Tsvi Piran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7964-5420"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hebrew University of Jerusalem",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://phys.huji.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Lenoci",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2209-9262"
+         },
+         {
+          "name": "Ofri Telem",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-3120-0975"
+         },
+         {
+          "name": "Rotem Ovadia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-8569-0938"
+         },
+         {
+          "name": "Eric Kuflik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0455-0467"
+         },
+         {
+          "name": "Guy Daniel Hadas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-9341-6561"
+         },
+         {
+          "name": "Ronny Frumkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2838-5059"
+         },
+         {
+          "name": "Yonit Hochberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5045-2510"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hebrew University of Jerusalem",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://phys.huji.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Smolkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4638-6386"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hebrew University of Jerusalem",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://phys.huji.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Vainshtein",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0006-0846-1225"
+         },
+         {
+          "name": "Eliezer Rabinovici",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0005-9891-4656"
+         },
+         {
+          "name": "Gleb Aminov",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4708-5630"
+         },
+         {
+          "name": "Israel Warszawiak",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-7925-364X"
+         },
+         {
+          "name": "Jonathan Elyovich",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-0123-4505"
+         },
+         {
+          "name": "M. Paul",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4121-8597"
+         },
+         {
+          "name": "Nir Barnea",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8036-3052"
+         },
+         {
+          "name": "S. Bhattacharya",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9461-1504"
+         },
+         {
+          "name": "Amit Giveon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5034-5662"
+         },
+         {
+          "name": "Betzalel Bazak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7251-9344"
+         },
+         {
+          "name": "Dina Meylakh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-0246-548X"
+         },
+         {
+          "name": "E. Friedman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9030-7342"
+         },
+         {
+          "name": "I. Popov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1855-2685"
+         },
+         {
+          "name": "Itamar Cohen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9208-2265"
+         },
+         {
+          "name": "Itay Gomelski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-4811-9660"
+         },
+         {
+          "name": "Itay Horin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-0190-2695"
+         },
+         {
+          "name": "Lev Yung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-9992-6338"
+         },
+         {
+          "name": "M. Friedman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6014-5506"
+         },
+         {
+          "name": "Majed Khalaf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5537-9992"
+         },
+         {
+          "name": "Mirko Bagnarol",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-8385-5062"
+         },
+         {
+          "name": "Nicholas Chamberlain Stone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4337-9458"
+         },
+         {
+          "name": "Tom Shachar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8242-519X"
+         },
+         {
+          "name": "Y. Ashkenazy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7976-4534"
+         },
+         {
+          "name": "Yehuda Hoffman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8158-0566"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "telaviv",
+   "city": "Tel Aviv",
+   "coordinates": [
+    34.8,
+    32.11
+   ],
+   "institutions": [
+    {
+     "name": "Tel Aviv University — Raymond and Beverly Sackler School of Physics and Astronomy",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://en-exact-sciences.tau.ac.il/physics",
+     "coverage": "limited",
+     "structure": "Tel Aviv University — Raymond and Beverly Sackler School of Physics and Astronomy.",
+     "structureUrl": "https://en-exact-sciences.tau.ac.il/physics",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tel Aviv University",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://en-exact-sciences.tau.ac.il/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emilie Bertholet",
+          "role": "Kỹ sư / nhân viên kỹ thuật",
+          "url": "https://orcid.org/0000-0002-3792-2450"
+         },
+         {
+          "name": "Sara P. Gandelman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-4682-3213"
+         },
+         {
+          "name": "Abner Soffer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0749-2146"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tel Aviv University",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://en-exact-sciences.tau.ac.il/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adwait Gaikwad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1675-0450"
+         },
+         {
+          "name": "Michael Geller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0503-1124"
+         },
+         {
+          "name": "Zamir Heller-Algazi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7958-8713"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tel Aviv University",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://en-exact-sciences.tau.ac.il/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Gover",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6132-9462"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tel Aviv University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://en-exact-sciences.tau.ac.il/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amitay C. Kislev",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0005-9003-5825"
+         },
+         {
+          "name": "Erez Zohar",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-6993-6569"
+         },
+         {
+          "name": "Gertian Roose",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0007-7608-0165"
+         },
+         {
+          "name": "Jacob Sonnenschein",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9283-1554"
+         },
+         {
+          "name": "Marek Karliner",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7056-8898"
+         },
+         {
+          "name": "Nadav Shrayer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-5337-2937"
+         },
+         {
+          "name": "Tom Levy",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0008-4395-9453"
+         },
+         {
+          "name": "Uri Peleg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-5904-3433"
+         },
+         {
+          "name": "Yaron Oz",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1179-5668"
+         },
+         {
+          "name": "Yigal Shamir",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-8848-0648"
+         },
+         {
+          "name": "Yoav Zigdon",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1643-6234"
+         },
+         {
+          "name": "Amit Sever",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1389-2517"
+         },
+         {
+          "name": "E. Piasetzky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9058-2590"
+         },
+         {
+          "name": "Eugene Levin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1602-0933"
+         },
+         {
+          "name": "I. Korover",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-8988-693X"
+         },
+         {
+          "name": "I. Wischnevsky Shlush",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4199-8490"
+         },
+         {
+          "name": "Moshe Goldstein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4456-8004"
+         },
+         {
+          "name": "Naftali Auerbach",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9621-1982"
+         },
+         {
+          "name": "Nissan Itzhaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-6769-1693"
+         },
+         {
+          "name": "R. Lalnuntluanga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9094-8329"
+         },
+         {
+          "name": "R. Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-0211-6396"
+         },
+         {
+          "name": "Shimon Yankielowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-6452-648X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tel%20Aviv%20University%20physics%20particle"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "haifa",
+   "city": "Haifa",
+   "coordinates": [
+    35.02,
+    32.78
+   ],
+   "institutions": [
+    {
+     "name": "Technion — Israel Institute of Technology (Department of Physics)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://phys.technion.ac.il/",
+     "coverage": "limited",
+     "structure": "Technion — Israel Institute of Technology (Department of Physics).",
+     "structureUrl": "https://phys.technion.ac.il/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technion",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://phys.technion.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Noam Ness",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-6001-382X"
+         },
+         {
+          "name": "Ta’el Coren",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-6285-7184"
+         },
+         {
+          "name": "Yotam Soreq",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4515-5789"
+         },
+         {
+          "name": "Hongkai Liu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9322-7487"
+         },
+         {
+          "name": "Reuven Balkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3024-9280"
+         },
+         {
+          "name": "Robin Buehler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3073-9036"
+         },
+         {
+          "name": "Vincent Desjacques",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2062-8172"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technion",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://phys.technion.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amos Ori",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2268-4497"
+         },
+         {
+          "name": "Amos Yarom",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6322-7291"
+         },
+         {
+          "name": "Avner Okun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-7015-0876"
+         },
+         {
+          "name": "Ethan Berreby",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-5423-3284"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technion",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://phys.technion.ac.il/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eyoab Bahiru",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2706-1201"
+         },
+         {
+          "name": "Gali Eytan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-0366-7103"
+         },
+         {
+          "name": "Jared M. Goldberg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-4042-0701"
+         },
+         {
+          "name": "Noa Zilberman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5552-4085"
+         },
+         {
+          "name": "Omer Shtaif",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-7424-344X"
+         },
+         {
+          "name": "Prabhakar Tiwari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7888-4270"
+         },
+         {
+          "name": "Yang Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5497-2839"
+         },
+         {
+          "name": "Ayodeji Ibitoye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0966-8598"
+         },
+         {
+          "name": "Chaja Baruch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0625-0724"
+         },
+         {
+          "name": "Daiki Ueda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5014-6364"
+         },
+         {
+          "name": "Ivan Rapoport",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-7887-783X"
+         },
+         {
+          "name": "Julian L. Northey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-7661-8883"
+         },
+         {
+          "name": "Maria Alberti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8634-6939"
+         },
+         {
+          "name": "Riccardo Ciccone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2405-7533"
+         },
+         {
+          "name": "Roi Klein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7106-9777"
+         },
+         {
+          "name": "Yael Shadmi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9120-4169"
+         },
+         {
+          "name": "Yonadav Barry Ginat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1992-1910"
+         },
+         {
+          "name": "Jeff Steinhauer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rehovot",
+   "city": "Rehovot",
+   "coordinates": [
+    34.81,
+    31.89
+   ],
+   "institutions": [
+    {
+     "name": "Weizmann Institute of Science — Department of Particle Physics and Astrophysics",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.weizmann.ac.il/particle/",
+     "coverage": "limited",
+     "structure": "Weizmann Institute of Science — Department of Particle Physics and Astrophysics.",
+     "structureUrl": "https://www.weizmann.ac.il/particle/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Weizmann Institute of Science",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.weizmann.ac.il/particle/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Konstantin Springmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9617-6136"
+         },
+         {
+          "name": "Wolfram Ratzinger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2312-7154"
+         },
+         {
+          "name": "Gilad Perez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Weizmann Institute of Science",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.weizmann.ac.il/particle/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Etienne Dreyer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8955-9510"
+         },
+         {
+          "name": "Amos Breskin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-1379-1963"
+         },
+         {
+          "name": "Eilam Gross",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1244-9350"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Weizmann Institute of Science",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.weizmann.ac.il/particle/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilan Bessudo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-8023-5386"
+         },
+         {
+          "name": "Itzhak Tserruya",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5632-5697"
+         },
+         {
+          "name": "Josef Seitz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-0066-3553"
+         },
+         {
+          "name": "Nilotpal Kakati",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2155-1859"
+         },
+         {
+          "name": "Shikma Bressler",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4194-2734"
+         },
+         {
+          "name": "Yiyang Jia",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9006-2990"
+         },
+         {
+          "name": "Amit Shkuri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3824-4002"
+         },
+         {
+          "name": "Maryna Borysova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4481-5872"
+         },
+         {
+          "name": "Micha Berkooz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1359-7243"
+         },
+         {
+          "name": "Ofer Aharony",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4966-1665"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Weizmann%20Institute%20of%20Science%20particle%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ISR",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.weizmann.ac.il/particle/"
+}

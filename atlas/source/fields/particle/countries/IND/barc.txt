@@ -1,0 +1,91 @@
+@inst Bhabha Atomic Research Centre (BARC)
+city: mumbai
+type: institute
+url: https://www.barc.gov.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Bhabha Atomic Research Centre (BARC).
+structureUrl: https://www.barc.gov.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Bhabha Atomic Research Centre (BARC)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.barc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai
+p: Pawan Singh | NCS | https://orcid.org/0009-0005-2144-836X
+p: B. K. Nayak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1850-9828
+p: G. K. Prajapati | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1607-2578
+p: H. Vyas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3468-086X
+p: N. Sirswal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-7038-3459
+p: Y. K. Gupta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-6730-5670
+pp: Chưa rõ chức danh (nguồn không phân loại) | B. N. Joshi
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Bhabha Atomic Research Centre (BARC)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.barc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai
+p: Pratik Majumdar | PGS | https://orcid.org/0000-0002-5481-5040
+p: Satyaki Bhattacharya | PGS | https://orcid.org/0000-0002-8110-4957
+p: Suraj Shaw | NCS | https://orcid.org/0009-0006-9623-1242
+p: Tanay Dey | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7996-044X
+p: Kirtikesh Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-6743-9194
+p: Prashant Shukla | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8118-5331
+p: Ritabrata Banerjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-9137-4873
+p: S. P. Behera | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0919-6575
+p: S. Panda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-7099-6151
+p: V. Jha | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-5621-5436
+
+#unit Detector & Accelerator R&D
+parent: Bhabha Atomic Research Centre (BARC)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.barc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai
+p: A. Singh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-8202-2418
+p: A. Tolamatti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5010-4217
+p: G. Mohanto | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6992-4963
+p: K. K. Singh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5818-8195
+p: Rajesh Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-2736-9412
+
+#unit Theoretical particle physics
+parent: Bhabha Atomic Research Centre (BARC)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.barc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai
+p: K. Mahata | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7224-0212
+p: Manoj Meher | NCS | https://orcid.org/0009-0006-3852-5496
+p: Prabhat Mishra | NCS | https://orcid.org/0009-0005-4415-4401
+p: Prachi Sharma | NCS | https://orcid.org/0009-0008-8928-9117
+p: S. K. Pandit | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3437-783X
+p: S. Mukhopadhyay | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8721-855X
+p: S. V. Suryanarayana | Khách mời / thỉnh giảng | https://orcid.org/0000-0001-5046-9200
+p: T. Santhosh | PD | https://orcid.org/0000-0003-2632-8824
+p: Tanya Singh | PD | https://orcid.org/0009-0001-9990-416X
+p: A. Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1790-5837
+p: A. Shrivastava | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4420-1782
+p: Abhijit Baishya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1790-6119
+p: Ashique Yoosaf S. A | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-2870-7656
+p: Chandan Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-0658-9977
+p: D. C. Biswas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8435-955X
+p: H. Kumawat | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1926-0625
+p: Jagannath Datta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3110-7885
+p: Jose V. Mathew | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4417-0821
+p: P. C. Rout | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9284-0506
+p: P. K. Nayak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-8672-1595
+p: Payal Taya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9452-466X
+p: Prashant N. Patil | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7667-3031
+p: R. R. Sahu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-3769-3835
+p: R. Tripathi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9122-6552
+p: Rajni Pande | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-5961-5491
+p: Ramandeep Gandhi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8290-2953
+p: S. C. Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1115-5673
+p: S. Ganesan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5951-4899
+p: S. Santra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3751-3411
+p: Sandipan Dasgupta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1446-8988
+p: U. S. Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5747-861X
+p: V. V. Parkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6639-4450
+p: Vineet Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8694-8326
+p: Y. Sawant | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2141-2998
+p: Zubayer Ahammed | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6170-2909
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Saxena; B. J. Roy; B. V. John; K. Ramachandran; L. S. Danu; Satbir Kaur

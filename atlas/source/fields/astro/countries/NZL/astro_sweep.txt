@@ -1,0 +1,99 @@
+// Australia & New Zealand astro sweep (2026-12-30): NZL new universities
+
+@city christchurch | Christchurch | 172.64, -43.53
+@city dunedin | Dunedin | 170.50, -45.87
+@city wellington | Wellington | 174.78, -41.29
+@city auckland | Auckland | 174.76, -36.85
+
+@inst University of Canterbury — School of Physical and Chemical Sciences (Astronomy & Astrophysics)
+city: christchurch
+type: university
+url: https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy
+research: Thiên văn học sao và Ngân Hà (đài thiên văn Mt John), thấu kính vi hấp dẫn (KMTNet), vũ trụ học, tương đối rộng, hố đen, thiên văn hạt năng lượng cao và quang học thích ứng.
+coverage: full
+structure: School of Physical and Chemical Sciences, University of Canterbury, Christchurch (vận hành Mt John Observatory).
+structureUrl: https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy
+scope: Đã rà soát profiles.canterbury.ac.nz (astronomy & astrophysics) và gravity.ac.nz/people/ (30/12/2026); đã loại emeritus/nghỉ hưu (John Hearnshaw, Peter Cottrell, Jack Baggaley, Stephen Weddell) và nghiên cứu sinh PhD.
+
+#unit Astronomy, Astrophysics & Cosmology Group
+kind: Khoa / Nhóm nghiên cứu
+parent: University of Canterbury
+topics: Vũ trụ học, tương đối rộng, thiên văn sao, thấu kính vi hấp dẫn, tiến hóa thiên hà và quang học thích ứng.
+url: https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy
+src: https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy ; https://www.gravity.ac.nz/people/
+tags: cosmology; high_energy_gw; stars_ism; galaxies; instrumentation_methods
+p: Jenni Adams | GS | https://profiles.canterbury.ac.nz/Jenni-Adams
+p: David Wiltshire | GS | https://profiles.canterbury.ac.nz/David-Wiltshire
+p: Michael Albrow | PGS | https://profiles.canterbury.ac.nz/Michael-Albrow
+p: Karen Pollard | PGS | https://profiles.canterbury.ac.nz/Karen-Pollard
+p: Richard Clare | PGS | https://profiles.canterbury.ac.nz/Richard-Clare
+p: John Forbes | TN | https://profiles.canterbury.ac.nz/John-Forbes
+p: Chris Gordon | TN | https://profiles.canterbury.ac.nz/Chris-Gordon
+p: Chris Stevens | PD | https://www.gravity.ac.nz/people/
+
+@inst University of Otago — Gravitation, Cosmology & Space Physics
+city: dunedin
+type: university
+url: https://www.gravity.ac.nz/people/
+research: Sóng hấp dẫn, thuyết tương đối số, vũ trụ học toán học và thống kê Bayes cho vật lý thiên văn.
+coverage: partial
+structure: Department of Mathematics & Statistics / Physics, University of Otago, Dunedin (trang gốc otago.ac.nz chặn 403; dữ liệu lấy từ mạng lưới quốc gia gravity.ac.nz).
+structureUrl: https://www.gravity.ac.nz/people/
+scope: Đã rà soát gravity.ac.nz/people/ (30/12/2026); chỉ giữ các nhà khoa học đang hoạt động thuộc Đại học Otago (trang otago.ac.nz chặn HTTP 403 nên giữ partial).
+
+#unit Gravitation, Cosmology & Astrostatistics
+kind: Nhóm nghiên cứu
+parent: University of Otago
+topics: Sóng hấp dẫn, tương đối rộng, vũ trụ học toán học và thống kê Bayes thiên văn.
+url: https://www.gravity.ac.nz/people/
+src: https://www.gravity.ac.nz/people/
+tags: high_energy_gw; cosmology; instrumentation_methods
+p: Jörg Frauendiener | GS | https://www.gravity.ac.nz/people/
+p: Matthew Parry | TN | https://www.gravity.ac.nz/people/
+p: Florian Beyer | TN | https://www.gravity.ac.nz/people/
+p: Jörg Hennig | TN | https://www.gravity.ac.nz/people/
+
+@inst Victoria University of Wellington — School of Chemical and Physical Sciences (Astrophysics & Cosmology)
+city: wellington
+type: university
+url: https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics
+research: Thiên văn vô tuyến (hiệu ứng Sunyaev-Zel'dovich, cụm thiên hà), thống kê thiên văn Bayes, vật lý plasma vũ trụ, tương đối rộng và vũ trụ học.
+coverage: full
+structure: School of Chemical and Physical Sciences / Mathematics & Statistics, Te Herenga Waka — Victoria University of Wellington.
+structureUrl: https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics
+scope: Đã rà soát people.wgtn.ac.nz (astrophysics & astronomy) và gravity.ac.nz/people/ (30/12/2026); chỉ giữ giảng viên/nhà nghiên cứu đúng chuyên ngành thiên văn, vật lý không gian và vũ trụ học.
+
+#unit Astrophysics, Radio Astronomy & Cosmology Group
+kind: Nhóm nghiên cứu
+parent: Victoria University of Wellington
+topics: Thiên văn vô tuyến, cụm thiên hà, thống kê thiên văn, vật lý không gian và vũ trụ học.
+url: https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics
+src: https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics ; https://www.gravity.ac.nz/people/
+tags: cosmology; galaxies; high_energy_gw; solar_space_physics; instrumentation_methods
+p: Richard Arnold | GS | https://www.gravity.ac.nz/people/
+p: Matt Visser | GS | https://people.wgtn.ac.nz/matt.visser
+p: Yvette Perrott | TN | https://people.wgtn.ac.nz/yvette.perrott
+p: Tulasi Parashar | TN | https://people.wgtn.ac.nz/tulasi.parashar
+p: David Huijser | TN | https://people.wgtn.ac.nz/david.huijser
+
+@inst Auckland University of Technology (AUT) — Institute for Radio Astronomy and Space Research (IRASR)
+city: auckland
+type: university
+url: https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy
+research: Thiên văn vô tuyến VLBI, mảng kính vô tuyến, định thời pulsar, suy luận Bayes cho sóng hấp dẫn và vật lý thiên văn.
+coverage: partial
+structure: Institute for Radio Astronomy and Space Research (IRASR), AUT, Auckland.
+structureUrl: https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy
+scope: Đã rà soát academics.aut.ac.nz (astronomy & radio astronomy) và gravity.ac.nz/people/ (30/12/2026); trang irasr.aut.ac.nz chặn 403 nên giữ partial.
+
+#unit IRASR Radio Astronomy & Bayesian Astrostatistics
+kind: Viện nghiên cứu đại học
+parent: Auckland University of Technology (AUT)
+topics: Thiên văn vô tuyến, VLBI, định thời pulsar và thống kê Bayes sóng hấp dẫn.
+url: https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy
+src: https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy ; https://www.gravity.ac.nz/people/
+tags: instrumentation_methods; high_energy_gw; cosmology
+p: Sergei Gulyaev | GS | https://academics.aut.ac.nz/sergei.gulyaev
+p: Timothy Natusch | GD | https://academics.aut.ac.nz/tim.natusch
+p: Patricio Maturana-Russel | TN | https://academics.aut.ac.nz/p.maturana.russel
+p: Jason Kennedy | TN | https://academics.aut.ac.nz/jason.kennedy

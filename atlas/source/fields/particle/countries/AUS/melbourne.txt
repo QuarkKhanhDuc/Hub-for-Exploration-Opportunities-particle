@@ -1,0 +1,76 @@
+@city melbourne | Melbourne | 144.96, -37.81
+@inst University of Melbourne — School of Physics (EPP & Theoretical)
+city: melbourne
+type: university
+url: https://physics.unimelb.edu.au/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: University of Melbourne — School of Physics (EPP & Theoretical).
+structureUrl: https://physics.unimelb.edu.au/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit CMS
+parent: University of Melbourne
+topics: CMS experiment: collider physics, Higgs, electroweak, BSM searches, detector upgrades.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Matthew J. Dolan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3420-8718
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: University of Melbourne
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Raymond R. Volkas | GS | https://orcid.org/0000-0002-4254-8520
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: University of Melbourne
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Jayden L. Newstead | PD | https://orcid.org/0000-0002-8704-3550
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: University of Melbourne
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Alexander C. Ritter | NCS | https://orcid.org/0000-0002-8280-5675
+p: Avirup Ghosh | PD | https://orcid.org/0000-0002-4781-842X
+p: Christian L. Reichardt | GS | https://orcid.org/0000-0003-2226-9169
+p: Joshua Wood | NCS | https://orcid.org/0000-0003-0857-4511
+p: Maaz Hayat | NCS | https://orcid.org/0009-0006-6196-7866
+p: Nicole F. Bell | GS | https://orcid.org/0000-0002-5805-9828
+p: Peter Cox | GS | https://orcid.org/0000-0002-6157-3430
+p: Rafael E. Pérez | NCS | https://orcid.org/0009-0006-3465-9614
+p: Iman Shaukat Ali | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-1969-9444
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew Melatos
+
+#unit Detector & Accelerator R&D
+parent: University of Melbourne
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Anwesha Chakraborty | PD | https://orcid.org/0000-0003-1147-4044
+p: S. L. Sheehy | PGS | https://orcid.org/0000-0002-7653-7205
+p: Yi Shuen C. Lee | PD | https://orcid.org/0000-0002-8738-3299
+p: J. S. L. Yap | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2319-3728
+p: Lucas Hackl | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4172-0317
+
+#unit Theoretical particle physics
+parent: University of Melbourne
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://physics.unimelb.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Melbourne%20physics
+p: Andrés F. Vargas | PD | https://orcid.org/0000-0001-8396-5227
+p: Damodar Rajbhandari | NCS | https://orcid.org/0000-0002-6954-9830
+p: David Ridout | GS | https://orcid.org/0000-0002-5819-3293
+p: Julian B. Carlin | PD | https://orcid.org/0000-0001-5694-0809
+p: Paul A. Pearce | GS | https://orcid.org/0000-0003-1009-8139
+p: Thomas Quella | PGS | https://orcid.org/0000-0002-5441-4124
+p: Jared Heymann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-3299-8501
+p: Liam Dunn | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1769-6097
+p: Lucia Stockdale | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-5218-441X
+p: S. Suvorova | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4341-8269
+p: W. Moran | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6219-2341
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Melatos

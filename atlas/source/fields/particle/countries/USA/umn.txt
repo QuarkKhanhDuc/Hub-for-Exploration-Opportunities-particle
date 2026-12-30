@@ -7,21 +7,33 @@ research: CMS, Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K), SuperCDMS, TH
 coverage: limited
 structure: University of Minnesota — School of Physics and Astronomy.
 structureUrl: https://cse.umn.edu/physics
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Minnesota (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Minnesota (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Minnesota
 topics: CMS
 url: https://cse.umn.edu/physics
 src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Roger Rusack; Jeremiah Mans; Nadja Strobbe; Alpana Alpana; Bryan James Crossman; William James Jackson; Charles Maxwell Kapsiak; Devin Mahon; Badder Marzocchi; Onuray Sancar; Rohith Saradhy; Michael David Krohn; Michael Revering; Shilpi Jain; Bhargav Madhusudan Joshi
+p: Roger Rusack | GS | https://orcid.org/0000-0002-7633-749X
+p: Devin Mahon | PD | https://orcid.org/0000-0002-2640-5941
+p: Onuray Sancar | NCS | https://orcid.org/0009-0003-6578-2496
+p: Bhargav Madhusudan Joshi | PD | https://orcid.org/0000-0002-4723-0968
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jeremiah Mans; Nadja Strobbe; Alpana Alpana; Bryan James Crossman; William James Jackson; Charles Maxwell Kapsiak; Badder Marzocchi; Rohith Saradhy; Michael David Krohn; Michael Revering; Shilpi Jain
 
 #unit Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K)
 parent: Minnesota
 topics: Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K)
 url: https://cse.umn.edu/physics
 src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Marvin Marshak; Kenneth J. Heller; Greg Pawloski; Andrew Furmanski; Michael Wilking; Hajime Muramatsu; Yuri Bae; Joshua L. Barrow; Janelly Bautista; Mattia Fani'; Daniel Faragher; Miguel Angel Hernandez Morquecho; Katherine Hildebrandt; Ankip Kumar; Savannah Lehrman; Steven Metallo; William Miller; Cooper Nesmith; Jeongsoo Park; Gracee Patel; Eran Rea; Allison Schroeder; Shaowei Wu; N. Pallat; C. Hilgenberg; B. Irwin; Colin Weber; J. Bian; K. Kaess; M. Nixon; M. Strait; B. Utt; Zhenxiong Xie
+p: Marvin Marshak | GS | https://orcid.org/0000-0001-6644-0314
+p: Kenneth J. Heller | GS | https://orcid.org/0000-0002-4944-0563
+p: Andrew Furmanski | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-3608-7454
+p: Michael Wilking | GS | https://orcid.org/0000-0002-9441-7274
+p: Joshua L. Barrow | PD | https://orcid.org/0000-0002-7319-3339
+p: Cooper Nesmith | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0002-3805-3944
+p: Jeongsoo Park | NCS | https://orcid.org/0009-0006-1166-308X
+p: Colin Weber | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0003-1117-0673
+pp: Chưa rõ chức danh (nguồn không phân loại) | Greg Pawloski; Hajime Muramatsu; Yuri Bae; Janelly Bautista; Mattia Fani'; Daniel Faragher; Miguel Angel Hernandez Morquecho; Katherine Hildebrandt; Ankip Kumar; Savannah Lehrman; Steven Metallo; William Miller; Gracee Patel; Eran Rea; Allison Schroeder; Shaowei Wu; N. Pallat; C. Hilgenberg; B. Irwin; J. Bian; K. Kaess; M. Nixon; M. Strait; B. Utt; Zhenxiong Xie
 
 #unit SuperCDMS
 parent: Minnesota
@@ -35,5 +47,10 @@ parent: Minnesota
 topics: TH (FTPI)
 url: https://cse.umn.edu/physics
 src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Keith A. Olive; Maxim Pospelov; Tony Gherghetta; Joseph I. Kapusta; Zhen Liu; Ishmam Mahbub; Erwin H. Tanin; Peiran Li; Wenqi Ke; Maria Kay Neuzil; Stephen E. Henrich
+p: Wenqi Ke | PD | https://cse.umn.edu/mifa/postdoctoral-researchers
+p: Keith A. Olive | GS | https://orcid.org/0000-0001-7201-5998
+p: Joseph I. Kapusta | GS | https://orcid.org/0000-0002-5942-9835
+p: Peiran Li | NCS | https://orcid.org/0009-0005-7748-7085
+p: Stephen E. Henrich | NCS | https://orcid.org/0000-0003-2366-9519
+pp: Chưa rõ chức danh (nguồn không phân loại) | Maxim Pospelov; Tony Gherghetta; Zhen Liu; Ishmam Mahbub; Erwin H. Tanin; Maria Kay Neuzil
 

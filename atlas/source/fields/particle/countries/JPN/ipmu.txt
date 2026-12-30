@@ -6,14 +6,18 @@ research: Theoretical particle physics, Super-Kamiokande / Hyper-Kamiokande.
 coverage: limited
 structure: Kavli Institute for the Physics and Mathematics of the Universe (Kavli IPMU), University of Tokyo.
 structureUrl: https://www.ipmu.jp/en
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kavli IPMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kavli IPMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: Kavli IPMU
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.ipmu.jp/en
 src: https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hitoshi Murayama; Tsutomu T. Yanagida; Fuminobu Takahashi; Masahiro Ibe; Satoshi Shirai; Keisuke Harigaya; Masahito Yamazaki; Shigeki Sugimoto; Mihoko Nojiri; Tetsuo Hatsuda; Junji Hisano; Shigeki Matsumoto; Tadashi Takayanagi; Taizan Watari; Jie Sheng; Anamaria Hell; Victoria Venken; Shota Saito; Volodymyr Takhistov; Mianqi Wang; Shunsaku Horiuchi; Koji Tsumura; Sunjin Choi; Sergei Ketov; Kai Schmitz; Yasunori Nomura; Jia Liu
+p: Masahiro Ibe | GS | https://www.icrr.u-tokyo.ac.jp/en/faculty_members/%e4%bc%8a%e9%83%a8-%e6%98%8c%e5%ae%8f-2/
+p: Shigeki Matsumoto | GS | https://db.ipmu.jp/member/personal/227en.html
+p: Anamaria Hell | Nghiên cứu sau tiến sĩ (Project Researcher) | https://db.ipmu.jp/member/personal/7380en.html
+p: Jia Liu | PGS | https://db.ipmu.jp/member/personal/3152en.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hitoshi Murayama; Tsutomu T. Yanagida; Fuminobu Takahashi; Satoshi Shirai; Keisuke Harigaya; Masahito Yamazaki; Shigeki Sugimoto; Mihoko Nojiri; Tetsuo Hatsuda; Junji Hisano; Tadashi Takayanagi; Taizan Watari; Jie Sheng; Victoria Venken; Shota Saito; Volodymyr Takhistov; Mianqi Wang; Shunsaku Horiuchi; Koji Tsumura; Sunjin Choi; Sergei Ketov; Kai Schmitz; Yasunori Nomura
 
 #unit Super-Kamiokande / Hyper-Kamiokande
 parent: Kavli IPMU

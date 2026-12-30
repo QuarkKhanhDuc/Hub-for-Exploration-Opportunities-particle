@@ -1,0 +1,66 @@
+@inst Universidade Federal do Rio de Janeiro (UFRJ) — Instituto de Física
+city: rio
+type: university
+url: https://www.if.ufrj.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade Federal do Rio de Janeiro (UFRJ) — Instituto de Física.
+structureUrl: https://www.if.ufrj.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidade Federal do Rio de Janeiro (UFRJ)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.if.ufrj.br/
+src: https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics
+p: C. E. Aguiar | GS | https://orcid.org/0000-0002-6890-3519
+p: L. F. Canto | GS | https://orcid.org/0000-0003-3030-6572
+p: Nelson R. F. Braga | GS | https://orcid.org/0000-0002-9487-6817
+p: Alexsandre L. Ferreira | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4996-6503
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade Federal do Rio de Janeiro (UFRJ)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.if.ufrj.br/
+src: https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics
+p: Alfonso Ballon-Bayona | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5237-3456
+p: João R. T. de Mello Neto | GS | https://orcid.org/0000-0002-3234-6634
+p: Sarah Soares Sippert | NCS | https://orcid.org/0009-0006-7468-8591
+p: Rogerio M. de Almeida | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3104-2724
+
+#unit Detector & Accelerator R&D
+parent: Universidade Federal do Rio de Janeiro (UFRJ)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.if.ufrj.br/
+src: https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics
+p: Carlos Augusto Domingues Zarro | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0002-4357-5168
+p: Eduardo S. Fraga | GS | https://orcid.org/0000-0001-5340-156X
+p: J.M. Seixas | GS | https://orcid.org/0000-0001-5148-7363
+p: N.N. Moura Junior | Khách mời / thỉnh giảng | https://orcid.org/0000-0003-0828-6085
+p: Osvaldo Ferreira | PD | https://orcid.org/0000-0002-6711-8308
+pp: Chưa rõ chức danh (nguồn không phân loại) | G. F. de Carvalho
+
+#unit Theoretical particle physics
+parent: Universidade Federal do Rio de Janeiro (UFRJ)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.if.ufrj.br/
+src: https://api.crossref.org/works?query.affiliation=UFRJ%20Rio%20de%20Janeiro%20physics
+p: A. Cortesi | GS | https://orcid.org/0000-0002-0620-136X
+p: Ayrton Nascimento | Trợ lý giáo sư (assistant professor) | https://orcid.org/0009-0004-3119-8758
+p: Fabiano F. Santos | GS | https://orcid.org/0000-0001-5473-8797
+p: Gabriel Camacho de Pinho | NCS | https://orcid.org/0009-0001-9323-7933
+p: Henrique Boschi-Filho | GS | https://orcid.org/0000-0002-5569-3372
+p: João C. Lobato | NCS | https://orcid.org/0000-0001-8339-6108
+p: Maurício O. Calvão | GS | https://orcid.org/0000-0002-1748-1731
+p: Ribamar R. R. Reis | GS | https://orcid.org/0000-0003-1339-2106
+p: S. R. Souza | PGS | https://orcid.org/0000-0003-2145-5197
+p: Takeshi Kodama | GS | https://orcid.org/0000-0001-7718-9874
+p: Thales Azevedo | GS | https://orcid.org/0009-0007-6195-4798
+p: Thiago S. Pereira | PGS | https://orcid.org/0000-0002-6479-364X
+p: William S. Cunha | NCS | https://orcid.org/0009-0002-6129-7998
+p: Yan F. Ferreira | NCS | https://orcid.org/0000-0002-1311-7078
+p: Yara do Amaral Coutinho | PGS | https://orcid.org/0000-0002-1798-7230
+p: Leonardo Pazito | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-9814-9886
+p: Pedro Nogarolli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-4635-1055
+p: Rafael A. Costa-Silva | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1809-739X
+p: Úrsula Fonseca | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-9449-8080

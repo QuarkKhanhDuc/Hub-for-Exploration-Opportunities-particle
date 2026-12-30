@@ -6,28 +6,50 @@ research: TH (Center for Theoretical Physics of the Universe, CTPU), CEPC, Dark 
 coverage: limited
 structure: Institute for Basic Science (IBS) — CTPU, CUP và CAPP.
 structureUrl: https://www.ibs.re.kr/eng.do
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IBS, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IBS, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit TH (Center for Theoretical Physics of the Universe, CTPU)
 parent: IBS
 topics: TH (Center for Theoretical Physics of the Universe, CTPU)
 url: https://www.ibs.re.kr/eng.do
 src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Kiwoon Choi; Sang Hui Im; Seokhoon Yun; Myeonghun Park; Tae Hyun Jung; Chang Sub Shin; Sören Kotlewski; Yuhang Zhu; Fumio Uchida; Boris Betancourt Kamenetskaia; Rinku Maji; Sougata Ganguly; Seodong Shin; Jung Woo Lee; Sudhakantha Girmohanta; Chui-Fan Kong; Qianhang Ding; Sung Hak Lim; Jiayi Wu; Adil Jueid; Siyao Li; Dongwook Ghim; Jinzheng Li; Yi Chung
+p: Kiwoon Choi | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221
+p: Sang Hui Im | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221
+p: Tae Hyun Jung | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020701&posi_dvs_cd=221
+p: Sören Kotlewski | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Sougata Ganguly | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Sudhakantha Girmohanta | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Chui-Fan Kong | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Sung Hak Lim | PD | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Dongwook Ghim | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Jinzheng Li | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Yi Chung | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+p: Chang Sub Shin | PGS | https://orcid.org/0000-0002-4211-5653
+p: Fumio Uchida | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7527-5100
+p: Rinku Maji | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0933-9222
+p: Seodong Shin | PGS | https://orcid.org/0000-0001-6956-841X
+p: Qianhang Ding | PD | https://orcid.org/0000-0001-6703-2531
+p: Adil Jueid | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-0963-366X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seokhoon Yun; Myeonghun Park; Yuhang Zhu; Boris Betancourt Kamenetskaia; Jung Woo Lee; Jiayi Wu; Siyao Li
 
 #unit CEPC
 parent: IBS
 topics: CEPC
 url: https://www.ibs.re.kr/eng.do
 src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Huayang Song; Jin Sun
+p: Huayang Song | Nghiên cứu viên | https://ctpu.ibs.re.kr/_prog/_personnel/?site_dvs_cd=ctpu_en&menu_dvs_cd=020702&posi_dvs_cd=281
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jin Sun
 
 #unit Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)
 parent: IBS
 topics: Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)
 url: https://www.ibs.re.kr/eng.do
 src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Stephen Lars Olsen; Hye-Jin Lee; Kyungwon Kim; SungHyun Kim; Kyoung-Duck Park; Dong Geon Kim; Sungjin Cho; Olga Gileva; E.J. Jeon; W.G. Kang; E.K. Lee; InSoo Lee; MyeongJae Lee; K.A. Shin; Gyunho Yu; Won Kyung Kim
+p: InSoo Lee | Nghiên cứu viên | https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204
+p: Stephen Lars Olsen | PD | https://orcid.org/0000-0002-6388-9885
+p: SungHyun Kim | PD | https://orcid.org/0000-0002-6860-5781
+p: Dong Geon Kim | PD | https://orcid.org/0000-0002-9032-8258
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hye-Jin Lee; Kyungwon Kim; Kyoung-Duck Park; Sungjin Cho; Olga Gileva; E.J. Jeon; W.G. Kang; E.K. Lee; MyeongJae Lee; K.A. Shin; Gyunho Yu; Won Kyung Kim
 
 #unit Super-Kamiokande
 parent: IBS
@@ -41,5 +63,6 @@ parent: IBS
 topics: Detector development, instrumentation
 url: https://www.ibs.re.kr/eng.do
 src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Gowoon Kim; E. Sala
+p: Gowoon Kim | Nghiên cứu viên | https://centers.ibs.re.kr/_prog/_personnel/?posi_dvs_cd=1993&site_dvs_cd=cup&menu_dvs_cd=0204
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Sala
 

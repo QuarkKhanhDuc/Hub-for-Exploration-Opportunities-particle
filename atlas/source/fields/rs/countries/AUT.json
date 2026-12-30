@@ -1,885 +1,1061 @@
 {
- "cities": [
-  {
-   "id": "wien",
-   "city": "Wien",
-   "coordinates": [
-    16.37,
-    48.21
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)",
-     "type": "university",
-     "research": "Khoa Trắc địa và Thông tin địa lý: ba đơn vị viễn thám — Viễn thám (radar, độ ẩm đất toàn cầu từ Sentinel-1/ASCAT, giám sát lũ), Đo ảnh (quét laser, đo sâu quang học, lidar rừng), Viễn thám khí hậu–môi trường (CLIMERS: chuỗi dữ liệu dài hạn về độ ẩm đất và thảm thực vật).",
-     "url": "https://www.tuwien.at/en/mg/geo",
-     "coverage": "full",
-     "structure": "",
-     "structureUrl": "https://www.tuwien.at/en/mg/geo",
-     "scopeNote": "Theo trang danh sách nhân sự của khoa (đủ ba đơn vị viễn thám); Alexandra von Beringe được ghi ở cả ba đơn vị.",
-     "units": [
-      {
-       "name": "E120-01 Đơn vị Viễn thám",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Technische Universität Wien",
-       "topics": "Viễn thám vi sóng, radar, độ ẩm đất, giám sát lũ.",
-       "url": "https://www.tuwien.at/en/mg/geo/research-units",
-       "researchers": {
-        "people": [
-         {
-          "name": "Wolfgang Wagner",
-          "role": "Trưởng đơn vị",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=47741"
-         },
-         {
-          "name": "Shahrzad Afroozeh",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Ignacio Borlaf Mena",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Konstantin Falkner",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Davide Festa",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Clay Taylor Harrison",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Muhammed Ahmed Sayed Abdelaal Hassaan",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Maria Panfilova",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Felix David Reuß",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Thais Sarinho Beham",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Martin Schobben",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Antje Uhde",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Tania Carina Villegas Lituma",
-          "role": "Trợ lý dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Bernhard Bauer-Marschallinger",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=49215"
-         },
-         {
-          "name": "Sebastian Hahn",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=50261"
-         },
-         {
-          "name": "Thomas Melzer",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=46466"
-         },
-         {
-          "name": "Matthias Schramm",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Alexandra von Beringe",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=54309"
-         },
-         {
-          "name": "Oto Costa Pinho Alves",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Roland Lindorfer",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=331438"
-         },
-         {
-          "name": "Bernhard Raml",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Florian Roth",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Mariette Vreugdenhil",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=248738"
-         },
-         {
-          "name": "Maria-Theresia Dvorak",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Michael Gradwohl",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Sofie Masetti",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Markus Christoph Matura",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Joseph Wagner",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "James Levi Garrison",
-          "role": "Giáo sư thỉnh giảng",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Anna Gruber",
-          "role": "Nhân viên dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         },
-         {
-          "name": "Maximilian König",
-          "role": "Nhân viên dự án",
-          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      },
-      {
-       "name": "E120-07 Đơn vị Đo ảnh",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Technische Universität Wien",
-       "topics": "Quét laser, đo ảnh, đo sâu quang học, lidar rừng.",
-       "url": "https://www.tuwien.at/en/mg/geo/research-units",
-       "researchers": {
-        "people": [
-         {
-          "name": "Norbert Pfeifer",
-          "role": "Trưởng đơn vị",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=56722"
-         },
-         {
-          "name": "Markus Brezovsky",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Paul Dohnal",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Torana Arya Gasica",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Anna Iglseder",
-          "role": "Trợ lý dự án",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=180856"
-         },
-         {
-          "name": "Sebastian Mikolka-Flöry",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Jan Rhomberg-Kauert",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Martin Wieser",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Laure-Anne Gueguen",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Lorenz Haas",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Camillo Hitzenberger",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Katharina Riederer",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Fanny Schreck",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "David Simböck",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Jules Vlasich",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Markus Hollaus",
-          "role": "Giảng viên (Assistant Professor)",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=47853"
-         },
-         {
-          "name": "Wilfried Karel",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=53430"
-         },
-         {
-          "name": "Johannes Otepka-Schremmer",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=44504"
-         },
-         {
-          "name": "Camillo Ressl",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=40995"
-         },
-         {
-          "name": "Mateusz Kamil Karpina",
-          "role": "Trợ lý dự án (hợp đồng tự do)",
-          "url": "https://www.tuwien.at/en/mg/geo/news/5"
-         },
-         {
-          "name": "Gottfried Mandlburger",
-          "role": "Giáo sư",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=39612"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.tuwien.at/en/mg/geo/news/5"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      },
-      {
-       "name": "E120-08 Đơn vị Viễn thám khí hậu–môi trường (CLIMERS)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Technische Universität Wien",
-       "topics": "Chuỗi dữ liệu khí hậu từ viễn thám về độ ẩm đất và thảm thực vật.",
-       "url": "https://www.tuwien.at/en/mg/geo/research-units",
-       "researchers": {
-        "people": [
-         {
-          "name": "Wouter Arnoud Dorigo",
-          "role": "Trưởng đơn vị",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=58101"
-         },
-         {
-          "name": "Daniel Aberer",
-          "role": "Nhân viên dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Irene Himmelbauer-Quast",
-          "role": "Nhân viên dự án",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=252537"
-         },
-         {
-          "name": "Nicolas Francois Bader",
-          "role": "Trợ lý (giảng dạy – nghiên cứu)",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=377426"
-         },
-         {
-          "name": "David Gabor D Kovacs",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Jakob Michael Everke",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Maud Formanek",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Daria Ilina",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Pierre Laluet",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Johanna Lems",
-          "role": "Trợ lý dự án",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=412938"
-         },
-         {
-          "name": "Nirajan Luintel",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Felix Meixner",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Colin Moldenhauer",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Wolfgang Preimesberger",
-          "role": "Trợ lý dự án",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Alexander Gruber",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Ruxandra-Maria Zotta",
-          "role": "Nhà khoa học cao cấp",
-          "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=332469"
-         },
-         {
-          "name": "Thomas Himmer",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Moritz Clemens Müller",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Theresa Noske",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Fabian Unterasinger",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         },
-         {
-          "name": "Andreas Simon Wappis",
-          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
-          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
+      "id": "wien",
+      "city": "Wien",
+      "coordinates": [
+        16.37,
+        48.21
+      ],
+      "institutions": [
+        {
+          "name": "Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)",
+          "type": "university",
+          "research": "Khoa Trắc địa và Thông tin địa lý: ba đơn vị viễn thám — Viễn thám (radar, độ ẩm đất toàn cầu từ Sentinel-1/ASCAT, giám sát lũ), Đo ảnh (quét laser, đo sâu quang học, lidar rừng), Viễn thám khí hậu–môi trường (CLIMERS: chuỗi dữ liệu dài hạn về độ ẩm đất và thảm thực vật).",
+          "url": "https://www.tuwien.at/en/mg/geo",
+          "coverage": "full",
+          "structure": "",
+          "structureUrl": "https://www.tuwien.at/en/mg/geo",
+          "scopeNote": "Theo trang danh sách nhân sự của khoa (đủ ba đơn vị viễn thám); Alexandra von Beringe được ghi ở cả ba đơn vị.",
+          "units": [
+            {
+              "name": "E120-01 Đơn vị Viễn thám",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Technische Universität Wien",
+              "topics": "Viễn thám vi sóng, radar, độ ẩm đất, giám sát lũ.",
+              "url": "https://www.tuwien.at/en/mg/geo/research-units",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Wolfgang Wagner",
+                    "role": "Trưởng đơn vị",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=47741"
+                  },
+                  {
+                    "name": "Shahrzad Afroozeh",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Ignacio Borlaf Mena",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Konstantin Falkner",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Davide Festa",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Clay Taylor Harrison",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Muhammed Ahmed Sayed Abdelaal Hassaan",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Maria Panfilova",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Felix David Reuß",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Thais Sarinho Beham",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Martin Schobben",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Antje Uhde",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Tania Carina Villegas Lituma",
+                    "role": "Trợ lý dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Bernhard Bauer-Marschallinger",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=49215"
+                  },
+                  {
+                    "name": "Sebastian Hahn",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=50261"
+                  },
+                  {
+                    "name": "Thomas Melzer",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=46466"
+                  },
+                  {
+                    "name": "Matthias Schramm",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Alexandra von Beringe",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=54309"
+                  },
+                  {
+                    "name": "Oto Costa Pinho Alves",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Roland Lindorfer",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=331438"
+                  },
+                  {
+                    "name": "Bernhard Raml",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Florian Roth",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Mariette Vreugdenhil",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=248738"
+                  },
+                  {
+                    "name": "Maria-Theresia Dvorak",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Michael Gradwohl",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Sofie Masetti",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Markus Christoph Matura",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Joseph Wagner",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "James Levi Garrison",
+                    "role": "Giáo sư thỉnh giảng",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Anna Gruber",
+                    "role": "Nhân viên dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  },
+                  {
+                    "name": "Maximilian König",
+                    "role": "Nhân viên dự án",
+                    "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            },
+            {
+              "name": "E120-07 Đơn vị Đo ảnh",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Technische Universität Wien",
+              "topics": "Quét laser, đo ảnh, đo sâu quang học, lidar rừng.",
+              "url": "https://www.tuwien.at/en/mg/geo/research-units",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Norbert Pfeifer",
+                    "role": "Trưởng đơn vị",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=56722"
+                  },
+                  {
+                    "name": "Markus Brezovsky",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Paul Dohnal",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Torana Arya Gasica",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Anna Iglseder",
+                    "role": "Trợ lý dự án",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=180856"
+                  },
+                  {
+                    "name": "Sebastian Mikolka-Flöry",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Jan Rhomberg-Kauert",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Martin Wieser",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Laure-Anne Gueguen",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Lorenz Haas",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Camillo Hitzenberger",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Katharina Riederer",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Fanny Schreck",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "David Simböck",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Jules Vlasich",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Markus Hollaus",
+                    "role": "Giảng viên (Assistant Professor)",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=47853"
+                  },
+                  {
+                    "name": "Wilfried Karel",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=53430"
+                  },
+                  {
+                    "name": "Johannes Otepka-Schremmer",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=44504"
+                  },
+                  {
+                    "name": "Camillo Ressl",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=40995"
+                  },
+                  {
+                    "name": "Mateusz Kamil Karpina",
+                    "role": "Trợ lý dự án (hợp đồng tự do)",
+                    "url": "https://www.tuwien.at/en/mg/geo/news/5"
+                  },
+                  {
+                    "name": "Gottfried Mandlburger",
+                    "role": "Giáo sư",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=39612"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.tuwien.at/en/mg/geo/news/5"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            },
+            {
+              "name": "E120-08 Đơn vị Viễn thám khí hậu–môi trường (CLIMERS)",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Technische Universität Wien",
+              "topics": "Chuỗi dữ liệu khí hậu từ viễn thám về độ ẩm đất và thảm thực vật.",
+              "url": "https://www.tuwien.at/en/mg/geo/research-units",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Wouter Arnoud Dorigo",
+                    "role": "Trưởng đơn vị",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=58101"
+                  },
+                  {
+                    "name": "Daniel Aberer",
+                    "role": "Nhân viên dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Irene Himmelbauer-Quast",
+                    "role": "Nhân viên dự án",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=252537"
+                  },
+                  {
+                    "name": "Nicolas Francois Bader",
+                    "role": "Trợ lý (giảng dạy – nghiên cứu)",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=377426"
+                  },
+                  {
+                    "name": "David Gabor D Kovacs",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Jakob Michael Everke",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Maud Formanek",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Daria Ilina",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Pierre Laluet",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Johanna Lems",
+                    "role": "Trợ lý dự án",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=412938"
+                  },
+                  {
+                    "name": "Nirajan Luintel",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Felix Meixner",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Colin Moldenhauer",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Wolfgang Preimesberger",
+                    "role": "Trợ lý dự án",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Alexander Gruber",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Ruxandra-Maria Zotta",
+                    "role": "Nhà khoa học cao cấp",
+                    "url": "https://tiss.tuwien.ac.at/fpl/person/index.xhtml?tid=332469"
+                  },
+                  {
+                    "name": "Thomas Himmer",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Moritz Clemens Müller",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Theresa Noske",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Fabian Unterasinger",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  },
+                  {
+                    "name": "Andreas Simon Wappis",
+                    "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+                    "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        },
+        {
+          "name": "EODC — Earth Observation Data Centre for Water Resources Monitoring GmbH",
+          "type": "institute",
+          "research": "Trung tâm dữ liệu quan sát Trái Đất (lập 05/2014, hợp tác công tư giữa TU Wien, GeoSphere Austria (trước là ZAMG), các công ty và nhà nghiên cứu): lưu trữ và xử lý dữ liệu Sentinel, vận hành dịch vụ Giám sát lũ toàn cầu (GFM) của Copernicus, nền tảng openEO, hồ dữ liệu Destination Earth.",
+          "url": "https://eodc.eu",
+          "coverage": "leaders",
+          "structure": "",
+          "structureUrl": "https://eodc.eu",
+          "scopeNote": "Theo trang EODC và bài trình bày của giám đốc điều hành.",
+          "units": [
+            {
+              "name": "Lãnh đạo",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "EODC",
+              "topics": "Lãnh đạo EODC.",
+              "url": "https://eodc.eu",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Christian Briese",
+                    "role": "Giám đốc điều hành (managing director)",
+                    "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+                  }
+                ],
+                "external": [
+                  {
+                    "name": "Wolfgang Wagner",
+                    "role": "Giáo sư TU Wien; trình bày về EODC (2018)",
+                    "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+                  }
+                ],
+                "sources": [
+                  "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        },
+        {
+          "name": "BOKU University — Institute of Geomatics (IGEO)",
+          "type": "university",
+          "research": "Viễn thám, quang trắc, quét laser (LiDAR), khảo sát vệ tinh cho quản lý rừng, nông nghiệp, sinh thái và tài nguyên đất.",
+          "url": "https://boku.ac.at/en/oekb/igeo/staff",
+          "coverage": "full",
+          "structure": "Viện Địa tin học (Institute of Geomatics) thuộc Khoa Quản lý Hệ sinh thái, Khí hậu và Đa dạng sinh học, Đại học BOKU Vienna.",
+          "structureUrl": "https://boku.ac.at/en/oekb/igeo/staff",
+          "scopeNote": "Đã rà soát danh bạ staff chính thức (30/12/2026); chỉ giữ giáo sư, phó giáo sư, trợ lý giáo sư, nhà khoa học cao cấp, giảng viên cao cấp và nghiên cứu viên tiến sĩ (loại nghiên cứu sinh M.Sc./B.Sc., kỹ thuật viên và hành chính).",
+          "units": [
+            {
+              "name": "Institute of Geomatics",
+              "kind": "Viện nghiên cứu & khoa",
+              "parent": "BOKU University",
+              "topics": "Viễn thám quang học và siêu phổ, LiDAR, đo ảnh, giám sát rừng, nông nghiệp chính xác và địa tin học.",
+              "url": "https://boku.ac.at/en/oekb/igeo/staff",
+              "tags": [
+                "optical_hyperspectral",
+                "lidar_photogrammetry",
+                "land_forest_urban",
+                "gnss_geodesy_gis"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Fabian Faßnacht",
+                    "role": "Giám đốc",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Markus Immitzer",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Reuma Arav",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Jan Erik Arndt",
+                    "role": "Giảng viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Thomas Bauer",
+                    "role": "Giảng viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Ardalan Daryaei",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Adam Irwansyah Fauzi",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Olli Petteri Ihalainen",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Eva-Maria Morscher-Unger",
+                    "role": "Giảng viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Francesco Vuolo",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  },
+                  {
+                    "name": "Karin Dollinger",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://boku.ac.at/en/oekb/igeo/staff"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://boku.ac.at/en/oekb/igeo/staff"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     },
     {
-     "name": "EODC — Earth Observation Data Centre for Water Resources Monitoring GmbH",
-     "type": "institute",
-     "research": "Trung tâm dữ liệu quan sát Trái Đất (lập 05/2014, hợp tác công tư giữa TU Wien, GeoSphere Austria (trước là ZAMG), các công ty và nhà nghiên cứu): lưu trữ và xử lý dữ liệu Sentinel, vận hành dịch vụ Giám sát lũ toàn cầu (GFM) của Copernicus, nền tảng openEO, hồ dữ liệu Destination Earth.",
-     "url": "https://eodc.eu",
-     "coverage": "leaders",
-     "structure": "",
-     "structureUrl": "https://eodc.eu",
-     "scopeNote": "Theo trang EODC và bài trình bày của giám đốc điều hành.",
-     "units": [
-      {
-       "name": "Lãnh đạo",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "EODC",
-       "topics": "Lãnh đạo EODC.",
-       "url": "https://eodc.eu",
-       "researchers": {
-        "people": [
-         {
-          "name": "Christian Briese",
-          "role": "Giám đốc điều hành (managing director)",
-          "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
-         }
-        ],
-        "external": [
-         {
-          "name": "Wolfgang Wagner",
-          "role": "Giáo sư TU Wien; trình bày về EODC (2018)",
-          "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
-         }
-        ],
-        "sources": [
-         "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ]
-  },
-  {
-   "id": "salzburg",
-   "city": "Salzburg",
-   "coordinates": [
-    13.06,
-    47.8
-   ],
-   "institutions": [
+      "id": "salzburg",
+      "city": "Salzburg",
+      "coordinates": [
+        13.06,
+        47.8
+      ],
+      "institutions": [
+        {
+          "name": "Paris Lodron Universität Salzburg — Department of Geoinformatics (Z_GIS)",
+          "type": "university",
+          "research": "Khoa Geoinformatics liên ngành của Đại học Salzburg: viễn thám và phân tích ảnh hướng đối tượng (OBIA), khối dữ liệu Sentinel (EO Analytics), rủi ro thiên tai và khí hậu, nhân đạo (CD Lab GEOHUM), cảnh quan; chương trình đào tạo từ xa UNIGIS.",
+          "url": "https://www.plus.ac.at/geoinformatik/",
+          "coverage": "full",
+          "structure": "",
+          "structureUrl": "https://www.plus.ac.at/geoinformatik/fachbereich/team/",
+          "scopeNote": "Theo trang đội ngũ Z_GIS và trang cá nhân từng người (12/2026). Không đưa nhân viên hành chính, trợ lý sinh viên, giảng viên ngoài và nhóm hỗ trợ đào tạo từ xa UNIGIS.",
+          "units": [
+            {
+              "name": "Đội ngũ Z_GIS (giáo sư, nhà khoa học, nhân sự khoa học)",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Universität Salzburg",
+              "topics": "Viễn thám, OBIA, khối dữ liệu Sentinel, rủi ro thiên tai, GIScience.",
+              "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Thomas Blaschke",
+                    "role": "Giáo sư Geoinformatik; trưởng khoa Z_GIS (Professor für Geoinformatik, Leiter des Fachbereichs) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/blaschke-thomas/"
+                  },
+                  {
+                    "name": "Dirk Tiede",
+                    "role": "Giáo sư Quan sát Trái Đất / Viễn thám; trưởng nhóm EO Analytics; phó trưởng khoa (Professor für Erdbeobachtung / Geofernerkundung) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/tiede/"
+                  },
+                  {
+                    "name": "Justine Blanford",
+                    "role": "Giáo sư Geoinformatics (Professor for Geoinformatics) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/department/team/blanford-justine/"
+                  },
+                  {
+                    "name": "Franz-Benjamin Mocnik",
+                    "role": "Giáo sư (Professor of Space and Place in the Information Age) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mocnik-franz-benjamin/"
+                  },
+                  {
+                    "name": "Johannes Scholz",
+                    "role": "Giáo sư Geoinformatik (Professor für Geoinformatik) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/scholz/"
+                  },
+                  {
+                    "name": "Sabine Hennig",
+                    "role": "Trưởng iDEAS:lab; mục phó giáo sư / giáo sư trợ lý / PD trên trang đội ngũ (Head iDEAS:lab) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hennig/"
+                  },
+                  {
+                    "name": "Stefan Lang",
+                    "role": "Phó giáo sư (Assoz.-Prof.); trưởng CD Lab GEOHUM; trưởng bộ phận — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lang/"
+                  },
+                  {
+                    "name": "Hermann Klug",
+                    "role": "Phó giáo sư (Assoziierter Professor); trưởng nhóm Landscape Lab — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/klug/"
+                  },
+                  {
+                    "name": "Barbara Schernthanner-Hofer",
+                    "role": "Phó giáo sư (Assoz.-Prof.) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hofer/"
+                  },
+                  {
+                    "name": "Gudrun Wallentin",
+                    "role": "Phó giáo sư Geoinformatics và Sinh thái (Assoc. Prof.) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/department/team/wallentin/"
+                  },
+                  {
+                    "name": "Martin Sudmanns",
+                    "role": "Giáo sư trợ lý (Assistant Professor) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/sudmanns/"
+                  },
+                  {
+                    "name": "Omid Reza Abbasi",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/abbasi-omid/"
+                  },
+                  {
+                    "name": "Barbara Brunner-Maresch",
+                    "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/brunner-maresch/"
+                  },
+                  {
+                    "name": "Manfred Mittlböck",
+                    "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mittlboeck/"
+                  },
+                  {
+                    "name": "Ainura Nazarkulova",
+                    "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nazarkulova/"
+                  },
+                  {
+                    "name": "Bernhard Zagel",
+                    "role": "Nhà khoa học cấp cao, trưởng bộ phận (Senior Scientist, Division Head) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/bernhard-zagel/"
+                  },
+                  {
+                    "name": "Karl Atzmanstorfer",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/atzmanstorfer/"
+                  },
+                  {
+                    "name": "Shahnawaz",
+                    "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftlicher Mitarbeiter, Lehrbeauftragter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/shahnawaz/"
+                  },
+                  {
+                    "name": "Karima Hadj-Rabah",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hadj-rabah/"
+                  },
+                  {
+                    "name": "Getachew Gella",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/gella/"
+                  },
+                  {
+                    "name": "Daniel Hölbling",
+                    "role": "Nhân sự khoa học và quản lý dự án; trưởng nhóm Risk, Hazard & Climate (Wissenschaftlicher Mitarbeiter & Projektmanager) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hoelbling/"
+                  },
+                  {
+                    "name": "Christoph Traun",
+                    "role": "Giám đốc chương trình UNIGIS professional (Studienleiter UNIGIS professional); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/traun/"
+                  },
+                  {
+                    "name": "Josef Strobl",
+                    "role": "Phó giáo sư ngoại ngạch (ao.Univ.-Prof.) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/strobl/"
+                  },
+                  {
+                    "name": "Christian Neuwirth",
+                    "role": "Giám đốc chương trình UNIGIS MSc (Studienleiter UNIGIS MSc); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/neuwirth/"
+                  },
+                  {
+                    "name": "Merve Keskin",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/keskin/"
+                  },
+                  {
+                    "name": "Martin Loidl",
+                    "role": "Tiến sĩ; Mobility Lab, UNIGIS; mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/loidl/"
+                  },
+                  {
+                    "name": "Lorenz Wendt",
+                    "role": "Nhân sự dự án (Projektmitarbeiter); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/wendt/"
+                  },
+                  {
+                    "name": "Christian Werner",
+                    "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/werner/"
+                  },
+                  {
+                    "name": "Bismark Ade",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ade-bismark/"
+                  },
+                  {
+                    "name": "Sikander Ali",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ali-sikander/"
+                  },
+                  {
+                    "name": "Sara Miller",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/miller-sara/"
+                  },
+                  {
+                    "name": "Carla Arellano",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/arellano/"
+                  },
+                  {
+                    "name": "Amna Azeem",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/azeem/"
+                  },
+                  {
+                    "name": "Bernhard Bretz",
+                    "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftlicher Mitarbeiter, Lehrbeauftragter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/bretz/"
+                  },
+                  {
+                    "name": "Leizel De la Cruz",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/de-la-cruz/"
+                  },
+                  {
+                    "name": "Julia Engblom",
+                    "role": "Nghiên cứu viên hợp đồng (Research Associate), Risk, Hazard & Climate Lab — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/engblom-julia/"
+                  },
+                  {
+                    "name": "Petra Füreder",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/fuereder/"
+                  },
+                  {
+                    "name": "Omid Ghorbanzadeh",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ghorbanzadeh/"
+                  },
+                  {
+                    "name": "Sarah Hassnaoui",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hassnaoui/"
+                  },
+                  {
+                    "name": "Stéphane Henriod",
+                    "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/henriod/"
+                  },
+                  {
+                    "name": "Florian Herbst",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/department/team/herbst/"
+                  },
+                  {
+                    "name": "Nimrod Kibet",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/kibet/"
+                  },
+                  {
+                    "name": "Florian Kienhöfer",
+                    "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/kienhoefer/"
+                  },
+                  {
+                    "name": "Sophia Klaußner",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/klaussner/"
+                  },
+                  {
+                    "name": "Samuel Appiah Kubi",
+                    "role": "Nhà nghiên cứu (Scientist), nhóm Geospatial Sustainability Compliance — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/department/team/kubi/"
+                  },
+                  {
+                    "name": "Noon Lakanapohn",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/department/team/lakanapohn/"
+                  },
+                  {
+                    "name": "Ce Li",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/li-ce/"
+                  },
+                  {
+                    "name": "Nyi Nyi Nyan Lin",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lin-nyi-nyi-nyan/"
+                  },
+                  {
+                    "name": "Kathrin Lunzner",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lunzner/"
+                  },
+                  {
+                    "name": "Lisa Mandl",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mandl/"
+                  },
+                  {
+                    "name": "Luke McQuade",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mcquade-luke/"
+                  },
+                  {
+                    "name": "Bruno Menini Matosak",
+                    "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/menini-matosak/"
+                  },
+                  {
+                    "name": "Elena Nafieva",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nafieva/"
+                  },
+                  {
+                    "name": "Barbara Riedler",
+                    "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftliche Mitarbeiterin, Lehrbeauftragte) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/riedler/"
+                  },
+                  {
+                    "name": "Yana Rueva",
+                    "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nikolova/"
+                  },
+                  {
+                    "name": "Lukas Scharf",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/scharf-lukas/"
+                  },
+                  {
+                    "name": "Thomas Schneidergruber",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/schneidergruber/"
+                  },
+                  {
+                    "name": "Fabian Schober",
+                    "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/schober/"
+                  },
+                  {
+                    "name": "Susanna Spindler",
+                    "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/spindler-susanna/"
+                  },
+                  {
+                    "name": "Thomas Strasser",
+                    "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/strasser/"
+                  },
+                  {
+                    "name": "Vanessa Streifeneder",
+                    "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/streifeneder/"
+                  },
+                  {
+                    "name": "Stamatina Tountas",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/tounta/"
+                  },
+                  {
+                    "name": "Lucas Van der Meer",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/van-der-meer/"
+                  },
+                  {
+                    "name": "Jachin Jonathan Van Ek",
+                    "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/van-ek/"
+                  },
+                  {
+                    "name": "Georg Weinberger",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/weinberger/"
+                  },
+                  {
+                    "name": "Robin Wendel",
+                    "role": "Nhà nghiên cứu, giảng viên UNIGIS (Researcher, UNIGIS Lecturer) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/wendel/"
+                  },
+                  {
+                    "name": "Katharina Wöhs",
+                    "role": "Nghiên cứu sinh (Dissertantin) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/woehs/"
+                  },
+                  {
+                    "name": "Franz Welscher",
+                    "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/welscher/"
+                  },
+                  {
+                    "name": "Yujie Yan",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/yan-yujie/"
+                  },
+                  {
+                    "name": "Hanzila Bin Younus",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/younus-hanzila-bin/"
+                  },
+                  {
+                    "name": "Khizer Zakir",
+                    "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
+                    "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/zakir/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.plus.ac.at/geoinformatik/fachbereich/team/"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
     {
-     "name": "Paris Lodron Universität Salzburg — Department of Geoinformatics (Z_GIS)",
-     "type": "university",
-     "research": "Khoa Geoinformatics liên ngành của Đại học Salzburg: viễn thám và phân tích ảnh hướng đối tượng (OBIA), khối dữ liệu Sentinel (EO Analytics), rủi ro thiên tai và khí hậu, nhân đạo (CD Lab GEOHUM), cảnh quan; chương trình đào tạo từ xa UNIGIS.",
-     "url": "https://www.plus.ac.at/geoinformatik/",
-     "coverage": "full",
-     "structure": "",
-     "structureUrl": "https://www.plus.ac.at/geoinformatik/fachbereich/team/",
-     "scopeNote": "Theo trang đội ngũ Z_GIS và trang cá nhân từng người (12/2026). Không đưa nhân viên hành chính, trợ lý sinh viên, giảng viên ngoài và nhóm hỗ trợ đào tạo từ xa UNIGIS.",
-     "units": [
-      {
-       "name": "Đội ngũ Z_GIS (giáo sư, nhà khoa học, nhân sự khoa học)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Universität Salzburg",
-       "topics": "Viễn thám, OBIA, khối dữ liệu Sentinel, rủi ro thiên tai, GIScience.",
-       "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Thomas Blaschke",
-          "role": "Giáo sư Geoinformatik; trưởng khoa Z_GIS (Professor für Geoinformatik, Leiter des Fachbereichs) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/blaschke-thomas/"
-         },
-         {
-          "name": "Dirk Tiede",
-          "role": "Giáo sư Quan sát Trái Đất / Viễn thám; trưởng nhóm EO Analytics; phó trưởng khoa (Professor für Erdbeobachtung / Geofernerkundung) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/tiede/"
-         },
-         {
-          "name": "Justine Blanford",
-          "role": "Giáo sư Geoinformatics (Professor for Geoinformatics) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/department/team/blanford-justine/"
-         },
-         {
-          "name": "Franz-Benjamin Mocnik",
-          "role": "Giáo sư (Professor of Space and Place in the Information Age) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mocnik-franz-benjamin/"
-         },
-         {
-          "name": "Johannes Scholz",
-          "role": "Giáo sư Geoinformatik (Professor für Geoinformatik) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/scholz/"
-         },
-         {
-          "name": "Sabine Hennig",
-          "role": "Trưởng iDEAS:lab; mục phó giáo sư / giáo sư trợ lý / PD trên trang đội ngũ (Head iDEAS:lab) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hennig/"
-         },
-         {
-          "name": "Stefan Lang",
-          "role": "Phó giáo sư (Assoz.-Prof.); trưởng CD Lab GEOHUM; trưởng bộ phận — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lang/"
-         },
-         {
-          "name": "Hermann Klug",
-          "role": "Phó giáo sư (Assoziierter Professor); trưởng nhóm Landscape Lab — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/klug/"
-         },
-         {
-          "name": "Barbara Schernthanner-Hofer",
-          "role": "Phó giáo sư (Assoz.-Prof.) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hofer/"
-         },
-         {
-          "name": "Gudrun Wallentin",
-          "role": "Phó giáo sư Geoinformatics và Sinh thái (Assoc. Prof.) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/department/team/wallentin/"
-         },
-         {
-          "name": "Martin Sudmanns",
-          "role": "Giáo sư trợ lý (Assistant Professor) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/sudmanns/"
-         },
-         {
-          "name": "Omid Reza Abbasi",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/abbasi-omid/"
-         },
-         {
-          "name": "Barbara Brunner-Maresch",
-          "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/brunner-maresch/"
-         },
-         {
-          "name": "Manfred Mittlböck",
-          "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mittlboeck/"
-         },
-         {
-          "name": "Ainura Nazarkulova",
-          "role": "Nhà khoa học cấp cao (Senior Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nazarkulova/"
-         },
-         {
-          "name": "Bernhard Zagel",
-          "role": "Nhà khoa học cấp cao, trưởng bộ phận (Senior Scientist, Division Head) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/bernhard-zagel/"
-         },
-         {
-          "name": "Karl Atzmanstorfer",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/atzmanstorfer/"
-         },
-         {
-          "name": "Shahnawaz",
-          "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftlicher Mitarbeiter, Lehrbeauftragter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/shahnawaz/"
-         },
-         {
-          "name": "Karima Hadj-Rabah",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hadj-rabah/"
-         },
-         {
-          "name": "Getachew Gella",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/gella/"
-         },
-         {
-          "name": "Daniel Hölbling",
-          "role": "Nhân sự khoa học và quản lý dự án; trưởng nhóm Risk, Hazard & Climate (Wissenschaftlicher Mitarbeiter & Projektmanager) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hoelbling/"
-         },
-         {
-          "name": "Christoph Traun",
-          "role": "Giám đốc chương trình UNIGIS professional (Studienleiter UNIGIS professional); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/traun/"
-         },
-         {
-          "name": "Josef Strobl",
-          "role": "Phó giáo sư ngoại ngạch (ao.Univ.-Prof.) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/strobl/"
-         },
-         {
-          "name": "Christian Neuwirth",
-          "role": "Giám đốc chương trình UNIGIS MSc (Studienleiter UNIGIS MSc); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/neuwirth/"
-         },
-         {
-          "name": "Merve Keskin",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/keskin/"
-         },
-         {
-          "name": "Martin Loidl",
-          "role": "Tiến sĩ; Mobility Lab, UNIGIS; mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/loidl/"
-         },
-         {
-          "name": "Lorenz Wendt",
-          "role": "Nhân sự dự án (Projektmitarbeiter); mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/wendt/"
-         },
-         {
-          "name": "Christian Werner",
-          "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục PostDocs/Senior Scientists/Senior Lecturer — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/werner/"
-         },
-         {
-          "name": "Bismark Ade",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ade-bismark/"
-         },
-         {
-          "name": "Sikander Ali",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ali-sikander/"
-         },
-         {
-          "name": "Sara Miller",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/miller-sara/"
-         },
-         {
-          "name": "Carla Arellano",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/arellano/"
-         },
-         {
-          "name": "Amna Azeem",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/azeem/"
-         },
-         {
-          "name": "Bernhard Bretz",
-          "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftlicher Mitarbeiter, Lehrbeauftragter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/bretz/"
-         },
-         {
-          "name": "Leizel De la Cruz",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/de-la-cruz/"
-         },
-         {
-          "name": "Julia Engblom",
-          "role": "Nghiên cứu viên hợp đồng (Research Associate), Risk, Hazard & Climate Lab — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/engblom-julia/"
-         },
-         {
-          "name": "Petra Füreder",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/fuereder/"
-         },
-         {
-          "name": "Omid Ghorbanzadeh",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/ghorbanzadeh/"
-         },
-         {
-          "name": "Sarah Hassnaoui",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/hassnaoui/"
-         },
-         {
-          "name": "Stéphane Henriod",
-          "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/henriod/"
-         },
-         {
-          "name": "Florian Herbst",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/department/team/herbst/"
-         },
-         {
-          "name": "Nimrod Kibet",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/kibet/"
-         },
-         {
-          "name": "Florian Kienhöfer",
-          "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/kienhoefer/"
-         },
-         {
-          "name": "Sophia Klaußner",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/klaussner/"
-         },
-         {
-          "name": "Samuel Appiah Kubi",
-          "role": "Nhà nghiên cứu (Scientist), nhóm Geospatial Sustainability Compliance — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/department/team/kubi/"
-         },
-         {
-          "name": "Noon Lakanapohn",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/department/team/lakanapohn/"
-         },
-         {
-          "name": "Ce Li",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/li-ce/"
-         },
-         {
-          "name": "Nyi Nyi Nyan Lin",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lin-nyi-nyi-nyan/"
-         },
-         {
-          "name": "Kathrin Lunzner",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/lunzner/"
-         },
-         {
-          "name": "Lisa Mandl",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mandl/"
-         },
-         {
-          "name": "Luke McQuade",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/mcquade-luke/"
-         },
-         {
-          "name": "Bruno Menini Matosak",
-          "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/menini-matosak/"
-         },
-         {
-          "name": "Elena Nafieva",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nafieva/"
-         },
-         {
-          "name": "Barbara Riedler",
-          "role": "Nhân sự khoa học, giảng viên thỉnh giảng (Wissenschaftliche Mitarbeiterin, Lehrbeauftragte) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/riedler/"
-         },
-         {
-          "name": "Yana Rueva",
-          "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/nikolova/"
-         },
-         {
-          "name": "Lukas Scharf",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/scharf-lukas/"
-         },
-         {
-          "name": "Thomas Schneidergruber",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/schneidergruber/"
-         },
-         {
-          "name": "Fabian Schober",
-          "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/schober/"
-         },
-         {
-          "name": "Susanna Spindler",
-          "role": "Nhân sự khoa học (Wissenschaftliche Mitarbeiterin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/spindler-susanna/"
-         },
-         {
-          "name": "Thomas Strasser",
-          "role": "Nhà nghiên cứu (Researcher) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/strasser/"
-         },
-         {
-          "name": "Vanessa Streifeneder",
-          "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/streifeneder/"
-         },
-         {
-          "name": "Stamatina Tountas",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/tounta/"
-         },
-         {
-          "name": "Lucas Van der Meer",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/van-der-meer/"
-         },
-         {
-          "name": "Jachin Jonathan Van Ek",
-          "role": "Chưa rõ — trang cá nhân không đọc được; nằm trong mục Scientific Staff — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/van-ek/"
-         },
-         {
-          "name": "Georg Weinberger",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/weinberger/"
-         },
-         {
-          "name": "Robin Wendel",
-          "role": "Nhà nghiên cứu, giảng viên UNIGIS (Researcher, UNIGIS Lecturer) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/wendel/"
-         },
-         {
-          "name": "Katharina Wöhs",
-          "role": "Nghiên cứu sinh (Dissertantin) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/woehs/"
-         },
-         {
-          "name": "Franz Welscher",
-          "role": "Nhân sự khoa học (Wissenschaftlicher Mitarbeiter) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/welscher/"
-         },
-         {
-          "name": "Yujie Yan",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/yan-yujie/"
-         },
-         {
-          "name": "Hanzila Bin Younus",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/younus-hanzila-bin/"
-         },
-         {
-          "name": "Khizer Zakir",
-          "role": "Nhà nghiên cứu (Scientist) — trang đội ngũ Z_GIS",
-          "url": "https://www.plus.ac.at/geoinformatik/fachbereich/team/zakir/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.plus.ac.at/geoinformatik/fachbereich/team/"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
+      "id": "graz",
+      "city": "Graz",
+      "coordinates": [
+        15.44,
+        47.07
+      ],
+      "institutions": [
+        {
+          "name": "Graz University of Technology (TU Graz) — Institute of Geodesy (IFG)",
+          "type": "university",
+          "research": "Trắc địa vệ tinh, trường trọng lực (GRACE/GOCE), dẫn đường GNSS, viễn thám băng quyển và khoa học thông tin địa lý (GIScience).",
+          "url": "https://www.tugraz.at/institute/ifg/team",
+          "coverage": "full",
+          "structure": "Viện Trắc địa (IFG) thuộc Khoa Toán, Vật lý và Trắc địa, TU Graz.",
+          "structureUrl": "https://www.tugraz.at/institute/ifg/team",
+          "scopeNote": "Đã rà soát danh bạ team chính thức (30/12/2026); chỉ giữ giáo sư, phó/trợ lý giáo sư và nhà khoa học tiến sĩ đang hoạt động (loại giáo sư nghỉ hưu i.R., nghiên cứu sinh M.Sc./B.Sc. và hành chính).",
+          "units": [
+            {
+              "name": "Satellite Geodesy, Remote Sensing & GIScience",
+              "kind": "Viện nghiên cứu",
+              "parent": "Graz University of Technology",
+              "topics": "Trắc địa vệ tinh, trường trọng lực, GNSS, viễn thám sông băng và băng quyển, GIScience.",
+              "url": "https://www.tugraz.at/institute/ifg/team",
+              "tags": [
+                "gnss_geodesy_gis",
+                "water_ocean_cryo_eo",
+                "sar_microwave"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Philipp Berglez",
+                    "role": "Giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Tobias Bolch",
+                    "role": "Giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Torsten Mayer-Gürr",
+                    "role": "Giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Eva Maria Buchmayer",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Sandro Krauß",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Ivan Majic",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Peter Bauer",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  },
+                  {
+                    "name": "Zexian Huang",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://www.tugraz.at/institute/ifg/team"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.tugraz.at/institute/ifg/team"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "AUT",
- "checked": "2026-12-06",
- "pin": 6,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "AUT",
+  "checked": "2026-12-06",
+  "pin": 6,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

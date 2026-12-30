@@ -1,0 +1,57 @@
+@city perth | Perth | 115.86, -31.95
+@inst University of Western Australia (UWA) — Department of Physics
+city: perth
+type: university
+url: https://www.uwa.edu.au/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: University of Western Australia (UWA) — Department of Physics.
+structureUrl: https://www.uwa.edu.au/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: University of Western Australia (UWA)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.uwa.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Western%20Australia%20physics
+p: Damon Beveridge | NCS | https://orcid.org/0000-0002-1481-1993
+p: Linqing Wen | GS | https://orcid.org/0000-0001-7987-295X
+p: Alistair McLeod | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5424-8368
+p: Andreas Wicenec | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1774-5653
+p: Eric J. Howell | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7891-2817
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: University of Western Australia (UWA)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.uwa.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Western%20Australia%20physics
+p: Eugene N. Ivanov | GS | https://orcid.org/0000-0003-1421-1709
+p: Maxim Goryachev | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-0257-4054
+p: Aaron P. Quiskamp | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5927-0457
+p: Graeme R. Flower | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0977-3205
+p: Michael E. Tobar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3139-1994
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Quiskamp; Ben T. McAllister; C. Thomson; E. Hartman; M. Goryachev
+
+#unit Detector & Accelerator R&D
+parent: University of Western Australia (UWA)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.uwa.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Western%20Australia%20physics
+p: Chiara Di Fronzo | PD | https://orcid.org/0000-0002-2693-6769
+p: Jian Liu | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6726-3268
+p: Carl Blair | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4566-6888
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chunnong Zhao; Li Ju; Shang-Jie Jin
+
+#unit Theoretical particle physics
+parent: University of Western Australia (UWA)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.uwa.edu.au/
+src: https://api.crossref.org/works?query.affiliation=University%20of%20Western%20Australia%20physics
+p: Evgeny I. Buchbinder | GS | https://orcid.org/0009-0001-2133-6852
+p: Igor B. Samsonov | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8883-6894
+p: Sergei M. Kuzenko | GS | https://orcid.org/0000-0003-2762-1600
+p: Arcadia John Fegebank | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-8329-0630
+p: Darren T. Grasso | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0560-2986
+p: Emmanouil S. N. Raptakis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9961-4149
+p: Joshua R. Pinelli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4043-6610
+p: Nowar E. Koning | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2769-739X

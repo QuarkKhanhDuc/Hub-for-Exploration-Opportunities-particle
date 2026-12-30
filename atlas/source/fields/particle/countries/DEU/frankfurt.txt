@@ -1,0 +1,66 @@
+@city frankfurt | Frankfurt am Main | 8.68, 50.12
+@inst Goethe-Universität Frankfurt — ITP, IKF và Vật lý hạt/hạt nhân
+city: frankfurt
+type: university
+url: https://www.uni-frankfurt.de/
+research: Heavy-ion physics (ALICE, CBM, HADES), quark-gluon plasma, nuclear astrophysics, lattice QCD, particle phenomenology và accelerator physics.
+coverage: limited
+structure: Goethe-Universität Frankfurt — ITP, IKF và Vật lý hạt/hạt nhân.
+structureUrl: https://www.uni-frankfurt.de/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Goethe-Universität Frankfurt
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.uni-frankfurt.de/
+src: https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics
+p: Armen Sedrakian | PD | https://orcid.org/0000-0001-9626-2643
+p: Carlo Musolino | PD | https://orcid.org/0000-0002-9955-3451
+p: Dirk H. Rischke | GS | https://orcid.org/0000-0002-8110-3209
+p: Georgios Doulis | PD | https://orcid.org/0000-0003-2849-4105
+p: Luciano Rezzolla | GS | https://orcid.org/0000-0002-1330-7103
+p: R. Reifarth | GS | https://orcid.org/0000-0002-3855-5816
+p: Ashutosh Dash | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2769-085X
+p: B. Brückner | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2145-8363
+p: Benjamin Dönigus | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0739-0120
+p: Christian Ecker | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8669-4300
+p: Ilia Grishmanovskii | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2129-8363
+p: M. Ege | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-4390-5209
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Hammelmann; Markus Mayer
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Goethe-Universität Frankfurt
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.uni-frankfurt.de/
+src: https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics
+p: Jürgen Schaffner-Bielich | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0079-6841
+
+#unit Theoretical particle physics
+parent: Goethe-Universität Frankfurt
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.uni-frankfurt.de/
+src: https://api.crossref.org/works?query.affiliation=Goethe%20University%20Frankfurt%20physics
+p: C. Blume | GS | https://orcid.org/0000-0002-6800-3465
+p: Daniel Schmitt | PD | https://orcid.org/0000-0003-3369-2253
+p: Hendrik Hähnel | GS | https://orcid.org/0000-0001-8908-4121
+p: Jan Philipp Klinger | NCS | https://orcid.org/0000-0002-8626-6322
+p: Laura Sagunski | GS | https://orcid.org/0000-0002-3506-3306
+p: Marc Wagner | GS | https://orcid.org/0000-0002-8005-5073
+p: Marc Winstel | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3470-9926
+p: Marie Cassing | NCS | https://orcid.org/0000-0002-0244-2983
+p: Masoud Shokri | PD | https://orcid.org/0000-0003-3645-5675
+p: Niklas Götz | NCS | https://orcid.org/0000-0002-5992-1643
+p: Carolin Schlosser | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5883-453X
+p: D. Vasak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0493-3137
+p: David Wagner | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7727-3301
+p: Etele Molnár | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2716-5732
+p: Francesca Cuteri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9339-8892
+p: Jakob Hoffmann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-8584-2517
+p: Jan Dominik Kaiser | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-0614-1058
+p: Leonie Bauer | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-5436-8299
+p: Lucas Constantin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-8310-1933
+p: Peter Lowdon | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4204-1164
+p: Philipp Müller | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-2635-4033
+p: Roman Poberezhniuk | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5559-3718
+p: Sahila Chopra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5967-8321
+p: Volodymyr Chelnokov | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7757-4254

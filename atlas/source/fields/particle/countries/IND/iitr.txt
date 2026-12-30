@@ -1,0 +1,54 @@
+@city roorkee | Roorkee | 77.89, 29.85
+@inst Indian Institute of Technology Roorkee (IIT Roorkee)
+city: roorkee
+type: university
+url: https://ph.iitr.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Technology Roorkee (IIT Roorkee).
+structureUrl: https://ph.iitr.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Indian Institute of Technology Roorkee (IIT Roorkee)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://ph.iitr.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics
+p: Subhrajit Sahoo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8000-2150
+p: Praveen C. Srivastava | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8719-1548
+
+#unit Detector & Accelerator R&D
+parent: Indian Institute of Technology Roorkee (IIT Roorkee)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://ph.iitr.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics
+p: Abhishek Tiwari | NCS | https://orcid.org/0009-0004-6074-8683
+p: Puneet Jain | PGS | https://orcid.org/0000-0002-8162-7758
+p: Shivam Singh Kushwah | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-6052-1338
+pp: Chưa rõ chức danh (nguồn không phân loại) | Binoy Krishna Patra
+
+#unit Theoretical particle physics
+parent: Indian Institute of Technology Roorkee (IIT Roorkee)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://ph.iitr.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics
+p: A. K. Jain | GS | https://orcid.org/0000-0002-4716-7567
+p: A. Y. Deo | NCS | https://orcid.org/0000-0003-4561-3401
+p: Aalok Misra | GS | https://orcid.org/0000-0002-5718-4686
+p: Adya Shukla | NCS | https://orcid.org/0009-0005-7058-5539
+p: Dhananjaya Sahoo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6954-4335
+p: Dibakar Roychowdhury | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-0602-425X
+p: Gayatri Sarkar | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-5892-2081
+p: Mohd Aariyan Khan | NCS | https://orcid.org/0009-0002-6848-6679
+p: Moumita Maiti | GS | https://orcid.org/0000-0001-9460-4347
+p: Paramasivan Arumugam | GS | https://orcid.org/0000-0001-9624-8024
+p: Rajdeep Chatterjee | GS | https://orcid.org/0000-0002-1615-2637
+p: Rishabh Kumar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4160-4607
+p: S. S. Tiwary | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1347-0098
+p: S. Sarkar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9923-1743
+p: Himanshu Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-1531-7852
+p: Jitendra Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-6271-0112
+p: Pavneet Kaur | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6548-5318
+p: Ranojit Barman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-4648-5317
+p: Shweta Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4146-383X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ankur Singh

@@ -1,0 +1,48 @@
+@city morelia | Morelia | -101.19, 19.7
+@inst Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) — IFM
+city: morelia
+type: university
+url: https://www.ifm.umich.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) — IFM.
+structureUrl: https://www.ifm.umich.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ifm.umich.mx/
+src: https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics
+p: Adnan Bashir | GS | https://orcid.org/0000-0003-3183-7316
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ifm.umich.mx/
+src: https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics
+p: Francisco S. Guzmán | GS | https://orcid.org/0000-0002-1350-3673
+p: Iván Álvarez-Rios | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4266-3374
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carlos Tena-Contreras
+
+#unit Detector & Accelerator R&D
+parent: Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.ifm.umich.mx/
+src: https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics
+p: C. Schubert | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8626-942X
+
+#unit Theoretical particle physics
+parent: Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ifm.umich.mx/
+src: https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics
+p: D. Espinosa-Gómez | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2200-9156
+p: L. X. Gutiérrez-Guerrero | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7223-1401
+p: Luca Tessieri | GS | https://orcid.org/0009-0006-3585-6468
+p: Mehrab Momennia | PD | https://orcid.org/0000-0002-6184-240X
+p: Saul Hernandez-Ortiz | PD | https://orcid.org/0000-0001-8672-4680
+p: Tatjana Vukašinac | GS | https://orcid.org/0000-0002-0810-1960
+p: Emmanuel Chávez Nambo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9205-1291
+p: F. Ramírez-Zavaleta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1170-6469
+p: Olivier Sarbach | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0753-4449

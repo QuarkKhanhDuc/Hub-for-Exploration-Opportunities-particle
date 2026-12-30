@@ -1,0 +1,53 @@
+@city beersheva | Beer-Sheva | 34.8, 31.26
+@inst Ben-Gurion University of the Negev — Department of Physics
+city: beersheva
+type: university
+url: https://in.bgu.ac.il/en/natural_science/physics/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Ben-Gurion University of the Negev — Department of Physics.
+structureUrl: https://in.bgu.ac.il/en/natural_science/physics/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Ben-Gurion University of the Negev
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://in.bgu.ac.il/en/natural_science/physics/
+src: https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics
+p: Eduardo Guendelman | GS | https://orcid.org/0000-0003-1044-8055
+p: Ely D. Kovetz | PGS | https://orcid.org/0000-0001-9256-1144
+p: Hovav Lazare | NCS | https://orcid.org/0009-0008-0107-2993
+p: Menachem Givon | PD | https://orcid.org/0000-0003-3545-7249
+p: Tal Adi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5763-9353
+p: Yossi Rosenzweig | NCS | https://orcid.org/0000-0003-1706-5663
+p: Ron Folman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3449-2563
+p: Yevgeny Kats | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5040-5132
+
+#unit Detector & Accelerator R&D
+parent: Ben-Gurion University of the Negev
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://in.bgu.ac.il/en/natural_science/physics/
+src: https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics
+p: Uri Keshet | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7405-6280
+p: Yuri Lyubarsky | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2316-8899
+
+#unit Theoretical particle physics
+parent: Ben-Gurion University of the Negev
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://in.bgu.ac.il/en/natural_science/physics/
+src: https://api.crossref.org/works?query.affiliation=Ben-Gurion%20University%20physics
+p: Aharon Davidson | GS | https://orcid.org/0000-0002-6586-5705
+p: David Uzan | NCS | https://orcid.org/0009-0003-9105-2315
+p: Dimitrios Toulikas | PD | https://orcid.org/0000-0002-7646-0201
+p: Gabriele Casagrande | PD | https://orcid.org/0000-0001-8329-6000
+p: Hagar Ariela Meir | NCS | https://orcid.org/0009-0008-7158-779X
+p: Igor Rogachevskii | GS | https://orcid.org/0000-0001-7308-4768
+p: Jarod Hattab | NCS | https://orcid.org/0009-0009-4223-5784
+p: Maxim Nefedov | NCS | https://orcid.org/0000-0002-1046-9625
+p: Osher Shoval | NCS | https://orcid.org/0009-0000-2584-6801
+p: Ram Brustein | GS | https://orcid.org/0000-0002-4673-2085
+p: Shira Chapman | PGS | https://orcid.org/0000-0002-9624-5488
+p: Tamar Simhon | NCS | https://orcid.org/0000-0002-9134-2131
+p: Eran Palti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9945-8358
+p: Joan Quirant | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6573-4297
+p: Michael Lublinsky | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3594-2543

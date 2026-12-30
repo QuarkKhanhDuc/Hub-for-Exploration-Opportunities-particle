@@ -1,0 +1,76 @@
+@city bari | Bari | 16.87, 41.12
+@inst Università di Bari và INFN Sezione di Bari
+city: bari
+type: institute
+url: https://www.ba.infn.it/
+research: ALICE, CMS, LHCb, Belle II, astroparticle và neutrino physics, detector R&D, theoretical particle physics và lattice QCD.
+coverage: limited
+structure: Università di Bari và INFN Sezione di Bari.
+structureUrl: https://www.ba.infn.it/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit LHCb
+parent: Uni Bari / INFN Bari
+topics: LHCb flavour physics experiment: CP violation, rare B/charm decays, exotic hadrons.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: G. Tagliente | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1665-4191
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: Uni Bari / INFN Bari
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: Davide Milillo | NCS | https://orcid.org/0009-0008-2964-1078
+p: Fulvia De Fazio | GS | https://orcid.org/0000-0003-0695-2566
+p: Pietro Colangelo | GS | https://orcid.org/0000-0002-5921-7701
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Uni Bari / INFN Bari
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: Alessandro Lella | NCS | https://orcid.org/0000-0002-3266-3154
+p: Alessandro Mirizzi | GS | https://orcid.org/0000-0002-5382-3786
+p: Francesca Lecce | NCS | https://orcid.org/0009-0009-6967-5042
+p: Giuseppe Lucente | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1530-4851
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Uni Bari / INFN Bari
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: Antonio Marrone | GS | https://orcid.org/0000-0001-6096-1880
+p: Eligio Lisi | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-4122-2796
+p: Antonio Palazzo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1988-426X
+p: Francesco Marcone | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-1259-4667
+
+#unit Detector & Accelerator R&D
+parent: Uni Bari / INFN Bari
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: G. De Palma | NCS | https://orcid.org/0009-0002-5110-1445
+p: M. Cecca | NCS | https://orcid.org/0009-0008-9696-8935
+p: M. N. Mazziotta | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9325-4672
+p: Leonardo Cosmai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7090-6225
+p: Serena Loporchio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4457-5431
+
+#unit Theoretical particle physics
+parent: Uni Bari / INFN Bari
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.ba.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Bari
+p: Anna Valeria Germinario | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3174-0602
+p: E. Pavone | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3022-4545
+p: Erasmo Caponio | PGS | https://orcid.org/0000-0003-1454-8897
+p: G. Romolini | PD | https://orcid.org/0000-0002-0118-4214
+p: Rossella Bartolo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7230-9651
+p: Xun Chen | PD | https://orcid.org/0000-0001-8792-2398
+p: Carlo la Torre | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-2826-9319
+p: Floriana Giannuzzi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7482-7420
+p: Giuseppe Roselli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3141-5489
+p: Luigi Tedesco | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6508-2658
+p: Nicola Losacco | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4481-4474
+p: Stefano Nicotri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2707-1098
+pp: Chưa rõ chức danh (nguồn không phân loại) | F. Barile; G. F. Ciani; L. Schiavulli; V. Paticchio

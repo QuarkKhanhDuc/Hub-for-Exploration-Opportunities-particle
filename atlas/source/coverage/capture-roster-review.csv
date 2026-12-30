@@ -27,7 +27,7 @@ rs,https://openalex.org/I157773358,CN,Sun Yat-sen University,far,200,191,https:/
 rs,https://openalex.org/I4210166112,CN,State Key Laboratory of Remote Sensing Science,near,185,181,http://www.slrss.cn/,pending,0,,
 rs,https://openalex.org/I3124059619,CN,China University of Geosciences,far,187,180,https://www.cug.edu.cn/,partial,5,https://xgxy.cug.edu.cn/xygk/zzjg.htm,Đã xác nhận chuyên môn hoặc vai trò chuyên ngành cho 5 hồ sơ. Còn rà danh bạ toàn khoa.
 sat,https://openalex.org/I157773358,CN,Sun Yat-sen University,far,183,179,https://www.sysu.edu.cn,partial,6,https://saa.sysu.edu.cn/faculty,6 hồ sơ có chuyên môn kỹ thuật tàu vũ trụ. Còn rà theo từng nhóm.
-rs,https://openalex.org/I89652312,CN,Northwest A&F University,far,183,178,https://www.nwsuaf.edu.cn,pending,0,,
+rs,https://openalex.org/I89652312,CN,Northwest A&F University,far,183,178,https://www.nwsuaf.edu.cn,partial,33,https://zhxy.nwsuaf.edu.cn/szdw/kjdw/52750.htm ; https://sjxy.nwafu.edu.cn/szdwB/gjzcB/zhslx/index.htm ; https://skl.iswc.cas.cn/rcdw/gdry/ ; https://skl.iswc.cas.cn/rcdw/gdry/index.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_1.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_2.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_3.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_4.html,"Danh bạ của hai khoa và phòng thí nghiệm quốc gia được lọc theo hồ sơ có viễn thám, GIS hoặc ứng dụng trực tiếp. Còn rà các khoa, nhóm nghiên cứu và học viên khác."
 earth,https://openalex.org/I20231570,CN,Peking University,far,183,171,https://www.pku.edu.cn,pending,0,,
 earth,https://openalex.org/I2802497816,CN,Chinese Academy of Geological Sciences,far,179,170,http://en.cags.ac.cn/,pending,0,,
 rs,https://openalex.org/I52158045,CN,China Agricultural University,near,176,170,https://en.cau.edu.cn/,pending,0,,
@@ -44,8 +44,8 @@ sat,https://openalex.org/I149594827,CN,Xidian University,far,160,156,https://www
 rs,https://openalex.org/I80143920,CN,Shandong University of Science and Technology,far,157,155,https://www.sdust.edu.cn,pending,0,,
 sat,https://openalex.org/I194716290,CN,China Academy of Space Technology,near,159,155,http://www.cast.cn/,pending,0,,
 earth,https://openalex.org/I141301092,CN,China Meteorological Administration,far,162,154,http://www.cma.gov.cn/en2014/,pending,0,,
-rs,https://openalex.org/I4210160793,CN,Institute of Geographic Sciences and Natural Resources Research,near,160,154,http://english.igsnrr.cas.cn/,pending,0,,
-sat,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,151,145,https://www.sjtu.edu.cn,pending,0,,
+rs,https://openalex.org/I4210160793,CN,Institute of Geographic Sciences and Natural Resources Research,near,160,154,http://english.igsnrr.cas.cn/,partial,112,https://igsnrr.cas.cn/team/yjy/ ; https://igsnrr.cas.cn/team/fyjy/ ; https://www.lreis.ac.cn/kyry/fyjy/ ; https://www.lreis.ac.cn/kyry/yjy/ ; https://www.lreis.ac.cn/kyry/zlyjy/,"Đã nhập hai ngạch nghiên cứu từ danh bạ viện và bổ sung hồ sơ theo danh bạ riêng của phòng. Phạm vi gồm viễn thám và khoa học thông tin địa lý. Còn sáu hồ sơ cũ cần xác minh tình trạng, cùng các nhóm ngoài phòng và danh sách học viên."
+sat,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,151,145,https://www.sjtu.edu.cn,partial,17,https://www.aero.sjtu.edu.cn/szdw/szml ; https://www.aero.sjtu.edu.cn/kxyj/yjfx/237 ; https://www.aero.sjtu.edu.cn/xygk/jgsz/xs/35,"Đã rà 94 hồ sơ giảng viên và nghiên cứu viên trong danh bạ khoa, chọn 17 người có nghiên cứu hoặc dự án trực tiếp về vệ tinh, tàu vũ trụ hoặc GNSS. Còn rà nhân sự ngoài danh bạ khoa và học viên."
 rs,https://openalex.org/I4210138501,CN,Chinese Academy of Agricultural Sciences,near,149,144,http://www.caas.cn/en/,pending,0,,
 rs,https://openalex.org/I163340411,CN,Hohai University,far,147,142,https://www.hhu.edu.cn,pending,0,,
 sat,https://openalex.org/I87445476,CN,Xi'an Jiaotong University,far,140,140,https://www.xjtu.edu.cn,pending,0,,
@@ -71,7 +71,7 @@ earth,https://openalex.org/I37802460,CN,Northwest University,far,127,115,http://
 earth,https://openalex.org/I4210106526,CN,Northwest Institute of Eco-Environment and Resources,far,114,112,http://english.nieer.cas.cn/,pending,0,,
 earth,https://openalex.org/I4391012567,CN,Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),far,115,110,https://sml-zhuhai.cn,pending,0,,
 earth,https://openalex.org/I4210112595,CN,Research Institute of Petroleum Exploration and Development,far,110,108,http://riped.cnpc.com.cn/ripeden/,pending,0,,
-sat,https://openalex.org/I4387154354,CN,Innovation Academy for Microsatellites of Chinese Academy of Sciences,far,111,108,http://www.microsate.com,pending,0,,
+sat,https://openalex.org/I4387154354,CN,Innovation Academy for Microsatellites of Chinese Academy of Sciences,far,111,108,http://www.microsate.com,partial,64,https://microsate.cas.cn/yajsjy/dsjs/hkyhkxyjs/ ; https://microsate.cas.cn/yajsjy/dsjs/xxytxgc/ ; https://microsate.cas.cn/yajsjy/dsjs/jsjkxyjs/ ; https://www.microsate.cas.cn/yajsjy/zsjz/202611/t20261102_8301562.html,"Đã rà danh bạ người hướng dẫn sau đại học của ba ngành, đối chiếu chức danh và hồ sơ cá nhân. Còn rà nhân sự ngoài ba danh bạ và tình trạng hiện tại của nghiên cứu sinh."
 earth,https://openalex.org/I3018690959,CN,Guangzhou Institute of Geochemistry,far,110,106,http://english.gig.cas.cn/,pending,0,,
 sat,https://openalex.org/I4210148107,CN,Space Engineering University,far,107,106,http://www.mod.gov.cn/services/2017-06/15/content_4783023.htm,pending,0,,
 rs,https://openalex.org/I204983213,CN,Harbin Institute of Technology,far,106,105,https://www.hit.edu.cn,pending,0,,
@@ -383,9 +383,9 @@ sat,https://openalex.org/I4391768029,CN,State Key Laboratory of Integrated Servi
 sat,https://openalex.org/I4405293680,KR,LIG Defense & Aerospace (South Korea),far,29,29,https://www.ligdefenseaerospace.com,pending,0,,
 sat,https://openalex.org/I80849659,BR,Instituto Nacional de Pesquisas Espaciais,far,30,29,https://www.gov.br/inpe/pt-br,partial,24,https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ete/corpo-docente-do-curso-de-pos-graduacao-em-engenharia-e-tecnologia-espaciais,"Đủ 24 giảng viên của chương trình tái tổ chức từ năm 2026. Mốc bản đồ đặt tại trụ sở chương trình ở São José dos Campos. Chương trình còn có cơ sở Combustão e Propulsão tại Cachoeira Paulista. Còn rà từng cơ sở, phòng thí nghiệm và học viên."
 sat,https://openalex.org/I875825670,IT,National Institute for Astrophysics,near,31,29,http://www.inaf.it/en,pending,0,,
-astro,https://openalex.org/I118118575,US,New Jersey Institute of Technology,far,30,28,https://www.njit.edu,pending,0,,
+astro,https://openalex.org/I118118575,US,New Jersey Institute of Technology,far,30,28,https://www.njit.edu,partial,11,https://www.ovsa.njit.edu/people.html ; https://research.njit.edu/cstr/people,Bổ sung 11 hồ sơ từ nhóm OVSA; danh sách giảng viên CSTR đã có. Còn rà các nhóm nghiên cứu sinh và nhân sự khác của CSTR.
 astro,https://openalex.org/I204983213,CN,Harbin Institute of Technology,far,43,28,https://www.hit.edu.cn,pending,0,,
-astro,https://openalex.org/I79274474,CL,Universidad de Valparaíso,far,33,28,https://www.uv.cl/,pending,0,,Trang ifa.uv.cl/contacto/ hiện trả về nội dung ngoài trường. Cần dùng nguồn chính thức của UV hoặc Trung tâm Thiên văn độc lập.
+astro,https://openalex.org/I79274474,CL,Universidad de Valparaíso,far,33,28,https://www.uv.cl/,partial,56,https://ifa.uv.cl/perfiles-profesores/ ; https://ifa.uv.cl/perfiles-investigadores/ ; https://ifa.uv.cl/estudiantes-postgrado/ ; https://postgrados.uv.cl/doctorado/doctorado-en-astrofisica,"Đã rà danh bạ giảng viên, sau tiến sĩ và học viên thiên văn của IFA. Danh sách học viên gồm các khóa đến năm 2026. Còn đối chiếu danh bạ theo nhóm và các hồ sơ sau tiến sĩ mới."
 earth,https://openalex.org/I111950717,CN,Macau University of Science and Technology,far,28,28,https://www.must.edu.mo,pending,0,,
 earth,https://openalex.org/I122140584,BR,Universidade Federal do Rio de Janeiro,far,28,28,https://ufrj.br,pending,0,,
 earth,https://openalex.org/I14243506,CN,Hong Kong Polytechnic University,near,29,28,https://www.polyu.edu.hk/,pending,0,,
@@ -427,7 +427,7 @@ earth,https://openalex.org/I189158943,IT,University of Milan,far,28,26,https://w
 earth,https://openalex.org/I4210114340,IT,Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche,far,27,26,https://www.ismar.cnr.it,pending,0,,
 earth,https://openalex.org/I4210132628,RU,Zavaritsky Institute of Geology and Geochemistry,far,26,26,http://eng.igg.uran.ru/,pending,0,,
 earth,https://openalex.org/I4210148470,RU,Far Eastern Branch of the Russian Academy of Sciences,far,26,26,http://old.febras.ru/institutes_.html,pending,0,,
-earth,https://openalex.org/I4210160793,CN,Institute of Geographic Sciences and Natural Resources Research,far,28,26,http://english.igsnrr.cas.cn/,pending,0,,
+earth,https://openalex.org/I4210160793,CN,Institute of Geographic Sciences and Natural Resources Research,far,28,26,http://english.igsnrr.cas.cn/,partial,253,https://igsnrr.cas.cn/team/yjy/ ; https://igsnrr.cas.cn/team/fyjy/,"Đã nhập danh sách hai ngạch nghiên cứu trong ba phòng về bề mặt lục địa, thủy văn và hệ sinh thái. Còn rà các đơn vị khác, trạm quan trắc và các ngạch ngoài hai danh bạ này."
 earth,https://openalex.org/I4387154057,CN,Exploration and Development Research Institute of PetroChina Southwest Oil & Gas Field Company (China),far,26,26,https://www.gaskk.com,pending,0,,
 earth,https://openalex.org/I5681781,AU,The University of Adelaide,far,29,26,https://www.adelaide.edu.au,pending,0,,
 earth,https://openalex.org/I82880672,CN,Beihang University,far,28,26,https://buaa.edu.cn,pending,0,,
@@ -1102,7 +1102,7 @@ earth,https://openalex.org/I56590836,AU,Monash University,far,13,12,https://www.
 earth,https://openalex.org/I56934997,CN,Changsha University of Science and Technology,far,12,12,https://www.csust.edu.cn,pending,0,,
 earth,https://openalex.org/I64295750,IN,Indian Institute of Technology Indore,far,13,12,https://www.iiti.ac.in/,pending,0,,
 earth,https://openalex.org/I887968799,DE,RWTH Aachen University,far,13,12,https://www.rwth-aachen.de/,pending,0,,
-earth,https://openalex.org/I89652312,CN,Northwest A&F University,far,13,12,https://www.nwsuaf.edu.cn,pending,0,,
+earth,https://openalex.org/I89652312,CN,Northwest A&F University,far,13,12,https://www.nwsuaf.edu.cn,partial,110,https://skl.iswc.cas.cn/rcdw/gdry/ ; https://skl.iswc.cas.cn/rcdw/gdry/index.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_1.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_2.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_3.html ; https://skl.iswc.cas.cn/rcdw/gdry/index_4.html ; https://zhxy.nwsuaf.edu.cn/szdw/kjdw/52750.htm ; https://sjxy.nwafu.edu.cn/szdwB/gjzcB/zhslx/index.htm,Đã rà 109 hồ sơ thường trực trên năm trang danh bạ của phòng thí nghiệm quốc gia. Nhập nhân sự thuộc phạm vi khoa học Trái Đất và thêm 5 hồ sơ được xác nhận ở hai khoa khác. Điểm bản đồ là trụ sở phòng tại Yangling. Còn rà các trạm và các danh sách sau đại học.
 earth,https://openalex.org/I8991828,KR,Pukyong National University,near,12,12,https://www.pknu.ac.kr/,pending,0,,
 earth,https://openalex.org/I99064381,AM,National Academy of Sciences of Armenia,far,12,12,http://www.sci.am/,pending,0,,
 rs,https://openalex.org/I100930933,IE,University College Dublin,near,13,12,https://www.ucd.ie,pending,0,,
@@ -1632,7 +1632,7 @@ earth,https://openalex.org/I1338030516,RU,Russian State Hydrometeorological Univ
 earth,https://openalex.org/I142974352,TW,National Sun Yat-sen University,far,8,8,http://www.nsysu.edu.tw/bin/home.php?Lang=en,pending,0,,
 earth,https://openalex.org/I143868143,CN,Anhui University,near,8,8,https://www.ahu.edu.cn,pending,0,,
 earth,https://openalex.org/I146620803,CN,Wenzhou University,far,8,8,http://en.wzu.edu.cn/,pending,0,,
-earth,https://openalex.org/I148261361,FR,Institut de physique du globe de Paris,far,41,8,https://www.ipgp.fr,pending,0,,
+earth,https://openalex.org/I148261361,FR,Institut de physique du globe de Paris,far,41,8,https://www.ipgp.fr,partial,15,https://www.ipgp.fr/wp-content/uploads/2026/02/2025_RapportActiviteOVPF_.pdf#page=9 ; https://www.ipgp.fr/en/ovpf-ipgp-members/,Danh sách nhóm khoa học và kỹ thuật tại La Plaine des Cafres theo báo cáo hoạt động 2025 công bố năm 2026. Còn rà danh bạ 2026 và các nhóm IPGP ở cơ sở khác.
 earth,https://openalex.org/I151903974,IN,National Institute Of Technology Silchar,far,8,8,https://www.nits.ac.in,pending,0,,
 earth,https://openalex.org/I153473198,CN,North China Electric Power University,far,9,8,https://www.ncepu.edu.cn,pending,0,,
 earth,https://openalex.org/I154338468,CH,University of Fribourg,near,9,8,https://www.unifr.ch,pending,0,,
@@ -1904,7 +1904,7 @@ earth,https://openalex.org/I4210160928,RU,Mining Institute of the Ural Branch of
 earth,https://openalex.org/I42264441,ID,Lambung Mangkurat University,far,7,7,https://bak.ulm.ac.id,pending,0,,
 earth,https://openalex.org/I43313876,CN,Dalian Maritime University,far,7,7,https://www.dlmu.edu.cn/,pending,0,,
 earth,https://openalex.org/I4387152754,CN,State Key Laboratory of Freshwater Ecology and Biotechnology,far,7,7,http://febl.ihb.cas.cn,pending,0,,
-earth,https://openalex.org/I4387155127,FR,Centre de recherche en paléontologie - Paris,far,19,7,https://paleo.mnhn.fr,pending,0,,
+earth,https://openalex.org/I4387155127,FR,Centre de recherche en paléontologie - Paris,far,19,7,https://paleo.mnhn.fr,partial,76,https://paleo.mnhn.fr/fr/recherche/type/participant?page=0 ; https://paleo.mnhn.fr/fr/recherche/type/participant?page=1 ; https://paleo.mnhn.fr/fr/recherche/type/participant?page=2 ; https://paleo.mnhn.fr/fr/recherche/type/participant?page=3 ; https://paleo.mnhn.fr/fr/recherche/type/participant?page=4,"Đã rà năm trang danh bạ hiện hành và giữ các chức danh nghiên cứu, đào tạo và kỹ thuật khoa học. Các hồ sơ có danh hiệu danh dự hoặc chỉ ghi đã có bằng tiến sĩ cần kiểm tra hoạt động hiện tại."
 earth,https://openalex.org/I4387155973,CN,State Key Laboratory of Geohazard Prevention and Geoenvironment Protection,far,7,7,https://sklgp.cdut.edu.cn,pending,0,,
 earth,https://openalex.org/I4390039289,PT,Centro de Investigação em Biodiversidade e Recursos Genéticos,far,8,7,https://cibio.up.pt,pending,0,,
 earth,https://openalex.org/I4401200389,CN,Dalian Naval Academy,far,7,7,,pending,0,,
@@ -2541,7 +2541,7 @@ earth,https://openalex.org/I4210136346,BG,Forest Research Institute,far,5,5,http
 earth,https://openalex.org/I4210136624,US,Linac Coherent Light Source,far,5,5,https://lcls.slac.stanford.edu/,pending,0,,
 earth,https://openalex.org/I4210137793,CN,Tianjin Meteorological Bureau,far,5,5,http://www.tjqx.gov.cn/,pending,0,,
 earth,https://openalex.org/I4210141452,ID,Universitas Pandanaran,far,5,5,https://unpand.ac.id/,pending,0,,
-earth,https://openalex.org/I4210142324,FR,CY Cergy Paris Université,far,6,5,https://www.cyu.fr,pending,0,,
+earth,https://openalex.org/I4210142324,FR,CY Cergy Paris Université,far,6,5,https://www.cyu.fr,partial,22,https://istep.cyu.fr/navigation/personnel ; https://www.cyu.fr/medias/fichier/delib-5-ce-11-03-25-integration-gec-istep-et-avenant-n-2-conv-de-site-cy-cnrs_1741946204119-pdf?ID_FICHE=158446&INLINE=FALSE,"Đã đối chiếu danh bạ tại cơ sở Neuville-sur-Oise và hồ sơ sáp nhập GEC vào ISTeP. Chuyển 7 hồ sơ đã có từ bản ghi ở Paris. Danh bạ còn gộp nghiên cứu sinh với sau tiến sĩ, và một hồ sơ cần xác minh cách viết tên."
 earth,https://openalex.org/I4210142642,RU,Institute for Computer Aided Design,far,5,5,http://ns.icad.org.ru/eng,pending,0,,
 earth,https://openalex.org/I4210143417,JP,Public Works Research Institute,near,5,5,https://www.pwri.go.jp/,pending,0,,
 earth,https://openalex.org/I4210145073,AM,Institute of Geological Sciences,far,5,5,http://www.geology.am/en/,pending,0,,
@@ -2550,7 +2550,7 @@ earth,https://openalex.org/I4210147594,BR,Universidade do Estado do Amazonas,far
 earth,https://openalex.org/I4210148707,BR,Universidade Estadual do Maranhão,far,5,5,https://www.uema.br/,pending,0,,
 earth,https://openalex.org/I4210149641,CL,Center for Climate and Resilience Research,far,6,5,http://www.cr2.cl/acerca-del-cr2/,pending,0,,
 earth,https://openalex.org/I4210149696,UA,Zhytomyr Polytechnic State University,far,5,5,https://ztu.edu.ua/en/,pending,0,,
-earth,https://openalex.org/I4210151149,FR,Laboratoire d'Hydraulique Saint-Venant,far,5,5,https://www.saint-venant-lab.fr,pending,0,,
+earth,https://openalex.org/I4210151149,FR,Laboratoire d'Hydraulique Saint-Venant,far,5,5,https://www.saint-venant-lab.fr,partial,25,https://www.saint-venant-lab.fr/membres ; https://www.saint-venant-lab.fr/membres/anciensmembres ; https://appliweb.dgri.education.fr/rnsr/PresenteStruct.jsp?PUBLIC=OK&numNatStruct=200820608V ; https://www.leesu.fr/IMG/pdf/leesu-guillot-legoff-these-abstract-2025-11-20.pdf,Đã đối chiếu 27 hồ sơ trên danh sách thành viên với trang cựu thành viên và hồ sơ luận án. Bỏ một hồ sơ có bằng chứng đã bảo vệ và một hồ sơ có trạng thái cũ cần xác minh. Một số hồ sơ thành viên chưa ghi rõ chức danh.
 earth,https://openalex.org/I4210152908,CN,Chengdu Institute of Biology,far,6,5,http://english.cib.cas.cn/,pending,0,,
 earth,https://openalex.org/I4210154968,RS,Institute for Technology of Nuclear and other Mineral Raw Materials,far,5,5,http://www.itnms.ac.rs/?lang=en,pending,0,,
 earth,https://openalex.org/I4210162188,CN,Shaanxi Yanchang Petroleum (China),far,5,5,https://www.sxycpc.com,pending,0,,

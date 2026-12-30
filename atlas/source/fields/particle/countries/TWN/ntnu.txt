@@ -1,0 +1,24 @@
+@inst National Taiwan Normal University (NTNU) — Department of Physics
+city: taipei
+type: university
+url: https://www2.phy.ntnu.edu.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Taiwan Normal University (NTNU) — Department of Physics.
+structureUrl: https://www2.phy.ntnu.edu.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: National Taiwan Normal University (NTNU)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www2.phy.ntnu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20Normal%20University%20physics
+p: Chuan-Ren Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3220-2550
+p: Yuan-Feng Hsieh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-2194-2566
+
+#unit Theoretical particle physics
+parent: National Taiwan Normal University (NTNU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www2.phy.ntnu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20Normal%20University%20physics
+p: Feng-Li Lin | GS | https://orcid.org/0000-0002-4277-7219

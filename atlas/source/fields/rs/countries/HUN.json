@@ -1,55 +1,209 @@
 {
- "cities": [
-  {
-   "id": "budapest",
-   "city": "Budapest",
-   "coordinates": [
-    19.04,
-    47.5
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "Lechner Knowledge Centre — Remote Sensing Department and Earth Observation Unit",
-     "type": "institute",
-     "research": "Cơ quan nhà nước về đo đạc và thông tin địa lý (hơn 500 người): xử lý ảnh vệ tinh và ảnh hàng không, bản đồ lớp phủ đất, mô hình địa hình; kế thừa trung tâm viễn thám FÖMI (từ 1980); Trung tâm Quan sát Trái Đất (từ 01/2022), nút mặt đất hợp tác của ESA cho dữ liệu Sentinel.",
-     "url": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
-     "scopeNote": "Theo trang Lechner và bài trình bày của ESA.",
-     "units": [
-      {
-       "name": "Đơn vị Quan sát Trái Đất",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Lechner",
-       "topics": "Hệ thống thông tin Quan sát Trái Đất (FIR), chuỗi xử lý tự động cho phòng vệ dân sự và rủi ro cháy.",
-       "url": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
-       "researchers": {
-        "people": [
-         {
-          "name": "Dániel Kristóf",
-          "role": "Chưa rõ — thuộc Đơn vị Quan sát Trái Đất; thành viên phái đoàn Hungary tại ESA (bài trình bày 2022)",
-          "url": "https://www.eurisy.eu/wp-content/uploads/2023/06/LTK_EURISY-EUSPA_DRM_wokshop_2023-07-17_wSGO.pdf"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.eurisy.eu/wp-content/uploads/2023/06/LTK_EURISY-EUSPA_DRM_wokshop_2023-07-17_wSGO.pdf"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
+      "id": "budapest",
+      "city": "Budapest",
+      "coordinates": [
+        19.04,
+        47.5
+      ],
+      "institutions": [
+        {
+          "name": "Lechner Knowledge Centre — Remote Sensing Department and Earth Observation Unit",
+          "type": "institute",
+          "research": "Cơ quan nhà nước về đo đạc và thông tin địa lý (hơn 500 người): xử lý ảnh vệ tinh và ảnh hàng không, bản đồ lớp phủ đất, mô hình địa hình; kế thừa trung tâm viễn thám FÖMI (từ 1980); Trung tâm Quan sát Trái Đất (từ 01/2022), nút mặt đất hợp tác của ESA cho dữ liệu Sentinel.",
+          "url": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
+          "coverage": "partial",
+          "structure": "",
+          "structureUrl": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
+          "scopeNote": "Theo trang Lechner và bài trình bày của ESA.",
+          "units": [
+            {
+              "name": "Đơn vị Quan sát Trái Đất",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Lechner",
+              "topics": "Hệ thống thông tin Quan sát Trái Đất (FIR), chuỗi xử lý tự động cho phòng vệ dân sự và rủi ro cháy.",
+              "url": "https://lechnerkozpont.hu/en/oldal/remote-sensing",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Dániel Kristóf",
+                    "role": "Chưa rõ — thuộc Đơn vị Quan sát Trái Đất; thành viên phái đoàn Hungary tại ESA (bài trình bày 2022)",
+                    "url": "https://www.eurisy.eu/wp-content/uploads/2023/06/LTK_EURISY-EUSPA_DRM_wokshop_2023-07-17_wSGO.pdf"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.eurisy.eu/wp-content/uploads/2023/06/LTK_EURISY-EUSPA_DRM_wokshop_2023-07-17_wSGO.pdf"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        },
+        {
+          "name": "Budapest University of Technology and Economics (BME) — Department of Photogrammetry and Geoinformatics",
+          "type": "university",
+          "research": "Đo ảnh, viễn thám, quét laser (LiDAR), thị giác máy tính không gian và địa tin học.",
+          "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff",
+          "coverage": "full",
+          "structure": "Khoa Đo ảnh và Địa tin học thuộc Khoa Kỹ thuật Xây dựng, Đại học Công nghệ và Kinh tế Budapest (BME).",
+          "structureUrl": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff",
+          "scopeNote": "Đã rà soát toàn bộ danh bạ staff chính thức (30/12/2026); chỉ giữ trưởng khoa và giảng viên tiến sĩ đang hoạt động (đã loại giảng viên thỉnh giảng, nghiên cứu sinh PhD, cựu nhân sự và nhân sự chưa ghi học vị tiến sĩ).",
+          "units": [
+            {
+              "name": "Department of Photogrammetry and Geoinformatics",
+              "kind": "Khoa",
+              "parent": "Budapest University of Technology and Economics",
+              "topics": "Đo ảnh, viễn thám, LiDAR và địa tin học.",
+              "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff",
+              "tags": [
+                "lidar_photogrammetry",
+                "gnss_geodesy_gis",
+                "optical_hyperspectral"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Zsófia Kugler",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Árpád Barsi",
+                    "role": "Giáo sư",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Attila Juhász",
+                    "role": "Phó giáo sư",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Kristóf Kapitány",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "György Koczka",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Zoltán Koppányi",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Nikol Krausz",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Tamás Lovas",
+                    "role": "Phó giáo sư",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Hajnalka Neuberger",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Vivien Potó",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "József Árpád Somogyi",
+                    "role": "Giáo sư",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  },
+                  {
+                    "name": "Gusztáv Winkler",
+                    "role": "Giáo sư",
+                    "url": "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "sopron",
+      "city": "Sopron",
+      "coordinates": [
+        16.59,
+        47.68
+      ],
+      "institutions": [
+        {
+          "name": "HUN-REN Institute of Earth Physics and Space Science (EPSS)",
+          "type": "institute",
+          "research": "Trắc địa vệ tinh, quan sát Trái Đất (EO), InSAR và địa vật lý không gian.",
+          "url": "https://epss.hun-ren.hu/en/staff/",
+          "coverage": "partial",
+          "structure": "Viện Vật lý Trái Đất và Khoa học Vũ trụ (EPSS) thuộc mạng lưới nghiên cứu HUN-REN, Sopron.",
+          "structureUrl": "https://epss.hun-ren.hu/en/staff/",
+          "scopeNote": "Ghi nhận trưởng các đơn vị Trắc địa, Quan sát Trái Đất và giáo sư liên quan từ trang staff chính thức (30/12/2026); đã loại giáo sư danh dự và các nhóm địa chấn/điện từ không thuộc viễn thám.",
+          "units": [
+            {
+              "name": "Geodesy & Earth Observation Research Units",
+              "kind": "Viện nghiên cứu",
+              "parent": "HUN-REN EPSS",
+              "topics": "Trắc địa vệ tinh, InSAR và quan sát Trái Đất.",
+              "url": "https://epss.hun-ren.hu/en/staff/",
+              "tags": [
+                "gnss_geodesy_gis",
+                "sar_microwave"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Gábor Papp",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://epss.hun-ren.hu/en/staff/"
+                  },
+                  {
+                    "name": "László Fodor",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://epss.hun-ren.hu/en/staff/"
+                  },
+                  {
+                    "name": "Gábor Tímár",
+                    "role": "Giáo sư",
+                    "url": "https://epss.hun-ren.hu/en/staff/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://epss.hun-ren.hu/en/staff/"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "HUN",
- "checked": "2026-12-06",
- "pin": 6,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "HUN",
+  "checked": "2026-12-06",
+  "pin": 6,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

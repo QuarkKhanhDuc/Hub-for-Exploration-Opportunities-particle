@@ -7,42 +7,74 @@ research: CMS, theoretical particle physics, DUNE, SBND, Muon g-2, detector R&D,
 coverage: limited
 structure: Fermi National Accelerator Laboratory (Fermilab).
 structureUrl: https://www.fnal.gov/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Fermilab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Fermilab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Fermilab
 topics: CMS
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Nicola Bacchetta; Michael Albrow; Maral Alyari; Oz Amram; Giorgio Apollinari; Artur Apresyan; Lothar A.T. Bauerdick; Douglas Ryan Berry; Jeffrey Berryhill; Pushpa Bhat; Kevin Burkett; Joel Butler; Anadi Canepa; Giuseppe Cerati; Harry Cheung; Frank Chlebana; Christopher Cosby; Grace Cummings; Irene Dutta; Victor Daniel Elvira; John Freeman; Abhijith Gandrakota; Zoltan Gecse; Lindsey Gray; Dan Green; Aidan Grummer; Stefan Gruenendahl; Daniel Fernando Guerrero Ibarra; Oliver Gutsche; Robert Harris; James Francis Hirschauer; Vincenzo Innocente; Bo Jayatilaka; Sergo Jindariani; Marvin Johnson; Ryan Sangwoo Kim; Stephan Lammel; Don Lincoln; Ronald Lipton; Tiehui Ted Liu; Kaori Maeshima; David Alexander Mason; Patricia Mc Bride; Petra Merkel; Stephen Mrenna; Steve Nahn; Jennifer Ngadiuba; Danny Noonan; Scarlet Rachel Norberg; Vaia Papadimitriou; Nathaniel Joseph Pastika; Kevin Pedro; Cristian Ignacio Pena Herrera; Vasilije Perovic; Fabio Ravera; Allison Reinsvold Hall; Luciano Frances Ristori; Murtaza Safdari; Elizabeth Sexton-Kennedy; Emily Ann Smith; Nicholas Smith; Aron Soha; Lenny Spiegel; Stoyan Emilov Stoynev; Jim Strait; Lucas Taylor; Slawomir Marek Tkaczyk; Nhan Viet Tran; Lorenzo Uplegger; Eric Wayne Vaandering; Christina Wenlu Wang; Irene Zoi; Carlos Eugenio Perez Lara
+p: Oz Amram | PD | https://orcid.org/0000-0002-3765-3123
+p: Artur Apresyan | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6186-0130
+p: Lothar A.T. Bauerdick | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-7170-9012
+p: Anadi Canepa | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4045-3998
+p: Aidan Grummer | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2752-1183
+p: Robert Harris | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-1461-3425
+p: James Francis Hirschauer | PD | https://orcid.org/0000-0002-8244-0805
+p: Marvin Johnson | Khách mời / thỉnh giảng | https://orcid.org/0000-0001-7757-8458
+p: Ronald Lipton | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-6665-7289
+p: Tiehui Ted Liu | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0009-0007-6522-5605
+p: Vaia Papadimitriou | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-0690-7186
+p: Luciano Frances Ristori | Khách mời / thỉnh giảng | https://orcid.org/0000-0003-1950-2492
+p: Lorenzo Uplegger | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9202-803X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nicola Bacchetta; Michael Albrow; Maral Alyari; Giorgio Apollinari; Douglas Ryan Berry; Jeffrey Berryhill; Pushpa Bhat; Kevin Burkett; Joel Butler; Giuseppe Cerati; Harry Cheung; Frank Chlebana; Christopher Cosby; Grace Cummings; Irene Dutta; Victor Daniel Elvira; John Freeman; Abhijith Gandrakota; Zoltan Gecse; Lindsey Gray; Dan Green; Stefan Gruenendahl; Daniel Fernando Guerrero Ibarra; Oliver Gutsche; Vincenzo Innocente; Bo Jayatilaka; Sergo Jindariani; Ryan Sangwoo Kim; Stephan Lammel; Don Lincoln; Kaori Maeshima; David Alexander Mason; Patricia Mc Bride; Petra Merkel; Stephen Mrenna; Steve Nahn; Jennifer Ngadiuba; Danny Noonan; Scarlet Rachel Norberg; Nathaniel Joseph Pastika; Kevin Pedro; Cristian Ignacio Pena Herrera; Vasilije Perovic; Fabio Ravera; Allison Reinsvold Hall; Murtaza Safdari; Elizabeth Sexton-Kennedy; Emily Ann Smith; Nicholas Smith; Aron Soha; Lenny Spiegel; Stoyan Emilov Stoynev; Jim Strait; Lucas Taylor; Slawomir Marek Tkaczyk; Nhan Viet Tran; Eric Wayne Vaandering; Christina Wenlu Wang; Irene Zoi; Carlos Eugenio Perez Lara
 
 #unit Theoretical particle physics
 parent: Fermilab
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Henry Lamm; Edison M. Murairi; Tony Menzo; Jinchen He; John M. Campbell; Daniel C. Hackett; Michael L. Wagman; Jinyuan Wu; Gordan Krnjaic; Max Knobbe; Amartya Sengupta; George T. Fleming
+p: Gordan Krnjaic | Nghiên cứu viên | https://astro.fnal.gov/people/
+p: George T. Fleming | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-4987-7167
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henry Lamm; Edison M. Murairi; Tony Menzo; Jinchen He; John M. Campbell; Daniel C. Hackett; Michael L. Wagman; Jinyuan Wu; Max Knobbe; Amartya Sengupta
 
 #unit DUNE
 parent: Fermilab
 topics: DUNE
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Minerba Betancourt; Stephen Brice; Flavio Cavanna; Olivia Dalager; Steven Gardiner; Bruce Howard; Thomas Junk; Wes Ketchum; Pedro A.N. Machado; Claudio Montanari; Justin Mueller; Ornella Palamara; Vishvas Pandey; Josephine Paton; Zarko Pavlovic; Francesco Pietropaolo; Anne Schukraft; Seon-Hee Seo; Michelle Stancari; Thomas Strauss; Matthew Toups; Linyan Wan; Joseph Zennamo; Jacob Zettlemoyer; Kenneth Herner; Sudeshna Ganguly; Katsuya Yonehara; Jason Crnkovic; Thomas Kobilarcik; Mark Adamowski; Michael P. Andrews; Manuel Arroyave; Linda Bagby; Supraja Balasubramanian; Bruce Baller; Vincent Basque; Meghna Bhattacharya; Kurt Biery; Flor Blaszczyk; Alan Bross; David Christian; Taylor Contreras; Michael Crisler; Pengfei Ding; Jonathan Eisch; Carlos O. Escobar; Kevin Fahey; Stu Fuess; Keith Gollwitzer; Alan Hahn; Thomas Hamernik; Deborah Harris; Robert Hatcher; Anne Heavey; Alexander Himmel; Maxine Hronek; Robert Illingworth; Eric James; Min Jeong Kim; Bonnie King; Alexander Kish; Sarah Lockwitz; Jolie R. Macier; Miquel Marchan; Alberto Marchionni; Maria Martinez-Casales; Carrie McGivern; Ting Miao; Andrew Mogan; David Montanari; Wei Mu; Marzio Nessi; Evan Niner; Andrew Norman; Anne Norrick; Sungbin Oh; Jonathan Paley; Stephen J. Parke; Ajib Paudel; William Pellico; Jennifer L. Raaf; Igor Rakhno; Bryan Ramson; Ron Ray; Brian Rebel; Ronald Rechenmacher; S.D. Reitzner; Paola Sala; Geoffrey Savage; Heidi Schellman; Philip Schlabach; Peter Shanahan; Terri Shaw; Erica Snider; Mônica Soares Nunes; Louise Suter; Salman Tariq; Steven C. Timm; Marco Verzocchi; Kurt Vetter; Tammy Walton; M.H.L.S. Wang; Xiaoran Wang; Alfons Weber; Lauren Yates; Geralyn Zeller; Robert Zwaska
+p: Minerba Betancourt | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6751-3105
+p: Flavio Cavanna | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-5586-9964
+p: Steven Gardiner | GS | https://orcid.org/0000-0002-8368-5898
+p: Thomas Junk | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1680-1104
+p: Pedro A.N. Machado | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9118-7354
+p: Vishvas Pandey | PD | https://orcid.org/0000-0002-3082-7987
+p: Joseph Zennamo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1268-2470
+p: Sudeshna Ganguly | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1634-8290
+p: Manuel Arroyave | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9685-0939
+p: Linda Bagby | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0007-4562-3286
+p: Flor Blaszczyk | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-2017-5476
+p: Taylor Contreras | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1816-1254
+p: Stephen J. Parke | GS | https://orcid.org/0000-0003-2028-6782
+p: Brian Rebel | PGS | https://orcid.org/0000-0001-6791-8703
+p: Mônica Soares Nunes | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-3695-2778
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stephen Brice; Olivia Dalager; Bruce Howard; Wes Ketchum; Claudio Montanari; Justin Mueller; Ornella Palamara; Josephine Paton; Zarko Pavlovic; Francesco Pietropaolo; Anne Schukraft; Seon-Hee Seo; Michelle Stancari; Thomas Strauss; Matthew Toups; Linyan Wan; Jacob Zettlemoyer; Kenneth Herner; Katsuya Yonehara; Jason Crnkovic; Thomas Kobilarcik; Mark Adamowski; Michael P. Andrews; Supraja Balasubramanian; Bruce Baller; Vincent Basque; Meghna Bhattacharya; Kurt Biery; Alan Bross; David Christian; Michael Crisler; Pengfei Ding; Jonathan Eisch; Carlos O. Escobar; Kevin Fahey; Stu Fuess; Keith Gollwitzer; Alan Hahn; Thomas Hamernik; Deborah Harris; Robert Hatcher; Anne Heavey; Alexander Himmel; Maxine Hronek; Robert Illingworth; Eric James; Min Jeong Kim; Bonnie King; Alexander Kish; Sarah Lockwitz; Jolie R. Macier; Miquel Marchan; Alberto Marchionni; Maria Martinez-Casales; Carrie McGivern; Ting Miao; Andrew Mogan; David Montanari; Wei Mu; Marzio Nessi; Evan Niner; Andrew Norman; Anne Norrick; Sungbin Oh; Jonathan Paley; Ajib Paudel; William Pellico; Jennifer L. Raaf; Igor Rakhno; Bryan Ramson; Ron Ray; Ronald Rechenmacher; S.D. Reitzner; Paola Sala; Geoffrey Savage; Heidi Schellman; Philip Schlabach; Peter Shanahan; Terri Shaw; Erica Snider; Louise Suter; Salman Tariq; Steven C. Timm; Marco Verzocchi; Kurt Vetter; Tammy Walton; M.H.L.S. Wang; Xiaoran Wang; Alfons Weber; Lauren Yates; Geralyn Zeller; Robert Zwaska
 
 #unit SBND
 parent: Fermilab
 topics: SBND
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | B. Bogart; M. Del Tutto; S. Dytman; G. Fricano; Cat James; Jiaoyang Li; Liang Liu; F.J. Nicolas-Arnaldos; J. Plows; G. Putnam; P. Wilson; Juan Estrada; R. Acciarri
+p: Juan Estrada | Nghiên cứu viên | https://astro.fnal.gov/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | B. Bogart; M. Del Tutto; S. Dytman; G. Fricano; Cat James; Jiaoyang Li; Liang Liu; F.J. Nicolas-Arnaldos; J. Plows; G. Putnam; P. Wilson; R. Acciarri
 
 #unit Muon g-2
 parent: Fermilab
 topics: Muon g-2
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Matthew Bressler; Hogan Nguyen; Diktys Stratakis
+p: Hogan Nguyen | Nghiên cứu viên | https://astro.fnal.gov/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Matthew Bressler; Diktys Stratakis
 
 #unit Detector R&D và instrumentation
 parent: Fermilab
@@ -56,7 +88,8 @@ parent: Fermilab
 topics: ADMX
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Rakshya Khatiwada; Andrew Sonnenschein
+p: Andrew Sonnenschein | Nghiên cứu viên | https://astro.fnal.gov/people/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rakshya Khatiwada
 
 #unit NOvA
 parent: Fermilab
@@ -84,5 +117,6 @@ parent: Fermilab
 topics: FASER, LZ, MINERvA
 url: https://www.fnal.gov/
 src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriel N. Perdue; C.E. Dahl; Max H. Fieg
+p: Gabriel N. Perdue | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6785-8720
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.E. Dahl; Max H. Fieg
 

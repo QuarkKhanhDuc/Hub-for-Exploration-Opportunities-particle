@@ -1,0 +1,30 @@
+// APAC Wave A RS sweep (2026-12-30): AUS
+
+@city brisbane | Brisbane | 153.03, -27.47
+
+@inst University of Queensland — Earth Observation Research Centre (EORC / RSRC)
+city: brisbane
+type: university
+url: https://www.eorc.org.au/people
+research: Trung tâm Nghiên cứu Quan sát Trái đất (EORC / RSRC, Đại học Queensland): viễn thám ven biển và rạn san hô, LiDAR, quang phổ, giám sát rừng–thực vật, dữ liệu vệ tinh và sinh thái cảnh quan.
+coverage: full
+structure: Earth Observation Research Centre (EORC), School of the Environment, The University of Queensland.
+structureUrl: https://www.eorc.org.au/people
+scope: Đã rà soát toàn bộ mục Academic và Research Academic trên eorc.org.au/people (30/12/2026); loại trừ adjunct/honorary/visiting, hỗ trợ và sinh viên.
+
+#unit Earth Observation Research Centre (EORC) — Academic & Research Faculty
+kind: Trung tâm nghiên cứu
+parent: The University of Queensland
+topics: Viễn thám biển–ven bờ, LiDAR, siêu phổ, giám sát hệ sinh thái và dữ liệu quan sát Trái đất.
+url: https://www.eorc.org.au/people
+src: https://www.eorc.org.au/people
+tags: optical_hyperspectral; lidar_photogrammetry; water_ocean_cryo_eo; land_forest_urban
+p: Stuart Phinn | GS | https://researchers.uq.edu.au/researcher/56
+p: Noam Levin | GS | https://researchers.uq.edu.au/researcher/11270
+p: Daniel Harris | TN | https://about.uq.edu.au/experts/16758
+p: William Woodgate | TN | https://researchers.uq.edu.au/researcher/24890
+p: Dylan Cowley | NCV | https://researchers.uq.edu.au/researcher/41627
+p: Robert Denham | NCV | https://researchers.uq.edu.au/researcher/24712
+p: Nick Goodwin | NCV | https://researchers.uq.edu.au/researcher/17649
+p: Leo Hardtke | NCV | https://researchers.uq.edu.au/researcher/21552
+p: Anthea Mitchell | NCV | https://researchers.uq.edu.au/researcher/21993

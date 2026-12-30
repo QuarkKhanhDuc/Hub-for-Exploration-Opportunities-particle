@@ -7,21 +7,26 @@ research: theoretical particle physics, EXO-200 và nEXO, LZ, SuperCDMS và HPS,
 coverage: limited
 structure: Stanford University — Department of Physics.
 structureUrl: https://physics.stanford.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stanford (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stanford (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: Stanford
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://physics.stanford.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Peter W. Graham; Leonard Susskind; Erwin H. Tanin; Gowri Sundaresan; Umar Sohail Qureshi; Alessandro Russo
+p: Leonard Susskind | GS | https://physics.stanford.edu/people/leonard-susskind
+p: Gowri Sundaresan | NCS | https://physics.stanford.edu/people/gowri-sundaresan-0
+p: Umar Sohail Qureshi | NCS | https://physics.stanford.edu/people/umar-sohail-qureshi
+p: Alessandro Russo | NCS | https://physics.stanford.edu/people/alessandro-russo
+pp: Chưa rõ chức danh (nguồn không phân loại) | Peter W. Graham; Erwin H. Tanin
 
 #unit EXO-200 và nEXO
 parent: Stanford
 topics: EXO-200 và nEXO
 url: https://physics.stanford.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Giorgio Gratta; Ralph G. DeVoe; D. Fudenberg; M.J. Jewell; Brian Lenardo; M. Weber; Shuoxing Wu
+p: Giorgio Gratta | GS | https://physics.stanford.edu/people/giorgio-gratta
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ralph G. DeVoe; D. Fudenberg; M.J. Jewell; Brian Lenardo; M. Weber; Shuoxing Wu
 
 #unit LZ
 parent: Stanford
@@ -35,12 +40,17 @@ parent: Stanford
 topics: SuperCDMS và HPS
 url: https://physics.stanford.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Blas Cabrera; S. Yellin; Sarah Gaiser; Emrys Peets; Rory O'Dwyer
+p: Blas Cabrera | GS | https://physics.stanford.edu/people/blas-cabrera
+p: Sarah Gaiser | NCS | https://physics.stanford.edu/people/sarah-christina-gaiser
+p: Emrys Peets | NCS | https://physics.stanford.edu/people/emrys-peets
+pp: Chưa rõ chức danh (nguồn không phân loại) | S. Yellin; Rory O'Dwyer
 
 #unit Detector R&D và instrumentation
 parent: Stanford
 topics: Detector development, instrumentation (arXiv physics.ins-det)
 url: https://physics.stanford.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Clarke A. Hardy; Lin Si; Liangyu Wu; Taj A. Dyson; Evan Angelico; Marie Vidal
+p: Liangyu Wu | NCS | https://physics.stanford.edu/people/liangyu-wu
+p: Taj A. Dyson | NCS | https://physics.stanford.edu/people/taj-anton-pizzolitto-dyson
+pp: Chưa rõ chức danh (nguồn không phân loại) | Clarke A. Hardy; Lin Si; Evan Angelico; Marie Vidal
 

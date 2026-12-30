@@ -7,14 +7,17 @@ research: ATLAS, nEXO và DET, Theoretical particle physics.
 coverage: limited
 structure: McGill University — Department of Physics.
 structureUrl: https://www.physics.mcgill.ca/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McGill (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McGill (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: McGill
 topics: ATLAS
 url: https://www.physics.mcgill.ca/
 src: https://inspirehep.net/literature?q=aff%20%22McGill%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Brigitte Vachon; Francois Corriveau; Andreas Warburton; Eli Jacob Cohen; Hassnae El Jarrari; Raphael Alain Hulsken; Maheyer Jamshed Shroff; Christina Nelson; Alessandro Ambler; Xingguo Li
+p: Andreas Warburton | GS | https://orcid.org/0000-0002-2298-7315
+p: Hassnae El Jarrari | PD | https://orcid.org/0000-0002-8955-9681
+p: Xingguo Li | PD | https://orcid.org/0000-0001-6975-102X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Brigitte Vachon; Francois Corriveau; Eli Jacob Cohen; Raphael Alain Hulsken; Maheyer Jamshed Shroff; Christina Nelson; Alessandro Ambler
 
 #unit nEXO và DET
 parent: McGill
@@ -28,5 +31,11 @@ parent: McGill
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.physics.mcgill.ca/
 src: https://inspirehep.net/literature?q=aff%20%22McGill%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | James M. Cline; Keshav Dasgupta; Katelin Schutz; Yitian Sun; Melissa D. Diamond; Joydeep Chakravarty; Yue Katherine Lei; Reishi Maeta; Vahid Kamali; Tatsuya Daniel; Yong Xu; Miguel Correia
+p: Katelin Schutz | Trợ lý giáo sư | https://tsi.mcgill.ca/index.php?page=people
+p: Yong Xu | PD | https://tsi.mcgill.ca/index.php?page=people
+p: James M. Cline | GS | https://orcid.org/0000-0001-7437-4193
+p: Keshav Dasgupta | GS | https://orcid.org/0000-0002-9169-9149
+p: Melissa D. Diamond | PD | https://orcid.org/0000-0003-1221-9475
+p: Vahid Kamali | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0003-2158-9742
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yitian Sun; Joydeep Chakravarty; Yue Katherine Lei; Reishi Maeta; Tatsuya Daniel; Miguel Correia
 

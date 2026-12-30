@@ -1,0 +1,45 @@
+@inst Homi Bhabha National Institute (HBNI — các đơn vị khác)
+city: mumbai
+type: institute
+url: https://www.hbni.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Homi Bhabha National Institute (HBNI — các đơn vị khác).
+structureUrl: https://www.hbni.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Homi Bhabha National Institute (HBNI
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.hbni.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai
+p: Manimala Mitra | PGS | https://orcid.org/0000-0002-8032-5125
+p: Mrutunjaya Bhuyan | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-8677-4220
+p: Sadashiv Sahoo | PD | https://orcid.org/0000-0001-6719-7723
+p: Sanjib Kumar Agarwalla | GS | https://orcid.org/0000-0002-9714-8866
+p: Subham Saha | NCS | https://orcid.org/0009-0009-1183-3271
+p: Ritam Kundu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3258-4357
+pp: Chưa rõ chức danh (nguồn không phân loại) | Debottam Das
+
+#unit Detector & Accelerator R&D
+parent: Homi Bhabha National Institute (HBNI
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.hbni.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai
+p: K. Suresh | NCS | https://orcid.org/0000-0002-6252-9562
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Govindaraj
+
+#unit Theoretical particle physics
+parent: Homi Bhabha National Institute (HBNI
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.hbni.ac.in/
+src: https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai
+p: A. Chauhan | NCS | https://orcid.org/0009-0009-0596-0928
+p: A. Maharana | GS | https://orcid.org/0000-0001-8627-6398
+p: Md. Abhishek | PD | https://orcid.org/0000-0002-3688-2637
+p: Varsha Siju | NCS | https://orcid.org/0000-0003-0978-1053
+p: A. K. Sikdar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6300-5533
+p: Bhupendra Bhushan Shrivastava | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1527-6387
+p: Julius Julius | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4626-6643
+p: Suraj Prakash | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-1140-3616
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sudipta Mukherji; Suman Das

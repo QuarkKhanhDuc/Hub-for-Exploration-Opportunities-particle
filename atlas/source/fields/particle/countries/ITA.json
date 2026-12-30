@@ -1,6 +1,296 @@
 {
  "cities": [
   {
+   "id": "bari",
+   "city": "Bari",
+   "coordinates": [
+    16.87,
+    41.12
+   ],
+   "institutions": [
+    {
+     "name": "Università di Bari và INFN Sezione di Bari",
+     "type": "institute",
+     "research": "ALICE, CMS, LHCb, Belle II, astroparticle và neutrino physics, detector R&D, theoretical particle physics và lattice QCD.",
+     "url": "https://www.ba.infn.it/",
+     "coverage": "limited",
+     "structure": "Università di Bari và INFN Sezione di Bari.",
+     "structureUrl": "https://www.ba.infn.it/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "LHCb flavour physics experiment: CP violation, rare B/charm decays, exotic hadrons.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "G. Tagliente",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1665-4191"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Davide Milillo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-2964-1078"
+         },
+         {
+          "name": "Fulvia De Fazio",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0695-2566"
+         },
+         {
+          "name": "Pietro Colangelo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5921-7701"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Lella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3266-3154"
+         },
+         {
+          "name": "Alessandro Mirizzi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5382-3786"
+         },
+         {
+          "name": "Francesca Lecce",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-6967-5042"
+         },
+         {
+          "name": "Giuseppe Lucente",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1530-4851"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antonio Marrone",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6096-1880"
+         },
+         {
+          "name": "Eligio Lisi",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0003-4122-2796"
+         },
+         {
+          "name": "Antonio Palazzo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1988-426X"
+         },
+         {
+          "name": "Francesco Marcone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-1259-4667"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "G. De Palma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-5110-1445"
+         },
+         {
+          "name": "M. Cecca",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-9696-8935"
+         },
+         {
+          "name": "M. N. Mazziotta",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9325-4672"
+         },
+         {
+          "name": "Leonardo Cosmai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7090-6225"
+         },
+         {
+          "name": "Serena Loporchio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4457-5431"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Bari / INFN Bari",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ba.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Valeria Germinario",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3174-0602"
+         },
+         {
+          "name": "E. Pavone",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-3022-4545"
+         },
+         {
+          "name": "Erasmo Caponio",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-1454-8897"
+         },
+         {
+          "name": "G. Romolini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0118-4214"
+         },
+         {
+          "name": "Rossella Bartolo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-7230-9651"
+         },
+         {
+          "name": "Xun Chen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8792-2398"
+         },
+         {
+          "name": "Carlo la Torre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-2826-9319"
+         },
+         {
+          "name": "Floriana Giannuzzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7482-7420"
+         },
+         {
+          "name": "Giuseppe Roselli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3141-5489"
+         },
+         {
+          "name": "Luigi Tedesco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6508-2658"
+         },
+         {
+          "name": "Nicola Losacco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4481-4474"
+         },
+         {
+          "name": "Stefano Nicotri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2707-1098"
+         },
+         {
+          "name": "F. Barile",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+         },
+         {
+          "name": "G. F. Ciani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+         },
+         {
+          "name": "L. Schiavulli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+         },
+         {
+          "name": "V. Paticchio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Bari"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "bologna",
    "city": "Bologna",
    "coordinates": [
@@ -260,6 +550,865 @@
         "external": [],
         "sources": [
          "https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "catania",
+   "city": "Catania",
+   "coordinates": [
+    15.07,
+    37.49
+   ],
+   "institutions": [
+    {
+     "name": "Università di Catania, INFN Sezione di Catania và LNS",
+     "type": "institute",
+     "research": "ALICE, CMS, heavy-ion và nuclear physics (INFN-LNS), neutrino và astroparticle physics (KM3NeT), theoretical particle và nuclear physics.",
+     "url": "https://www.ct.infn.it/",
+     "coverage": "limited",
+     "structure": "Università di Catania, INFN Sezione di Catania và LNS.",
+     "structureUrl": "https://www.ct.infn.it/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Catania / INFN Catania",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ct.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Musumarra",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-5766-9069"
+         },
+         {
+          "name": "D. Torresi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6043-6178"
+         },
+         {
+          "name": "G. F. Burgio",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2195-5693"
+         },
+         {
+          "name": "G. Verde",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-8622-8297"
+         },
+         {
+          "name": "H.-J. Schulze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4744-3277"
+         },
+         {
+          "name": "I. Lombardo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2686-9164"
+         },
+         {
+          "name": "P. Figuera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2321-2463"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Catania / INFN Catania",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ct.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabrizio Murgana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1000-9551"
+         },
+         {
+          "name": "Giorgio Arcadi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1481-7017"
+         },
+         {
+          "name": "Marco Ruggieri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3627-8413"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Catania / INFN Catania",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.ct.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Pilloni",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4257-0928"
+         },
+         {
+          "name": "G. Mandaglio",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4486-4807"
+         },
+         {
+          "name": "G. Piparo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9490-6045"
+         },
+         {
+          "name": "Gianfranco Vecchio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2361-7041"
+         },
+         {
+          "name": "Giorgio Comitini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1758-7878"
+         },
+         {
+          "name": "Luigi Cosentino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8033-454X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Catania / INFN Catania",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ct.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Spatafora",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9240-009X"
+         },
+         {
+          "name": "Alfio Bonanno",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3175-9776"
+         },
+         {
+          "name": "Andrea Spina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-6708-8224"
+         },
+         {
+          "name": "Antonino Del Popolo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9057-0239"
+         },
+         {
+          "name": "D. Carbone",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3601-7632"
+         },
+         {
+          "name": "Dario Zappalà",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-8761-6953"
+         },
+         {
+          "name": "Edoardo G. Lanza",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-5662-3504"
+         },
+         {
+          "name": "Emiliano Maria Glaviano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6005-9931"
+         },
+         {
+          "name": "F. Cappuzzello",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4333-1574"
+         },
+         {
+          "name": "G. Manicò",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6428-1871"
+         },
+         {
+          "name": "Gabriele Giacometti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-3429-9006"
+         },
+         {
+          "name": "Giorgio Foti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-9791-3823"
+         },
+         {
+          "name": "Giovanni Oglialoro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-1368-3089"
+         },
+         {
+          "name": "I. Vidaña",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-7930-9112"
+         },
+         {
+          "name": "Iara Tosta e Melo",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5833-4052"
+         },
+         {
+          "name": "L. Lamia",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4055-0811"
+         },
+         {
+          "name": "L. Pandola",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2867-0121"
+         },
+         {
+          "name": "Lucia Oliva",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-6756-7528"
+         },
+         {
+          "name": "M. Gulino",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4125-9150"
+         },
+         {
+          "name": "M. La Cognata",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-1819-4814"
+         },
+         {
+          "name": "Marco Scalisi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-6832-6670"
+         },
+         {
+          "name": "P. Finocchiaro",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7502-2229"
+         },
+         {
+          "name": "R. G. Pizzone",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2436-6640"
+         },
+         {
+          "name": "R. Gandolfo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-9793-6707"
+         },
+         {
+          "name": "S. Tudisco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9390-9912"
+         },
+         {
+          "name": "V. Soukeras",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0819-3591"
+         },
+         {
+          "name": "Vincenzo Nugara",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-1939-8663"
+         },
+         {
+          "name": "A. A. Oliva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8642-4028"
+         },
+         {
+          "name": "A. Bonasera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3653-7622"
+         },
+         {
+          "name": "A. Tumino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6953-7725"
+         },
+         {
+          "name": "Antonio Panassiti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-8365-9604"
+         },
+         {
+          "name": "Arcangelo Pernace",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-6778-3053"
+         },
+         {
+          "name": "C. Agodi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1605-4022"
+         },
+         {
+          "name": "Carmelo Piazza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-5248-1973"
+         },
+         {
+          "name": "D. Gambacurta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7546-4238"
+         },
+         {
+          "name": "D. Lattuada",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1073-1339"
+         },
+         {
+          "name": "E. Geraci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5119-5889"
+         },
+         {
+          "name": "Filippo Contino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-5922-4460"
+         },
+         {
+          "name": "G. A. Brischetto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2609-3527"
+         },
+         {
+          "name": "G. D'Agata",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5261-8329"
+         },
+         {
+          "name": "G. G. Rapisarda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4064-2609"
+         },
+         {
+          "name": "G. L. Guardo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6834-1034"
+         },
+         {
+          "name": "I. Ciraldo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5005-3221"
+         },
+         {
+          "name": "I. Indelicato",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-2328-239X"
+         },
+         {
+          "name": "L. Roberti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0390-8770"
+         },
+         {
+          "name": "M. Cavallaro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1818-6774"
+         },
+         {
+          "name": "M. Costa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0230-0309"
+         },
+         {
+          "name": "M. Fisichella",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1440-8210"
+         },
+         {
+          "name": "M. L. Sergi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6631-0015"
+         },
+         {
+          "name": "Maria Colonna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1133-0905"
+         },
+         {
+          "name": "R. Spartà",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9986-1518"
+         },
+         {
+          "name": "Rui Wang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6465-6186"
+         },
+         {
+          "name": "S. M. R. Puglia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6980-6174"
+         },
+         {
+          "name": "Salvatore Plumari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3101-8196"
+         },
+         {
+          "name": "Stefano Burrello",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1132-4073"
+         },
+         {
+          "name": "Vincenzo Branchina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1784-2517"
+         },
+         {
+          "name": "Vincenzo Greco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4088-0810"
+         },
+         {
+          "name": "L. La Fauci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+         },
+         {
+          "name": "S. Cherubini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+         },
+         {
+          "name": "S. Romano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Catania"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "firenze",
+   "city": "Firenze",
+   "coordinates": [
+    11.25,
+    43.77
+   ],
+   "institutions": [
+    {
+     "name": "Università di Firenze, INFN Sezione di Firenze và GGI",
+     "type": "institute",
+     "research": "CMS, LHCb, dark matter và astroparticle physics, detector R&D, theoretical particle physics, lattice QCD và Galileo Galilei Institute (GGI).",
+     "url": "https://www.fi.infn.it/",
+     "coverage": "limited",
+     "structure": "Università di Firenze, INFN Sezione di Firenze và GGI.",
+     "structureUrl": "https://www.fi.infn.it/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Firenze / INFN Firenze",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://www.fi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Tammaro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0330-411X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Firenze / INFN Firenze",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.fi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eduardo Grossi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2799-7755"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Firenze / INFN Firenze",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.fi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Matteo Borrello",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-4610-4313"
+         },
+         {
+          "name": "Michele Redi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6747-832X"
+         },
+         {
+          "name": "Pierfrancesco Di Cintio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5651-7779"
+         },
+         {
+          "name": "Andrea Tesi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3583-4991"
+         },
+         {
+          "name": "Stefano Palmisano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4099-7397"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Firenze / INFN Firenze",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.fi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Vinattieri",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0781-4002"
+         },
+         {
+          "name": "Federico Castellani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-6014-8213"
+         },
+         {
+          "name": "Mara Bruzzi",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7344-8365"
+         },
+         {
+          "name": "Carlo Civinini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4952-3799"
+         },
+         {
+          "name": "F. Piergiovanni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8063-828X"
+         },
+         {
+          "name": "L. Sestini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1127-5144"
+         },
+         {
+          "name": "Leonardo Forcieri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-9233-3096"
+         },
+         {
+          "name": "M. Montani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3453-5671"
+         },
+         {
+          "name": "Xin-Li Sheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0128-5170"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Firenze / INFN Firenze",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.fi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Longo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4254-8579"
+         },
+         {
+          "name": "C. Buti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-2488-5548"
+         },
+         {
+          "name": "Domenico Seminara",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1065-9995"
+         },
+         {
+          "name": "Federico Galli",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9156-2011"
+         },
+         {
+          "name": "Francesco Marino",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-1532-9584"
+         },
+         {
+          "name": "G. Casini",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8828-341X"
+         },
+         {
+          "name": "L. Anderlini",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0001-6808-2418"
+         },
+         {
+          "name": "Lorenzo Mobilia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-3022-2358"
+         },
+         {
+          "name": "Lorenzo Russo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-1699-427X"
+         },
+         {
+          "name": "M. Rocchini",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-6869-0181"
+         },
+         {
+          "name": "Riccardo Villa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-9187-5030"
+         },
+         {
+          "name": "S. Barlini",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-5991-2280"
+         },
+         {
+          "name": "S. Valdré",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3629-6408"
+         },
+         {
+          "name": "Stefania Caggioli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-7317-7629"
+         },
+         {
+          "name": "A. Camaiani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0417-0045"
+         },
+         {
+          "name": "A. Nannini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0659-7648"
+         },
+         {
+          "name": "Aldo L. Cotrone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1521-2554"
+         },
+         {
+          "name": "Andrea Cappelli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1306-4698"
+         },
+         {
+          "name": "Andrea Olzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2143-1902"
+         },
+         {
+          "name": "C. Frosin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6314-7390"
+         },
+         {
+          "name": "Daniele Roselli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-2638-1574"
+         },
+         {
+          "name": "David Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7727-3301"
+         },
+         {
+          "name": "Dimitri Colferai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2336-4643"
+         },
+         {
+          "name": "Francesco Becattini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9956-9114"
+         },
+         {
+          "name": "Francesco Bigazzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4254-4893"
+         },
+         {
+          "name": "Francesco Bonechi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3221-2633"
+         },
+         {
+          "name": "Fulvio Piccinini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4378-7870"
+         },
+         {
+          "name": "G. Pasquali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3166-3857"
+         },
+         {
+          "name": "G. Poggi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5026-3322"
+         },
+         {
+          "name": "Gianluca Maria Guidi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3061-9870"
+         },
+         {
+          "name": "Giuliano Panico",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5749-4046"
+         },
+         {
+          "name": "Jacopo Papalini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4849-6565"
+         },
+         {
+          "name": "José Manuel Penín",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7394-2678"
+         },
+         {
+          "name": "L. Baldesi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-2164-615X"
+         },
+         {
+          "name": "Natalia Pinzani-Fokeeva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0251-3163"
+         },
+         {
+          "name": "Roberto Bonciani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1662-4953"
+         },
+         {
+          "name": "S. Piantelli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0669-2787"
+         },
+         {
+          "name": "Stefania De Curtis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9676-136X"
+         },
+         {
+          "name": "Tommaso Trabocchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-9285-7944"
+         },
+         {
+          "name": "B. Melon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Firenze"
         ],
         "note": "",
         "checked": "2026-12-16"
@@ -5653,6 +6802,332 @@
    ],
    "institutions": [
     {
+     "name": "Università di Roma Tor Vergata và INFN Sezione di Roma Tor Vergata",
+     "type": "institute",
+     "research": "ATLAS, LHCb, NA62, Belle II, neutrino và dark matter, lattice QCD, string theory và theoretical particle physics.",
+     "url": "https://www.roma2.infn.it/",
+     "coverage": "limited",
+     "structure": "Università di Roma Tor Vergata và INFN Sezione di Roma Tor Vergata.",
+     "structureUrl": "https://www.roma2.infn.it/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Roma Tor Vergata / INFN",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.roma2.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Massimo Bianchi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7591-3870"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Roma Tor Vergata / INFN",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.roma2.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Rescigno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-8987-9997"
+         },
+         {
+          "name": "Giuseppe Di Sciascio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7893-2348"
+         },
+         {
+          "name": "M. Atzori Corona",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5092-3602"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Roma Tor Vergata / INFN",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.roma2.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C. De Donato",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9725-1281"
+         },
+         {
+          "name": "M. Mancini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3615-5560"
+         },
+         {
+          "name": "M. Martucci",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-3033-4824"
+         },
+         {
+          "name": "Nazario Tantalo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5571-7971"
+         },
+         {
+          "name": "P. Picozza",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7986-3321"
+         },
+         {
+          "name": "R. Sparvoli",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6314-6117"
+         },
+         {
+          "name": "G. Masciantonio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8911-1561"
+         },
+         {
+          "name": "Roberto Frezzotti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5746-0065"
+         },
+         {
+          "name": "A. Sotgiu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+         },
+         {
+          "name": "F. Palma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+         },
+         {
+          "name": "M. Sorbara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+         },
+         {
+          "name": "P. Cipollone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Roma Tor Vergata / INFN",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.roma2.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Cianchi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9631-2505"
+         },
+         {
+          "name": "Alejandro Ruipérez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3253-8385"
+         },
+         {
+          "name": "Alessandro Di Marco",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-1159-4460"
+         },
+         {
+          "name": "Andrea Cipriani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-8456-9126"
+         },
+         {
+          "name": "Arianna Favale",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5097-2690"
+         },
+         {
+          "name": "Carlo Di Benedetto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-7207-4924"
+         },
+         {
+          "name": "David Lucchesi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-7057-4785"
+         },
+         {
+          "name": "Francesco Giuli",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-8506-274X"
+         },
+         {
+          "name": "Giacomo Galloni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2412-8311"
+         },
+         {
+          "name": "Giuseppe Pucacco",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5177-0115"
+         },
+         {
+          "name": "Lorenzo Grimaldi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-5481-7361"
+         },
+         {
+          "name": "Luca Tabarroni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-9695-1782"
+         },
+         {
+          "name": "Marco Lucente",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-5359-5437"
+         },
+         {
+          "name": "Marina Migliaccio",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2040-4654"
+         },
+         {
+          "name": "Massimo Visco",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-3515-6967"
+         },
+         {
+          "name": "P. Belli",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4517-4891"
+         },
+         {
+          "name": "R. Cerulli",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2051-3471"
+         },
+         {
+          "name": "Roberto Longo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7923-3226"
+         },
+         {
+          "name": "V. Caracciolo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-8588-8146"
+         },
+         {
+          "name": "Valentina Bevilacqua",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0008-8176-0138"
+         },
+         {
+          "name": "Adrià Gómez-Valent",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2922-2622"
+         },
+         {
+          "name": "Alberto Salvio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1780-9944"
+         },
+         {
+          "name": "Alfredo Grillo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7818-3087"
+         },
+         {
+          "name": "Carlo Iazeolla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9121-7341"
+         },
+         {
+          "name": "Carmelo Magnafico",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5066-0267"
+         },
+         {
+          "name": "Filippo Cutrona",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-8243-590X"
+         },
+         {
+          "name": "Francesco Fucito",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8626-0177"
+         },
+         {
+          "name": "Giuseppe Dibitetto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7018-5133"
+         },
+         {
+          "name": "Josè Francisco Morales",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6948-9751"
+         },
+         {
+          "name": "Massimo Bassan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6512-8003"
+         },
+         {
+          "name": "R. Bernabei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1786-5396"
+         },
+         {
+          "name": "Raffaele Savelli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4313-1364"
+         },
+         {
+          "name": "Roberto Peron",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1774-5725"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
      "name": "Sapienza Università di Roma — Khoa Vật lý (cùng INFN Roma)",
      "type": "university",
      "research": "Khoa Vật lý lớn nhất Italy: ATLAS, CMS, NA62, KLOE-2, PADME, MEG; neutrino và double beta decay (CUORE, CUPID, DUNE, KM3NeT); dark matter (DarkSide, CYGNO, SABRE); gravitational waves (Virgo, Einstein Telescope); lý thuyết: lattice QCD và flavour physics, hiệu chỉnh bậc cao cho collider hadron, hadron lạ, light dark matter.",
@@ -5879,6 +7354,499 @@
     43.72
    ],
    "institutions": [
+    {
+     "name": "Università di Pisa và INFN Sezione di Pisa",
+     "type": "institute",
+     "research": "ATLAS, CMS, LHCb, Belle II, Mu2e, neutrino và astroparticle physics, detector R&D, theoretical particle physics và lattice QCD.",
+     "url": "https://www.pi.infn.it/",
+     "coverage": "limited",
+     "structure": "Università di Pisa và INFN Sezione di Pisa.",
+     "structureUrl": "https://www.pi.infn.it/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Pisa / INFN Pisa",
+       "topics": "Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.",
+       "url": "https://www.pi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniele Barducci",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9954-569X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Pisa / INFN Pisa",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.pi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuel Naviglio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9062-5853"
+         },
+         {
+          "name": "Massimo D’Elia",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4341-9357"
+         },
+         {
+          "name": "Vishal Parmar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6334-4589"
+         },
+         {
+          "name": "Domenico Logoteta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2011-2328"
+         },
+         {
+          "name": "Ignazio Bombaci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0497-7375"
+         },
+         {
+          "name": "Lorenzo Maio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Pisa / INFN Pisa",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.pi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Tredicucci",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3619-3011"
+         },
+         {
+          "name": "Arsenii Titov",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-1311-6072"
+         },
+         {
+          "name": "Daniele Gaggero",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3534-1406"
+         },
+         {
+          "name": "Davide Baiocco",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0008-3720-3756"
+         },
+         {
+          "name": "G. Signorelli",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8262-8245"
+         },
+         {
+          "name": "Giulio Marino",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-6204-9940"
+         },
+         {
+          "name": "Michele Viviani",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-4682-4924"
+         },
+         {
+          "name": "Paolo Panci",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3325-1100"
+         },
+         {
+          "name": "Alessandro Dondarini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-4415-4149"
+         },
+         {
+          "name": "Alessandro Strumia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4482-9545"
+         },
+         {
+          "name": "D. Nicolò",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6414-946X"
+         },
+         {
+          "name": "Davide Campanella Galanti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-7494-7052"
+         },
+         {
+          "name": "Elena Filandri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7263-1491"
+         },
+         {
+          "name": "Marco Polini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2217-7408"
+         },
+         {
+          "name": "Mirko Tamburini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-6976-8670"
+         },
+         {
+          "name": "T. Lari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7836-4779"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Pisa / INFN Pisa",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.pi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "E. Bossini",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-2303-2588"
+         },
+         {
+          "name": "F. Paolucci",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8354-4975"
+         },
+         {
+          "name": "L. Orsini",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-3446-8969"
+         },
+         {
+          "name": "M. Grassi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5551-1145"
+         },
+         {
+          "name": "S. Roddaro",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4707-1434"
+         },
+         {
+          "name": "Salvatore Santoro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-1261-402X"
+         },
+         {
+          "name": "Stefano Bolognesi",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-0685-0124"
+         },
+         {
+          "name": "Walter Del Pozzo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-3978-2030"
+         },
+         {
+          "name": "A. Tartari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3082-138X"
+         },
+         {
+          "name": "C. Puglia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1493-0148"
+         },
+         {
+          "name": "F. Carillo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7563-8960"
+         },
+         {
+          "name": "F. Pilo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4967-7090"
+         },
+         {
+          "name": "Kevin Zambello",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6179-9501"
+         },
+         {
+          "name": "Lorenzo Valbusa Dall’Armi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0412-8058"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uni Pisa / INFN Pisa",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.pi.infn.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Barbara Patricelli",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-6709-0969"
+         },
+         {
+          "name": "Dario Cafasso",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-0680-1847"
+         },
+         {
+          "name": "Dario Rossi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-9358-342X"
+         },
+         {
+          "name": "E. Proietti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-5694-6844"
+         },
+         {
+          "name": "Federico De Santi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2445-5729"
+         },
+         {
+          "name": "Francesco Fidecaro",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6189-3311"
+         },
+         {
+          "name": "Giancarlo Cella",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-0752-0338"
+         },
+         {
+          "name": "Giovanni Losurdo",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0452-746X"
+         },
+         {
+          "name": "Giulia Capurri",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0889-1015"
+         },
+         {
+          "name": "Giuseppe Clemente",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-7705-4897"
+         },
+         {
+          "name": "Guido Menichetti",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9588-5002"
+         },
+         {
+          "name": "Guilherme L. Pimentel",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-9860-6152"
+         },
+         {
+          "name": "Ilaria Caporali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-6029-8880"
+         },
+         {
+          "name": "Leonardo Gualtieri",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1097-3266"
+         },
+         {
+          "name": "Luca Muccillo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-6237-0590"
+         },
+         {
+          "name": "Luca Parente",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-3395-8510"
+         },
+         {
+          "name": "Matteo Orso",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-2554-7402"
+         },
+         {
+          "name": "Omar Zanusso",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-6871-1883"
+         },
+         {
+          "name": "Riccardo Martini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8753-8185"
+         },
+         {
+          "name": "Roberto Dionisio",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-4495-6880"
+         },
+         {
+          "name": "S. Degl'Innocenti",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-9666-6066"
+         },
+         {
+          "name": "Valentina Tozzini",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7586-5039"
+         },
+         {
+          "name": "A. Kievsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4855-6326"
+         },
+         {
+          "name": "Angelo Ricciardone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5688-455X"
+         },
+         {
+          "name": "B. Allés",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8055-8076"
+         },
+         {
+          "name": "Bruno Bucciotti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-4591-7217"
+         },
+         {
+          "name": "Claudio Bonati",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7358-5909"
+         },
+         {
+          "name": "Damiano Anselmi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6674-1328"
+         },
+         {
+          "name": "Dario Sauro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8927-2878"
+         },
+         {
+          "name": "Ettore Vicari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7469-9614"
+         },
+         {
+          "name": "Filippo Mariani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-2549-1268"
+         },
+         {
+          "name": "Gregorio Paci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6887-6629"
+         },
+         {
+          "name": "Ivan Soler Calero",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2753-6553"
+         },
+         {
+          "name": "Kenichi Konishi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4944-5444"
+         },
+         {
+          "name": "L. E. Marcucci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3387-0590"
+         },
+         {
+          "name": "Lorenzo Benfatto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-4976-1913"
+         },
+         {
+          "name": "Lucia Papalini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5219-0454"
+         },
+         {
+          "name": "Maria Luisa Chiofalo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6992-5963"
+         },
+         {
+          "name": "Massimiliano Razzano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4825-1629"
+         },
+         {
+          "name": "Matteo Della Rocca",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4470-3694"
+         },
+         {
+          "name": "Mihail Mintchev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5939-1139"
+         },
+         {
+          "name": "Stefanos R. Kousvos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8263-5864"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=INFN%20Pisa"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Scuola Normale Superiore — Nhóm Vật lý lý thuyết năng lượng cao",
      "type": "university",

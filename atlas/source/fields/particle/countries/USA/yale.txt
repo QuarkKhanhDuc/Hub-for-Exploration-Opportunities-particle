@@ -7,7 +7,7 @@ research: ATLAS, Heavy-ion (ALICE, STAR, sPHENIX), Neutrino và precision (Wrigh
 coverage: limited
 structure: Yale University — Department of Physics và Wright Laboratory.
 structureUrl: https://physics.yale.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yale (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yale (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Yale
@@ -28,7 +28,8 @@ parent: Yale
 topics: Neutrino và precision (Wright Lab: DUNE, PROSPECT, IceCube, CUORE)
 url: https://physics.yale.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Yale%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Karsten Heeger; R. Maruyama; David C. Moore; Rohit Raut; Tyler Stokes; James Wilhelmi; M.P. Watts; G. Richardson; L. Darroch
+p: Tyler Stokes | PD | https://astronomy.yale.edu/people/faculty
+pp: Chưa rõ chức danh (nguồn không phân loại) | Karsten Heeger; R. Maruyama; David C. Moore; Rohit Raut; James Wilhelmi; M.P. Watts; G. Richardson; L. Darroch
 
 #unit Theoretical particle physics
 parent: Yale

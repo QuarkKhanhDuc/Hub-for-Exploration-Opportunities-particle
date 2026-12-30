@@ -1,0 +1,234 @@
+{
+  "cities": [
+    {
+      "id": "yogyakarta",
+      "city": "Yogyakarta",
+      "coordinates": [
+        110.37,
+        -7.79
+      ],
+      "institutions": [
+        {
+          "name": "Universitas Gadjah Mada (UGM) — Department of Geographic Information Science (Kartografi & Penginderaan Jauh)",
+          "type": "university",
+          "research": "Viễn thám quang học và ven biển, bản đồ học, GeoAI / Geo Big Data, hệ thống thông tin địa lý (GIS) và giám sát môi trường–đô thị Đông Nam Á.",
+          "url": "https://geo.ugm.ac.id/direktoridosen/",
+          "coverage": "partial",
+          "structure": "Departemen Sains Informasi Geografi (Kartografi dan Penginderaan Jauh), Fakultas Geografi, UGM Yogyakarta.",
+          "structureUrl": "https://geo.ugm.ac.id/direktoridosen/",
+          "scopeNote": "Đã rà soát danh bạ chính thức geo.ugm.ac.id/direktoridosen/ (30/12/2026); chỉ giữ 12 giảng viên Tiến sĩ/Giáo sư (Dr./Prof.) đúng chuyên môn viễn thám, bản đồ học, GeoAI và GIS (đã loại các chuyên ngành địa lý kinh tế/phát triển vùng).",
+          "units": [
+            {
+              "name": "Departemen Sains Informasi Geografi (Kartografi & Penginderaan Jauh)",
+              "kind": "Khoa",
+              "parent": "Universitas Gadjah Mada — Fakultas Geografi",
+              "topics": "Viễn thám, bản đồ học, GeoAI, GIS, giám sát ven biển và đô thị.",
+              "url": "https://geo.ugm.ac.id/direktoridosen/",
+              "tags": [
+                "optical_hyperspectral",
+                "gnss_geodesy_gis",
+                "geoai_data_hazards",
+                "land_forest_urban",
+                "water_ocean_cryo_eo"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "R. Suharyadi",
+                    "role": "Giáo sư",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Pramaditya Wicaksono",
+                    "role": "Giáo sư",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Bowo Susilo",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Noorhadi Rahardjo",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Sigit Heru Murti",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Iswari Nur Hidayati",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Nur Mohammad Farda",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Prima Widayani",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Sudaryatno",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Taufik Hery Purwanto",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Sanjiwana Arjasakusuma",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  },
+                  {
+                    "name": "Barandi Sapta Widartono",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://geo.ugm.ac.id/direktoridosen/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://geo.ugm.ac.id/direktoridosen/"
+                ],
+                "note": "",
+                "checked": "2026-12-30"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "surabaya",
+      "city": "Surabaya",
+      "coordinates": [
+        112.75,
+        -7.26
+      ],
+      "institutions": [
+        {
+          "name": "Institut Teknologi Sepuluh Nopember (ITS) — Department of Geomatics Engineering",
+          "type": "university",
+          "research": "Kỹ thuật địa tin học, viễn thám, trắc địa và địa động lực, thủy đạc/geomarine, đo ảnh số và khảo sát địa chính.",
+          "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/",
+          "coverage": "partial",
+          "structure": "Departemen Teknik Geomatika, FTSPK, Kampus ITS Sukolilo, Surabaya.",
+          "structureUrl": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/",
+          "scopeNote": "Đã rà soát danh bạ chính thức its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/ (30/12/2026); chỉ giữ 14 giảng viên có bằng Tiến sĩ/Giáo sư (Prof./Dr./Dr.-Ing./Ph.D.); đã loại giảng viên M.T./M.Sc./M.Eng. chưa có bằng Tiến sĩ và nhân sự hành chính.",
+          "units": [
+            {
+              "name": "Departemen Teknik Geomatika (PhD+ Faculty)",
+              "kind": "Khoa",
+              "parent": "Institut Teknologi Sepuluh Nopember (ITS)",
+              "topics": "Viễn thám, địa tin học, trắc địa vệ tinh, địa động lực và thủy đạc.",
+              "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/",
+              "tags": [
+                "gnss_geodesy_gis",
+                "optical_hyperspectral",
+                "sar_microwave",
+                "water_ocean_cryo_eo",
+                "lidar_photogrammetry"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Bangun Muljo Sukojo",
+                    "role": "Giáo sư",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Lalu Muhamad Jaelani",
+                    "role": "Giáo sư",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Eko Yuli Handoko",
+                    "role": "Giáo sư",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Mokhamad Nurcahyadi",
+                    "role": "Giáo sư",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Noorlaila Hayati",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Filsa Bioresita",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Hepi Hapsari Handayani",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Teguh Hariyanto",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Danar Guruh Pratomo",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Khomsin",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Muhammad Aldila Syariz",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Ira Mutiara Anjasmara",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Putra Maulida",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  },
+                  {
+                    "name": "Udiana Wahyu Deviantari",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.its.ac.id/tgeomatika/dosen-staff/daftar-dosen-geomatika/"
+                ],
+                "note": "",
+                "checked": "2026-12-30"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    }
+  ],
+  "networks": {},
+  "country": "IDN",
+  "checked": "2026-12-30",
+  "pin": 5,
+  "coordinateNote": "Approximate city center coordinates.",
+  "listSource": "https://geo.ugm.ac.id/direktoridosen/"
+}

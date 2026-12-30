@@ -1,0 +1,107 @@
+{
+  "cities": [
+    {
+      "id": "msida",
+      "city": "Msida",
+      "coordinates": [
+        14.48,
+        35.9
+      ],
+      "institutions": [
+        {
+          "name": "University of Malta — Department of Geosciences (Oceanography, Marine Geology & EO)",
+          "type": "university",
+          "research": "Hải dương học vật lý và viễn thám biển (Oceanography Malta Research Group), khảo sát địa hình đáy biển độ phân giải cao (Marine Geology & Seafloor Surveying), địa vật lý và quan sát khí quyển–khí hậu Địa Trung Hải.",
+          "url": "https://www.um.edu.mt/science/geosciences/staff/",
+          "coverage": "full",
+          "structure": "Khoa Khoa học Trái Đất (Department of Geosciences), Faculty of Science, Đại học Malta.",
+          "structureUrl": "https://www.um.edu.mt/science/geosciences/staff/",
+          "scopeNote": "Đã rà soát toàn bộ danh bạ staff chính thức (30/12/2026); chỉ giữ giảng viên cơ hữu và nghiên cứu viên tiến sĩ mảng hải dương học, viễn thám biển, khảo sát đáy biển và địa vật lý (loại hành chính, kỹ thuật viên IT và trợ lý nghiên cứu chưa có học vị tiến sĩ).",
+          "units": [
+            {
+              "name": "Oceanography Malta, Seafloor Surveying & Geosciences Faculty",
+              "kind": "Khoa / nhóm nghiên cứu",
+              "parent": "University of Malta",
+              "topics": "Hải dương học vệ tinh, viễn thám ven biển, khảo sát địa hình đáy biển, địa vật lý và khí quyển Địa Trung Hải.",
+              "url": "https://www.um.edu.mt/science/geosciences/staff/",
+              "tags": [
+                "water_ocean_cryo_eo",
+                "lidar_photogrammetry",
+                "atmos_climate_eo",
+                "gnss_geodesy_gis"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Sebastiano D'Amico",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Alan Deidun",
+                    "role": "Giáo sư",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Aaron Micallef",
+                    "role": "Giáo sư",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Alfred Micallef",
+                    "role": "Giáo sư",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Adam Gauci",
+                    "role": "Giáo sư",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Anthony Galea",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Matthew Agius",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Emanuele Colica",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Ariel Tremayne Thomas",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  },
+                  {
+                    "name": "Anna Eliana Pastoressa",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.um.edu.mt/science/geosciences/staff/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.um.edu.mt/science/geosciences/staff/",
+                  "https://www.um.edu.mt/research/oceanographymalta/team/"
+                ],
+                "note": "",
+                "checked": "2026-12-30"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    }
+  ],
+  "networks": {},
+  "country": "MLT",
+  "checked": "2026-12-30",
+  "pin": 5,
+  "coordinateNote": "Approximate city center coordinates.",
+  "listSource": "https://www.um.edu.mt/science/geosciences/staff/"
+}

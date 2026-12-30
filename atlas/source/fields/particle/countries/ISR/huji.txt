@@ -1,0 +1,68 @@
+@city jerusalem | Jerusalem | 35.2, 31.77
+@inst Hebrew University of Jerusalem — Racah Institute of Physics
+city: jerusalem
+type: university
+url: https://phys.huji.ac.il/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Hebrew University of Jerusalem — Racah Institute of Physics.
+structureUrl: https://phys.huji.ac.il/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Hebrew University of Jerusalem
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://phys.huji.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics
+p: Dmitry D. Ofengeim | PD | https://orcid.org/0000-0003-2596-196X
+p: Tsvi Piran | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7964-5420
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Hebrew University of Jerusalem
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://phys.huji.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics
+p: Alessandro Lenoci | PD | https://orcid.org/0000-0002-2209-9262
+p: Ofri Telem | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-3120-0975
+p: Rotem Ovadia | NCS | https://orcid.org/0009-0002-8569-0938
+p: Eric Kuflik | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0455-0467
+p: Guy Daniel Hadas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-9341-6561
+p: Ronny Frumkin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2838-5059
+p: Yonit Hochberg | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5045-2510
+
+#unit Detector & Accelerator R&D
+parent: Hebrew University of Jerusalem
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://phys.huji.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics
+p: Michael Smolkin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4638-6386
+
+#unit Theoretical particle physics
+parent: Hebrew University of Jerusalem
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://phys.huji.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Hebrew%20University%20of%20Jerusalem%20Racah%20Institute%20physics
+p: Daniel Vainshtein | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0006-0846-1225
+p: Eliezer Rabinovici | GS | https://orcid.org/0009-0005-9891-4656
+p: Gleb Aminov | PD | https://orcid.org/0000-0003-4708-5630
+p: Israel Warszawiak | NCS | https://orcid.org/0009-0007-7925-364X
+p: Jonathan Elyovich | NCS | https://orcid.org/0009-0006-0123-4505
+p: M. Paul | GS | https://orcid.org/0000-0002-4121-8597
+p: Nir Barnea | GS | https://orcid.org/0000-0001-8036-3052
+p: S. Bhattacharya | PD | https://orcid.org/0000-0001-9461-1504
+p: Amit Giveon | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5034-5662
+p: Betzalel Bazak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7251-9344
+p: Dina Meylakh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-0246-548X
+p: E. Friedman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9030-7342
+p: I. Popov | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1855-2685
+p: Itamar Cohen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-9208-2265
+p: Itay Gomelski | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-4811-9660
+p: Itay Horin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-0190-2695
+p: Lev Yung | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-9992-6338
+p: M. Friedman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6014-5506
+p: Majed Khalaf | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5537-9992
+p: Mirko Bagnarol | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-8385-5062
+p: Nicholas Chamberlain Stone | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4337-9458
+p: Tom Shachar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8242-519X
+p: Y. Ashkenazy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7976-4534
+p: Yehuda Hoffman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8158-0566

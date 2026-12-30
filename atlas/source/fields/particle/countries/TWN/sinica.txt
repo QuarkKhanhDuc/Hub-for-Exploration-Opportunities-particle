@@ -1,0 +1,61 @@
+@inst Institute of Physics, Academia Sinica (IoP-AS)
+city: taipei
+type: institute
+url: https://www.phys.sinica.edu.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Institute of Physics, Academia Sinica (IoP-AS).
+structureUrl: https://www.phys.sinica.edu.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Institute of Physics, Academia Sinica (IoP-AS)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.phys.sinica.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei
+p: Di-Lun Yang | PD | https://orcid.org/0000-0002-7379-2577
+p: Meng-Ru Wu | PD | https://orcid.org/0000-0003-4960-8706
+p: Haesom Sung | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7239-6671
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Institute of Physics, Academia Sinica (IoP-AS)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.phys.sinica.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei
+p: Henry Tsz-King Wong | PD | https://orcid.org/0000-0003-4145-4394
+p: Manoj Kumar Singh | PD | https://orcid.org/0000-0001-5055-6128
+p: Ue-Li Pen | GS | https://orcid.org/0000-0003-2155-9578
+p: Yen-Hsun Lin | PD | https://orcid.org/0000-0001-7911-7591
+p: Yuan-Hann Chang | PD | https://orcid.org/0000-0002-2442-1403
+p: Anatoli Fedynitch | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2837-3477
+p: H. B. Li | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3035-0776
+p: Heng-Hao Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3633-010X
+p: Tzu-Chiang Yuan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8546-5031
+pp: Chưa rõ chức danh (nguồn không phân loại) | Greeshma C.; L. Singh; S. Karadaǧ; S. Karmakar; V. Sharma
+
+#unit Detector & Accelerator R&D
+parent: Institute of Physics, Academia Sinica (IoP-AS)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.phys.sinica.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei
+p: Daniel Baker | PD | https://orcid.org/0000-0001-7888-3470
+p: Teppei Okumura | PD | https://orcid.org/0000-0002-8942-9772
+
+#unit Theoretical particle physics
+parent: Institute of Physics, Academia Sinica (IoP-AS)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.phys.sinica.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=Academia%20Sinica%20Institute%20of%20Physics%20Taipei
+p: Avdhesh Kumar | PD | https://orcid.org/0000-0003-1335-8880
+p: Chian-Chou Chen | PD | https://orcid.org/0000-0002-3805-0789
+p: Geraint W. Evans | PD | https://orcid.org/0000-0001-6106-4567
+p: Junsup Shim | PD | https://orcid.org/0000-0001-7352-6175
+p: Kin-Wang Ng | PD | https://orcid.org/0000-0001-5313-8781
+p: Ryuichiro Hada | PD | https://orcid.org/0000-0002-5959-9199
+p: Hai-Yang Cheng | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4664-697X
+p: Hsiang-nan Li | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4080-4022
+p: Satyajit Puhan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-9766-5005
+p: Tung-Han Hsieh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9439-9945
+p: Yen-Ting Lin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7146-4687
+p: Yi Yang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4459-933X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomomi Sunayama

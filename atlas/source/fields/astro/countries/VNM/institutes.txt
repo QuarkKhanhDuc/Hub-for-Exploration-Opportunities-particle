@@ -1,41 +1,251 @@
 @city hanoi | Hà Nội | 105.85, 21.03
+@city nhatrang | Nha Trang | 109.19, 12.24
 @city quynhon | Quy Nhơn | 109.22, 13.78
+@city hcmc | TP. Hồ Chí Minh | 106.70, 10.78
 
-@inst USTH — Department of Space and Earth Sciences
+@inst VNSC — Trung tâm Vật lý thiên văn và Khám phá vũ trụ (CASE / DAP)
+city: hanoi
+type: institute
+url: https://dap.vnsc.org.vn/
+research: Thiên văn vô tuyến (ALMA), sao AGB, tiến hóa sao, thiên hà dịch chuyển đỏ cao, môi trường liên sao và khám phá vũ trụ.
+coverage: full
+structure: Trung tâm Vật lý thiên văn và Khám phá vũ trụ (CASE / tiền thân là Phòng Vật lý Thiên văn DAP), trực thuộc Trung tâm Vũ trụ Việt Nam (VNSC), Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST), Hà Nội.
+structureUrl: https://dap.vnsc.org.vn/#members
+scope: Đủ 10 thành viên hiện tại trên trang chính thức Phòng Vật lý Thiên văn (dap.vnsc.org.vn/#members, kèm liên kết hồ sơ cá nhân của từng thành viên; bỏ mục Former Members).
+networks: vas
+
+#unit Phòng Vật lý Thiên văn (DAP)
+kind: Nhóm nghiên cứu
+topics: Thiên văn vô tuyến (ALMA), sao AGB, tiến hóa sao, thiên hà dịch chuyển đỏ cao, môi trường liên sao và vật lý thiên văn quan sát.
+url: https://dap.vnsc.org.vn/#members
+src: https://dap.vnsc.org.vn/#members ; https://hoithienvan.vn/hoi-vien/thong-ke.html
+p: Phạm Ngọc Điệp | Trưởng phòng; Phó giáo sư | https://sites.google.com/view/pham-ngoc-diep/home
+p: Pierre Darriulat | Giáo sư danh dự; cố vấn khoa học | https://sites.google.com/view/pierre-darriulat/home
+p: Phạm Thị Tuyết Nhung | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/pham-tuyet-nhung/home
+p: Phạm Tuấn Anh | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/phamtuananh/home
+p: Đỗ Thị Hoài | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/do-thi-hoai/home
+p: Nguyễn Thị Phương | Nghiên cứu viên (Tiến sĩ; liên kết SAGI) | https://sites.google.com/view/nt-phuong/home
+p: Trần Thị Thái | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/tranthithai/home
+p: Nguyễn Thị Bích Ngọc | Nghiên cứu viên | https://sites.google.com/view/nb-ngoc/home
+p: Mai Nhật Tân | NCS | https://sites.google.com/view/mainhattan/home
+p: Nguyễn Tất Thắng | Sinh viên thực tập (Intern Student; liên kết SAGI) | https://sites.google.com/view/nguyen-tat-thang/home
+
+@inst VNSC — Đài Thiên văn Nha Trang (Nha Trang Observatory)
+city: nhatrang
+type: institute
+url: https://hoithienvan.vn/hoi-vien/thanh-vien-lien-ket.html
+research: Thiên văn quang học, quan trắc sao và hệ Mặt Trời, giáo dục và phổ biến thiên văn học.
+coverage: partial
+structure: Đài Thiên văn Nha Trang thuộc Trung tâm Vũ trụ Việt Nam (VNSC), đặt tại Nha Trang, phối hợp chuyên môn cùng CASE.
+structureUrl: https://hoithienvan.vn/hoi-vien/thanh-vien-lien-ket.html
+scope: Gồm nhân sự phụ trách và nghiên cứu xác minh qua danh sách hội viên VAS (2026) và báo cáo VASAM 2026. Tách thành mục riêng tại Nha Trang để phản ánh đúng vị trí địa lý trên bản đồ.
+networks: vas
+
+#unit Đài Thiên văn Nha Trang
+kind: Nhóm nghiên cứu
+topics: Thiên văn quang học, quan trắc sao và hệ Mặt Trời, đào tạo và phổ biến thiên văn học.
+url: https://hoithienvan.vn/hoi-vien/thanh-vien-lien-ket.html
+src: https://hoithienvan.vn/hoi-vien/thong-ke.html ; https://hoithienvan.vn/hoat-dong/vasam-2026.html
+p: Nguyễn Thị Thảo | Phó giám đốc CASE; phụ trách Đài Thiên văn Nha Trang | https://hoithienvan.vn/hoat-dong/vasam-2026.html
+p: Phạm Nhất Thuyết | Nghiên cứu viên (Thạc sĩ) | https://hoithienvan.vn/hoi-vien/thong-ke.html
+
+@inst USTH — Khoa Khoa học Vũ trụ và Trái Đất (Department of Space and Earth Sciences)
 city: hanoi
 type: university
 url: https://usth.edu.vn/en/department-of-space-and-earth-sciences/
-research: Vũ trụ học quan sát, vật lý thiên văn, vật lý khí quyển, công nghệ vệ tinh và viễn thám.
-coverage: partial
+research: Vũ trụ học quan sát, cấu trúc quy mô lớn, vật lý thiên văn, thiết bị quang phổ thiên văn, công nghệ vệ tinh và viễn thám.
+coverage: full
 structure: Khoa Khoa học Vũ trụ và Trái Đất, Trường Đại học Khoa học và Công nghệ Hà Nội (USTH).
 structureUrl: https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/
-scope: Chỉ gồm giảng viên mảng thiên văn – vũ trụ học (Phan Thanh Hiền, Phạm Ngọc Điệp, Đỗ Thị Hoài, Phạm Tuấn Anh) từ trang nhân sự chính thức; các giảng viên mảng viễn thám và Khoa học Trái Đất được liệt kê ở các bản đồ tương ứng. Lưu ý: vnsc.org.vn và physics.hcmiu.edu.vn lỗi chứng chỉ TLS nên chưa quét tự động.
+scope: Chỉ gồm giảng viên cơ hữu mảng thiên văn – vũ trụ học (Guillaume Patanchon, Phan Thanh Hiền, Bùi Văn Tuấn); 3 nhà nghiên cứu có biên chế chính tại VNSC (Phạm Ngọc Điệp, Đỗ Thị Hoài, Phạm Tuấn Anh) được ghi là kiêm giảng (x:) để tránh trùng đếm giữa các viện. Các giảng viên mảng viễn thám và vệ tinh nằm ở bản đồ rs/sat tương ứng.
+networks: vas
 
 #unit USTH — Thiên văn học & Vũ trụ học
 kind: Nhóm nghiên cứu
-topics: Vũ trụ học quan sát, vật lý sao, thiên văn vô tuyến và phân tích dữ liệu.
+topics: Vũ trụ học quan sát (CMB), cấu trúc quy mô lớn và đám thiên hà, thiết bị quang phổ thiên văn và vật lý sao.
 url: https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/
-src: https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/
-p: Phan Thanh Hien | Giảng viên (Lecturer) | https://usth.edu.vn/en/dr-phan-thanh-hien-4921/
-p: Pham Ngoc Diep | Phó giáo sư (Lecturer) | https://usth.edu.vn/en/assoc-prof-pham-ngoc-diep-13596/
-p: Do Thi Hoai | Giảng viên (Lecturer) | https://usth.edu.vn/en/dr-do-thi-hoai-13598/
-p: Pham Tuan Anh | Giảng viên (Lecturer) | https://usth.edu.vn/en/dr-pham-tuan-anh-13605/
+src: https://usth.edu.vn/en/staff/staff-department-of-space-and-earth-sciences/ ; https://hoithienvan.vn/hoat-dong/vasam-2026.html
+p: Guillaume Patanchon | Trưởng khoa; Phó giáo sư | https://usth.edu.vn/en/assoc-prof-guillaume-patanchon-4949/
+p: Phan Thanh Hiền | Giảng viên (Tiến sĩ) | https://usth.edu.vn/en/dr-phan-thanh-hien-4921/
+p: Bùi Văn Tuấn | Giảng viên / Nghiên cứu viên (Tiến sĩ) | https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
+x: Phạm Ngọc Điệp | Phó giáo sư kiêm giảng (VNSC) | https://usth.edu.vn/en/assoc-prof-pham-ngoc-diep-13596/
+x: Đỗ Thị Hoài | Giảng viên kiêm giảng (VNSC) | https://usth.edu.vn/en/dr-do-thi-hoai-13598/
+x: Phạm Tuấn Anh | Giảng viên kiêm giảng (VNSC) | https://usth.edu.vn/en/dr-pham-tuan-anh-13605/
 
-
-@inst IFIRSE / ICISE — Simons Astro-Physics Group at ICISE (SAGI)
+@inst IFIRSE / ICISE — Nhóm Vật lý Thiên văn Simons (SAGI)
 city: quynhon
 type: institute
 url: https://ifirse.icise.vn/sagi-group.html
-research: Phân cực bụi vũ trụ, từ trường trong vùng tạo sao, thiết bị thiên văn và vật lý thiên văn tính toán.
-coverage: leaders
+research: Phân cực bụi vũ trụ, từ trường trong vùng tạo sao, thiết bị thiên văn vô tuyến (BLADE) và vật lý thiên văn tính toán.
+coverage: partial
 structure: Nhóm Vật lý Thiên văn Simons (SAGI) đặt tại Viện Nghiên cứu Liên ngành Khoa học và Giáo dục (IFIRSE / ICISE), Quy Nhơn.
 structureUrl: https://ifirse.icise.vn/sagi-group.html
-scope: Gồm các điều phối viên chủ chốt trên trang sagi-group.html (TS. Nguyễn Trọng Hiền từ JPL/Caltech và TS. Hoàng Chí Thiêm từ KASI được ghi rõ là cộng tác viên / điều phối viên ngoài viện).
+scope: Gồm thành viên cơ sở tại chỗ xác minh qua trang sagi-group.html và danh sách hội viên VAS (2026). Các điều phối viên quốc tế/hải ngoại (Nguyễn Trọng Hiền — JPL/NASA, Hoàng Chí Thiêm — KASI, Nguyễn Lương Quang — AUP/CEA) và thành viên từ VNSC (Nguyễn Thị Phương, Nguyễn Tất Thắng) được ghi mục x: để tránh đếm trùng quốc gia/viện.
+networks: vas
 
-#unit SAGI — Key Members
+#unit SAGI — Simons Astrophysics Group at ICISE
 kind: Nhóm nghiên cứu
-topics: Thiết bị thiên văn, phân cực bụi, hình thành sao và thiên văn quan sát.
+topics: Phân cực bụi vũ trụ, từ trường trong vùng hình thành sao, thiết bị thiên văn vô tuyến (BLADE) và vật lý thiên văn tính toán.
 url: https://ifirse.icise.vn/sagi-group.html
-src: https://ifirse.icise.vn/sagi-group.html
-p: Nguyen Trong Hien | Cộng tác viên / Điều phối viên ngoài viện (Instrumentation; JPL · Caltech / NASA, USA) | https://ifirse.icise.vn/sagi-group.html
-p: Hoang Chi Thiem | Cộng tác viên / Điều phối viên ngoài viện (Astrophysics; KASI · UST, Korea) | https://coma.kasi.re.kr/TAG/~thiemhoang/index.html
+src: https://ifirse.icise.vn/sagi-group.html ; https://hoithienvan.vn/hoi-vien/thong-ke.html
+p: Lê Thị Mỹ Ngân | Nghiên cứu viên (Tiến sĩ; liên kết KASI) | https://hoithienvan.vn/hoi-vien/thong-ke.html
+p: Nguyễn Xuân Dũng | Nghiên cứu viên (Tiến sĩ; IFIRSE) | https://ifirse.icise.vn/sagi-group.html
+x: Nguyễn Trọng Hiền | Điều phối viên ngoài viện (JPL · Caltech / NASA, USA) | https://ifirse.icise.vn/sagi-group.html
+x: Hoàng Chí Thiêm | Điều phối viên ngoài viện (KASI · UST, Hàn Quốc) | https://coma.kasi.re.kr/TAG/~thiemhoang/index.html
+x: Nguyễn Lương Quang | Điều phối viên ngoài viện (AUP · CEA Paris-Saclay, Pháp) | https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
+x: Nguyễn Thị Phương | Thành viên liên kết (VNSC) | https://hoithienvan.vn/hoi-vien/thong-ke.html
+x: Nguyễn Tất Thắng | Thành viên liên kết (VNSC) | https://hoithienvan.vn/hoi-vien/thong-ke.html
+
+@inst VNU-HCM International University (HCMIU) — Bộ môn Vật lý & Ngành Kỹ thuật Không gian
+city: hcmc
+type: university
+url: https://physics.hcmiu.edu.vn/gioi-thieu/nhan-su/
+research: Thiên văn học Ngân Hà, sao khối lượng rất thấp và sao lùn nâu, đĩa tiền hành tinh và hình thành sao.
+coverage: full
+structure: Bộ môn Vật lý – Ngành Kỹ thuật Không gian, Trường Đại học Quốc tế, ĐHQG TP.HCM (HCMIU).
+structureUrl: https://physics.hcmiu.edu.vn/gioi-thieu/nhan-su/
+scope: Đối chiếu từ trang nhân sự chính thức physics.hcmiu.edu.vn (HTTP 200) và công bố Crossref (2020–2026). Chỉ giữ nhân sự mảng thiên văn/vật lý thiên văn (5 giảng viên cơ hữu còn lại thuộc viễn thám, GIS, GNSS, vật lý nguyên tử và dữ liệu lớn).
+
+#unit Vật lý Thiên văn & Sao lùn nâu (HCMIU)
+kind: Nhóm nghiên cứu
+topics: Thiên văn học Ngân Hà, sao khối lượng rất thấp và sao lùn nâu, đĩa tiền hành tinh và hình thành sao.
+url: https://physics.hcmiu.edu.vn/gioi-thieu/nhan-su/
+src: https://physics.hcmiu.edu.vn/gioi-thieu/nhan-su/ ; https://api.crossref.org/works?query.affiliation=International+University+Ho+Chi+Minh
+p: Phan Bảo Ngọc | Trưởng bộ môn; Phó giáo sư | https://orcid.org/0000-0002-4481-0094
+p: Lê Quang Trung Tính | Nghiên cứu viên / Học viên cao học | https://api.crossref.org/works?query.affiliation=International+University+Ho+Chi+Minh
+p: Đỗ Duy Thọ | Nghiên cứu viên / Học viên | https://api.crossref.org/works?query.affiliation=International+University+Ho+Chi+Minh
+
+@inst Viện Vật lý (IOP — VAST)
+city: hanoi
+type: institute
+url: https://iop.vast.vn/gioithieu.php?l=4
+research: Thiên văn vô tuyến, sao AGB, đĩa bồi tụ và gió trong thiên hà Seyfert, tiến hóa sao và ngoại hành tinh.
+coverage: partial
+structure: Viện Vật lý thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST), Hà Nội.
+structureUrl: https://iop.vast.vn/gioithieu.php?l=4
+scope: Ghi nhận nhân sự nghiên cứu vật lý thiên văn quan sát tại IOP-VAST xác minh qua danh sách ban lãnh đạo iop.vast.vn, danh sách hội viên VAS (2026), VASAM 2026 và Crossref.
+networks: vas
+
+#unit Vật lý Thiên văn (IOP-VAST)
+kind: Nhóm nghiên cứu
+topics: Thiên văn vô tuyến, sao AGB, đĩa bồi tụ và gió trong thiên hà Seyfert, tiến hóa sao và ngoại hành tinh.
+url: https://iop.vast.vn/gioithieu.php?l=4
+src: https://iop.vast.vn/gioithieu.php?l=4 ; https://hoithienvan.vn/hoat-dong/vasam-2026.html
+p: Đinh Văn Trung | Viện trưởng; Phó giáo sư | https://iop.vast.vn/gioithieu.php?l=4
+
+@inst Đại học Phenikaa — Viện Nghiên cứu Tiên tiến Phenikaa (PIAS)
+city: hanoi
+type: university
+url: https://phenikaa-uni.edu.vn/en
+research: Vật lý thiên văn sóng hấp dẫn (LIGO-Virgo-KAGRA), hấp dẫn cải biến, lạm phát vũ trụ, lỗ đen, vật chất tối và vũ trụ học sơ khai.
+coverage: partial
+structure: Viện Nghiên cứu Tiên tiến Phenikaa (PIAS), Trường Đại học Phenikaa, Hà Nội (gồm các nhóm APP, GraCos và HEPC Lab).
+structureUrl: https://phenikaa-uni.edu.vn/en
+scope: Đối chiếu từ danh sách hội viên VAS (2026), chương trình VASAM 2025–2026, Crossref (2020–2026) và ORCID. Lưu ý: pias.phenikaa-uni.edu.vn lỗi chứng chỉ TLS nên dùng URL xác minh qua hoithienvan.vn, orcid.org và Crossref. Phạm Ngọc Điệp được ghi là cộng tác viên (x:) để tránh trùng với VNSC.
+networks: vas
+
+#unit Nhóm Vật lý Thiên văn (APP — LIGO-Virgo-KAGRA)
+kind: Nhóm nghiên cứu
+topics: Vật lý thiên văn sóng hấp dẫn (LIGO-Virgo-KAGRA), lỗ đen, từ trường vũ trụ.
+url: https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
+src: https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html ; https://api.crossref.org/works?query.affiliation=Phenikaa+University
+p: Nguyễn Quỳnh Lan | Phó giáo sư; trưởng nhóm | https://orcid.org/0000-0002-1828-3702
+p: Nguyễn Thị Thảo Trang | Nghiên cứu viên | https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
+p: Nguyễn Thị Lan Anh | SV | https://hoithienvan.vn/hoi-vien/thong-ke.html
+x: Phạm Ngọc Điệp | Cộng tác viên (VNSC) | https://hoithienvan.vn/hoi-vien/danh-sach/author/pndiep.html
+
+#unit Nhóm Vật lý Hấp dẫn & Vũ trụ học (GraCos)
+kind: Nhóm nghiên cứu
+topics: Hấp dẫn cải biến, lạm phát vũ trụ, sóng hấp dẫn, lỗ đen và thiên thể đặc.
+url: https://hoithienvan.vn/hoat-dong/vasam-2026.html
+src: https://hoithienvan.vn/hoat-dong/vasam-2026.html ; https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+p: Đỗ Quốc Tuấn | Phó giáo sư; trưởng nhóm | https://hoithienvan.vn/hoat-dong/vasam-2026.html
+p: Cao Hoàng Nam | Nghiên cứu viên (Tiến sĩ) | https://orcid.org/0000-0002-7231-1153
+p: Trần Ngọc Hưng | Nghiên cứu viên (Tiến sĩ) | https://orcid.org/0000-0002-2377-5437
+p: Phạm Mạnh Tuyền | NCS | https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+p: Nguyễn Hoàng Duy | NCS | https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+
+#unit Phòng thí nghiệm Vật lý Năng lượng cao & Vũ trụ học (HEPC)
+kind: Nhóm nghiên cứu
+topics: Vũ trụ học sơ khai, vật chất tối, neutrino thiên văn và vật lý hạt năng lượng cao.
+url: https://hoithienvan.vn/hoi-vien/thong-ke.html
+src: https://hoithienvan.vn/hoi-vien/thong-ke.html ; https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
+p: Phùng Văn Đồng | Giáo sư; trưởng phòng thí nghiệm | https://hoithienvan.vn/hoi-vien/thong-ke.html
+p: Ngô Hải Tân | Nghiên cứu viên (Tiến sĩ) | https://hoithienvan.vn/hoi-vien/thong-ke.html
+p: Dương Văn Lợi | Nghiên cứu viên (Tiến sĩ) | https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+p: Trần Văn Quế | Nghiên cứu viên (Tiến sĩ) | https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+p: Nguyễn Tuấn Duy | NCS | https://api.crossref.org/works?query.affiliation=Phenikaa+Institute+for+Advanced+Study
+
+@inst VNU-HCM University of Science (HCMUS) — Khoa Vật lý – Vật lý Kỹ thuật
+city: hcmc
+type: university
+url: https://phys.hcmus.edu.vn/vat-ly-ly-thuyet/huong-nghien-cuu/vu-tru-hoc
+research: Vũ trụ học lý thuyết, chuyển pha điện yếu, lỗ đen Hawking-Page và đào tạo/nghiên cứu thiên văn học.
+coverage: partial
+structure: Hướng Vũ trụ học thuộc Bộ môn Vật lý Lý thuyết, Khoa Vật lý – Vật lý Kỹ thuật, Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM (HCMUS).
+structureUrl: https://phys.hcmus.edu.vn/vat-ly-ly-thuyet/huong-nghien-cuu/vu-tru-hoc
+scope: Đối chiếu từ trang chính thức bộ môn Vật lý Lý thuyết (HCMUS), danh sách hội viên VAS (2026) và công bố Crossref (2020–2026). Không đưa cựu sinh viên đang nghiên cứu ở nước ngoài (ví dụ Ngô Ngọc Hải — ĐH Michigan).
+networks: vas
+
+#unit Bộ môn Vật lý Lý thuyết — Nhóm Vũ trụ học & Thiên văn
+kind: Nhóm nghiên cứu
+topics: Vũ trụ học lý thuyết, chuyển pha điện yếu, lỗ đen Hawking-Page và nghiên cứu thiên văn bậc đại học/sau đại học.
+url: https://phys.hcmus.edu.vn/vat-ly-ly-thuyet/huong-nghien-cuu/vu-tru-hoc
+src: https://phys.hcmus.edu.vn/vat-ly-ly-thuyet/huong-nghien-cuu/vu-tru-hoc ; https://api.crossref.org/works?query.affiliation=University+of+Science+Ho+Chi+Minh
+p: Võ Quốc Phong | Giảng viên (Tiến sĩ) | https://phys.hcmus.edu.vn/vat-ly-ly-thuyet/huong-nghien-cuu/vu-tru-hoc
+p: Nguyễn Xuân Vinh | Nghiên cứu viên / Học viên | https://api.crossref.org/works?query.affiliation=University+of+Science+Ho+Chi+Minh
+p: Hồ Thị Hà Tiên | SV | https://hoithienvan.vn/hoi-vien/thong-ke.html
+
+@inst VNU University of Science, Hanoi (VNU-HUS) — Khoa Vật lý
+city: hanoi
+type: university
+url: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/vat-ly-va-cong-nghe
+research: Thuyết tương đối rộng, hấp dẫn cải biến, vật chất tối và vũ trụ học lý thuyết.
+coverage: limited
+structure: Khoa Vật lý, Trường Đại học Khoa học Tự nhiên, ĐHQGHN (VNU-HUS).
+structureUrl: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/vat-ly-va-cong-nghe
+scope: Tổng hợp từ công bố Crossref (2020–2026) trên các tạp chí thiên văn/vũ trụ học/hấp dẫn thuần; chưa đối chiếu hết danh bạ nhân sự nội bộ (physics.hus.vnu.edu.vn không phân giải DNS).
+
+#unit Nhóm Hấp dẫn & Vũ trụ học (VNU-HUS)
+kind: Nhóm nghiên cứu
+topics: Thuyết tương đối rộng, hấp dẫn cải biến, vật chất tối và vũ trụ học lý thuyết.
+url: https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+src: https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+p: Nguyễn Ái Việt | PGS | https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+p: Trần Thế Anh | Nghiên cứu viên | https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+p: Nguyễn Thế Nghĩa | Nghiên cứu viên | https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+p: Bùi Thị Hoa | Nghiên cứu viên | https://api.crossref.org/works?query.affiliation=VNU-University+of+Science+Hanoi
+
+@inst Đại học Bách Khoa Hà Nội (HUST) — Viện Vật lý Kỹ thuật
+city: hanoi
+type: university
+url: https://sep.hust.edu.vn/
+research: Vũ trụ học sơ khai, vật chất tối và vật lý năng lượng cao.
+coverage: limited
+structure: Viện Vật lý Kỹ thuật, Đại học Bách Khoa Hà Nội (HUST).
+structureUrl: https://api.crossref.org/works?query.affiliation=Hanoi+University+of+Science+and+Technology+physics
+scope: Ghi nhận nhân sự nghiên cứu vũ trụ học và vật chất tối tại HUST (Mức 1 — chỉ gồm các nhóm nghiên cứu có công bố quốc tế).
+
+#unit Vật lý Lý thuyết & Vũ trụ học (HUST)
+kind: Nhóm nghiên cứu
+topics: Vũ trụ học sơ khai, vật chất tối và vật lý năng lượng cao.
+url: https://api.crossref.org/works?query.affiliation=Hanoi+University+of+Science+and+Technology+physics
+src: https://api.crossref.org/works?query.affiliation=Hanoi+University+of+Science+and+Technology+physics
+p: Trần Minh Hiếu | PGS | https://api.crossref.org/works?query.affiliation=Hanoi+University+of+Science+and+Technology+physics
+
+@inst Đại học Văn Lang — Viện Tiên tiến KH&CN (STAI)
+city: hcmc
+type: university
+url: https://www.vlu.edu.vn/en/research
+research: Vật lý lỗ đen, hấp dẫn lượng tử và lý thuyết trường lượng tử trong không-thời gian cong.
+coverage: limited
+structure: Nhóm Nghiên cứu Vật lý Hạ nguyên tử (Subatomic Physics Research Group), Viện Tiên tiến KH&CN (STAI), Trường ĐH Văn Lang.
+structureUrl: https://api.crossref.org/works?query.affiliation=Van+Lang+University
+scope: Tổng hợp từ công bố Crossref (2020–2026) và ORCID; loại trừ các cộng tác viên ký tên thỉnh giảng từ xa ở đơn vị khác (ví dụ G. Gontcharov, A. Mosenkov tại TDTU).
+
+#unit Subatomic & Gravitational Physics Research Group
+kind: Nhóm nghiên cứu
+topics: Vật lý lỗ đen, hấp dẫn lượng tử và trường lượng tử trong không-thời gian cong.
+url: https://api.crossref.org/works?query.affiliation=Van+Lang+University
+src: https://api.crossref.org/works?query.affiliation=Van+Lang+University
+p: Karan Fernandes | Nghiên cứu viên (Tiến sĩ) | https://orcid.org/0000-0001-5623-2239

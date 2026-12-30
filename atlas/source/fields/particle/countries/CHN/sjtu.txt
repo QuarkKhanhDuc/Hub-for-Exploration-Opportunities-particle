@@ -7,35 +7,50 @@ research: PandaX, ATLAS, Theoretical particle physics, JUNO, BESIII, Detector R&
 coverage: limited
 structure: Shanghai Jiao Tong University — School of Physics and Astronomy.
 structureUrl: https://physics.sjtu.edu.cn/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shanghai Jiao Tong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shanghai Jiao Tong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit PandaX
 parent: SJTU
 topics: PandaX
 url: https://physics.sjtu.edu.cn/en/
 src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Jianglai Liu; Yue Meng; Mengjiao Xiao; Yankai Xu; Mingfei Zhang; Yadong Wu; Weihao Wu; Binbin Yan; Jifang Zhou; Yuanchun Liu; Xiangyi Cui; Zhixing Gao; Guangyu Wang; Chunxiang Zhu; Shaobo Wang; Junxuan Xu; Yuanyuan Zhang; Roni Dey; Yilin Yang; Yuxin Tian
+p: Yue Meng | GS | https://orcid.org/0000-0001-9601-1983
+p: Mengjiao Xiao | PGS | https://orcid.org/0000-0002-6397-617X
+p: Weihao Wu | PGS | https://orcid.org/0000-0002-6691-4863
+p: Binbin Yan | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0001-7847-3084
+p: Yuanchun Liu | NCS | https://orcid.org/0009-0005-2341-7495
+p: Xiangyi Cui | PD | https://orcid.org/0009-0002-3229-8473
+p: Chunxiang Zhu | NCS | https://orcid.org/0009-0000-4171-3443
+p: Junxuan Xu | NCS | https://orcid.org/0009-0009-2335-1229
+p: Roni Dey | PD | https://orcid.org/0000-0003-0513-9207
+p: Yuxin Tian | NCS | https://orcid.org/0009-0004-7062-6970
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jianglai Liu; Yankai Xu; Mingfei Zhang; Yadong Wu; Jifang Zhou; Zhixing Gao; Guangyu Wang; Shaobo Wang; Yuanyuan Zhang; Yilin Yang
 
 #unit ATLAS
 parent: SJTU
 topics: ATLAS
 url: https://physics.sjtu.edu.cn/en/
 src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Haijun Yang; Ning Zhou; Liang Li; Jun Guo; Kim Siang Khaw; Zongwu Wang; Xianfeng Chen; Jialin Li; Songting Li; Lining Mao; Cen Mo; Matthias Jean Tartarin; Bai-Hong Zhou; Yi-Fan Zhu; Kang Liu; Xinzhu Wang; Qibin Liu; Dian Yu; Rui Yuan
+p: Kim Siang Khaw | PGS | https://orcid.org/0000-0002-9944-8301
+p: Dian Yu | NCS | https://orcid.org/0000-0001-7796-8368
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haijun Yang; Ning Zhou; Liang Li; Jun Guo; Zongwu Wang; Xianfeng Chen; Jialin Li; Songting Li; Lining Mao; Cen Mo; Matthias Jean Tartarin; Bai-Hong Zhou; Yi-Fan Zhu; Kang Liu; Xinzhu Wang; Qibin Liu; Rui Yuan
 
 #unit Theoretical particle physics
 parent: SJTU
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://physics.sjtu.edu.cn/en/
 src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Jun Gao; Shao-Feng Ge; Xiao-Gang He; Hong-Jian He; Keping Xie; Yuichiro Nakai; Fangchao Liu; Wenting Wang; Joao Paulo Pinheiro; Shihwen Hor; Hyeonseok Seong; Jin-Xin Tan; Zhi-Chao Gong; Han-Zhang Wang; Jiancheng Zeng; Wen-Yuan Ai; Yu-Chen Wang; Oleg Titov; Junpeng Zhang; Qianteng Zhu; Meisen Gao; Shota Nakagawa; Andrew Cheek; Xin-Yu Du; Zi-Yue Zou; Sk Jeesun; Zhong-Lv Huang
+p: Oleg Titov | PD | https://orcid.org/0000-0001-7538-6997
+p: Andrew Cheek | PD | https://orcid.org/0000-0002-8773-831X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jun Gao; Shao-Feng Ge; Xiao-Gang He; Hong-Jian He; Keping Xie; Yuichiro Nakai; Fangchao Liu; Wenting Wang; Joao Paulo Pinheiro; Shihwen Hor; Hyeonseok Seong; Jin-Xin Tan; Zhi-Chao Gong; Han-Zhang Wang; Jiancheng Zeng; Wen-Yuan Ai; Yu-Chen Wang; Junpeng Zhang; Qianteng Zhu; Meisen Gao; Shota Nakagawa; Xin-Yu Du; Zi-Yue Zou; Sk Jeesun; Zhong-Lv Huang
 
 #unit JUNO
 parent: SJTU
 topics: JUNO
 url: https://physics.sjtu.edu.cn/en/
 src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Iwan Morton-Blake; Zhengyang Sun; Arsenii Gavrikov; Hanyu Huang; Shishen Xian; Akira Takenaka; Ziping Ye
+p: Arsenii Gavrikov | PD | https://orcid.org/0000-0002-6741-5409
+pp: Chưa rõ chức danh (nguồn không phân loại) | Iwan Morton-Blake; Zhengyang Sun; Hanyu Huang; Shishen Xian; Akira Takenaka; Ziping Ye
 
 #unit BESIII
 parent: SJTU
@@ -49,5 +64,7 @@ parent: SJTU
 topics: Detector development, instrumentation
 url: https://physics.sjtu.edu.cn/en/
 src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Haidar Mas’ud Alfanda; Jiahui Wu; Zelin Yan; Zhiyu Zhao; Cheng Chen; Zhaolin Chu; Siew Yan Hoh; Tianqi Hu; Yuekai Hu; Jun Kai Ng; Yusuke Takeuchi; Yonghao Zeng
+p: Siew Yan Hoh | PD | https://orcid.org/0000-0003-3233-5123
+p: Yonghao Zeng | NCS | https://orcid.org/0009-0007-8417-599X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haidar Mas’ud Alfanda; Jiahui Wu; Zelin Yan; Zhiyu Zhao; Cheng Chen; Zhaolin Chu; Tianqi Hu; Yuekai Hu; Jun Kai Ng; Yusuke Takeuchi
 

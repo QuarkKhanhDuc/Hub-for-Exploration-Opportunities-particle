@@ -5,16 +5,28 @@ city: auckland
 type: university
 url: https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html
 research: Thiên văn học, vật lý thiên văn và vũ trụ học.
-coverage: partial
+coverage: full
 structure: University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology).
-structureUrl: https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html
-scope: Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).
+structureUrl: https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics
+scope: Đã rà soát profiles.auckland.ac.nz (astrophysics & astronomy) và gravity.ac.nz/people/ (30/12/2026); chỉ giữ giáo sư, giảng viên, nhà nghiên cứu và postdoc đang hoạt động (đã loại nghiên cứu sinh PhD, emeritus và chuyên ngành ngoài thiên văn).
 
 #unit Astronomy & Astrophysics Researchers
 kind: Nhóm nghiên cứu
-topics: Thiên văn học, vật lý thiên văn và vũ trụ học.
-url: https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html
-src: https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html
-p: Richard Easther | Giáo sư (Professor) | http://www.science.auckland.ac.nz/people/profile/r-easther
-p: JJ Eldridge | Nghiên cứu viên (Research Scientist) | http://www.science.auckland.ac.nz/people/profile/j-eldridge
-p: Nicholas Rattenbury | Nghiên cứu viên (Research Scientist) | http://www.science.auckland.ac.nz/people/profile/n-rattenbury
+topics: Thiên văn học, vật lý thiên văn, vũ trụ học, sóng hấp dẫn, ngoại hành tinh và tiến hóa sao.
+url: https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics
+src: https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics ; https://www.gravity.ac.nz/people/
+tags: cosmology; high_energy_gw; stars_ism; exoplanets_planetary; instrumentation_methods
+p: Richard Easther | GS | https://profiles.auckland.ac.nz/r-easther
+p: JJ Eldridge | GS | https://profiles.auckland.ac.nz/j-eldridge
+p: Nicholas Rattenbury | PGS | https://profiles.auckland.ac.nz/n-rattenbury
+p: Renate Meyer | GS | https://profiles.auckland.ac.nz/renate-meyer
+p: Brendon Brewer | TN | https://profiles.auckland.ac.nz/bj-brewer
+p: Matt Edwards | TN | https://profiles.auckland.ac.nz/matt-edwards
+p: Petra Nianqi Tang | TN | https://profiles.auckland.ac.nz/petra-tang
+p: Avi Vajpeyi | PD | https://www.gravity.ac.nz/people/
+p: Preeti Cowan | NCV | https://www.gravity.ac.nz/people/
+p: Kate Jeong Eun Lee | TN | https://www.gravity.ac.nz/people/
+p: Reju Sam John | PD | https://profiles.auckland.ac.nz/reju-sam-john
+p: Larissa Markwardt | PD | https://profiles.auckland.ac.nz/larissa-markwardt
+p: Sean Richards | NCV | https://profiles.auckland.ac.nz/sean-richards
+p: John Bray | NCV | https://profiles.auckland.ac.nz/john-bray

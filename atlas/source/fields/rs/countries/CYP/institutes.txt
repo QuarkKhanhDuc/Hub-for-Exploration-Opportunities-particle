@@ -1,0 +1,65 @@
+// Wave 1 RS Europe sweep (2026-12-30): CYP (NEW country in rs)
+
+@city limassol | Limassol | 33.04, 34.68
+
+@inst ERATOSTHENES Centre of Excellence (Cyprus University of Technology)
+city: limassol
+type: institute
+url: https://eratosthenes.org.cy/our-team/departments/
+research: Quan sát Trái Đất (EO), viễn thám khí quyển (lidar/aerosol), SAR/InSAR, quang học/siêu phổ, giảm nhẹ rủi ro thiên tai, nông nghiệp thông minh, di sản số và phân tích dữ liệu lớn Trái Đất (Big Earth Data).
+coverage: full
+structure: Trung tâm Xuất sắc ERATOSTHENES (đồng tài trợ bởi H2020 & Cyprus University of Technology) gồm Ban Điều hành và 3 khoa nghiên cứu: Môi trường & Khí hậu, Xã hội Bền vững, và Phân tích Dữ liệu lớn Trái Đất.
+structureUrl: https://eratosthenes.org.cy/our-team/management/
+scope: Đã rà soát toàn bộ danh bạ management và 3 khoa nghiên cứu (30/12/2026); chỉ giữ giáo sư và nhà nghiên cứu có học vị tiến sĩ (PhD+/Dr./Prof.), loại nhân sự hành chính, kỹ thuật và nghiên cứu sinh chưa có học vị tiến sĩ.
+
+#unit Executive Management & Research Departments
+kind: Trung tâm nghiên cứu
+parent: ERATOSTHENES Centre of Excellence
+topics: Viễn thám khí quyển, SAR/InSAR, quang học/siêu phổ, giảm nhẹ thiên tai, nông nghiệp, đô thị, tài nguyên nước và Big Earth Data.
+url: https://eratosthenes.org.cy/our-team/departments/
+src: https://eratosthenes.org.cy/our-team/management/ ; https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/ ; https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/ ; https://eratosthenes.org.cy/departments-functional-areas/big-earth-data-analytics/
+tags: atmos_climate_eo; sar_microwave; optical_hyperspectral; geoai_data_hazards; land_forest_urban; gnss_geodesy_gis
+p: Diofantos G. Hadjimitsis | GD | https://eratosthenes.org.cy/our-team/management/
+p: Silas Michaelides | NCV | https://eratosthenes.org.cy/our-team/management/
+p: Kyriacos Themistocleous | NCV | https://eratosthenes.org.cy/our-team/management/
+p: Christos Danezis | PGS | https://eratosthenes.org.cy/our-team/management/
+p: Nicholas Kyriakides | TrGS | https://eratosthenes.org.cy/our-team/management/
+p: Andreas Anayiotos | GS | https://eratosthenes.org.cy/our-team/management/
+p: Kyriacos Neocleous | NCV | https://eratosthenes.org.cy/our-team/management/
+p: Andreas Christofe | NCV | https://eratosthenes.org.cy/our-team/management/
+p: Ioannis Gitas | GS | https://eratosthenes.org.cy/our-team/management/
+p: Albert Ansmann | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Haris Kontoes | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Christiana Papoutsa | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Rodanthi Elisavet Mamouri | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Argyro Nisantzi | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: George Kotsias | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Hossein Panahifar | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Menelaos Stavrinides | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Loukas Kanetis | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Eleni Loulli | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Maria Prantsidou | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Maria Dimitra Tsolakidou | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Marinos Eliades | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Ioannis Varvaris | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: George Themistokleous | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Kudzai Shaun Mpakairi | NCV | https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/
+p: Christodoulos Mettas | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Marios Tzouvaras | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Thomaida Polydorou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Renos Votsis | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Evagoras Evagorou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Constantinos Panayiotou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Neophytos Stylianou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Maria Prodromou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Galatia Photiou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Miltiadis Chatzinikos | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Nikoletta Tsiarta | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Polychronis Kolokoussis | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Dante Abate | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Konstantinos Roussos | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Mahmoud Mardini | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Maria Cristina Salvi | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Muhammad Amjad Iqbal | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Efthymios Georgiou | NCV | https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/
+p: Thomas Krauss | NCV | https://eratosthenes.org.cy/departments-functional-areas/big-earth-data-analytics/

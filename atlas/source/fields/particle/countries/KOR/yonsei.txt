@@ -6,35 +6,41 @@ research: CMS, ALICE, PHENIX, Belle II, Theoretical particle physics, ePIC.
 coverage: limited
 structure: Yonsei University — Department of Physics.
 structureUrl: https://physics.yonsei.ac.kr/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yonsei U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yonsei U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Yonsei University
 topics: CMS
 url: https://physics.yonsei.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hwi Dong Yoo; Simone Calzaferri; Guk Cho; Yun Eo; Kyuyeong Hwang; Haeun Jang; Bobae Kim; Dongwoon Kim; Sang Hwan Kim; Giovanni Mocellin; Kyeongpil Lee
+p: Guk Cho | NCS | https://orcid.org/0009-0003-3076-1062
+p: Yun Eo | NCS | https://orcid.org/0009-0001-2847-6081
+p: Kyuyeong Hwang | NCS | https://orcid.org/0009-0000-3828-3032
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hwi Dong Yoo; Simone Calzaferri; Haeun Jang; Bobae Kim; Dongwoon Kim; Sang Hwan Kim; Giovanni Mocellin; Kyeongpil Lee
 
 #unit ALICE
 parent: Yonsei University
 topics: ALICE
 url: https://physics.yonsei.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Youngjoon Kwon; Younghoon Han; Yoonha Hong; Jaeyoung Kim; Taejun Kim; Tae Yong Park
+p: Yoonha Hong | NCS | https://orcid.org/0009-0002-1561-4841
+pp: Chưa rõ chức danh (nguồn không phân loại) | Youngjoon Kwon; Younghoon Han; Jaeyoung Kim; Taejun Kim; Tae Yong Park
 
 #unit PHENIX
 parent: Yonsei University
 topics: PHENIX
 url: https://physics.yonsei.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Seung-Joo Lee; Sanghoon Lim; Jiwan Kang; J.H. Do; T. Moon
+p: Sanghoon Lim | PGS | https://orcid.org/0000-0001-6335-7427
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seung-Joo Lee; Jiwan Kang; J.H. Do; T. Moon
 
 #unit Belle II
 parent: Yonsei University
 topics: Belle II
 url: https://physics.yonsei.ac.kr/
 src: https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Chong Kim; Hyungseok Kim
+p: Hyungseok Kim | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0003-8981-3015
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chong Kim
 
 #unit Theoretical particle physics
 parent: Yonsei University

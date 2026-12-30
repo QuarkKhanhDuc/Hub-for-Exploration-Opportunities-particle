@@ -1,0 +1,79 @@
+@inst Indian Institute of Technology Bombay (IIT Bombay)
+city: mumbai
+type: university
+url: https://www.phy.iitb.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Technology Bombay (IIT Bombay).
+structureUrl: https://www.phy.iitb.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit LHCb
+parent: Indian Institute of Technology Bombay (IIT Bombay)
+topics: LHCb flavour physics experiment: CP violation, rare B/charm decays, exotic hadrons.
+url: https://www.phy.iitb.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics
+p: S. Uma Sankar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-2462-8479
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Indian Institute of Technology Bombay (IIT Bombay)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.phy.iitb.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics
+p: Amol Pawar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0806-8432
+p: Asmita Mukherjee | GS | https://orcid.org/0000-0002-0229-5565
+p: Khatiza Banu | PD | https://orcid.org/0000-0003-4028-6341
+p: Rahul Kashyap | GS | https://orcid.org/0000-0002-5700-282X
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Indian Institute of Technology Bombay (IIT Bombay)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.phy.iitb.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics
+p: Indranil Chakraborty | PD | https://orcid.org/0000-0002-9812-2166
+p: Lekhika Malhotra | NCS | https://orcid.org/0000-0001-8710-9663
+p: Manibrata Sen | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-7948-4332
+p: S. Shankaranarayanan | GS | https://orcid.org/0000-0002-7666-4116
+p: Soumen Kumar Manna | PD | https://orcid.org/0000-0003-1933-9330
+p: Zafri Ahmed Borboruah | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4454-271X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tausif Parvez
+
+#unit Detector & Accelerator R&D
+parent: Indian Institute of Technology Bombay (IIT Bombay)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.phy.iitb.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics
+p: Anowar Shaikh | PD | https://orcid.org/0000-0002-8484-4731
+p: Debarshi Dey | PD | https://orcid.org/0000-0003-4386-5234
+p: Sayantan Ghosh | NCS | https://orcid.org/0009-0002-2884-6836
+p: Archana Pai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3476-4589
+p: C. Majumder | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4868-6577
+p: Sadhana Dash | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5008-6859
+
+#unit Theoretical particle physics
+parent: Indian Institute of Technology Bombay (IIT Bombay)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.phy.iitb.ac.in/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics
+p: Akhila Kumar Pradhan | NCS | https://orcid.org/0000-0002-3797-7064
+p: Archit Vidyarthi | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4269-7128
+p: Arpit Singh | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-9724-1000
+p: Basanta Kumar Nandi | GS | https://orcid.org/0009-0007-3988-5095
+p: Deependra Sharma | NCS | https://orcid.org/0009-0001-9105-0729
+p: K. Hari | PD | https://orcid.org/0000-0001-9012-6464
+p: Kumar Rao | PGS | https://orcid.org/0009-0000-6084-043X
+p: Munshi G. Mustafa | GS | https://orcid.org/0000-0002-7874-6932
+p: Purushottam Sahu | NCS | https://orcid.org/0000-0001-6272-0925
+p: Ravi Singh | PD | https://orcid.org/0009-0001-3111-4559
+p: Sudhanwa Patra | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-7469-2279
+p: Sushovan Mondal | PD | https://orcid.org/0000-0002-3657-8256
+p: Susobhan Mandal | PD | https://orcid.org/0000-0002-5369-7759
+p: Urjit A. Yajnik | Khách mời / thỉnh giảng | https://orcid.org/0000-0002-0949-994X
+p: Vikram Rentala | PGS | https://orcid.org/0000-0002-8394-2006
+p: Himanshu Gaur | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7261-0471
+p: Jai More | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5571-7477
+p: Jai Prakash | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0328-1165
+p: Nitesh Jaiswal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4148-477X
+p: Pulkit Bansal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-9203-8811
+p: Ramadevi Pichai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4331-8222
+p: Yash Patley | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-9928-3971

@@ -7,42 +7,75 @@ research: theoretical particle physics, MicroBooNE, SBND và CCM, LHCb và sPHEN
 coverage: limited
 structure: Los Alamos National Laboratory — Physics và Theoretical Divisions.
 structureUrl: https://www.lanl.gov/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation LANL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation LANL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Theoretical particle physics
 parent: LANL
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.lanl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LANL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Tanmoy Bhattacharya; Rajan Gupta; Emanuele Mereghetti; Christopher Lee; Duff Neill; Yukari Yamauchi; Bianka Meçaj; Stella T. Schindler; Scott Lawrence; June-Haak Ee; Stefan Sandner; Yu-Dai Tsai; Evan J. Rule
+p: Tanmoy Bhattacharya | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1060-652X
+p: Rajan Gupta | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-1784-3058
+p: Christopher Lee | GS | https://orcid.org/0000-0003-2385-7536
+p: Duff Neill | PD | https://orcid.org/0000-0003-0146-7297
+p: Yukari Yamauchi | PD | https://orcid.org/0000-0002-9469-4060
+p: Stella T. Schindler | PD | https://orcid.org/0000-0003-3224-4627
+p: Scott Lawrence | PD | https://orcid.org/0000-0002-7844-7000
+p: Stefan Sandner | PD | https://orcid.org/0000-0002-1802-9018
+p: Evan J. Rule | GS | https://orcid.org/0000-0003-1316-0970
+pp: Chưa rõ chức danh (nguồn không phân loại) | Emanuele Mereghetti; Bianka Meçaj; June-Haak Ee; Yu-Dai Tsai
 
 #unit MicroBooNE, SBND và CCM
 parent: LANL
 topics: MicroBooNE, SBND và CCM
 url: https://www.lanl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LANL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | W.C. Louis; Richard G. Van de Water; Will Foreman; Sowjanya Gollapinni; Erin Yandel; Afroditi Papadopoulou; V. Bhelande; M. Harrison; M. Ross-Lonergan; L. Silva; Jackie Mirabal
+p: Sowjanya Gollapinni | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0001-5703-9625
+p: Erin Yandel | GS | https://orcid.org/0000-0002-7712-3709
+p: Afroditi Papadopoulou | PD | https://orcid.org/0000-0002-4343-3792
+pp: Chưa rõ chức danh (nguồn không phân loại) | W.C. Louis; Richard G. Van de Water; Will Foreman; V. Bhelande; M. Harrison; M. Ross-Lonergan; L. Silva; Jackie Mirabal
 
 #unit LHCb và sPHENIX
 parent: LANL
 topics: LHCb và sPHENIX
 url: https://www.lanl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LANL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Cesar Luiz Da Silva; John Matthew Durham; Hubert Van Hecke; J.L.M. Berkey; Jakub Kvapil; Ezra Douglas Lesser; Hugo Pereira Da Costa; Jackson Reeves Pybus; Devon Alexander Loomis; Thomas Boettcher; Krista Lizbeth Smith; James Daniel Brandenburg; Nicholas Jindal; Maria Zofia Stefaniak; Patrick McGaughey; Christine Aidala; Bade Sayki; Xuan Li
+p: Cesar Luiz Da Silva | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-4106-8258
+p: Hubert Van Hecke | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7961-7190
+p: Jakub Kvapil | PD | https://orcid.org/0000-0002-0298-9073
+p: Ezra Douglas Lesser | GS | https://orcid.org/0000-0001-8367-8703
+p: Hugo Pereira Da Costa | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-3863-352X
+p: Thomas Boettcher | GS | https://orcid.org/0000-0002-2439-9955
+p: Krista Lizbeth Smith | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1305-3377
+p: Xuan Li | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3167-8629
+pp: Chưa rõ chức danh (nguồn không phân loại) | John Matthew Durham; J.L.M. Berkey; Jackson Reeves Pybus; Devon Alexander Loomis; James Daniel Brandenburg; Nicholas Jindal; Maria Zofia Stefaniak; Patrick McGaughey; Christine Aidala; Bade Sayki
 
 #unit DUNE
 parent: LANL
 topics: DUNE
 url: https://www.lanl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LANL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Diego Andrade Aldana; Jan Boissevain; Richard Diurba; Mattia Fani'; Eric Renner; David Rivera; Walter Sondheim
+p: Diego Andrade Aldana | PD | https://orcid.org/0009-0008-3143-3374
+p: Richard Diurba | PD | https://orcid.org/0000-0002-8228-6377
+p: David Rivera | PD | https://orcid.org/0000-0001-8792-7586
+p: Walter Sondheim | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-8985-8841
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Boissevain; Mattia Fani'; Eric Renner
 
 #unit Fundamental neutron physics và DET
 parent: LANL
 topics: Fundamental neutron physics và DET
 url: https://www.lanl.gov/
 src: https://inspirehep.net/literature?q=aff%20%22LANL%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Takeyasu M. Ito; Steven M. Clayton; Christopher M. O'Shaughnessy; Nguyen S. Phan; Mark Makela; C. Romo-Luque; Patrick Copp; Matthew Devlin; Jason Surbrook; Marie A. Blatnik; Grant Riley; Erick Smith
+p: Takeyasu M. Ito | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-3494-6796
+p: Steven M. Clayton | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1401-2761
+p: Christopher M. O'Shaughnessy | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0002-0428-7374
+p: Mark Makela | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0592-3683
+p: Patrick Copp | PD | https://orcid.org/0000-0002-4786-2404
+p: Matthew Devlin | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6948-2154
+p: Jason Surbrook | PD | https://orcid.org/0000-0003-3794-0269
+p: Marie A. Blatnik | PD | https://orcid.org/0000-0003-3496-0010
+p: Erick Smith | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2152-5546
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nguyen S. Phan; C. Romo-Luque; Grant Riley
 
 #unit Neutrinoless double-beta decay (LEGEND)
 parent: LANL

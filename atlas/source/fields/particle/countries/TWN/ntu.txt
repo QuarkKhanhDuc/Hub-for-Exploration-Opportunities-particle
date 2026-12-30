@@ -1,0 +1,85 @@
+@city taipei | Taipei | 121.54, 25.02
+@inst National Taiwan University (NTU) — Department of Physics
+city: taipei
+type: university
+url: https://www.phys.ntu.edu.tw/enphysics/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Taiwan University (NTU) — Department of Physics.
+structureUrl: https://www.phys.ntu.edu.tw/enphysics/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: National Taiwan University (NTU)
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://www.phys.ntu.edu.tw/enphysics/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiao-Gang He
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: National Taiwan University (NTU)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.phys.ntu.edu.tw/enphysics/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics
+p: Cheng-Wei Chiang | GS | https://orcid.org/0000-0003-1716-0169
+p: Chia-Hsien Shen | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5138-9971
+p: Mukesh K. Pandey | PD | https://orcid.org/0000-0003-3923-6785
+p: Tzihong Chiueh | GS | https://orcid.org/0000-0003-2654-8763
+p: Jiunn-Wei Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8650-9371
+p: Ui-Han Zhang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-9066-264X
+p: Van Que Tran | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4643-4050
+
+#unit Detector & Accelerator R&D
+parent: National Taiwan University (NTU)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.phys.ntu.edu.tw/enphysics/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics
+p: Mugdha Sarkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3494-7249
+
+#unit Theoretical particle physics
+parent: National Taiwan University (NTU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.phys.ntu.edu.tw/enphysics/
+src: https://api.crossref.org/works?query.affiliation=National%20Taiwan%20University%20physics
+p: Calvin Y.-R. Chen | PD | https://orcid.org/0000-0003-4517-383X
+p: Henry Liao | NCS | https://orcid.org/0000-0001-6845-0540
+p: James M. Nester | PD | https://orcid.org/0000-0002-0630-7623
+p: Kai-Feng Chen | GS | https://orcid.org/0000-0003-1304-3782
+p: Lukas W. Lindwasser | PD | https://orcid.org/0000-0002-2132-7710
+p: Mang Hei Gordon Lee | PD | https://orcid.org/0000-0001-7077-3269
+p: Min-Yuan Liao | NCS | https://orcid.org/0009-0001-3965-8059
+p: Mohamed Krab | PD | https://orcid.org/0000-0003-2366-0493
+p: Pei-Ming Ho | GS | https://orcid.org/0000-0002-0466-0351
+p: Pisin Chen | GS | https://orcid.org/0000-0001-5251-7210
+p: Reyhan D. Lambaga | NCS | https://orcid.org/0000-0002-0864-5650
+p: Ting-Wai Chiu | GS | https://orcid.org/0000-0002-7371-1132
+p: Wei-Hsiang Shao | NCS | https://orcid.org/0000-0001-7164-3239
+p: Ying-Jer Kao | GS | https://orcid.org/0000-0002-3329-6018
+p: Yohan Liu | NCS | https://orcid.org/0009-0003-4679-3237
+p: You-Peng Liao | NCS | https://orcid.org/0009-0001-6297-4308
+p: Zi-Xun Huang | NCS | https://orcid.org/0000-0003-1144-8030
+p: Andreas Schäfer | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1171-0078
+p: Chia-Kai Kuo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1523-8025
+p: Chih-Hao Chang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-1698-5477
+p: Feng-Yang Hsieh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-2029-4212
+p: Feng-Yin Cheng | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-0959-0171
+p: Ghanashyam Meher | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4549-7922
+p: Girish Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6051-2495
+p: Harry Goodhew | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-5916-4703
+p: Heng-Yu Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8445-9449
+p: Hikaru Kawai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9104-2211
+p: I-Kwan Lee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-6525-5367
+p: Jasper Roosmale Nepveu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9001-6775
+p: Michael R. R. Good | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0460-1941
+p: Norman Hsia | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-7510-3047
+p: Soner Albayrak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9223-0115
+p: Sven Teunissen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6199-1037
+p: Takuya Inoue | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-0956-6631
+p: Wei-Shu Hou | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4260-5118
+p: Yang-Shuo Hsiung | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-2132-0681
+p: Yi-An Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-9228-0853
+p: Yu-An Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-6855-1904
+p: Yu-Ting Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-0308-2545
+p: Yu-tin Huang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2256-968X
+p: Zong-En Chen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-2033-3763
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dong-han Yeom; He-Chen Weng; Li-Yuan Chiang

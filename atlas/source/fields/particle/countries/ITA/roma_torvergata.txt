@@ -1,0 +1,79 @@
+@inst Università di Roma Tor Vergata và INFN Sezione di Roma Tor Vergata
+city: roma
+type: institute
+url: https://www.roma2.infn.it/
+research: ATLAS, LHCb, NA62, Belle II, neutrino và dark matter, lattice QCD, string theory và theoretical particle physics.
+coverage: limited
+structure: Università di Roma Tor Vergata và INFN Sezione di Roma Tor Vergata.
+structureUrl: https://www.roma2.infn.it/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Roma Tor Vergata / INFN
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.roma2.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata
+p: Massimo Bianchi | GS | https://orcid.org/0000-0002-7591-3870
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Roma Tor Vergata / INFN
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.roma2.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata
+p: Francesco Rescigno | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-8987-9997
+p: Giuseppe Di Sciascio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7893-2348
+p: M. Atzori Corona | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5092-3602
+
+#unit Detector & Accelerator R&D
+parent: Roma Tor Vergata / INFN
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.roma2.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata
+p: C. De Donato | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9725-1281
+p: M. Mancini | NCS | https://orcid.org/0000-0002-3615-5560
+p: M. Martucci | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3033-4824
+p: Nazario Tantalo | GS | https://orcid.org/0000-0001-5571-7971
+p: P. Picozza | GS | https://orcid.org/0000-0002-7986-3321
+p: R. Sparvoli | GS | https://orcid.org/0000-0002-6314-6117
+p: G. Masciantonio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8911-1561
+p: Roberto Frezzotti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5746-0065
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Sotgiu; F. Palma; M. Sorbara; P. Cipollone
+
+#unit Theoretical particle physics
+parent: Roma Tor Vergata / INFN
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.roma2.infn.it/
+src: https://api.crossref.org/works?query.affiliation=INFN%20Tor%20Vergata
+p: A. Cianchi | GS | https://orcid.org/0000-0002-9631-2505
+p: Alejandro Ruipérez | PD | https://orcid.org/0000-0003-3253-8385
+p: Alessandro Di Marco | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-1159-4460
+p: Andrea Cipriani | NCS | https://orcid.org/0009-0005-8456-9126
+p: Arianna Favale | PD | https://orcid.org/0000-0001-5097-2690
+p: Carlo Di Benedetto | NCS | https://orcid.org/0009-0006-7207-4924
+p: David Lucchesi | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7057-4785
+p: Francesco Giuli | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-8506-274X
+p: Giacomo Galloni | PD | https://orcid.org/0000-0002-2412-8311
+p: Giuseppe Pucacco | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5177-0115
+p: Lorenzo Grimaldi | NCS | https://orcid.org/0009-0001-5481-7361
+p: Luca Tabarroni | NCS | https://orcid.org/0009-0003-9695-1782
+p: Marco Lucente | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-5359-5437
+p: Marina Migliaccio | GS | https://orcid.org/0000-0003-2040-4654
+p: Massimo Visco | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-3515-6967
+p: P. Belli | GS | https://orcid.org/0000-0003-4517-4891
+p: R. Cerulli | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2051-3471
+p: Roberto Longo | GS | https://orcid.org/0000-0001-7923-3226
+p: V. Caracciolo | NCS | https://orcid.org/0000-0002-8588-8146
+p: Valentina Bevilacqua | PD | https://orcid.org/0009-0008-8176-0138
+p: Adrià Gómez-Valent | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2922-2622
+p: Alberto Salvio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1780-9944
+p: Alfredo Grillo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7818-3087
+p: Carlo Iazeolla | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9121-7341
+p: Carmelo Magnafico | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5066-0267
+p: Filippo Cutrona | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-8243-590X
+p: Francesco Fucito | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8626-0177
+p: Giuseppe Dibitetto | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7018-5133
+p: Josè Francisco Morales | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6948-9751
+p: Massimo Bassan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6512-8003
+p: R. Bernabei | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1786-5396
+p: Raffaele Savelli | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4313-1364
+p: Roberto Peron | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1774-5725

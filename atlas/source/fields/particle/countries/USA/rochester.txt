@@ -7,7 +7,7 @@ research: CMS, Neutrino physics (DUNE, MINERvA, ICARUS, IceCube, T2K), LZ, TH v�
 coverage: limited
 structure: University of Rochester — Department of Physics and Astronomy.
 structureUrl: https://www.sas.rochester.edu/pas/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rochester (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rochester (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Rochester
@@ -21,7 +21,8 @@ parent: Rochester
 topics: Neutrino physics (DUNE, MINERvA, ICARUS, IceCube, T2K)
 url: https://www.sas.rochester.edu/pas/
 src: https://inspirehep.net/literature?q=aff%20%22Rochester%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Kevin McFarland; Steve Manly; Howard Budd; Segev BenZvi; Chris Marshall; Faiza Akbar; Jaesung Kim; Jacob Larkin; J.S. Smedley; Jean Wolfs; Nimmy Sarah Alex; Gweneth Choi; KiYoung Jung; Mitchell Lachat; David Last; Shivanshi Tiwari; Hilary Utaegbulam; Renzo Vizarreta; Quynh Vuong; Z. Lin; R. Howell; S. Shah; G.N. Perdue; D. Ruterbories; J. Kleykamp; J. Elias
+p: Segev BenZvi | Trưởng nhóm nghiên cứu | https://www.pas.rochester.edu/
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kevin McFarland; Steve Manly; Howard Budd; Chris Marshall; Faiza Akbar; Jaesung Kim; Jacob Larkin; J.S. Smedley; Jean Wolfs; Nimmy Sarah Alex; Gweneth Choi; KiYoung Jung; Mitchell Lachat; David Last; Shivanshi Tiwari; Hilary Utaegbulam; Renzo Vizarreta; Quynh Vuong; Z. Lin; R. Howell; S. Shah; G.N. Perdue; D. Ruterbories; J. Kleykamp; J. Elias
 
 #unit LZ
 parent: Rochester

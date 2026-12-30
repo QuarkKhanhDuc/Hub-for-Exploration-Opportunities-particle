@@ -1,65 +1,410 @@
 {
- "cities": [
-  {
-   "id": "auckland",
-   "city": "Auckland",
-   "coordinates": [
-    174.76,
-    -36.85
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology)",
-     "type": "university",
-     "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
-     "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
-     "coverage": "partial",
-     "structure": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology).",
-     "structureUrl": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
-     "scopeNote": "Trích xuất tự động từ danh bạ chính thức (đã lọc emeritus, nghỉ hưu, thỉnh giảng, hành chính và kỹ thuật viên).",
-     "units": [
-      {
-       "name": "Astronomy & Astrophysics Researchers",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "",
-       "topics": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
-       "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
-       "researchers": {
-        "people": [
-         {
-          "name": "Richard Easther",
-          "role": "Giáo sư (Professor)",
-          "url": "http://www.science.auckland.ac.nz/people/profile/r-easther"
-         },
-         {
-          "name": "JJ Eldridge",
-          "role": "Nghiên cứu viên (Research Scientist)",
-          "url": "http://www.science.auckland.ac.nz/people/profile/j-eldridge"
-         },
-         {
-          "name": "Nicholas Rattenbury",
-          "role": "Nghiên cứu viên (Research Scientist)",
-          "url": "http://www.science.auckland.ac.nz/people/profile/n-rattenbury"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html"
-        ],
-        "note": "",
-        "checked": "2026-12-28"
-       }
-      }
-     ],
-     "networks": []
+      "id": "christchurch",
+      "city": "Christchurch",
+      "coordinates": [
+        172.64,
+        -43.53
+      ],
+      "institutions": [
+        {
+          "name": "University of Canterbury — School of Physical and Chemical Sciences (Astronomy & Astrophysics)",
+          "type": "university",
+          "research": "Thiên văn học sao và Ngân Hà (đài thiên văn Mt John), thấu kính vi hấp dẫn (KMTNet), vũ trụ học, tương đối rộng, hố đen, thiên văn hạt năng lượng cao và quang học thích ứng.",
+          "url": "https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy",
+          "coverage": "full",
+          "structure": "School of Physical and Chemical Sciences, University of Canterbury, Christchurch (vận hành Mt John Observatory).",
+          "structureUrl": "https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy",
+          "scopeNote": "Đã rà soát profiles.canterbury.ac.nz (astronomy & astrophysics) và gravity.ac.nz/people/ (30/12/2026); đã loại emeritus/nghỉ hưu (John Hearnshaw, Peter Cottrell, Jack Baggaley, Stephen Weddell) và nghiên cứu sinh PhD.",
+          "units": [
+            {
+              "name": "Astronomy, Astrophysics & Cosmology Group",
+              "kind": "Khoa / Nhóm nghiên cứu",
+              "parent": "University of Canterbury",
+              "topics": "Vũ trụ học, tương đối rộng, thiên văn sao, thấu kính vi hấp dẫn, tiến hóa thiên hà và quang học thích ứng.",
+              "url": "https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy",
+              "tags": [
+                "cosmology",
+                "high_energy_gw",
+                "stars_ism",
+                "galaxies",
+                "instrumentation_methods"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Jenni Adams",
+                    "role": "Giáo sư",
+                    "url": "https://profiles.canterbury.ac.nz/Jenni-Adams"
+                  },
+                  {
+                    "name": "David Wiltshire",
+                    "role": "Giáo sư",
+                    "url": "https://profiles.canterbury.ac.nz/David-Wiltshire"
+                  },
+                  {
+                    "name": "Michael Albrow",
+                    "role": "Phó giáo sư",
+                    "url": "https://profiles.canterbury.ac.nz/Michael-Albrow"
+                  },
+                  {
+                    "name": "Karen Pollard",
+                    "role": "Phó giáo sư",
+                    "url": "https://profiles.canterbury.ac.nz/Karen-Pollard"
+                  },
+                  {
+                    "name": "Richard Clare",
+                    "role": "Phó giáo sư",
+                    "url": "https://profiles.canterbury.ac.nz/Richard-Clare"
+                  },
+                  {
+                    "name": "John Forbes",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://profiles.canterbury.ac.nz/John-Forbes"
+                  },
+                  {
+                    "name": "Chris Gordon",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://profiles.canterbury.ac.nz/Chris-Gordon"
+                  },
+                  {
+                    "name": "Chris Stevens",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://profiles.canterbury.ac.nz/search?by=text&type=user&v=astronomy",
+                  "https://www.gravity.ac.nz/people/"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "dunedin",
+      "city": "Dunedin",
+      "coordinates": [
+        170.5,
+        -45.87
+      ],
+      "institutions": [
+        {
+          "name": "University of Otago — Gravitation, Cosmology & Space Physics",
+          "type": "university",
+          "research": "Sóng hấp dẫn, thuyết tương đối số, vũ trụ học toán học và thống kê Bayes cho vật lý thiên văn.",
+          "url": "https://www.gravity.ac.nz/people/",
+          "coverage": "partial",
+          "structure": "Department of Mathematics & Statistics / Physics, University of Otago, Dunedin (trang gốc otago.ac.nz chặn 403; dữ liệu lấy từ mạng lưới quốc gia gravity.ac.nz).",
+          "structureUrl": "https://www.gravity.ac.nz/people/",
+          "scopeNote": "Đã rà soát gravity.ac.nz/people/ (30/12/2026); chỉ giữ các nhà khoa học đang hoạt động thuộc Đại học Otago (trang otago.ac.nz chặn HTTP 403 nên giữ partial).",
+          "units": [
+            {
+              "name": "Gravitation, Cosmology & Astrostatistics",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "University of Otago",
+              "topics": "Sóng hấp dẫn, tương đối rộng, vũ trụ học toán học và thống kê Bayes thiên văn.",
+              "url": "https://www.gravity.ac.nz/people/",
+              "tags": [
+                "high_energy_gw",
+                "cosmology",
+                "instrumentation_methods"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Jörg Frauendiener",
+                    "role": "Giáo sư",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Matthew Parry",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Florian Beyer",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Jörg Hennig",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.gravity.ac.nz/people/"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "wellington",
+      "city": "Wellington",
+      "coordinates": [
+        174.78,
+        -41.29
+      ],
+      "institutions": [
+        {
+          "name": "Victoria University of Wellington — School of Chemical and Physical Sciences (Astrophysics & Cosmology)",
+          "type": "university",
+          "research": "Thiên văn vô tuyến (hiệu ứng Sunyaev-Zel'dovich, cụm thiên hà), thống kê thiên văn Bayes, vật lý plasma vũ trụ, tương đối rộng và vũ trụ học.",
+          "url": "https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics",
+          "coverage": "full",
+          "structure": "School of Chemical and Physical Sciences / Mathematics & Statistics, Te Herenga Waka — Victoria University of Wellington.",
+          "structureUrl": "https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics",
+          "scopeNote": "Đã rà soát people.wgtn.ac.nz (astrophysics & astronomy) và gravity.ac.nz/people/ (30/12/2026); chỉ giữ giảng viên/nhà nghiên cứu đúng chuyên ngành thiên văn, vật lý không gian và vũ trụ học.",
+          "units": [
+            {
+              "name": "Astrophysics, Radio Astronomy & Cosmology Group",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "Victoria University of Wellington",
+              "topics": "Thiên văn vô tuyến, cụm thiên hà, thống kê thiên văn, vật lý không gian và vũ trụ học.",
+              "url": "https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics",
+              "tags": [
+                "cosmology",
+                "galaxies",
+                "high_energy_gw",
+                "solar_space_physics",
+                "instrumentation_methods"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Richard Arnold",
+                    "role": "Giáo sư",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Matt Visser",
+                    "role": "Giáo sư",
+                    "url": "https://people.wgtn.ac.nz/matt.visser"
+                  },
+                  {
+                    "name": "Yvette Perrott",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://people.wgtn.ac.nz/yvette.perrott"
+                  },
+                  {
+                    "name": "Tulasi Parashar",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://people.wgtn.ac.nz/tulasi.parashar"
+                  },
+                  {
+                    "name": "David Huijser",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://people.wgtn.ac.nz/david.huijser"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://people.wgtn.ac.nz/search?by=text&type=user&v=astrophysics",
+                  "https://www.gravity.ac.nz/people/"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    },
+    {
+      "id": "auckland",
+      "city": "Auckland",
+      "coordinates": [
+        174.76,
+        -36.85
+      ],
+      "institutions": [
+        {
+          "name": "Auckland University of Technology (AUT) — Institute for Radio Astronomy and Space Research (IRASR)",
+          "type": "university",
+          "research": "Thiên văn vô tuyến VLBI, mảng kính vô tuyến, định thời pulsar, suy luận Bayes cho sóng hấp dẫn và vật lý thiên văn.",
+          "url": "https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy",
+          "coverage": "partial",
+          "structure": "Institute for Radio Astronomy and Space Research (IRASR), AUT, Auckland.",
+          "structureUrl": "https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy",
+          "scopeNote": "Đã rà soát academics.aut.ac.nz (astronomy & radio astronomy) và gravity.ac.nz/people/ (30/12/2026); trang irasr.aut.ac.nz chặn 403 nên giữ partial.",
+          "units": [
+            {
+              "name": "IRASR Radio Astronomy & Bayesian Astrostatistics",
+              "kind": "Viện nghiên cứu đại học",
+              "parent": "Auckland University of Technology (AUT)",
+              "topics": "Thiên văn vô tuyến, VLBI, định thời pulsar và thống kê Bayes sóng hấp dẫn.",
+              "url": "https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy",
+              "tags": [
+                "instrumentation_methods",
+                "high_energy_gw",
+                "cosmology"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Sergei Gulyaev",
+                    "role": "Giáo sư",
+                    "url": "https://academics.aut.ac.nz/sergei.gulyaev"
+                  },
+                  {
+                    "name": "Timothy Natusch",
+                    "role": "Giám đốc",
+                    "url": "https://academics.aut.ac.nz/tim.natusch"
+                  },
+                  {
+                    "name": "Patricio Maturana-Russel",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://academics.aut.ac.nz/p.maturana.russel"
+                  },
+                  {
+                    "name": "Jason Kennedy",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://academics.aut.ac.nz/jason.kennedy"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://academics.aut.ac.nz/search?by=text&type=user&v=radio+astronomy",
+                  "https://www.gravity.ac.nz/people/"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        },
+        {
+          "name": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology)",
+          "type": "university",
+          "research": "Thiên văn học, vật lý thiên văn và vũ trụ học.",
+          "url": "https://www.auckland.ac.nz/en/science/about-the-faculty/department-of-physics/physics-research/astronomy-astrophysics-and-particle-physics.html",
+          "coverage": "full",
+          "structure": "University of Auckland — Te Pūnaha Ātea / Department of Physics (Astrophysics & Cosmology).",
+          "structureUrl": "https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics",
+          "scopeNote": "Đã rà soát profiles.auckland.ac.nz (astrophysics & astronomy) và gravity.ac.nz/people/ (30/12/2026); chỉ giữ giáo sư, giảng viên, nhà nghiên cứu và postdoc đang hoạt động (đã loại nghiên cứu sinh PhD, emeritus và chuyên ngành ngoài thiên văn).",
+          "units": [
+            {
+              "name": "Astronomy & Astrophysics Researchers",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "",
+              "topics": "Thiên văn học, vật lý thiên văn, vũ trụ học, sóng hấp dẫn, ngoại hành tinh và tiến hóa sao.",
+              "url": "https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics",
+              "tags": [
+                "cosmology",
+                "high_energy_gw",
+                "stars_ism",
+                "exoplanets_planetary",
+                "instrumentation_methods"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Richard Easther",
+                    "role": "Giáo sư",
+                    "url": "https://profiles.auckland.ac.nz/r-easther"
+                  },
+                  {
+                    "name": "JJ Eldridge",
+                    "role": "Giáo sư",
+                    "url": "https://profiles.auckland.ac.nz/j-eldridge"
+                  },
+                  {
+                    "name": "Nicholas Rattenbury",
+                    "role": "Phó giáo sư",
+                    "url": "https://profiles.auckland.ac.nz/n-rattenbury"
+                  },
+                  {
+                    "name": "Renate Meyer",
+                    "role": "Giáo sư",
+                    "url": "https://profiles.auckland.ac.nz/renate-meyer"
+                  },
+                  {
+                    "name": "Brendon Brewer",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://profiles.auckland.ac.nz/bj-brewer"
+                  },
+                  {
+                    "name": "Matt Edwards",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://profiles.auckland.ac.nz/matt-edwards"
+                  },
+                  {
+                    "name": "Petra Nianqi Tang",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://profiles.auckland.ac.nz/petra-tang"
+                  },
+                  {
+                    "name": "Avi Vajpeyi",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Preeti Cowan",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Kate Jeong Eun Lee",
+                    "role": "Trưởng nhóm nghiên cứu",
+                    "url": "https://www.gravity.ac.nz/people/"
+                  },
+                  {
+                    "name": "Reju Sam John",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://profiles.auckland.ac.nz/reju-sam-john"
+                  },
+                  {
+                    "name": "Larissa Markwardt",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://profiles.auckland.ac.nz/larissa-markwardt"
+                  },
+                  {
+                    "name": "Sean Richards",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://profiles.auckland.ac.nz/sean-richards"
+                  },
+                  {
+                    "name": "John Bray",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://profiles.auckland.ac.nz/john-bray"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://profiles.auckland.ac.nz/search?by=text&type=user&v=astrophysics",
+                  "https://www.gravity.ac.nz/people/"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "NZL",
- "checked": "2026-12-28",
- "pin": 3,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "NZL",
+  "checked": "2026-12-28",
+  "pin": 3,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

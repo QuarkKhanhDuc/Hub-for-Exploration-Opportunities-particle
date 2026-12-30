@@ -1,0 +1,57 @@
+@city haifa | Haifa | 35.02, 32.78
+@inst Technion — Israel Institute of Technology (Department of Physics)
+city: haifa
+type: university
+url: https://phys.technion.ac.il/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Technion — Israel Institute of Technology (Department of Physics).
+structureUrl: https://phys.technion.ac.il/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Technion
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://phys.technion.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics
+p: Noam Ness | NCS | https://orcid.org/0009-0008-6001-382X
+p: Ta’el Coren | NCS | https://orcid.org/0009-0002-6285-7184
+p: Yotam Soreq | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4515-5789
+p: Hongkai Liu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9322-7487
+p: Reuven Balkin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3024-9280
+p: Robin Buehler | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3073-9036
+p: Vincent Desjacques | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2062-8172
+
+#unit Detector & Accelerator R&D
+parent: Technion
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://phys.technion.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics
+p: Amos Ori | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2268-4497
+p: Amos Yarom | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6322-7291
+p: Avner Okun | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-7015-0876
+p: Ethan Berreby | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-5423-3284
+
+#unit Theoretical particle physics
+parent: Technion
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://phys.technion.ac.il/
+src: https://api.crossref.org/works?query.affiliation=Technion%20Israel%20Institute%20of%20Technology%20physics
+p: Eyoab Bahiru | PD | https://orcid.org/0000-0003-2706-1201
+p: Gali Eytan | NCS | https://orcid.org/0009-0009-0366-7103
+p: Jared M. Goldberg | NCS | https://orcid.org/0009-0004-4042-0701
+p: Noa Zilberman | NCS | https://orcid.org/0000-0002-5552-4085
+p: Omer Shtaif | NCS | https://orcid.org/0009-0008-7424-344X
+p: Prabhakar Tiwari | NCS | https://orcid.org/0000-0001-7888-4270
+p: Yang Li | PD | https://orcid.org/0000-0002-5497-2839
+p: Ayodeji Ibitoye | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0966-8598
+p: Chaja Baruch | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0625-0724
+p: Daiki Ueda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5014-6364
+p: Ivan Rapoport | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-7887-783X
+p: Julian L. Northey | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-7661-8883
+p: Maria Alberti | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8634-6939
+p: Riccardo Ciccone | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2405-7533
+p: Roi Klein | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-7106-9777
+p: Yael Shadmi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9120-4169
+p: Yonadav Barry Ginat | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1992-1910
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jeff Steinhauer

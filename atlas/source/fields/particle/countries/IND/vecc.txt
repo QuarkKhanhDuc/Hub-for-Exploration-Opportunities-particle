@@ -1,0 +1,95 @@
+@inst Variable Energy Cyclotron Centre (VECC)
+city: mohanpur
+type: institute
+url: https://www.vecc.gov.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Variable Energy Cyclotron Centre (VECC).
+structureUrl: https://www.vecc.gov.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Variable Energy Cyclotron Centre (VECC)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.vecc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata
+p: Deepak Pandit | NCS | https://orcid.org/0000-0002-2640-6151
+p: Haimanti Mandal | NCS | https://orcid.org/0009-0002-0727-0970
+p: Pratap Roy | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0002-4838-4467
+p: S. Bhattacharya | EM | https://orcid.org/0009-0004-1468-1828
+p: T. K. Ghosh | Nhà khoa học biên chế (Staff Scientist) | https://orcid.org/0000-0003-2676-5258
+p: Ajmira Sultana | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-8278-3871
+p: Debasish Mondal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-8804-7398
+p: Ekata Nandy | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1137-844X
+p: Gargi Chaudhuri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8913-0658
+p: K. Banerjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7731-8389
+p: Nilanjan Chaudhuri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7776-3503
+p: Pankaj Pant | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-5512-2709
+p: Rupa Chatterjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5663-7631
+p: S. Banerjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-3759-3562
+p: S. Ranjan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-8042-2023
+p: S. S. Nayak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5892-4829
+p: Santu Manna | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8439-4577
+p: Sourav Duari | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-0795-5186
+p: Sourav Sarkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2952-3767
+p: Suman Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-5944-4261
+p: Sushant K. Singh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8585-7382
+p: T. K. Rana | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7585-0753
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Sen; S. Kundu
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Variable Energy Cyclotron Centre (VECC)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.vecc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata
+p: Shahariar Sarkar | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-9923-1743
+p: Amlan Ray | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1457-4999
+p: Arindam Kumar Sikdar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6300-5533
+p: Shantonu Sahoo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4997-6552
+
+#unit Detector & Accelerator R&D
+parent: Variable Energy Cyclotron Centre (VECC)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.vecc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata
+p: Ananya Das | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0000-2155-9127
+p: Arun Kumar Yadav | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-9300-0439
+p: D. Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1923-2074
+p: G. Mukherjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0457-4012
+p: M. Barman | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-6255-3552
+p: Rajkumar Mondal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1446-6560
+p: S. Basak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2885-0413
+p: S. Bhattacharyya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1712-5825
+p: S. Dalal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-3562-1484
+p: S. Nandi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0574-8467
+p: Sanjib Muhuri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1181-3061
+p: T. Bhattacharjee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1813-5424
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rajkumar Santra
+
+#unit Theoretical particle physics
+parent: Variable Energy Cyclotron Centre (VECC)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.vecc.gov.in/
+src: https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata
+p: K. Atreya | NCS | https://orcid.org/0000-0002-6314-2933
+p: Payel Karmakar | NCS | https://orcid.org/0000-0002-2269-3739
+p: R. Banik | PGS | https://orcid.org/0000-0001-6969-0458
+p: Ratnesh Pandey | NCS | https://orcid.org/0000-0001-7984-5329
+p: S. Basu | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-5302-9155
+p: S. Chakraborty | PGS | https://orcid.org/0000-0002-9310-2342
+p: Somenath Pal | PD | https://orcid.org/0000-0001-8986-9746
+p: A. K. Mandal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-5914-659X
+p: Chandrani Sen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5304-917X
+p: D. Paul | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2158-9163
+p: J. Datta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3110-7885
+p: Jhilam Sadhukhan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1963-1390
+p: Kavita Rani | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6880-2286
+p: S. Mallik | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0008-2213
+p: Samir Kundu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8813-7084
+p: Saumanti Sadhukhan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-4421-4842
+p: Sneha Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1047-697X
+p: Snigdha Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-0965-5090
+p: Soumik Bhattacharya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7198-660X
+p: Souvik Chattopadhay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5241-7412
+p: Suchorita Paul | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-1278-0803
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Dhal; Arijit Sen; C. Bhattacharya; Md. Moin Shaikh; R. Pandey

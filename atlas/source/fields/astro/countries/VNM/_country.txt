@@ -1,5 +1,11 @@
 @country VNM
-checked: 2026-12-28
+checked: 2026-12-30
 pin: 4
-coordinateNote: Toạ độ là tâm thành phố gần đúng.
-listSource: 
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ).
+listSource: https://hoithienvan.vn/hoi-vien/thong-ke.html
+
+@net vas
+name: Hội Thiên văn - Vũ trụ Việt Nam (VAS)
+kind: Hội nghề nghiệp quốc gia
+topics: Thiên văn học, vật lý thiên văn, vũ trụ học và giáo dục thiên văn tại Việt Nam.
+url: https://hoithienvan.vn/

@@ -1,75 +1,255 @@
 {
- "cities": [
-  {
-   "id": "zagreb",
-   "city": "Zagreb",
-   "coordinates": [
-    15.97,
-    45.81
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "University of Zagreb — Faculty of Geodesy, Chair of Photogrammetry and Remote Sensing",
-     "type": "university",
-     "research": "Khoa Trắc địa (lập 1962, lớn nhất Đông Nam Âu trong lĩnh vực này) với bộ môn Đo ảnh và Viễn thám thuộc Viện Bản đồ và Đo ảnh; tổ chức hội nghị ICERS 2024.",
-     "url": "https://www.geof.unizg.hr",
-     "coverage": "partial",
-     "structure": "",
-     "structureUrl": "https://www.geof.unizg.hr",
-     "scopeNote": "Theo trang nhân sự của khoa và kỷ yếu ICERS 2024.",
-     "units": [
-      {
-       "name": "Giảng viên và nhà nghiên cứu",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "University of Zagreb",
-       "topics": "Đo ảnh, viễn thám, GIS.",
-       "url": "https://www.geof.unizg.hr/en/djelatnici/asst-prof-mateo-gasparovic-phd",
-       "researchers": {
-        "people": [
-         {
-          "name": "Mateo Gašparović",
-          "role": "Phó giáo sư, bộ môn Đo ảnh và Viễn thám; chủ tịch ban biên tập ICERS 2024",
-          "url": "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-         },
-         {
-          "name": "Dubravko Gajski",
-          "role": "Phó giáo sư; giảng dạy đo ảnh và viễn thám",
-          "url": "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-         },
-         {
-          "name": "Sergej Baričević",
-          "role": "Tiến sĩ; thành viên ban biên tập ICERS 2024",
-          "url": "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-         },
-         {
-          "name": "Dino Dobrinić",
-          "role": "Tiến sĩ; thành viên ban biên tập ICERS 2024",
-          "url": "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-         },
-         {
-          "name": "Mladen Zrinjski",
-          "role": "Giáo sư; đại diện nhà xuất bản kỷ yếu ICERS 2024",
-          "url": "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://zenodo.org/records/11522463/files/ICERS2024_Conference_proceedings_10.5281zenodo.11522463.pdf"
-        ],
-        "note": "",
-        "checked": "2026-12-06"
-       }
-      }
-     ],
-     "networks": []
+      "id": "zagreb",
+      "city": "Zagreb",
+      "coordinates": [
+        15.97,
+        45.81
+      ],
+      "institutions": [
+        {
+          "name": "University of Zagreb — Faculty of Geodesy, Chair of Photogrammetry and Remote Sensing",
+          "type": "university",
+          "research": "Khoa Trắc địa (lập 1962, lớn nhất Đông Nam Âu trong lĩnh vực này) với bộ môn Đo ảnh và Viễn thám thuộc Viện Bản đồ và Đo ảnh; tổ chức hội nghị ICERS 2024.",
+          "url": "https://www.geof.unizg.hr",
+          "coverage": "full",
+          "structure": "Khoa Trắc địa (Faculty of Geodesy), Đại học Zagreb — gồm các viện Đo ảnh và Viễn thám, Bản đồ học, Địa tin học và Trắc địa vệ tinh.",
+          "structureUrl": "https://www.geof.unizg.hr/djelatnici/",
+          "scopeNote": "Đã rà soát toàn bộ danh bạ chính thức djelatnici (30/12/2026); chỉ giữ giáo sư, phó giáo sư, trợ lý giáo sư và tiến sĩ mảng trắc địa, đo ảnh, viễn thám, bản đồ và địa tin học (đã loại toàn bộ nhân sự vật lý Mặt Trời của Đài thiên văn Hvar: Roman Brajša, Jaša Čalogović, Mateja Dumbović, Davor Sudar, Domagoj Ruždjak, Jose Ivan Campos Rozo, Filip Matković, Bojan Vršnak, cùng giảng viên v. pred. Dalibor Vračan).",
+          "units": [
+            {
+              "name": "Giảng viên và nhà nghiên cứu",
+              "kind": "Nhóm nghiên cứu",
+              "parent": "University of Zagreb",
+              "topics": "Đo ảnh, viễn thám, GIS, trắc địa vệ tinh và bản đồ học.",
+              "url": "https://www.geof.unizg.hr/djelatnici/",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Mateo Gašparović",
+                    "role": "Phó giáo sư, bộ môn Đo ảnh và Viễn thám; chủ tịch ban biên tập ICERS 2024",
+                    "url": "https://www.geof.unizg.hr/djelatnici/mateo-gasparovic/"
+                  },
+                  {
+                    "name": "Dubravko Gajski",
+                    "role": "Phó giáo sư; giảng dạy đo ảnh và viễn thám",
+                    "url": "https://www.geof.unizg.hr/djelatnici/dubravko-gajski/"
+                  },
+                  {
+                    "name": "Sergej Baričević",
+                    "role": "Tiến sĩ; thành viên ban biên tập ICERS 2024",
+                    "url": "https://www.geof.unizg.hr/djelatnici/sergej-baricevic/"
+                  },
+                  {
+                    "name": "Dino Dobrinić",
+                    "role": "Tiến sĩ; thành viên ban biên tập ICERS 2024",
+                    "url": "https://www.geof.unizg.hr/djelatnici/dino-dobrinic/"
+                  },
+                  {
+                    "name": "Mladen Zrinjski",
+                    "role": "Giáo sư; đại diện nhà xuất bản kỷ yếu ICERS 2024",
+                    "url": "https://www.geof.unizg.hr/djelatnici/"
+                  },
+                  {
+                    "name": "Željko Bačić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/zeljko-bacic/"
+                  },
+                  {
+                    "name": "Đuro Barković",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/djuro-barkovic/"
+                  },
+                  {
+                    "name": "Ivan Brkić",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ivan-brkic/"
+                  },
+                  {
+                    "name": "Mario Brkić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/mario-brkic/"
+                  },
+                  {
+                    "name": "Blaženka Bukač",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/blazenka-bukac/"
+                  },
+                  {
+                    "name": "Iva Cibilić",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/iva-cibilic-mag-ing-geod-et-"
+                  },
+                  {
+                    "name": "Tatjana Josipović",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/tatjana-josipovic/"
+                  },
+                  {
+                    "name": "Ivana Kanceljak",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ivana-kanceljak/"
+                  },
+                  {
+                    "name": "Zdravko Kapović",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/zdravko-kapovic/"
+                  },
+                  {
+                    "name": "Karlo Kević",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/karlo-kevic/"
+                  },
+                  {
+                    "name": "Ivka Kljajić",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ivka-kljajic/"
+                  },
+                  {
+                    "name": "Iva Kodrnja",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/iva-kodrnja/"
+                  },
+                  {
+                    "name": "Josip Križanović",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/josip-krizanovic/"
+                  },
+                  {
+                    "name": "Andrija Krtalić",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/andrija-krtalic/"
+                  },
+                  {
+                    "name": "Ana Kuveždić Divjak",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ana-kuvezdic-divjak/"
+                  },
+                  {
+                    "name": "Miljenko Lapaine",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/miljenko-lapaine/"
+                  },
+                  {
+                    "name": "Ante Marendić",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ante-marendic/"
+                  },
+                  {
+                    "name": "Siniša Mastelić-Ivić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/sinisa-mastelic-ivic/"
+                  },
+                  {
+                    "name": "Damir Medak",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/damir-medak/"
+                  },
+                  {
+                    "name": "Mario Miler",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/mario-miler/"
+                  },
+                  {
+                    "name": "Vanja Miljković",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/vanja-miljkovic/"
+                  },
+                  {
+                    "name": "Zvonimir Nevistić",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/zvonimir-nevistic/"
+                  },
+                  {
+                    "name": "Marko Pavasović",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/marko-pavasovic/"
+                  },
+                  {
+                    "name": "Doris Pivac",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/doris-pivac/"
+                  },
+                  {
+                    "name": "Vesna Poslončec-Petrić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/vesna-posloncec-petric/"
+                  },
+                  {
+                    "name": "Ivan Razumović",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/ivan-razumovic/"
+                  },
+                  {
+                    "name": "Loris Redovniković",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/loris-redovnikovic/"
+                  },
+                  {
+                    "name": "Miodrag Roić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/miodrag-roic/"
+                  },
+                  {
+                    "name": "Luka Rumora",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/luka-rumora/"
+                  },
+                  {
+                    "name": "Arian Skoki",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://www.geof.unizg.hr/djelatnici/dr-sc-arian-skoki/"
+                  },
+                  {
+                    "name": "Danijel Šugar",
+                    "role": "Phó giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/danijel-sugar/"
+                  },
+                  {
+                    "name": "Hrvoje Tomić",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/hrvoje-tomic/"
+                  },
+                  {
+                    "name": "Antonio Tupek",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/antonio-tupek/"
+                  },
+                  {
+                    "name": "Marina Viličić",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/marina-vilicic/"
+                  },
+                  {
+                    "name": "Sonja Žunar Kožić",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/3624/"
+                  },
+                  {
+                    "name": "Robert Župan",
+                    "role": "Giáo sư",
+                    "url": "https://www.geof.unizg.hr/djelatnici/robert-zupan/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.geof.unizg.hr/djelatnici/"
+                ],
+                "note": "",
+                "checked": "2026-12-06"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "HRV",
- "checked": "2026-12-06",
- "pin": 6,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "HRV",
+  "checked": "2026-12-06",
+  "pin": 6,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

@@ -1,0 +1,50 @@
+@city portoalegre | Porto Alegre | -51.22, -30.03
+@inst Universidade Federal do Rio Grande do Sul (UFRGS) — IF
+city: portoalegre
+type: university
+url: https://www.if.ufrgs.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade Federal do Rio Grande do Sul (UFRGS) — IF.
+structureUrl: https://www.if.ufrgs.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidade Federal do Rio Grande do Sul (UFRGS)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.if.ufrgs.br/
+src: https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics
+p: Miguel Moyses | NCS | https://orcid.org/0009-0009-0910-5953
+p: Rafael C. Nunes | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8432-5616
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade Federal do Rio Grande do Sul (UFRGS)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.if.ufrgs.br/
+src: https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics
+p: Artur Ladeira | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-7176-3064
+
+#unit Detector & Accelerator R&D
+parent: Universidade Federal do Rio Grande do Sul (UFRGS)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.if.ufrgs.br/
+src: https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics
+p: R. D. B. Fontana | GS | https://orcid.org/0000-0002-8835-7447
+p: Ricardo L. S. Farias | GS | https://orcid.org/0000-0003-4461-7494
+
+#unit Theoretical particle physics
+parent: Universidade Federal do Rio Grande do Sul (UFRGS)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.if.ufrgs.br/
+src: https://api.crossref.org/works?query.affiliation=UFRGS%20Porto%20Alegre%20physics
+p: Angela Foerster | GS | https://orcid.org/0000-0001-6486-4164
+p: Cesar A. Bernardes | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-5790-9563
+p: Emanuelly Silva | NCS | https://orcid.org/0009-0009-3798-1643
+p: M. V. T. Machado | PGS | https://orcid.org/0000-0003-2821-8266
+p: Marcia Tenser | PGS | https://orcid.org/0000-0002-2275-8774
+p: Mateus Scherer | NCS | https://orcid.org/0009-0009-1602-7172
+p: E. G. S. Luna | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0134-2638
+p: Gabriel Hartmann | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-3655-1482
+p: Miguel A. Sabogal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9109-9442
+p: Rodrigo Fraga | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-7717-4693
+p: T. V. Iser | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-7268-3343

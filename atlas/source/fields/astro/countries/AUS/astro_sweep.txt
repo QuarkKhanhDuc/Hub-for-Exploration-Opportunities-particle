@@ -1,0 +1,63 @@
+// Australia & New Zealand astro sweep (2026-12-30): AUS new institutions
+
+@city hobart | Hobart | 147.33, -42.88
+@city sydney | Sydney | 151.21, -33.87
+
+@inst University of Tasmania (UTAS) — School of Natural Sciences (Astronomy & Radio Astronomy)
+city: hobart
+type: university
+url: https://discover.utas.edu.au/search?by=text&type=user&v=astrophysics
+research: Thiên văn vô tuyến VLBI (hệ kính Mt Pleasant, Ceduna, AuScope), maser sao, tiến hóa thiên hà và AGN, ngoại hành tinh (thấu kính vi hấp dẫn), vũ trụ học và tia vũ trụ.
+coverage: full
+structure: Discipline of Physics / Radio Astronomy Group, School of Natural Sciences, University of Tasmania, Hobart.
+structureUrl: https://discover.utas.edu.au/search?by=text&type=user&v=astrophysics
+scope: Đã rà soát discover.utas.edu.au (astrophysics, astronomy & radio astronomy) và xác minh từng hồ sơ (30/12/2026); đã loại emeritus/adjunct (John Dickey, Peter McCulloch, Phillip Hamilton, Kym Hill) và chuyên ngành ngoài thiên văn (Anya Reading địa chấn, Tas van Ommen băng học, Larry Forbes cơ học chất lưu).
+
+#unit Astronomy, Astrophysics & Radio Astronomy Group
+kind: Nhóm nghiên cứu
+parent: University of Tasmania (UTAS)
+topics: Thiên văn vô tuyến VLBI, maser, AGN, ngoại hành tinh, vũ trụ học và tia vũ trụ.
+url: https://discover.utas.edu.au/search?by=text&type=user&v=astrophysics
+src: https://discover.utas.edu.au/search?by=text&type=user&v=astrophysics ; https://discover.utas.edu.au/search?by=text&type=user&v=radio+astronomy
+tags: instrumentation_methods; galaxies; stars_ism; exoplanets_planetary; cosmology; high_energy_gw
+p: Simon Ellingsen | GS | https://discover.utas.edu.au/Simon.Ellingsen
+p: Stas Shabala | GS | https://discover.utas.edu.au/Stanislav.Shabala
+p: Andrew Cole | GS | https://discover.utas.edu.au/Andrew.Cole
+p: Jean-Philippe Beaulieu | GS | https://discover.utas.edu.au/JeanPhilippe.Beaulieu
+p: Jennifer West | PGS | https://discover.utas.edu.au/Jennifer.West
+p: Ross Turner | TN | https://discover.utas.edu.au/Ross.Turner
+p: Karelle Siellez | TN | https://discover.utas.edu.au/Karelle.Siellez
+p: Jim Palfreyman | TN | https://discover.utas.edu.au/J.L.Palfreyman
+p: Lucas Hyland | TN | https://discover.utas.edu.au/Lucas.Hyland
+p: Guifre Molera Calves | TN | https://discover.utas.edu.au/Guifre.MoleraCalves
+p: Warren Hankey | TN | https://discover.utas.edu.au/Warren.Hankey
+p: Jamie McCallum | TN | https://discover.utas.edu.au/Jamie.McCallum
+p: Lucia McCallum | TN | https://discover.utas.edu.au/Lucia.McCallum
+p: Georgia Stewart | PD | https://discover.utas.edu.au/Georgia.Stewart
+p: Patrick Yates-Jones | PD | https://discover.utas.edu.au/Patrick.Yates
+p: Tiege McCarthy | PD | https://discover.utas.edu.au/Tiege.McCarthy
+p: Jim Lovell | NCV | https://discover.utas.edu.au/Jim.Lovell
+p: Marc Duldig | NCV | https://discover.utas.edu.au/Marc.Duldig
+
+@inst Manly Astrophysics
+city: sydney
+type: institute
+url: https://www.manlyastrophysics.org/AboutUs/index.html
+research: Viện nghiên cứu thiên văn vật lý độc lập tại Manly (Sydney): tán xạ nhấp nháy liên sao (interstellar scintillation), định thời pulsar độ chính xác cao, phân cực và môi trường liên sao.
+coverage: full
+structure: Manly Astrophysics, Manly, Sydney, Australia.
+structureUrl: https://www.manlyastrophysics.org/AboutUs/index.html
+scope: Đã rà soát toàn bộ danh sách nhân sự nghiên cứu chính thức trên manlyastrophysics.org/AboutUs/index.html (30/12/2026); không tính thành viên hội đồng khoa học ngoài viện.
+
+#unit Research Staff
+kind: Viện nghiên cứu độc lập
+parent: Manly Astrophysics
+topics: Môi trường liên sao, tán xạ vô tuyến, định thời pulsar và vật lý thiên văn lý thuyết.
+url: https://www.manlyastrophysics.org/AboutUs/index.html
+src: https://www.manlyastrophysics.org/AboutUs/index.html
+tags: stars_ism; high_energy_gw; instrumentation_methods
+p: Mark Walker | GD | https://www.manlyastrophysics.org/AboutUs/index.html
+p: Hayley Bignall | NCV | https://www.manlyastrophysics.org/AboutUs/index.html
+p: Stephen Hardy | NCV | https://www.manlyastrophysics.org/AboutUs/index.html
+p: Artem Tuntsov | NCV | https://www.manlyastrophysics.org/AboutUs/index.html
+p: Willem van Straten | NCV | https://www.manlyastrophysics.org/AboutUs/index.html

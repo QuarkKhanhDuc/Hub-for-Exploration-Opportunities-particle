@@ -1,155 +1,502 @@
 {
- "cities": [
-  {
-   "id": "singapore",
-   "city": "Singapore",
-   "coordinates": [
-    103.82,
-    1.35
-   ],
-   "institutions": [
+  "cities": [
     {
-     "name": "Nanyang Technological University (NTU) — Asian School of the Environment",
-     "type": "university",
-     "research": "Viễn thám, trắc địa vệ tinh (InSAR/GNSS), quan sát Trái Đất và khoa học môi trường.",
-     "url": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
-     "coverage": "partial",
-     "structure": "Trường Môi trường Châu Á (ASE), Đại học Công nghệ Nanyang (NTU Singapore).",
-     "structureUrl": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
-     "scopeNote": "Danh sách viễn thám gồm 21 trong số 37 giảng viên NTU ASE có trên bản đồ Khoa học Trái Đất. Danh sách loại trừ các chức danh Adjunct, Visiting và Emeritus.",
-     "units": [
-      {
-       "name": "Asian School of the Environment — Faculty",
-       "kind": "Khoa",
-       "parent": "",
-       "topics": "Trắc địa, InSAR, quan sát Trái Đất và môi trường.",
-       "url": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
-       "researchers": {
-        "people": [
-         {
-          "name": "Emma Hill",
-          "role": "Giáo sư (Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00926"
-         },
-         {
-          "name": "Natasha Bhatia",
-          "role": "Giảng viên cao cấp (Senior Lecturer)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp01031"
-         },
-         {
-          "name": "Perrine Hamel",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00210"
-         },
-         {
-          "name": "Hie Lim Kim",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00778"
-         },
-         {
-          "name": "Kyle Morgan",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp01660"
-         },
-         {
-          "name": "Shawn LUM Kaihekulani Yamauchi",
-          "role": "Giảng viên cao cấp (Senior Lecturer)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00951"
-         },
-         {
-          "name": "Patrick Martin",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Patrick-Martin"
-         },
-         {
-          "name": "Xianfeng Wang",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Wang-Xianfeng"
-         },
-         {
-          "name": "Chencheng Le",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Le-Chencheng"
-         },
-         {
-          "name": "Steve Hung-Lam Yim",
-          "role": "Giáo sư (Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Steve-Yim"
-         },
-         {
-          "name": "Sang-Ho Yun",
-          "role": "Phó giáo sư (Associate Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Sang-Ho-Yun"
-         },
-         {
-          "name": "Pavel Adamek",
-          "role": "Giảng viên (Lecturer)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Pavel-Adamek"
-         },
-         {
-          "name": "Lujia Feng",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Feng-Lujia"
-         },
-         {
-          "name": "Yiwen Zeng",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Yiwen-Zeng"
-         },
-         {
-          "name": "Weng Ngai Lam",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Weng-Ngai-Lam"
-         },
-         {
-          "name": "Ying Chi Chan",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Ying-Chi-Chan"
-         },
-         {
-          "name": "Yanyan Cheng",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
-         },
-         {
-          "name": "Congcong Yuan",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Congcong-Yuan"
-         },
-         {
-          "name": "Tao Huang",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Huang-Tao"
-         },
-         {
-          "name": "Feng Tao",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
-         },
-         {
-          "name": "Adam W Bobbette",
-          "role": "Trợ lý giáo sư (Assistant Professor)",
-          "url": "https://dr.ntu.edu.sg/entities/person/Adam-W-Bobbette"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty"
-        ],
-        "note": "",
-        "checked": "2026-12-28"
-       }
-      }
-     ],
-     "networks": []
+      "id": "singapore",
+      "city": "Singapore",
+      "coordinates": [
+        103.82,
+        1.35
+      ],
+      "institutions": [
+        {
+          "name": "Nanyang Technological University (NTU) — Asian School of the Environment",
+          "type": "university",
+          "research": "Viễn thám, trắc địa vệ tinh (InSAR/GNSS), quan sát Trái Đất và khoa học môi trường.",
+          "url": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
+          "coverage": "partial",
+          "structure": "Trường Môi trường Châu Á (ASE), Đại học Công nghệ Nanyang (NTU Singapore).",
+          "structureUrl": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
+          "scopeNote": "Danh sách viễn thám gồm 21 trong số 37 giảng viên NTU ASE có trên bản đồ Khoa học Trái Đất. Danh sách loại trừ các chức danh Adjunct, Visiting và Emeritus.",
+          "units": [
+            {
+              "name": "Asian School of the Environment — Faculty",
+              "kind": "Khoa",
+              "parent": "",
+              "topics": "Trắc địa, InSAR, quan sát Trái Đất và môi trường.",
+              "url": "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty",
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Emma Hill",
+                    "role": "Giáo sư (Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00926"
+                  },
+                  {
+                    "name": "Natasha Bhatia",
+                    "role": "Giảng viên cao cấp (Senior Lecturer)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp01031"
+                  },
+                  {
+                    "name": "Perrine Hamel",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00210"
+                  },
+                  {
+                    "name": "Hie Lim Kim",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00778"
+                  },
+                  {
+                    "name": "Kyle Morgan",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp01660"
+                  },
+                  {
+                    "name": "Shawn LUM Kaihekulani Yamauchi",
+                    "role": "Giảng viên cao cấp (Senior Lecturer)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00951"
+                  },
+                  {
+                    "name": "Patrick Martin",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Patrick-Martin"
+                  },
+                  {
+                    "name": "Xianfeng Wang",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Wang-Xianfeng"
+                  },
+                  {
+                    "name": "Chencheng Le",
+                    "role": "Giảng viên (Lecturer)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Le-Chencheng"
+                  },
+                  {
+                    "name": "Steve Hung-Lam Yim",
+                    "role": "Giáo sư (Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Steve-Yim"
+                  },
+                  {
+                    "name": "Sang-Ho Yun",
+                    "role": "Phó giáo sư (Associate Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Sang-Ho-Yun"
+                  },
+                  {
+                    "name": "Pavel Adamek",
+                    "role": "Giảng viên (Lecturer)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Pavel-Adamek"
+                  },
+                  {
+                    "name": "Lujia Feng",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Feng-Lujia"
+                  },
+                  {
+                    "name": "Yiwen Zeng",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Yiwen-Zeng"
+                  },
+                  {
+                    "name": "Weng Ngai Lam",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Weng-Ngai-Lam"
+                  },
+                  {
+                    "name": "Ying Chi Chan",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Ying-Chi-Chan"
+                  },
+                  {
+                    "name": "Yanyan Cheng",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
+                  },
+                  {
+                    "name": "Congcong Yuan",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Congcong-Yuan"
+                  },
+                  {
+                    "name": "Tao Huang",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Huang-Tao"
+                  },
+                  {
+                    "name": "Feng Tao",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/cris/rp/rp00132"
+                  },
+                  {
+                    "name": "Adam W Bobbette",
+                    "role": "Trợ lý giáo sư (Assistant Professor)",
+                    "url": "https://dr.ntu.edu.sg/entities/person/Adam-W-Bobbette"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        },
+        {
+          "name": "Earth Observatory of Singapore (EOS, NTU)",
+          "type": "institute",
+          "research": "Đài Quan sát Trái đất Singapore (EOS, đặt tại NTU — trụ sở phòng thí nghiệm EOS-RS): SAR/InSAR, trắc địa vệ tinh GNSS, tai biến địa chất, mực nước biển, biến dạng vỏ Trái đất và quan sát Trái đất Đông Nam Á.",
+          "url": "https://earthobservatory.sg/about-us/our-people",
+          "coverage": "full",
+          "structure": "Đài Quan sát Trái đất Singapore (EOS), NTU Singapore.",
+          "structureUrl": "https://earthobservatory.sg/about-us/our-people",
+          "scopeNote": "Đã rà soát toàn bộ danh bạ chính thức earthobservatory.sg/about-us/our-people (30/12/2026); chỉ giữ PI, Giám đốc trung tâm, Principal/Senior Research Fellow và Research Fellow đang hoạt động (đã loại PhD student, Research Associate, Research Assistant, admin/IT/kỹ sư, emeritus và người trùng với NTU ASE).",
+          "units": [
+            {
+              "name": "Earth Observation, Geohazards & Geodesy",
+              "kind": "Viện nghiên cứu",
+              "parent": "Nanyang Technological University (NTU)",
+              "topics": "SAR/InSAR, trắc địa GNSS, tai biến địa chất, quan sát mực nước biển và biến đổi môi trường.",
+              "url": "https://earthobservatory.sg/about-us/our-people",
+              "tags": [
+                "sar_microwave",
+                "gnss_geodesy_gis",
+                "geoai_data_hazards",
+                "water_ocean_cryo_eo",
+                "land_forest_urban"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Feng Lujia",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/feng-lujia"
+                  },
+                  {
+                    "name": "Benoit Taisne",
+                    "role": "Giám đốc",
+                    "url": "https://earthobservatory.sg/about-us/our-people/benoit-taisne"
+                  },
+                  {
+                    "name": "Steve Yim",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/steve-yim"
+                  },
+                  {
+                    "name": "Stephen Chua",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/stephen-chua"
+                  },
+                  {
+                    "name": "Luca Dal Zilio",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/luca-dal-zilio"
+                  },
+                  {
+                    "name": "Susanna Jenkins",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/susanna-jenkins"
+                  },
+                  {
+                    "name": "David Lallemant",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/david-lallemant"
+                  },
+                  {
+                    "name": "Janice Ser Huay Lee",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/janice-lee"
+                  },
+                  {
+                    "name": "Aron Meltzner",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/aron-meltzner"
+                  },
+                  {
+                    "name": "Euan Mutch",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/euan-mutch"
+                  },
+                  {
+                    "name": "Edward Park",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/edward-park"
+                  },
+                  {
+                    "name": "Adam Switzer",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/adam-switzer"
+                  },
+                  {
+                    "name": "Tong Ping",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/ping-tong"
+                  },
+                  {
+                    "name": "Wang Xianfeng",
+                    "role": "Giáo sư",
+                    "url": "https://earthobservatory.sg/about-us/our-people/xianfeng-wang"
+                  },
+                  {
+                    "name": "Eleanor Ainscoe",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/eleanor-ainscoe"
+                  },
+                  {
+                    "name": "Charlotte Cordova Barrington",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/charlotte-cordova-barrington-cordova-barrington"
+                  },
+                  {
+                    "name": "Cao Yang",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/cao-yang"
+                  },
+                  {
+                    "name": "Pawan Kumar Chaubey",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/pawan-kumar-chaubey"
+                  },
+                  {
+                    "name": "Chen Guan",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/chen-guan"
+                  },
+                  {
+                    "name": "Moong Li Chu",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/moong-li-chu"
+                  },
+                  {
+                    "name": "Eng Ong Hui",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/eng-ong-hui"
+                  },
+                  {
+                    "name": "Tania Espinosa-ortega",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/tania-espinosa-ortega"
+                  },
+                  {
+                    "name": "Fang Tingting",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/fang-tingting"
+                  },
+                  {
+                    "name": "Feng Mingye",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/feng-mingye"
+                  },
+                  {
+                    "name": "Henrique Miguel Bravo Gouveia",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/henrique-miguel-bravo-gouveia"
+                  },
+                  {
+                    "name": "Venkata Sai Gulakaram",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/venkata-sai-gulakaram"
+                  },
+                  {
+                    "name": "Lijia He",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/lijia-he"
+                  },
+                  {
+                    "name": "He Shaoneng River",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://earthobservatory.sg/about-us/our-people/he-shaoneng-river"
+                  },
+                  {
+                    "name": "Iwan Hermawan",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/iwan-hermawan"
+                  },
+                  {
+                    "name": "Adrien Jean Jacques Mourey",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/adrien-jean-jacques-mourey"
+                  },
+                  {
+                    "name": "Indraneel Kasmalkar",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/indraneel-kasmalkar-kasmalkar"
+                  },
+                  {
+                    "name": "Masaru Nagaso",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/masaru-nagaso"
+                  },
+                  {
+                    "name": "Seunghee Lee",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/seunghee-lee"
+                  },
+                  {
+                    "name": "Li Tanghua",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://earthobservatory.sg/about-us/our-people/tanghua-li"
+                  },
+                  {
+                    "name": "Luo Haipeng",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/luo-haipeng"
+                  },
+                  {
+                    "name": "Ma Zhangfeng",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/ma-zhangfeng-ma"
+                  },
+                  {
+                    "name": "Markmann Thorsten Andreas",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/markmann-thorsten-andreas"
+                  },
+                  {
+                    "name": "Ailsa Katharine Naismith",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/ailsa-katharine-naismith"
+                  },
+                  {
+                    "name": "Khairun Nisha",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/khairun-nisha"
+                  },
+                  {
+                    "name": "Abang Nugraha",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/abang-nugraha"
+                  },
+                  {
+                    "name": "Raju Pathak",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/raju-pathak"
+                  },
+                  {
+                    "name": "Mason Perry",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/mason-perry-perry"
+                  },
+                  {
+                    "name": "Maricar Rabonza",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/maricar-rabonza"
+                  },
+                  {
+                    "name": "Riovie Ramos",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/riovie-ramos"
+                  },
+                  {
+                    "name": "Rino Salman",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/rino-salman"
+                  },
+                  {
+                    "name": "Dhrubajyoti Samanta",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://earthobservatory.sg/about-us/our-people/dhrubajyoti-samanta"
+                  },
+                  {
+                    "name": "Sharadha Sathiakumar",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/sharadha-sathiakumar"
+                  },
+                  {
+                    "name": "Eyup Sopaci",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/eyup-sopaci"
+                  },
+                  {
+                    "name": "Dienle Tan",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/dienle-tan"
+                  },
+                  {
+                    "name": "Iuna Tsyrulneva",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/iuna-tsyrulneva"
+                  },
+                  {
+                    "name": "Juniator Tulius",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/juniator-tulius"
+                  },
+                  {
+                    "name": "Wang Kai",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/wang-kai-wang"
+                  },
+                  {
+                    "name": "Wang Yiran",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/wang-yiran"
+                  },
+                  {
+                    "name": "Erandani Lakshani Widana Arachchige",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/erandani-lakshani-widana-arachchige"
+                  },
+                  {
+                    "name": "Christina Widiwijayanti",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://earthobservatory.sg/about-us/our-people/christina-widiwijayanti"
+                  },
+                  {
+                    "name": "Dennis Wagenaar",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/dennis-wagenaar-wagenaar"
+                  },
+                  {
+                    "name": "Xu Mijian",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/xu-mijian"
+                  },
+                  {
+                    "name": "Yan Yu Ting",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/yan-yu-ting"
+                  },
+                  {
+                    "name": "Yap Wenshu",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/yap-wenshu"
+                  },
+                  {
+                    "name": "Yuan Shufang",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/yuan-shufang"
+                  },
+                  {
+                    "name": "Zeng Guobing",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/zeng-guobing"
+                  },
+                  {
+                    "name": "Zeng Hongyu",
+                    "role": "Nghiên cứu sau tiến sĩ",
+                    "url": "https://earthobservatory.sg/about-us/our-people/zeng-hongyu"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://earthobservatory.sg/about-us/our-people"
+                ],
+                "note": "",
+                "checked": "2026-12-28"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
     }
-   ]
-  }
- ],
- "networks": {},
- "country": "SGP",
- "checked": "2026-12-28",
- "pin": 3,
- "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
- "listSource": ""
+  ],
+  "networks": {},
+  "country": "SGP",
+  "checked": "2026-12-28",
+  "pin": 3,
+  "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+  "listSource": ""
 }

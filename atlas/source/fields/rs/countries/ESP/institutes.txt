@@ -31,22 +31,33 @@ city: valencia
 type: university
 url: https://isp.uv.es
 research: Nhóm liên ngành hơn 50 nhà nghiên cứu: học máy và AI cho khoa học Trái Đất và khí hậu, viễn thám quang học, suy luận nhân quả, thần kinh thị giác tính toán.
-coverage: partial
-structure: 
-structureUrl: https://isp.uv.es
-scope: Theo CV của trưởng nhóm và trang nhóm nghiên cứu của UV.
+coverage: full
+structure: Phòng Xử lý ảnh và Tín hiệu (ISP), Image Processing Laboratory (IPL), Đại học Valencia.
+structureUrl: https://isp.uv.es/people/
+scope: Đã rà soát toàn bộ danh bạ isp.uv.es/people/ (30/12/2026); bổ sung các trợ lý giáo sư và hậu tiến sĩ mới (loại sinh viên tiến sĩ và tránh trùng với giảng viên UV hiện có như Jesús Malo, Ana B. Ruescas, Maria Piles, Valero Laparra, Álvaro Moreno Martínez).
 
 #unit Nhóm ISP
 kind: Nhóm nghiên cứu
 parent: Universitat de València
 topics: Phát triển thuật toán học máy; ứng dụng trong xử lý ảnh, viễn thám và khoa học Trái Đất.
-url: https://isp.uv.es
-src: https://isp.uv.es/news/
-p: Gustau Camps-Valls | Giáo sư Kỹ thuật điện; trưởng nhóm | https://isp.uv.es/news/
-p: Jordi Muñoz Marí | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/news/
-p: Luis Gómez Chova | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/news/
-p: Julia Carmen Amorós López | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/news/
-p: Roberto Fernández Morán | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/news/
+url: https://isp.uv.es/people/
+src: https://isp.uv.es/people/
+p: Gustau Camps-Valls | Giáo sư Kỹ thuật điện; trưởng nhóm | https://isp.uv.es/people/
+p: Jordi Muñoz Marí | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/people/
+p: Luis Gómez Chova | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/people/
+p: Julia Carmen Amorós López | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/people/
+p: Roberto Fernández Morán | Thành viên nhóm (danh bạ UV) | https://isp.uv.es/people/
+p: Gherardo Varando | TrGS | https://isp.uv.es/people/
+p: José Enrique Adsuara | TrGS | https://isp.uv.es/people/
+p: Óscar Pellicer | TrGS | https://isp.uv.es/people/
+p: Andrei Gavrilov | PD | https://isp.uv.es/people/
+p: Feini Huang | PD | https://isp.uv.es/people/
+p: Jorge Vicent Servera | PD | https://isp.uv.es/people/
+p: Marta Sapena | PD | https://isp.uv.es/people/
+p: Nate Mankovich | PD | https://isp.uv.es/people/
+p: Pallavi Jain | PD | https://isp.uv.es/people/
+p: Paolo Frazzetto | PD | https://isp.uv.es/people/
+p: Vittorio Del Tatto | PD | https://isp.uv.es/people/
 
 #unit Giảng viên chương trình Thạc sĩ Viễn thám
 kind: Nhóm nghiên cứu
@@ -159,12 +170,12 @@ kind: Nhóm nghiên cứu
 topics: Bức xạ kế vi sóng tổng hợp khẩu độ (SMOS/MIRAS), GNSS-R, nhiễu RFI, vệ tinh nano
 url: https://prs.upc.edu/350-2/faculty/
 src: https://prs.upc.edu/350-2/faculty/
-p: Ignasi Corbella | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
-p: Francesc Torres | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
-p: Adriano Camps | Giáo sư (Full Professor); đồng trưởng nhóm | https://prs.upc.edu/?p=448
-p: Nuria Duffo | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
-p: Mercedes Vall-Llossera | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
-p: Hyuk Park | Trợ lý giáo sư (Assistant Professor) | https://prs.upc.edu/350-2/faculty/
+p: Ignasi Corbella | Giáo sư (Full Professor) | https://prs.upc.edu/2018/08/17/ignasi-corbella/
+p: Francesc Torres | Giáo sư (Full Professor) | https://prs.upc.edu/2018/08/17/francesc-torres/
+p: Adriano Camps | Giáo sư (Full Professor); đồng trưởng nhóm | https://prs.upc.edu/2018/08/17/adriano-camps/
+p: Nuria Duffo | Phó giáo sư (Associate Professor) | https://prs.upc.edu/2018/08/17/nuria-duffo/
+p: Mercedes Vall-Llossera | Phó giáo sư (Associate Professor) | https://prs.upc.edu/2018/08/17/merce-vall-llossera/
+p: Hyuk Park | Trợ lý giáo sư (Assistant Professor) | https://prs.upc.edu/2018/08/17/hyuk-park/
 
 #unit Nhóm Viễn thám chủ động (ARS)
 kind: Nhóm nghiên cứu

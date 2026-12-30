@@ -1,0 +1,54 @@
+// Wave 2 RS Europe sweep (2026-12-30): HUN
+
+@city sopron | Sopron | 16.59, 47.68
+
+@inst Budapest University of Technology and Economics (BME) — Department of Photogrammetry and Geoinformatics
+city: budapest
+type: university
+url: https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+research: Đo ảnh, viễn thám, quét laser (LiDAR), thị giác máy tính không gian và địa tin học.
+coverage: full
+structure: Khoa Đo ảnh và Địa tin học thuộc Khoa Kỹ thuật Xây dựng, Đại học Công nghệ và Kinh tế Budapest (BME).
+structureUrl: https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+scope: Đã rà soát toàn bộ danh bạ staff chính thức (30/12/2026); chỉ giữ trưởng khoa và giảng viên tiến sĩ đang hoạt động (đã loại giảng viên thỉnh giảng, nghiên cứu sinh PhD, cựu nhân sự và nhân sự chưa ghi học vị tiến sĩ).
+
+#unit Department of Photogrammetry and Geoinformatics
+kind: Khoa
+parent: Budapest University of Technology and Economics
+topics: Đo ảnh, viễn thám, LiDAR và địa tin học.
+url: https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+src: https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+tags: lidar_photogrammetry; gnss_geodesy_gis; optical_hyperspectral
+p: Zsófia Kugler | TN | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Árpád Barsi | GS | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Attila Juhász | PGS | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Kristóf Kapitány | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: György Koczka | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Zoltán Koppányi | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Nikol Krausz | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Tamás Lovas | PGS | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Hajnalka Neuberger | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Vivien Potó | NCV | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: József Árpád Somogyi | GS | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+p: Gusztáv Winkler | GS | https://fmt.bme.hu/department-of-photogrammetry-and-geoinformatics-staff
+
+@inst HUN-REN Institute of Earth Physics and Space Science (EPSS)
+city: sopron
+type: institute
+url: https://epss.hun-ren.hu/en/staff/
+research: Trắc địa vệ tinh, quan sát Trái Đất (EO), InSAR và địa vật lý không gian.
+coverage: partial
+structure: Viện Vật lý Trái Đất và Khoa học Vũ trụ (EPSS) thuộc mạng lưới nghiên cứu HUN-REN, Sopron.
+structureUrl: https://epss.hun-ren.hu/en/staff/
+scope: Ghi nhận trưởng các đơn vị Trắc địa, Quan sát Trái Đất và giáo sư liên quan từ trang staff chính thức (30/12/2026); đã loại giáo sư danh dự và các nhóm địa chấn/điện từ không thuộc viễn thám.
+
+#unit Geodesy & Earth Observation Research Units
+kind: Viện nghiên cứu
+parent: HUN-REN EPSS
+topics: Trắc địa vệ tinh, InSAR và quan sát Trái Đất.
+url: https://epss.hun-ren.hu/en/staff/
+src: https://epss.hun-ren.hu/en/staff/
+tags: gnss_geodesy_gis; sar_microwave
+p: Gábor Papp | TN | https://epss.hun-ren.hu/en/staff/
+p: László Fodor | TN | https://epss.hun-ren.hu/en/staff/
+p: Gábor Tímár | GS | https://epss.hun-ren.hu/en/staff/

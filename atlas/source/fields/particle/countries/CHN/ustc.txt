@@ -7,7 +7,7 @@ research: ATLAS, Theoretical particle physics, BESIII, CEPC, LHCb, ALICE, STAR, 
 coverage: limited
 structure: University of Science and Technology of China (USTC) — Department of Modern Physics và NSRL.
 structureUrl: https://en.ustc.edu.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation USTC, Hefei (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation USTC, Hefei (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: USTC
@@ -21,7 +21,9 @@ parent: USTC
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://en.ustc.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Gui-Jun Ding; Shuang-Yong Zhou; Min-xin Huang; Shi Pu; Zhen-Biao Yang; Guan-Wen Yuan; Jialiang Shao; Andrea Addazi; Bu-Yao Qu; Shi-Lin Wan; Ratul Mahanta; Bo-Hao Zhang; Amir Subba; Yu Shi; Jiajun Gao; Bheemsehan Gurjar; Yuezhang Tang; Shuo Fang; Xianghui Cao; Srijan Kumar
+p: Ratul Mahanta | PD | https://orcid.org/0000-0002-6010-6961
+p: Amir Subba | PD | https://orcid.org/0000-0002-0126-1419
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gui-Jun Ding; Shuang-Yong Zhou; Min-xin Huang; Shi Pu; Zhen-Biao Yang; Guan-Wen Yuan; Jialiang Shao; Andrea Addazi; Bu-Yao Qu; Shi-Lin Wan; Bo-Hao Zhang; Yu Shi; Jiajun Gao; Bheemsehan Gurjar; Yuezhang Tang; Shuo Fang; Xianghui Cao; Srijan Kumar
 
 #unit BESIII
 parent: USTC
@@ -49,7 +51,8 @@ parent: USTC
 topics: ALICE
 url: https://en.ustc.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaozhi Bai; Pengzhong Lu; Zhenjun Xiong; Ruiyang Zhang; Zheng Liang
+p: Xiaozhi Bai | PGS | https://orcid.org/0009-0009-9085-079X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pengzhong Lu; Zhenjun Xiong; Ruiyang Zhang; Zheng Liang
 
 #unit STAR
 parent: USTC

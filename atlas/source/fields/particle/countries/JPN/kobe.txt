@@ -7,26 +7,34 @@ research: ATLAS, Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON), Theoret
 coverage: limited
 structure: Kobe University — Department of Physics.
 structureUrl: https://www.phys.sci.kobe-u.ac.jp/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kobe University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kobe University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Kobe University
 topics: ATLAS
 url: https://www.phys.sci.kobe-u.ac.jp/
 src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yuji Yamazaki; Hisaya Kurashige; Atsuhiko Ochi; Junpei Maeda; Ryugo Mizuhiki; Satoshi Higashino
+p: Yuji Yamazaki | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/yamazaki_e.html
+p: Junpei Maeda | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/maeda_e.html
+p: Satoshi Higashino | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/higashino_e.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hisaya Kurashige; Atsuhiko Ochi; Ryugo Mizuhiki
 
 #unit Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON)
 parent: Kobe University
 topics: Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON)
 url: https://www.phys.sci.kobe-u.ac.jp/
 src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuo Takeuchi; Kentaro Miuchi; Shigeki Aoki; Hiroshi Ito; Atsumu Suzuki; S.-i. Wada; H. Zhong; S. Aoyama; H. Bambara; Y. Inaba; M. Nishigami; T. Sone; Y. Takagi; K. Kadota
+p: Yasuo Takeuchi | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/takeuchi_e.html
+p: Kentaro Miuchi | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/miuchi_e.html
+p: Hiroshi Ito | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/ito_hiroshi_e.html
+p: Atsumu Suzuki | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/suzuki_e.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shigeki Aoki; S.-i. Wada; H. Zhong; S. Aoyama; H. Bambara; Y. Inaba; M. Nishigami; T. Sone; Y. Takagi; K. Kadota
 
 #unit Theoretical particle physics
 parent: Kobe University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.phys.sci.kobe-u.ac.jp/
 src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Ryusuke Jinno; Shogo Matake; Wataru Chiba; Natsumi Ikeno; Masashi Kawahira
+p: Ryusuke Jinno | PGS | http://www.phys.sci.kobe-u.ac.jp/en/faculty/jinno_e.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shogo Matake; Wataru Chiba; Natsumi Ikeno; Masashi Kawahira
 

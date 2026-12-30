@@ -1,0 +1,55 @@
+@city cdmx | Thành phố México | -99.13, 19.43
+@inst UNAM — Instituto de Física & Instituto de Ciencias Nucleares
+city: cdmx
+type: university
+url: https://www.nucleares.unam.mx/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: UNAM — Instituto de Física & Instituto de Ciencias Nucleares.
+structureUrl: https://www.nucleares.unam.mx/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit ALICE
+parent: UNAM
+topics: ALICE heavy-ion experiment: quark-gluon plasma, QCD, hadron production, detector R&D.
+url: https://www.nucleares.unam.mx/
+src: https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares
+p: Antonio Ortiz | GS | https://orcid.org/0000-0002-4788-7943
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: UNAM
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.nucleares.unam.mx/
+src: https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares
+p: Hayyim Pulido-Hernández | NCS | https://orcid.org/0009-0009-7807-9218
+
+#unit Detector & Accelerator R&D
+parent: UNAM
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.nucleares.unam.mx/
+src: https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares
+p: A. Martín-Ruiz | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-5308-5448
+p: Alejandro Ayala | GS | https://orcid.org/0000-0003-3929-9209
+p: Darío Núñez | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-0295-0053
+p: Javier Rendón | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-0286-741X
+p: José Jorge Medina-Serna | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-2026-1542
+p: Luis F. Urrutia | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9792-7344
+p: R. Martínez von Dossow | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3123-059X
+p: Santiago Bernal-Langarica | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0826-9349
+
+#unit Theoretical particle physics
+parent: UNAM
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.nucleares.unam.mx/
+src: https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares
+p: Alejandro Corichi | GS | https://orcid.org/0000-0001-8196-6066
+p: Dushmanta Sahu | PD | https://orcid.org/0000-0001-8980-1362
+p: E. R. Chávez Lomelí | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-4675-9085
+p: J. Alberto Vázquez | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-7401-0864
+p: Jesús Cruz Rojas | PD | https://orcid.org/0000-0002-5614-0649
+p: Mariana Lira | NCS | https://orcid.org/0000-0002-1825-205X
+p: Pedro Santa Rita | Nghiên cứu viên (Research Scientist) | https://orcid.org/0009-0009-2206-1959
+p: Peter O. Hess | GS | https://orcid.org/0000-0002-2194-7549
+p: Andrés Álvarez | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-9737-3384
+p: Gabriela Garcia-Arroyo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0599-7036
+pp: Chưa rõ chức danh (nguồn không phân loại) | Brenda A. Cervantes-Vergara; E. Andrade; Juan Carlos D’Olivo

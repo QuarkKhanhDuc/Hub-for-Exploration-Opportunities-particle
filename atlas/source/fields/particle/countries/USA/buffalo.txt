@@ -7,7 +7,7 @@ research: CMS, theoretical particle physics.
 coverage: limited
 structure: University at Buffalo — Department of Physics.
 structureUrl: https://www.buffalo.edu/cas/physics.html
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Buffalo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Buffalo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit CMS
 parent: Buffalo
@@ -21,5 +21,6 @@ parent: Buffalo
 topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
 url: https://www.buffalo.edu/cas/physics.html
 src: https://inspirehep.net/literature?q=aff%20%22Buffalo%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Dejan Stojkovic; Ciaran Williams; Amartya Sengupta
+p: Dejan Stojkovic | GS | https://arts-sciences.buffalo.edu/physics.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ciaran Williams; Amartya Sengupta
 

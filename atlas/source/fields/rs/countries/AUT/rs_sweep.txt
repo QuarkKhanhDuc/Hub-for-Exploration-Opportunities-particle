@@ -1,0 +1,58 @@
+// Wave 1 RS Europe sweep (2026-12-30): AUT
+
+@city graz | Graz | 15.44, 47.07
+
+@inst BOKU University — Institute of Geomatics (IGEO)
+city: wien
+type: university
+url: https://boku.ac.at/en/oekb/igeo/staff
+research: Viễn thám, quang trắc, quét laser (LiDAR), khảo sát vệ tinh cho quản lý rừng, nông nghiệp, sinh thái và tài nguyên đất.
+coverage: full
+structure: Viện Địa tin học (Institute of Geomatics) thuộc Khoa Quản lý Hệ sinh thái, Khí hậu và Đa dạng sinh học, Đại học BOKU Vienna.
+structureUrl: https://boku.ac.at/en/oekb/igeo/staff
+scope: Đã rà soát danh bạ staff chính thức (30/12/2026); chỉ giữ giáo sư, phó giáo sư, trợ lý giáo sư, nhà khoa học cao cấp, giảng viên cao cấp và nghiên cứu viên tiến sĩ (loại nghiên cứu sinh M.Sc./B.Sc., kỹ thuật viên và hành chính).
+
+#unit Institute of Geomatics
+kind: Viện nghiên cứu & khoa
+parent: BOKU University
+topics: Viễn thám quang học và siêu phổ, LiDAR, đo ảnh, giám sát rừng, nông nghiệp chính xác và địa tin học.
+url: https://boku.ac.at/en/oekb/igeo/staff
+src: https://boku.ac.at/en/oekb/igeo/staff
+tags: optical_hyperspectral; lidar_photogrammetry; land_forest_urban; gnss_geodesy_gis
+p: Fabian Faßnacht | GD | https://boku.ac.at/en/oekb/igeo/staff
+p: Markus Immitzer | NCV | https://boku.ac.at/en/oekb/igeo/staff
+p: Reuma Arav | TrGS | https://boku.ac.at/en/oekb/igeo/staff
+p: Jan Erik Arndt | GV | https://boku.ac.at/en/oekb/igeo/staff
+p: Thomas Bauer | GV | https://boku.ac.at/en/oekb/igeo/staff
+p: Ardalan Daryaei | NCV | https://boku.ac.at/en/oekb/igeo/staff
+p: Adam Irwansyah Fauzi | NCV | https://boku.ac.at/en/oekb/igeo/staff
+p: Olli Petteri Ihalainen | NCV | https://boku.ac.at/en/oekb/igeo/staff
+p: Eva-Maria Morscher-Unger | GV | https://boku.ac.at/en/oekb/igeo/staff
+p: Francesco Vuolo | NCV | https://boku.ac.at/en/oekb/igeo/staff
+p: Karin Dollinger | NCV | https://boku.ac.at/en/oekb/igeo/staff
+
+@inst Graz University of Technology (TU Graz) — Institute of Geodesy (IFG)
+city: graz
+type: university
+url: https://www.tugraz.at/institute/ifg/team
+research: Trắc địa vệ tinh, trường trọng lực (GRACE/GOCE), dẫn đường GNSS, viễn thám băng quyển và khoa học thông tin địa lý (GIScience).
+coverage: full
+structure: Viện Trắc địa (IFG) thuộc Khoa Toán, Vật lý và Trắc địa, TU Graz.
+structureUrl: https://www.tugraz.at/institute/ifg/team
+scope: Đã rà soát danh bạ team chính thức (30/12/2026); chỉ giữ giáo sư, phó/trợ lý giáo sư và nhà khoa học tiến sĩ đang hoạt động (loại giáo sư nghỉ hưu i.R., nghiên cứu sinh M.Sc./B.Sc. và hành chính).
+
+#unit Satellite Geodesy, Remote Sensing & GIScience
+kind: Viện nghiên cứu
+parent: Graz University of Technology
+topics: Trắc địa vệ tinh, trường trọng lực, GNSS, viễn thám sông băng và băng quyển, GIScience.
+url: https://www.tugraz.at/institute/ifg/team
+src: https://www.tugraz.at/institute/ifg/team
+tags: gnss_geodesy_gis; water_ocean_cryo_eo; sar_microwave
+p: Philipp Berglez | GS | https://www.tugraz.at/institute/ifg/team
+p: Tobias Bolch | GS | https://www.tugraz.at/institute/ifg/team
+p: Torsten Mayer-Gürr | GS | https://www.tugraz.at/institute/ifg/team
+p: Eva Maria Buchmayer | TrGS | https://www.tugraz.at/institute/ifg/team
+p: Sandro Krauß | TrGS | https://www.tugraz.at/institute/ifg/team
+p: Ivan Majic | TrGS | https://www.tugraz.at/institute/ifg/team
+p: Peter Bauer | NCV | https://www.tugraz.at/institute/ifg/team
+p: Zexian Huang | PD | https://www.tugraz.at/institute/ifg/team

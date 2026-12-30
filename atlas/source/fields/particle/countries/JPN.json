@@ -389,7 +389,7 @@
      "coverage": "limited",
      "structure": "Hokkaido University — Department of Physics.",
      "structureUrl": "https://www.sci.hokudai.ac.jp/en",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hokkaido University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hokkaido University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Theoretical particle physics",
@@ -401,13 +401,23 @@
         "people": [
          {
           "name": "Tatsuo Kobayashi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Hokkaido%20University%22"
+          "role": "Giáo sư",
+          "url": "https://particle-lab.sci.hokudai.ac.jp/member/kobayashi/"
          },
          {
           "name": "Osamu Seto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Hokkaido%20University%22"
+          "role": "Giáo sư",
+          "url": "https://particle-lab.sci.hokudai.ac.jp/member/seto-osamu/"
+         },
+         {
+          "name": "Arindam Das",
+          "role": "Nghiên cứu viên",
+          "url": "https://particle-lab.sci.hokudai.ac.jp/member/das-arindam/"
+         },
+         {
+          "name": "Sotaro Sugishita",
+          "role": "Giáo sư",
+          "url": "https://particle-lab.sci.hokudai.ac.jp/member/sugishita-sotaro/"
          },
          {
           "name": "Tomoyasu Kori",
@@ -426,16 +436,6 @@
          },
          {
           "name": "Haruki Uchida",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Hokkaido%20University%22"
-         },
-         {
-          "name": "Arindam Das",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Hokkaido%20University%22"
-         },
-         {
-          "name": "Sotaro Sugishita",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Hokkaido%20University%22"
          },
@@ -500,7 +500,7 @@
      "coverage": "limited",
      "structure": "Institute for Cosmic Ray Research (ICRR), University of Tokyo — incl. Kamioka Observatory.",
      "structureUrl": "https://www.icrr.u-tokyo.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation ICRR (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation ICRR (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Super-Kamiokande / Hyper-Kamiokande (Kamioka Observatory)",
@@ -512,26 +512,31 @@
         "people": [
          {
           "name": "Masayuki Nakahata",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "M. Shiozawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/about/member/"
          },
          {
           "name": "Yoshinari Hayato",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/graduate/teacher/#teacher_hayato"
          },
          {
           "name": "Shigetaka Moriyama",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/graduate/teacher/#teacher_moriyama"
          },
          {
           "name": "Hiroyuki Sekiya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/graduate/teacher/#teacher_sekiya"
+         },
+         {
+          "name": "Atsushi Takeda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/about/member/"
+         },
+         {
+          "name": "M. Shiozawa",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
          },
@@ -607,11 +612,6 @@
          },
          {
           "name": "K. Okumura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "Atsushi Takeda",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
          },
@@ -758,32 +758,32 @@
        "researchers": {
         "people": [
          {
+          "name": "Yoshino Kaminaga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/about/member/"
+         },
+         {
+          "name": "Kotaro Otsuzuki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/about/member/"
+         },
+         {
+          "name": "Masashi Yoshida",
+          "role": "Nghiên cứu viên",
+          "url": "https://www-sk.icrr.u-tokyo.ac.jp/en/about/member/"
+         },
+         {
+          "name": "Tianyu Zhu",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7774en.html"
+         },
+         {
           "name": "Kai Martens",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
          },
          {
-          "name": "Yoshino Kaminaga",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
           "name": "Caio Takanori Oba Ishikawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "Kotaro Otsuzuki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "Masashi Yoshida",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "Tianyu Zhu",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
          },
@@ -811,8 +811,13 @@
         "people": [
          {
           "name": "Masahiro Ibe",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
+          "role": "Giáo sư",
+          "url": "https://www.icrr.u-tokyo.ac.jp/en/faculty_members/%e4%bc%8a%e9%83%a8-%e6%98%8c%e5%ae%8f-2/"
+         },
+         {
+          "name": "Shinji Mukohyama",
+          "role": "Giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~shinji.mukohyama/index.html"
          },
          {
           "name": "Satoshi Shirai",
@@ -821,11 +826,6 @@
          },
          {
           "name": "Keisuke Harigaya",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
-         },
-         {
-          "name": "Shinji Mukohyama",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22ICRR%22"
          },
@@ -894,7 +894,7 @@
      "coverage": "limited",
      "structure": "Kavli Institute for the Physics and Mathematics of the Universe (Kavli IPMU), University of Tokyo.",
      "structureUrl": "https://www.ipmu.jp/en",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kavli IPMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kavli IPMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Theoretical particle physics",
@@ -904,6 +904,26 @@
        "url": "https://www.ipmu.jp/en",
        "researchers": {
         "people": [
+         {
+          "name": "Masahiro Ibe",
+          "role": "Giáo sư",
+          "url": "https://www.icrr.u-tokyo.ac.jp/en/faculty_members/%e4%bc%8a%e9%83%a8-%e6%98%8c%e5%ae%8f-2/"
+         },
+         {
+          "name": "Shigeki Matsumoto",
+          "role": "Giáo sư",
+          "url": "https://db.ipmu.jp/member/personal/227en.html"
+         },
+         {
+          "name": "Anamaria Hell",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7380en.html"
+         },
+         {
+          "name": "Jia Liu",
+          "role": "Phó giáo sư",
+          "url": "https://db.ipmu.jp/member/personal/3152en.html"
+         },
          {
           "name": "Hitoshi Murayama",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
@@ -916,11 +936,6 @@
          },
          {
           "name": "Fuminobu Takahashi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
-         },
-         {
-          "name": "Masahiro Ibe",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
          },
@@ -960,11 +975,6 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
          },
          {
-          "name": "Shigeki Matsumoto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
-         },
-         {
           "name": "Tadashi Takayanagi",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
@@ -976,11 +986,6 @@
          },
          {
           "name": "Jie Sheng",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
-         },
-         {
-          "name": "Anamaria Hell",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
          },
@@ -1031,11 +1036,6 @@
          },
          {
           "name": "Yasunori Nomura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
-         },
-         {
-          "name": "Jia Liu",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22"
          }
@@ -1432,7 +1432,7 @@
      "coverage": "limited",
      "structure": "KEK — High Energy Accelerator Research Organization.",
      "structureUrl": "https://www.kek.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation KEK (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation KEK (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Theoretical particle physics",
@@ -1442,6 +1442,11 @@
        "url": "https://www.kek.jp/en/",
        "researchers": {
         "people": [
+         {
+          "name": "Shunzo Kumano",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4884-1880"
+         },
          {
           "name": "Toshiaki Kaneko",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
@@ -1483,11 +1488,6 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
          {
-          "name": "Shunzo Kumano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
           "name": "Muping Chen",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
@@ -1510,12 +1510,12 @@
        "researchers": {
         "people": [
          {
-          "name": "Masashi Otani",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
+          "name": "Shinji Ogawa",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0009-0008-9571-2110"
          },
          {
-          "name": "Shinji Ogawa",
+          "name": "Masashi Otani",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -1552,6 +1552,46 @@
        "researchers": {
         "people": [
          {
+          "name": "Yoichi Ikegami",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7287-6579"
+         },
+         {
+          "name": "Yuki Sue",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-2430-8707"
+         },
+         {
+          "name": "Makoto Tomoto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4603-2070"
+         },
+         {
+          "name": "Yosuke Takubo",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3143-8510"
+         },
+         {
+          "name": "Yasuhiro Makida",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3638-9970"
+         },
+         {
+          "name": "Soshi Tsuno",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2055-4364"
+         },
+         {
+          "name": "Yoshinobu Unno",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4170-8537"
+         },
+         {
+          "name": "Akira Yamamoto",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0002-5351-5169"
+         },
+         {
           "name": "Masato Aoki",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
@@ -1563,11 +1603,6 @@
          },
          {
           "name": "Kazunori Hanagaki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Yoichi Ikegami",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -1607,17 +1642,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
          {
-          "name": "Yuki Sue",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
           "name": "Manabu Togawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Makoto Tomoto",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -1638,31 +1663,6 @@
          },
          {
           "name": "Yohei Yamaguchi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Yosuke Takubo",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Yasuhiro Makida",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Soshi Tsuno",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Yoshinobu Unno",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Akira Yamamoto",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -1688,6 +1688,11 @@
        "url": "https://www.kek.jp/en/",
        "researchers": {
         "people": [
+         {
+          "name": "Volodymyr Takhistov",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2647-3431"
+         },
          {
           "name": "Y. Fujii",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
@@ -1735,11 +1740,6 @@
          },
          {
           "name": "Takyua Hasegawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
-         },
-         {
-          "name": "Volodymyr Takhistov",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -1905,12 +1905,12 @@
        "researchers": {
         "people": [
          {
-          "name": "Shin'ya Sawada",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
+          "name": "Kyoichiro Ozawa",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-6753-9284"
          },
          {
-          "name": "Kyoichiro Ozawa",
+          "name": "Shin'ya Sawada",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22KEK%22"
          },
@@ -2282,7 +2282,7 @@
      "coverage": "limited",
      "structure": "Kobe University — Department of Physics.",
      "structureUrl": "https://www.phys.sci.kobe-u.ac.jp/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kobe University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kobe University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "ATLAS",
@@ -2294,8 +2294,18 @@
         "people": [
          {
           "name": "Yuji Yamazaki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/yamazaki_e.html"
+         },
+         {
+          "name": "Junpei Maeda",
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/maeda_e.html"
+         },
+         {
+          "name": "Satoshi Higashino",
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/higashino_e.html"
          },
          {
           "name": "Hisaya Kurashige",
@@ -2308,17 +2318,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
          },
          {
-          "name": "Junpei Maeda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
-         },
-         {
           "name": "Ryugo Mizuhiki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
-         },
-         {
-          "name": "Satoshi Higashino",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
          }
@@ -2341,26 +2341,26 @@
         "people": [
          {
           "name": "Yasuo Takeuchi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/takeuchi_e.html"
          },
          {
           "name": "Kentaro Miuchi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
-         },
-         {
-          "name": "Shigeki Aoki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/miuchi_e.html"
          },
          {
           "name": "Hiroshi Ito",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/ito_hiroshi_e.html"
          },
          {
           "name": "Atsumu Suzuki",
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/suzuki_e.html"
+         },
+         {
+          "name": "Shigeki Aoki",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
          },
@@ -2428,8 +2428,8 @@
         "people": [
          {
           "name": "Ryusuke Jinno",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22"
+          "role": "Phó giáo sư",
+          "url": "http://www.phys.sci.kobe-u.ac.jp/en/faculty/jinno_e.html"
          },
          {
           "name": "Shogo Matake",
@@ -2482,7 +2482,7 @@
      "coverage": "limited",
      "structure": "Kyoto University — Division of Physics and Astronomy.",
      "structureUrl": "https://www.scphys.kyoto-u.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyoto University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyoto University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Neutrino physics (T2K, Super-K/Hyper-K)",
@@ -2494,16 +2494,21 @@
         "people": [
          {
           "name": "Tsuyoshi Nakaya",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
-         },
-         {
-          "name": "R.A. Wendell",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3040-4674"
          },
          {
           "name": "Tatsuya Kikawa",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-3326-1584"
+         },
+         {
+          "name": "Jake McKean",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0005-6100-6195"
+         },
+         {
+          "name": "R.A. Wendell",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
          },
@@ -2529,11 +2534,6 @@
          },
          {
           "name": "K. Indo",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
-         },
-         {
-          "name": "Jake McKean",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
          },
@@ -2621,8 +2621,8 @@
         "people": [
          {
           "name": "Shion Chen",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7987-9764"
          },
          {
           "name": "Chihiro Kawamoto",
@@ -2705,16 +2705,31 @@
         "people": [
          {
           "name": "Takahiro Tanaka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
+          "role": "Giáo sư",
+          "url": "https://www-tap.scphys.kyoto-u.ac.jp/intro/members-e.php"
          },
          {
-          "name": "Shigeki Sugimoto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
+          "name": "Hidetoshi Omiya",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www-tap.scphys.kyoto-u.ac.jp/intro/members-e.php"
          },
          {
           "name": "Kenichiro Hashimoto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4651-4077"
+         },
+         {
+          "name": "Satsuki Nishimura",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9525-8589"
+         },
+         {
+          "name": "Norihiro Tanahashi",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7539-7637"
+         },
+         {
+          "name": "Shigeki Sugimoto",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
          },
@@ -2749,22 +2764,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
          },
          {
-          "name": "Hidetoshi Omiya",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
-         },
-         {
           "name": "Masaki Tezuka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
-         },
-         {
-          "name": "Satsuki Nishimura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
-         },
-         {
-          "name": "Norihiro Tanahashi",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22"
          }
@@ -2788,7 +2788,7 @@
      "coverage": "limited",
      "structure": "Yukawa Institute for Theoretical Physics (YITP), Kyoto University.",
      "structureUrl": "https://www.yukawa.kyoto-u.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation YITP (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation YITP (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Theoretical particle physics",
@@ -2799,24 +2799,124 @@
        "researchers": {
         "people": [
          {
-          "name": "Sinya Aoki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
           "name": "Tadashi Takayanagi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
+          "role": "Giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
          },
          {
           "name": "Ryuichiro Kitano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
+          "role": "Giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Takahiro Tanaka",
+          "role": "Giáo sư",
+          "url": "https://www-tap.scphys.kyoto-u.ac.jp/intro/members-e.php"
+         },
+         {
+          "name": "Yoshimasa Hidaka",
+          "role": "Giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Yu Nakayama",
+          "role": "Giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Etsuko Itou",
+          "role": "Phó giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Masakiyo Kitazawa",
+          "role": "Giảng viên",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Kenya Tasuki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Kotaro Shinmyo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Toshiki Onagi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Vikramaditya Mondal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Kohei Fujikura",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Yuya Tanizaki",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Seiji Terashima",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Yuri Michinobu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Tatsuya Wada",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Ryoto Takai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Ryota Maeda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.yukawa.kyoto-u.ac.jp/~cgpqi/en/member/"
+         },
+         {
+          "name": "Sinya Aoki",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8515-4388"
          },
          {
           "name": "Masaki Shigemori",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0079-5862"
+         },
+         {
+          "name": "Shinji Hirano",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9666-5135"
+         },
+         {
+          "name": "Akihiro Miyata",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0001-8344-5061"
+         },
+         {
+          "name": "Pawel Caputa",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2630-2114"
+         },
+         {
+          "name": "Hiromasa Watanabe",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-1515-1277"
          },
          {
           "name": "Norihiro Iizuka",
@@ -2829,57 +2929,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
          {
-          "name": "Takahiro Tanaka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Yoshimasa Hidaka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Shinji Hirano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Yu Nakayama",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Etsuko Itou",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Masakiyo Kitazawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Kenya Tasuki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Akihiro Miyata",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
           "name": "Kento Asai",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Kotaro Shinmyo",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Toshiki Onagi",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
@@ -2889,27 +2939,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
          {
-          "name": "Vikramaditya Mondal",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Kohei Fujikura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Yuya Tanizaki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
           "name": "Jonathan Harper",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Seiji Terashima",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
@@ -2944,37 +2974,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
          {
-          "name": "Pawel Caputa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
           "name": "Naoki Yamatsu",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Yuri Michinobu",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Tatsuya Wada",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Ryoto Takai",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Ryota Maeda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
-         },
-         {
-          "name": "Hiromasa Watanabe",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22YITP%22"
          },
@@ -3204,7 +3204,7 @@
      "coverage": "limited",
      "structure": "Nagoya University — Department of Physics, KMI và ISEE.",
      "structureUrl": "https://www.phys.nagoya-u.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nagoya University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nagoya University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "ATLAS",
@@ -3215,12 +3215,27 @@
        "researchers": {
         "people": [
          {
-          "name": "Yasuyuki Horii",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "name": "Makoto Tomoto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4603-2070"
          },
          {
-          "name": "Makoto Tomoto",
+          "name": "Daisuke Hashimoto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-6650-1305"
+         },
+         {
+          "name": "Shota Izumiyama",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-0808-8022"
+         },
+         {
+          "name": "Arisa Wada",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-4460-2225"
+         },
+         {
+          "name": "Yasuyuki Horii",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
@@ -3230,22 +3245,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
          {
-          "name": "Daisuke Hashimoto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
-         },
-         {
-          "name": "Shota Izumiyama",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
-         },
-         {
           "name": "Yuya Osumi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
-         },
-         {
-          "name": "Arisa Wada",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
@@ -3304,12 +3304,17 @@
        "researchers": {
         "people": [
          {
-          "name": "Toshiyuki Nakano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "name": "Osamu Sato",
+          "role": "Giảng viên (chưa xác nhận hướng dẫn TS)",
+          "url": "https://orcid.org/0000-0002-6307-7019"
          },
          {
-          "name": "Osamu Sato",
+          "name": "Tsuyoshi Kawahara",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-0840-5464"
+         },
+         {
+          "name": "Toshiyuki Nakano",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
@@ -3325,11 +3330,6 @@
          },
          {
           "name": "Saya Yamamoto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
-         },
-         {
-          "name": "Tsuyoshi Kawahara",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
@@ -3356,12 +3356,12 @@
        "researchers": {
         "people": [
          {
-          "name": "Yoshitaka Itow",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "name": "Hiroaki Menjo",
+          "role": "Trợ lý giáo sư",
+          "url": "https://profs.provost.nagoya-u.ac.jp/view/html/100001120_en.html"
          },
          {
-          "name": "Hiroaki Menjo",
+          "name": "Yoshitaka Itow",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          },
@@ -3389,18 +3389,23 @@
         "people": [
          {
           "name": "Junji Hisano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0921-8757"
          },
          {
           "name": "Teppei Kitahara",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-4847-9511"
          },
          {
           "name": "Masaki Shigemori",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0079-5862"
+         },
+         {
+          "name": "Marcel R.R. Hughes",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5484-8929"
          },
          {
           "name": "Tetsuyuki Muramatsu",
@@ -3434,11 +3439,6 @@
          },
          {
           "name": "Yasuhiro Yamaguchi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
-         },
-         {
-          "name": "Marcel R.R. Hughes",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22"
          }
@@ -4282,7 +4282,7 @@
      "coverage": "limited",
      "structure": "RIKEN — Nishina Center for Accelerator-Based Science, iTHEMS và RIKEN BNL Research Center.",
      "structureUrl": "https://www.riken.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation RIKEN (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation RIKEN (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR)",
@@ -4294,13 +4294,28 @@
         "people": [
          {
           "name": "Yuji Goto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-2973-7458"
          },
          {
           "name": "Itaru Nakagawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-7408-6204"
+         },
+         {
+          "name": "Genki Nukazuka",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0002-4327-9676"
+         },
+         {
+          "name": "Satoshi Yokkaichi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2336-3878"
+         },
+         {
+          "name": "Takashi Hachiya",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0001-7544-0156"
          },
          {
           "name": "Y. Akiba",
@@ -4329,11 +4344,6 @@
          },
          {
           "name": "Kaito Watanabe",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Genki Nukazuka",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4453,16 +4463,6 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
-          "name": "Satoshi Yokkaichi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Takashi Hachiya",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
           "name": "Y.L. Yamaguchi",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
@@ -4510,6 +4510,81 @@
        "researchers": {
         "people": [
          {
+          "name": "Shuntaro Aoki",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/shuntaro-aoki"
+         },
+         {
+          "name": "Yasunori Nomura",
+          "role": "Nghiên cứu viên",
+          "url": "https://ithems.riken.jp/en/members/yasunori-nomura"
+         },
+         {
+          "name": "Yoshimasa Hidaka",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7534-6418"
+         },
+         {
+          "name": "Masazumi Honda",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-6935-5609"
+         },
+         {
+          "name": "Etsuko Itou",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-9951-3468"
+         },
+         {
+          "name": "Lingxiao Wang",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3757-3403"
+         },
+         {
+          "name": "Kanato Goto",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-7269-9023"
+         },
+         {
+          "name": "Kei Iida",
+          "role": "Giảng viên (chưa xác nhận hướng dẫn TS)",
+          "url": "https://orcid.org/0000-0001-7130-8705"
+         },
+         {
+          "name": "Okuto Morikawa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0044-4491"
+         },
+         {
+          "name": "Osamu Fukushima",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0001-7205-5324"
+         },
+         {
+          "name": "Kazuya Mameda",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-0103-0239"
+         },
+         {
+          "name": "Hidetoshi Taya",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0013-2447"
+         },
+         {
+          "name": "Kai Murai",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-2879-1724"
+         },
+         {
+          "name": "Tianyin Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3484-1268"
+         },
+         {
+          "name": "Tomona Kinugawa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-8865-2753"
+         },
+         {
           "name": "Tetsuo Hatsuda",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
@@ -4530,22 +4605,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
-          "name": "Yoshimasa Hidaka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Masazumi Honda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
           "name": "Takumi Doi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Etsuko Itou",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4556,16 +4616,6 @@
          },
          {
           "name": "Yang-yang Tan",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Lingxiao Wang",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Kanato Goto",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4590,22 +4640,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
-          "name": "Kei Iida",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
           "name": "Kotaro Murakami",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
           "name": "Qianteng Zhu",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Shuntaro Aoki",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4635,32 +4675,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
-          "name": "Okuto Morikawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Osamu Fukushima",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Kazuya Mameda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
           "name": "Gergely Fejős",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
           "name": "Jan Schütte-Engel",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Hidetoshi Taya",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4681,11 +4701,6 @@
          },
          {
           "name": "Toshifumi Noumi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Kai Murai",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4720,27 +4735,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
-          "name": "Yasunori Nomura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Tianyin Li",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
           "name": "Álvaro Pastor-Gutiérrez",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
           "name": "Wei-Hsiang Shao",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Tomona Kinugawa",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -4767,17 +4767,17 @@
        "researchers": {
         "people": [
          {
+          "name": "Yue Ma",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8412-8308"
+         },
+         {
           "name": "Yoki Aramaki",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
          {
           "name": "Shunnosuke Nagafusa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
-         },
-         {
-          "name": "Yue Ma",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22RIKEN%22"
          },
@@ -5124,7 +5124,7 @@
      "coverage": "limited",
      "structure": "Tohoku University — Department of Physics và Research Center for Neutrino Science.",
      "structureUrl": "https://www.phys.tohoku.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tohoku University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tohoku University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Hadron và hypernuclear physics (J-PARC E-experiments)",
@@ -5135,12 +5135,17 @@
        "researchers": {
         "people": [
          {
-          "name": "Hirokazu Tamura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "name": "Koji Miwa",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6888-8518"
          },
          {
-          "name": "Koji Miwa",
+          "name": "Shoichi Sasaki",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-7462-978X"
+         },
+         {
+          "name": "Hirokazu Tamura",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
@@ -5230,11 +5235,6 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
          {
-          "name": "Shoichi Sasaki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
           "name": "M. Tsuruta",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
@@ -5257,17 +5257,27 @@
        "researchers": {
         "people": [
          {
+          "name": "William F. McDonough",
+          "role": "Giáo sư",
+          "url": "https://tohoku.elsevierpure.com/en/persons/william-francis-mc-donough"
+         },
+         {
+          "name": "Yosuke Ashida",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-4136-2086"
+         },
+         {
+          "name": "Kairo Toho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-3245-1418"
+         },
+         {
           "name": "Atsuko K. Ichikawa",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
          {
           "name": "Kazuto Nakamura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
-          "name": "Yosuke Ashida",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
@@ -5307,17 +5317,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
          {
-          "name": "Kairo Toho",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
           "name": "Misaki Hosoya",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
-          "name": "William F. McDonough",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
@@ -5350,33 +5350,48 @@
         "people": [
          {
           "name": "Fuminobu Takahashi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5989-2045"
          },
          {
           "name": "Yukinari Sumino",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1921-8889"
          },
          {
           "name": "Kazunori Nakayama",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-0187-6939"
          },
          {
           "name": "Kazuya Yonekura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-0198-6540"
          },
          {
           "name": "Masaki Yamada",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-1110-4740"
          },
          {
           "name": "Kai Murai",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-2879-1724"
+         },
+         {
+          "name": "Naoya Kitajima",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-9036-1605"
+         },
+         {
+          "name": "Junseok Lee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-7434-2972"
+         },
+         {
+          "name": "Tsubasa Sugeno",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-3950-2067"
          },
          {
           "name": "Kensuke Akita",
@@ -5394,17 +5409,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
          {
-          "name": "Naoya Kitajima",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
           "name": "Kamil Mudrunka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
-          "name": "Junseok Lee",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
@@ -5415,11 +5420,6 @@
          },
          {
           "name": "Juntaro Wada",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
-         },
-         {
-          "name": "Tsubasa Sugeno",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22"
          },
@@ -5580,7 +5580,7 @@
      "coverage": "limited",
      "structure": "Rikkyo University — Department of Physics.",
      "structureUrl": "https://english.rikkyo.ac.jp/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rikkyo University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rikkyo University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "Spin physics (PHENIX, sPHENIX)",
@@ -5591,17 +5591,17 @@
        "researchers": {
         "people": [
          {
+          "name": "Tomohiro Harada",
+          "role": "Nghiên cứu viên",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
+         },
+         {
           "name": "Kazuya Kurita",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
          },
          {
           "name": "Jiro Murata",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
-         },
-         {
-          "name": "Tomohiro Harada",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
          },
@@ -5664,28 +5664,28 @@
         "people": [
          {
           "name": "Yasuyuki Hatsuda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
          },
          {
           "name": "Tomonori Ugajin",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
          },
          {
           "name": "Takato Mori",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
          },
          {
           "name": "Yasutaka Koga",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
+          "role": "Nghiên cứu viên",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
          },
          {
           "name": "Tomohito Shiga",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Rikkyo%20University%22"
+          "role": "Nghiên cứu sinh",
+          "url": "https://www2.rikkyo.ac.jp/grp/itp/en/en_member.html"
          }
         ],
         "external": [],
@@ -5973,7 +5973,7 @@
      "coverage": "limited",
      "structure": "University of Tokyo — Department of Physics và ICEPP.",
      "structureUrl": "https://www.icepp.s.u-tokyo.ac.jp/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "ATLAS (ICEPP)",
@@ -5983,6 +5983,66 @@
        "url": "https://www.icepp.s.u-tokyo.ac.jp/en/",
        "researchers": {
         "people": [
+         {
+          "name": "Yasuyuki Okumura",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-7613-5572"
+         },
+         {
+          "name": "Masaya Ishino",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7185-1334"
+         },
+         {
+          "name": "Yuichiro Hayashi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9870-0053"
+         },
+         {
+          "name": "Toshinori Mori",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5907-7091"
+         },
+         {
+          "name": "Yutaro Iiyama",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-8297-5930"
+         },
+         {
+          "name": "Tomoya Iizawa",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0001-5312-4865"
+         },
+         {
+          "name": "Toshiaki Kaji",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6532-7501"
+         },
+         {
+          "name": "Shota Kondo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-8924-2486"
+         },
+         {
+          "name": "Airu Makita",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-0158-5081"
+         },
+         {
+          "name": "Yoshifumi Narukawa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-7726-8983"
+         },
+         {
+          "name": "Ryu Sawada",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2226-9874"
+         },
+         {
+          "name": "Aoto Tanaka",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9166-7083"
+         },
          {
           "name": "Shoji Asai",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
@@ -5999,32 +6059,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Yasuyuki Okumura",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Masaya Ishino",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Tomoyuki Saito",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Yuichiro Hayashi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Kohei Yorita",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Toshinori Mori",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6044,37 +6084,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Yutaro Iiyama",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Tomoya Iizawa",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Wonho Jang",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Toshiaki Kaji",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Sayuka Kita",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Shota Kondo",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Airu Makita",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6085,11 +6100,6 @@
          },
          {
           "name": "Ren Nagasaka",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Yoshifumi Narukawa",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6105,16 +6115,6 @@
          },
          {
           "name": "Masahiko Saito",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Ryu Sawada",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Aoto Tanaka",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6196,17 +6196,22 @@
        "researchers": {
         "people": [
          {
-          "name": "Toshiyuki Iwamoto",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Wataru Ootani",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4939-1850"
          },
          {
           "name": "Hiroyuki A. Torii",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0009-0000-7200-4017"
+         },
+         {
+          "name": "Sei Ban",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-0869-2243"
+         },
+         {
+          "name": "Toshiyuki Iwamoto",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6217,11 +6222,6 @@
          },
          {
           "name": "Meng Lyu",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Sei Ban",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6391,8 +6391,8 @@
         "people": [
          {
           "name": "Taku Gunji",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6769-599X"
          },
          {
           "name": "Hitoshi Baba",
@@ -6459,6 +6459,41 @@
        "researchers": {
         "people": [
          {
+          "name": "Anamaria Hell",
+          "role": "Nghiên cứu sau tiến sĩ (Project Researcher)",
+          "url": "https://db.ipmu.jp/member/personal/7380en.html"
+         },
+         {
+          "name": "Natsumi Nagata",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0002-3075-3500"
+         },
+         {
+          "name": "Lingxiao Wang",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-3757-3403"
+         },
+         {
+          "name": "Josuke Minamiguchi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-6753-9971"
+         },
+         {
+          "name": "Tsuyoshi Okubo",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-4334-7293"
+         },
+         {
+          "name": "Lento Nagano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4515-2115"
+         },
+         {
+          "name": "Shinichiro Akiyama",
+          "role": "Trợ lý giáo sư (Jokyo / Assistant Professor)",
+          "url": "https://orcid.org/0000-0003-1415-5620"
+         },
+         {
           "name": "Takeo Moroi",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
@@ -6474,22 +6509,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Natsumi Nagata",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Yang-yang Tan",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Lingxiao Wang",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Anamaria Hell",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6509,22 +6529,12 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Josuke Minamiguchi",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Kensuke Akita",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
           "name": "Hajime Fukuda",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Tsuyoshi Okubo",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
@@ -6544,17 +6554,7 @@
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          },
          {
-          "name": "Lento Nagano",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
           "name": "Fumika Suzuki",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
-         },
-         {
-          "name": "Shinichiro Akiyama",
           "role": "Chưa rõ chức danh (nguồn không phân loại)",
           "url": "https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22"
          }
@@ -6578,7 +6578,7 @@
      "coverage": "limited",
      "structure": "Waseda University — Research Institute for Science and Engineering.",
      "structureUrl": "https://www.waseda.jp/top/en/",
-     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Waseda University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Waseda University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).",
      "units": [
       {
        "name": "ATLAS và TH",
@@ -6590,8 +6590,8 @@
         "people": [
          {
           "name": "Kohei Yorita",
-          "role": "Chưa rõ chức danh (nguồn không phân loại)",
-          "url": "https://inspirehep.net/literature?q=aff%20%22Waseda%20University%22"
+          "role": "Giáo sư",
+          "url": "https://www.ase.sci.waseda.ac.jp/english/departments/physics.php"
          },
          {
           "name": "Daiya Akiyama",

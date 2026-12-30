@@ -1,0 +1,50 @@
+@city hsinchu | Hsinchu | 120.97, 24.8
+@inst National Tsing Hua University (NTHU) — Department of Physics
+city: hsinchu
+type: university
+url: https://phys.site.nthu.edu.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Tsing Hua University (NTHU) — Department of Physics.
+structureUrl: https://phys.site.nthu.edu.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Flavour & Precision Physics (Belle II, BESIII, NA62, Muon g-2)
+parent: National Tsing Hua University (NTHU)
+topics: Flavour physics, CP violation, Belle II, BESIII, kaon/muon rare decays & precision measurements.
+url: https://phys.site.nthu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics
+p: Kingman Cheung | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2176-4053
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: National Tsing Hua University (NTHU)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://phys.site.nthu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics
+p: Fei-Tung Chung | NCS | https://orcid.org/0009-0006-5247-3215
+p: Wanyon Hsiao | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-2243-2035
+
+#unit Detector & Accelerator R&D
+parent: National Tsing Hua University (NTHU)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://phys.site.nthu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics
+p: Shu-Wei Yeh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-8413-1795
+
+#unit Theoretical particle physics
+parent: National Tsing Hua University (NTHU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://phys.site.nthu.edu.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Tsing%20Hua%20University%20physics
+p: Albert K. H. Kong | GS | https://orcid.org/0000-0002-5105-344X
+p: Kuo-Chuan Pan | PGS | https://orcid.org/0000-0002-1473-9880
+p: Norihiro Iizuka | PGS | https://orcid.org/0000-0002-4594-5927
+p: Po-Yao Chang | PGS | https://orcid.org/0000-0002-3017-068X
+p: Priyanka Sarmah | PD | https://orcid.org/0000-0002-1696-0765
+p: Soojin Lee | PD | https://orcid.org/0000-0003-2255-3709
+p: Yen-Chieh Huang | GS | https://orcid.org/0000-0001-8637-1299
+p: Yu-Chiung Lin | PD | https://orcid.org/0000-0003-4939-1404
+p: A. Arhrib | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5619-7189
+p: Chih-Ying Lien | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-6535-3474
+p: Siye Wu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3467-6768
+pp: Chưa rõ chức danh (nguồn không phân loại) | Abdesslam Arhrib

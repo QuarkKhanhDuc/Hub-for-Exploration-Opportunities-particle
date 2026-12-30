@@ -1,0 +1,33 @@
+// Wave 7 RS LATAM sweep (2026-12-30): ARG (new country)
+
+@city cordoba | Córdoba | -64.19, -31.42
+
+@inst CONAE / UNC — Instituto de Altos Estudios Espaciales "Mario Gulich" (IG)
+city: cordoba
+type: institute
+url: https://ig.conae.unc.edu.ar/investigadores-ig/
+research: Viện Nghiên cứu Không gian Mario Gulich (liên kết CONAE – Đại học Quốc gia Córdoba tại CETT Falda del Cañete): viễn thám quang học/SAR/SABIAMAR, cảnh báo sớm thiên tai và dịch bệnh, sinh thái cháy rừng, chất lượng không khí–nước và khoa học dữ liệu không gian địa lý.
+coverage: partial
+structure: Centro Espacial Teófilo Tabanera (CETT), CONAE – Universidad Nacional de Córdoba.
+structureUrl: https://ig.conae.unc.edu.ar/investigadores-ig/
+scope: Đã rà soát danh bạ chính thức ig.conae.unc.edu.ar/investigadores-ig/ (30/12/2026); chỉ giữ 12 nhà nghiên cứu có bằng Tiến sĩ (Dr./Dra.) đang hoạt động (đã loại 8 nhân sự Mgter./Lic. chưa xác nhận bằng PhD).
+
+#unit Investigadores del Instituto Gulich (CONAE / UNC)
+kind: Viện nghiên cứu
+parent: CONAE & Universidad Nacional de Córdoba
+topics: Viễn thám SABIAMAR/MODIS/Landsat, sinh thái cháy rừng, dịch tễ không gian, chất lượng nước và khí quyển, khoa học dữ liệu địa không gian.
+url: https://ig.conae.unc.edu.ar/investigadores-ig/
+src: https://ig.conae.unc.edu.ar/investigadores-ig/
+tags: optical_hyperspectral; water_ocean_cryo_eo; atmos_climate_eo; land_forest_urban; geoai_data_hazards
+p: Mariela Aguilera | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Verónica Andreo | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Juan Pablo Argañaraz | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Carolina Baldini | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Laura Bellis | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Pablo Cometto | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Anabella Ferral | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Nicolás Frutos | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Diego Pons | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Ximena Porcasi | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Carlos Marcelo Scavuzzo | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/
+p: Carolina Tauro | NCV | https://ig.conae.unc.edu.ar/investigadores-ig/

@@ -1,0 +1,23 @@
+// Priority 2 RS NA sweep (2026-12-30): CAN (new institution from OpenAlex capture-candidates.csv)
+
+@city charlottetown | Charlottetown | -63.13, 46.24
+
+@inst University of Prince Edward Island (UPEI) — Climate Lab
+city: charlottetown
+type: university
+url: http://projects.upei.ca/climate/about-us/climate-lab-team/
+research: Giám sát khí hậu ven biển, viễn thám drone/UAV, phân tích rủi ro khí hậu và dữ liệu không gian địa lý.
+coverage: partial
+structure: UPEI Climate Lab, Charlottetown, Prince Edward Island.
+structureUrl: http://projects.upei.ca/climate/about-us/climate-lab-team/
+scope: Đã rà soát projects.upei.ca/climate/about-us/climate-lab-team/ (30/12/2026); chỉ giữ 2 giảng viên/nhà nghiên cứu có bằng Tiến sĩ (loại M.Sc., nghiên cứu sinh PhD, phi công drone và quản lý).
+
+#unit UPEI Climate Lab Faculty
+kind: Phòng thí nghiệm nghiên cứu
+parent: University of Prince Edward Island
+topics: Khí hậu ven biển, quan sát môi trường, viễn thám và phân tích không gian.
+url: http://projects.upei.ca/climate/about-us/climate-lab-team/
+src: http://projects.upei.ca/climate/about-us/climate-lab-team/
+tags: atmos_climate_eo; water_ocean_cryo_eo; lidar_photogrammetry
+p: Adam Fenech | GD | http://projects.upei.ca/climate/about-us/climate-lab-team/
+p: Xander Wang | TrGS | http://projects.upei.ca/climate/about-us/climate-lab-team/

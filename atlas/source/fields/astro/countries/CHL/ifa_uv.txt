@@ -1,0 +1,90 @@
+@city valparaiso_playaancha | Valparaíso (Playa Ancha) | -71.64, -33.03
+
+@inst Universidad de Valparaíso — Instituto de Física y Astronomía (IFA)
+city: valparaiso_playaancha
+type: university
+url: https://ifa.uv.cl/
+research: Sao và hệ sao đôi, thiên hà và nhân thiên hà hoạt động, hấp dẫn và vũ trụ học.
+coverage: partial
+structureUrl: https://ifa.uv.cl/perfiles-profesores/
+scope: Đã rà danh bạ giảng viên, sau tiến sĩ và học viên thiên văn của IFA. Danh sách học viên gồm các khóa đến năm 2026. Còn đối chiếu danh bạ theo nhóm và các hồ sơ sau tiến sĩ mới.
+
+#unit IFA — Profesores de astrofísica
+kind: Giảng viên
+topics: Vật lý sao, thiên hà, hấp dẫn và vũ trụ học.
+url: https://ifa.uv.cl/perfiles-profesores/
+src: https://ifa.uv.cl/perfiles-profesores/ ; https://postgrados.uv.cl/doctorado/doctorado-en-astrofisica
+p: Catalina Arcos | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/catalina-arcos/
+p: Claus Tappert | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/claus-tappert/
+p: Cristian Barrera Hinojosa | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/cristian-barrera-hinojosa/
+p: Daniela Grandón | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/daniela-grandon/
+p: Eduardo Ibar Plasser | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/eduardo-ibar/
+p: Graeme Candlish | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/graeme-candlish/
+p: Holly Preece | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/holly-preece/
+p: José Villanueva | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/nombre-20/
+p: Juan Molina Tobar | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/juan-molina/
+p: Jura Borissova | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/jura-borissova/
+p: Maja Vučković | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/maja-vuckovic/
+p: Michel Curé | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/michel-cure/
+p: Mónica Zorotovic | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/nombre-23/
+p: Nikolaus Vogt | Giáo sư ưu tú (Profesor Distinguido) | https://ifa.uv.cl/profesores/nikolaus-vogt/
+p: Patricia Arévalo | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/patricia-arevalo/
+p: Radostin Kurtev | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/radostin-kurtev/
+p: Verónica Motta | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/veronica-motta/
+p: Víctor Cárdenas | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/victor-cardenas/
+p: Zhen Guo | Giảng viên (Profesor) | https://ifa.uv.cl/profesores/zhen-guo/
+x: Lorena Hernández-García | Giảng viên cộng tác chương trình tiến sĩ; Universidad Diego Portales | https://astronomia.udp.cl/es/researcher/lorena-hernandez-garcia/
+
+#unit IFA — Investigadores postdoctorales
+kind: Nhóm nghiên cứu
+topics: Sao khối lượng lớn, vũ trụ học, thiên hà và lỗ đen siêu nặng.
+url: https://ifa.uv.cl/perfiles-investigadores/
+src: https://ifa.uv.cl/perfiles-investigadores/ ; https://ifa.uv.cl/estudiantes-postgrado/
+p: Ana Esteban Gutiérrez | PD | https://ifa.uv.cl/investigadores/ana-esteban-gutierrez/
+p: Calum Morris | PD | https://ifa.uv.cl/investigadores/calum-morris/
+p: Elisson Saldanha da Gama de Almeida | PD | https://ifa.uv.cl/investigadores/elisson-de-almeida/
+p: Juan Calles | PD | https://ifa.uv.cl/investigadores/juan-calles/
+p: Malte Brinch | PD | https://ifa.uv.cl/investigadores/malte-brinch/
+p: Tiago Batista Souza | PD | https://ifa.uv.cl/investigadores/tiago-batista-souza/
+p: Natalia Machuca | PD | https://ifa.uv.cl/estudiantes-postgrado/
+
+#unit IFA — Doctorado en Astrofísica
+kind: Chương trình sau đại học
+topics: Nghiên cứu sau đại học về vật lý thiên văn.
+url: https://ifa.uv.cl/estudiantes-postgrado/
+src: https://ifa.uv.cl/estudiantes-postgrado/
+p: Javier Osses | NCS
+p: Jhon Cerón | NCS
+p: Francisco Valdivia | NCS
+p: Vitor Freitas Fermiano | NCS
+p: Philippe Neuville | NCS
+p: Alex Durán | NCS
+p: Diego Benitez | NCS
+p: Felipe Figueroa | NCS
+p: Diego Correa | NCS
+p: José Blanco | NCS
+p: Diego Gómez | NCS
+p: Felipe Ortiz | NCS
+p: Filipe Da Silva Gois | NCS
+p: Consuelo Núñez | NCS
+p: Vania Rodríguez | NCS
+p: José Barría | NCS
+p: Carla Cornil-Baïotto | NCS
+p: Eduardo Arancibia-Rojas | NCS
+p: Daniela Turis | NCS
+p: Luis Ossa | NCS
+p: Gonzalo Aravena | NCS
+
+#unit IFA — Magíster en Astrofísica
+kind: Chương trình sau đại học
+topics: Nghiên cứu sau đại học về vật lý thiên văn.
+url: https://ifa.uv.cl/estudiantes-postgrado/
+src: https://ifa.uv.cl/estudiantes-postgrado/
+p: Catalina Saez | THS
+p: Diego Torres | THS
+p: Carolina Lizana | THS
+p: Sebastián Aros | THS
+p: Aldo Aliaga | THS
+p: Camila Lopez | THS
+p: Pablo Fernandez | THS
+p: Felipe Ahumada | THS

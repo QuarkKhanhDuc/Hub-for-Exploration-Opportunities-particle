@@ -7,21 +7,27 @@ research: BESIII, ATLAS, CMS, JUNO, LHCb, Theoretical particle physics, Detector
 coverage: limited
 structure: Institute of High Energy Physics (IHEP), Chinese Academy of Sciences.
 structureUrl: https://english.ihep.cas.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥4 bài ghi affiliation Beijing, Inst. High Energy Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥4 bài ghi affiliation Beijing, Inst. High Energy Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit BESIII
 parent: IHEP
 topics: BESIII
 url: https://english.ihep.cas.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20High%20Energy%20Phys.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yong-Peng Zhang; Medina Ablikim; Varvara Batozskaya; Xiaoxia Cai; Guofu Cao; Ning Cao; Xin Cao; Jinfan Chang; Yuzhi Che; Chao Chen; Guoming Chen; Haizheng Chen; Jiaolong Chen; Mingshui Chen; Tong Chen; Xiaoting Chen; Yonghao Chen; Hongliang Dai; Ziyan Deng; Jing Dong; Liaoyuan Dong; Mingyi Dong; Mengchuan Du; Chenfeng Duan; Zhixiang Fan; Jian Fang; Shuang-Shi Fang; Wenxing Fang; Chengdong Fu; Yisheng Fu; Jiabao Gong; Wenxuan Gong; Minhao Gu; Chunyi Guan; Kanglin He; Yuekun Heng; Guoyi Hou; Xiantao Hou; Zhilong Hou; Haiming Hu; Tao Hu; Yu Hu; Yanping Huang; Quan Ji; Wang Ji; Xiaobin Ji; Yuyao Ji; Di Jiang; Xiaoshan Jiang; Liangchenglong Jin; Xian Kui; Fei Li; Gaoshuang Li; Huaishen Li; Kai Li; Mengzhao Li; Qingyuan Li; Weidong Li; Xiaoping Li; Yipu Liao; Tao Lin; Beijiang Liu; Chenghua Liu; Fang Liu; Huaimin Liu; Tong Liu; Zhongtian Liu; Xinchou Lou; Junguang Lu; Yanghong Lu; Jiashun Luo; Xiaolan Luo; Chenglong Ma; Hailong Ma; Junli Ma; Qiumei Ma; Runqiu Ma; Xiaotian Ma; Zepu Mao; Han Miao; Xiaohu Mo; Zhe Ning; Qun Ouyang; Rong-Gang Ping; Fazhi Qi; Li Yan Qian; Sen Qian; Zhonghua Qin; Jinfa Qiu; Gang Rong; Shaoshi Rong; Manqi Ruan; Ligang Shao; Xiaoyan Shen; Jingyan Shi; Shuo Shi; Xiaodong Shi; Gongxing Sun; Hao-Kai Sun; Shengsen Sun; Yongzhao Sun; Zetong Sun; Hirmans Tabaharizato; Guangyi Tang; Zhicheng Tang; Shirong Wan; Boxin Wang; Ke Wang; Liangliang Wang; Xiongfei Wang; Yi-fang Wang; Zhiyong Wang; Shuopin Wen; Jinfei Wu; Linghui Wu; Shaoguang Wu; Zhaoxiang Wu; Ben-Hou Xiang; Kaiji Xie; Yuguang Xie; Tianyu Xing; Guanglei Xu; Haozhong Yang; Liping Yang; Mohan Ye; Boxiang Yu; Chang-Zheng Yuan; Hao Yuan; Y. J. Yuan; Yi-Jia Zeng; Mengyao Zhai; Bing Theodore Zhang; Gengyuan Zhang; Hangchang Zhang; Jianyong Zhang; Pei-Pei Zhang; Shoushan Zhang; Xiangzhen Zhang; Zhandong Zhang; Guang Zhao; Jingzhou Zhao; Luyang Zhao; Yaliang Zhao; Jianping Zheng; Wengjing Zheng; Kejun Zhu; Wenjing Zhu; Zhihang Zhu; Jiaheng Zou; Yaquan Fang; Tingting Han; Zhijun Lu; Hong-Fei Shen; Dongbo Xiong; Lankun Li; Maoqiang Jing; Peilian Liu
+p: Kai Li | Nghiên cứu viên | http://ihep.cas.cn/astro/en/people/asr/
+p: Zhicheng Tang | Nghiên cứu viên | https://people.ucas.ac.cn/~0022831
+p: Shoushan Zhang | Nghiên cứu viên | https://people.ucas.ac.cn/~zhangss
+p: Bing Theodore Zhang | PGS | https://orcid.org/0000-0003-2478-333X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yong-Peng Zhang; Medina Ablikim; Varvara Batozskaya; Xiaoxia Cai; Guofu Cao; Ning Cao; Xin Cao; Jinfan Chang; Yuzhi Che; Chao Chen; Guoming Chen; Haizheng Chen; Jiaolong Chen; Mingshui Chen; Tong Chen; Xiaoting Chen; Yonghao Chen; Hongliang Dai; Ziyan Deng; Jing Dong; Liaoyuan Dong; Mingyi Dong; Mengchuan Du; Chenfeng Duan; Zhixiang Fan; Jian Fang; Shuang-Shi Fang; Wenxing Fang; Chengdong Fu; Yisheng Fu; Jiabao Gong; Wenxuan Gong; Minhao Gu; Chunyi Guan; Kanglin He; Yuekun Heng; Guoyi Hou; Xiantao Hou; Zhilong Hou; Haiming Hu; Tao Hu; Yu Hu; Yanping Huang; Quan Ji; Wang Ji; Xiaobin Ji; Yuyao Ji; Di Jiang; Xiaoshan Jiang; Liangchenglong Jin; Xian Kui; Fei Li; Gaoshuang Li; Huaishen Li; Mengzhao Li; Qingyuan Li; Weidong Li; Xiaoping Li; Yipu Liao; Tao Lin; Beijiang Liu; Chenghua Liu; Fang Liu; Huaimin Liu; Tong Liu; Zhongtian Liu; Xinchou Lou; Junguang Lu; Yanghong Lu; Jiashun Luo; Xiaolan Luo; Chenglong Ma; Hailong Ma; Junli Ma; Qiumei Ma; Runqiu Ma; Xiaotian Ma; Zepu Mao; Han Miao; Xiaohu Mo; Zhe Ning; Qun Ouyang; Rong-Gang Ping; Fazhi Qi; Li Yan Qian; Sen Qian; Zhonghua Qin; Jinfa Qiu; Gang Rong; Shaoshi Rong; Manqi Ruan; Ligang Shao; Xiaoyan Shen; Jingyan Shi; Shuo Shi; Xiaodong Shi; Gongxing Sun; Hao-Kai Sun; Shengsen Sun; Yongzhao Sun; Zetong Sun; Hirmans Tabaharizato; Guangyi Tang; Shirong Wan; Boxin Wang; Ke Wang; Liangliang Wang; Xiongfei Wang; Yi-fang Wang; Zhiyong Wang; Shuopin Wen; Jinfei Wu; Linghui Wu; Shaoguang Wu; Zhaoxiang Wu; Ben-Hou Xiang; Kaiji Xie; Yuguang Xie; Tianyu Xing; Guanglei Xu; Haozhong Yang; Liping Yang; Mohan Ye; Boxiang Yu; Chang-Zheng Yuan; Hao Yuan; Y. J. Yuan; Yi-Jia Zeng; Mengyao Zhai; Gengyuan Zhang; Hangchang Zhang; Jianyong Zhang; Pei-Pei Zhang; Xiangzhen Zhang; Zhandong Zhang; Guang Zhao; Jingzhou Zhao; Luyang Zhao; Yaliang Zhao; Jianping Zheng; Wengjing Zheng; Kejun Zhu; Wenjing Zhu; Zhihang Zhu; Jiaheng Zou; Yaquan Fang; Tingting Han; Zhijun Lu; Hong-Fei Shen; Dongbo Xiong; Lankun Li; Maoqiang Jing; Peilian Liu
 
 #unit ATLAS
 parent: IHEP
 topics: ATLAS
 url: https://english.ihep.cas.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20High%20Energy%20Phys.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Ying-Ying Li; Zhengwei Li; João Barreiro Guimarães da Costa; Mustapha Biyabi; Francesco Curcio; Yunyun Fan; Yu-Jie Feng; Fangyi Guo; Mingxu He; Xinhui Huang; Shiyi Liang; Zhijun Liang; Hancen Lu; Bruce Mellado Garcia; Lianyou Shan; Qiuping Shen; Weiyi Sun; Khuram Tariq; Shengpei Wang; Da Xu; Jingbo Ye; Tianyuan Zhang; Xuai Zhuang; Shanglin Li; Hideki Okawa; Shuo Han; Xiaoyu Yang; Jiarong Yuan; Hao Zeng; Chengxin Liao; Qiyu Sha; Weiguo Lu; Feng Lyu
+p: Zhengwei Li | Nghiên cứu viên | https://people.ucas.ac.cn/~lee2010
+p: Chengxin Liao | NCS | https://orcid.org/0009-0006-2105-9863
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ying-Ying Li; João Barreiro Guimarães da Costa; Mustapha Biyabi; Francesco Curcio; Yunyun Fan; Yu-Jie Feng; Fangyi Guo; Mingxu He; Xinhui Huang; Shiyi Liang; Zhijun Liang; Hancen Lu; Bruce Mellado Garcia; Lianyou Shan; Qiuping Shen; Weiyi Sun; Khuram Tariq; Shengpei Wang; Da Xu; Jingbo Ye; Tianyuan Zhang; Xuai Zhuang; Shanglin Li; Hideki Okawa; Shuo Han; Xiaoyu Yang; Jiarong Yuan; Hao Zeng; Qiyu Sha; Weiguo Lu; Feng Lyu
 
 #unit CMS
 parent: IHEP
@@ -35,14 +41,17 @@ parent: IHEP
 topics: JUNO
 url: https://english.ihep.cas.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20High%20Energy%20Phys.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xun-Jie Xu; Ruiguang Wang; Zhi-zhong Xing; Qingyang Liu; Liangqianjin Fan; Xiongbo Yan; Jingkang Xu; Yatian Pei; Yuanlong Ding; Mingyuan Wang; Feipeng Ning; Haijing Wang; Xiaohui Qian; Xiaoping Jing; Shaojing Hou; Wei He; Wei Wei; Xiaoyang Liu; Xiaoyang Sun; Cong Guo; Xinhai He; Jianshe Cao; Xue-feng Ding; Chuanshi Dong; Jun Hu; Shengjie Jin; Ruhui Li; Wuming Luo; Si Ma; Liang-jian Wen; Meihang Xu; Bingchen Yan; Shiyu Zhou; Wan-lei Guo; Yuhan Shu; Jilong Yin; Zeyuan Yu
+p: Liangqianjin Fan | NCS | https://orcid.org/0009-0001-6636-139X
+p: Yatian Pei | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0009-0004-9632-329X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xun-Jie Xu; Ruiguang Wang; Zhi-zhong Xing; Qingyang Liu; Xiongbo Yan; Jingkang Xu; Yuanlong Ding; Mingyuan Wang; Feipeng Ning; Haijing Wang; Xiaohui Qian; Xiaoping Jing; Shaojing Hou; Wei He; Wei Wei; Xiaoyang Liu; Xiaoyang Sun; Cong Guo; Xinhai He; Jianshe Cao; Xue-feng Ding; Chuanshi Dong; Jun Hu; Shengjie Jin; Ruhui Li; Wuming Luo; Si Ma; Liang-jian Wen; Meihang Xu; Bingchen Yan; Shiyu Zhou; Wan-lei Guo; Yuhan Shu; Jilong Yin; Zeyuan Yu
 
 #unit LHCb
 parent: IHEP
 topics: LHCb
 url: https://english.ihep.cas.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20High%20Energy%20Phys.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Songzhan Chen; Yuman Cai; Mingjie Feng; Shenghui Liu; Dexing Miao; Ji Peng; Mark Tobin; Zhiyu Xiang; Zijun Xu; Xuhao Yuan; Cheng Zeng; Xingyu Tong; Yanbang Tang
+p: Songzhan Chen | Nghiên cứu viên | https://people.ucas.ac.cn/~chensz
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuman Cai; Mingjie Feng; Shenghui Liu; Dexing Miao; Ji Peng; Mark Tobin; Zhiyu Xiang; Zijun Xu; Xuhao Yuan; Cheng Zeng; Xingyu Tong; Yanbang Tang
 
 #unit Theoretical particle physics
 parent: IHEP

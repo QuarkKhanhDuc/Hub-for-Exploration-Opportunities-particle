@@ -1,0 +1,1076 @@
+{
+ "cities": [
+  {
+   "id": "puebla",
+   "city": "Puebla",
+   "coordinates": [
+    -98.21,
+    19.04
+   ],
+   "institutions": [
+    {
+     "name": "Benemérita Universidad Autónoma de Puebla (BUAP) — FCFM",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.fcfm.buap.mx/",
+     "coverage": "limited",
+     "structure": "Benemérita Universidad Autónoma de Puebla (BUAP) — FCFM.",
+     "structureUrl": "https://www.fcfm.buap.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Benemérita Universidad Autónoma de Puebla (BUAP)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.fcfm.buap.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Hernández-Sánchez",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9460-351X"
+         },
+         {
+          "name": "Enrique Ramírez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8635-4621"
+         },
+         {
+          "name": "Humberto Vázquez-Castro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-7830-9114"
+         },
+         {
+          "name": "Héctor Novales-Sánchez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1503-3086"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=BUAP%20Puebla%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Benemérita Universidad Autónoma de Puebla (BUAP)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.fcfm.buap.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Fernández Téllez",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0152-4220"
+         },
+         {
+          "name": "Alfredo Herrera-Aguilar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4918-2231"
+         },
+         {
+          "name": "Cupatitzio Ramírez-Romero",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9864-010X"
+         },
+         {
+          "name": "D. Watko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-6901-7844"
+         },
+         {
+          "name": "Diego Carreño",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-3398-2975"
+         },
+         {
+          "name": "Humberto Salazar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4556-7302"
+         },
+         {
+          "name": "J. Martínez-Ramón",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-5442-9264"
+         },
+         {
+          "name": "J. Mejia Guisao",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-1153-816X"
+         },
+         {
+          "name": "Sebastian Rosado-Navarro",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0000-1891-4706"
+         },
+         {
+          "name": "A. I. Hernández-Juárez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0108-7358"
+         },
+         {
+          "name": "C. G. Honorato",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9148-3516"
+         },
+         {
+          "name": "D. Rosales Herrera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9050-4282"
+         },
+         {
+          "name": "G. Tavares-Velasco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0922-1163"
+         },
+         {
+          "name": "Iran Melendez-Hernández",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-5399-5746"
+         },
+         {
+          "name": "J. E. Ramírez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4380-8600"
+         },
+         {
+          "name": "J. R. Alvarado García",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5038-1337"
+         },
+         {
+          "name": "M. G. Villanueva-Utrilla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-8898-2076"
+         },
+         {
+          "name": "Marco A. Arroyo-Ureña",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0696-951X"
+         },
+         {
+          "name": "O. Félix-Beltrán",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4626-1954"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=BUAP%20Puebla%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "culiacan",
+   "city": "Culiacán",
+   "coordinates": [
+    -107.39,
+    24.81
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Sinaloa (UAS) — FCFM",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.uas.edu.mx/",
+     "coverage": "limited",
+     "structure": "Universidad Autónoma de Sinaloa (UAS) — FCFM.",
+     "structureUrl": "https://www.uas.edu.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Autónoma de Sinaloa (UAS)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.uas.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Isabel Domínguez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6831-3159"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Autónoma de Sinaloa (UAS)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.uas.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roger J. Hernández-Pinto",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1516-6524"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Autónoma de Sinaloa (UAS)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.uas.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C. A. Valerio-Lizarraga",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1316-3576"
+         },
+         {
+          "name": "J. P. Uribe-Ramírez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-7095-1667"
+         },
+         {
+          "name": "M. A. Pérez de León",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3708-8109"
+         },
+         {
+          "name": "M. A. Ramírez-Garrido",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-5675-6359"
+         },
+         {
+          "name": "J. A. Alvarado-Morales",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-1450-6936"
+         },
+         {
+          "name": "M. C. Díaz-Lucas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5166-4240"
+         },
+         {
+          "name": "Selomit Ramírez-Uribe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3875-4951"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidad%20Aut%C3%B3noma%20de%20Sinaloa%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "slp",
+   "city": "San Luis Potosí",
+   "coordinates": [
+    -100.98,
+    22.16
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de San Luis Potosí (UASLP) — IF",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ifisica.uaslp.mx/",
+     "coverage": "limited",
+     "structure": "Universidad Autónoma de San Luis Potosí (UASLP) — IF.",
+     "structureUrl": "https://www.ifisica.uaslp.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Autónoma de San Luis Potosí (UASLP)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ifisica.uaslp.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Victor Miguel Banda Guzmán",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7508-5905"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UASLP%20San%20Luis%20Potos%C3%AD%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Autónoma de San Luis Potosí (UASLP)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ifisica.uaslp.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rubén Flores-Mendieta",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3536-3149"
+         },
+         {
+          "name": "Francisco Alberto Torres-Bautista",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-4200-0736"
+         },
+         {
+          "name": "Sergio Alejandro García-Monreal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-4482-4177"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UASLP%20San%20Luis%20Potos%C3%AD%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guanajuato",
+   "city": "Guanajuato",
+   "coordinates": [
+    -101.26,
+    21.02
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Guanajuato — División de Ciencias e Ingenierías",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ugto.mx/",
+     "coverage": "limited",
+     "structure": "Universidad de Guanajuato — División de Ciencias e Ingenierías.",
+     "structureUrl": "https://www.ugto.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Guanajuato",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ugto.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Alberto Vaquera-Araujo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8578-9263"
+         },
+         {
+          "name": "J. Barranco",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9511-6772"
+         },
+         {
+          "name": "L. Arturo Ureña-López",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9752-2830"
+         },
+         {
+          "name": "A. Yebra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-0610-090X"
+         },
+         {
+          "name": "Andrés Enríquez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-3176-0208"
+         },
+         {
+          "name": "David Delepine",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5211-9976"
+         },
+         {
+          "name": "Fabian Hernandez-Gutierrez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-3253-9197"
+         },
+         {
+          "name": "E. Granados",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         },
+         {
+          "name": "E. Valencia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         },
+         {
+          "name": "J. Felix",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         },
+         {
+          "name": "J. L. Bonilla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         },
+         {
+          "name": "M. A. Ramírez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         },
+         {
+          "name": "O. Moreno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Guanajuato",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ugto.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Diez-Tejedor",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9322-3083"
+         },
+         {
+          "name": "Armando A. Roque",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3290-6072"
+         },
+         {
+          "name": "Cesar Damian",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4515-6570"
+         },
+         {
+          "name": "Edgar Preciado-Govea",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-5716-0721"
+         },
+         {
+          "name": "G. Niz",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1544-8946"
+         },
+         {
+          "name": "Galo Diaz-Andrade",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-8371-599X"
+         },
+         {
+          "name": "Israel Quiros",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0120-0624"
+         },
+         {
+          "name": "Jose Luis Medina-Garcia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-2388-9600"
+         },
+         {
+          "name": "Julio Olmos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-1383-2629"
+         },
+         {
+          "name": "M. Sabido",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5396-1433"
+         },
+         {
+          "name": "Nana Geraldine Cabo Bizet",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-0862-059X"
+         },
+         {
+          "name": "A. D. López-Hernández",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-0392-1584"
+         },
+         {
+          "name": "A. Silva-García",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2617-7843"
+         },
+         {
+          "name": "Ailier Rivero-Acosta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7651-3927"
+         },
+         {
+          "name": "M. Napsuciale",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0596-9884"
+         },
+         {
+          "name": "Oscar Loaiza-Brito",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9951-3030"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Universidad%20de%20Guanajuato%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "morelia",
+   "city": "Morelia",
+   "coordinates": [
+    -101.19,
+    19.7
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) — IFM",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.ifm.umich.mx/",
+     "coverage": "limited",
+     "structure": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) — IFM.",
+     "structureUrl": "https://www.ifm.umich.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adnan Bashir",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3183-7316"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco S. Guzmán",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1350-3673"
+         },
+         {
+          "name": "Iván Álvarez-Rios",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4266-3374"
+         },
+         {
+          "name": "Carlos Tena-Contreras",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C. Schubert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8626-942X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "D. Espinosa-Gómez",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-2200-9156"
+         },
+         {
+          "name": "L. X. Gutiérrez-Guerrero",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-7223-1401"
+         },
+         {
+          "name": "Luca Tessieri",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0006-3585-6468"
+         },
+         {
+          "name": "Mehrab Momennia",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6184-240X"
+         },
+         {
+          "name": "Saul Hernandez-Ortiz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8672-4680"
+         },
+         {
+          "name": "Tatjana Vukašinac",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0810-1960"
+         },
+         {
+          "name": "Emmanuel Chávez Nambo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9205-1291"
+         },
+         {
+          "name": "F. Ramírez-Zavaleta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1170-6469"
+         },
+         {
+          "name": "Olivier Sarbach",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0753-4449"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UMSNH%20Morelia%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cdmx",
+   "city": "Thành phố México",
+   "coordinates": [
+    -99.13,
+    19.43
+   ],
+   "institutions": [
+    {
+     "name": "CINVESTAV — Departamento de Física (IPN)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.fis.cinvestav.mx/",
+     "coverage": "limited",
+     "structure": "CINVESTAV — Departamento de Física (IPN).",
+     "structureUrl": "https://www.fis.cinvestav.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CINVESTAV",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.fis.cinvestav.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesús Miguel Celestino-Ramírez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-1990-786X"
+         },
+         {
+          "name": "Laura Duque",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-6109-7946"
+         },
+         {
+          "name": "O. G. Miranda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0310-7060"
+         },
+         {
+          "name": "R. Sánchez-Vélez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7232-458X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CINVESTAV",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.fis.cinvestav.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nora Breton",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-1237-7134"
+         },
+         {
+          "name": "Oscar Galindo-Uriarte",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-9321-1336"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CINVESTAV",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.fis.cinvestav.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Borja Diez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-3805-4036"
+         },
+         {
+          "name": "Eloy Ayón-Beato",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4498-3147"
+         },
+         {
+          "name": "Hugo García-Compeán",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6247-6774"
+         },
+         {
+          "name": "Merced Montesinos",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-4936-9170"
+         },
+         {
+          "name": "Pablo Roig",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6612-7157"
+         },
+         {
+          "name": "C. Ramos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-7249-6444"
+         },
+         {
+          "name": "Diego Gonzalez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0206-7378"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=CINVESTAV%20Mexico%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Física & Instituto de Ciencias Nucleares",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.nucleares.unam.mx/",
+     "coverage": "limited",
+     "structure": "UNAM — Instituto de Física & Instituto de Ciencias Nucleares.",
+     "structureUrl": "https://www.nucleares.unam.mx/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM",
+       "topics": "ALICE heavy-ion experiment: quark-gluon plasma, QCD, hadron production, detector R&D.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antonio Ortiz",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4788-7943"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hayyim Pulido-Hernández",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-7807-9218"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Martín-Ruiz",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-5308-5448"
+         },
+         {
+          "name": "Alejandro Ayala",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-3929-9209"
+         },
+         {
+          "name": "Darío Núñez",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-0295-0053"
+         },
+         {
+          "name": "Javier Rendón",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-0286-741X"
+         },
+         {
+          "name": "José Jorge Medina-Serna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-2026-1542"
+         },
+         {
+          "name": "Luis F. Urrutia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9792-7344"
+         },
+         {
+          "name": "R. Martínez von Dossow",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3123-059X"
+         },
+         {
+          "name": "Santiago Bernal-Langarica",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0826-9349"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandro Corichi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8196-6066"
+         },
+         {
+          "name": "Dushmanta Sahu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8980-1362"
+         },
+         {
+          "name": "E. R. Chávez Lomelí",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-4675-9085"
+         },
+         {
+          "name": "J. Alberto Vázquez",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-7401-0864"
+         },
+         {
+          "name": "Jesús Cruz Rojas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5614-0649"
+         },
+         {
+          "name": "Mariana Lira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1825-205X"
+         },
+         {
+          "name": "Pedro Santa Rita",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0009-2206-1959"
+         },
+         {
+          "name": "Peter O. Hess",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2194-7549"
+         },
+         {
+          "name": "Andrés Álvarez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-9737-3384"
+         },
+         {
+          "name": "Gabriela Garcia-Arroyo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0599-7036"
+         },
+         {
+          "name": "Brenda A. Cervantes-Vergara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+         },
+         {
+          "name": "E. Andrade",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+         },
+         {
+          "name": "Juan Carlos D’Olivo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=UNAM%20Instituto%20de%20Ciencias%20Nucleares"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "MEX",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.smf.mx/"
+}

@@ -1,0 +1,72 @@
+@city canberra | Canberra | 149.13, -35.28
+@inst Australian National University (ANU) — Nuclear & Particle Physics
+city: canberra
+type: university
+url: https://physics.anu.edu.au/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Australian National University (ANU) — Nuclear & Particle Physics.
+structureUrl: https://physics.anu.edu.au/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Australian National University (ANU)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://physics.anu.edu.au/
+src: https://api.crossref.org/works?query.affiliation=Australian%20National%20University%20nuclear%20physics
+p: A. C. Berriman | PD | https://orcid.org/0000-0003-2580-4892
+p: Andrew E. Stuchbery | GS | https://orcid.org/0000-0002-0198-9901
+p: E. C. Simpson | PD | https://orcid.org/0000-0001-9364-0768
+p: K. J. Cook | PD | https://orcid.org/0000-0002-5911-1333
+p: B. M. A. Swinton-Bland | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7017-3300
+p: Cedric Simenel | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2356-7769
+p: D. J. Hinde | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4595-0742
+p: D. Y. Jeung | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6580-6476
+p: J. Buete | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8755-2411
+p: M. Dasgupta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1677-9421
+p: Raghda Abdel Khaleq | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-7884-9130
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Australian National University (ANU)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://physics.anu.edu.au/
+src: https://api.crossref.org/works?query.affiliation=Australian%20National%20University%20nuclear%20physics
+p: A.G. McLean | PD | https://orcid.org/0000-0002-5675-5299
+p: Bram J. J. Slagmolen | PGS | https://orcid.org/0000-0002-2471-3828
+p: Ling Sun | PD | https://orcid.org/0000-0001-7959-892X
+p: Jiayi Qin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7120-9026
+p: R.R. Marcelo Gregorio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9266-1820
+
+#unit Detector & Accelerator R&D
+parent: Australian National University (ANU)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://physics.anu.edu.au/
+src: https://api.crossref.org/works?query.affiliation=Australian%20National%20University%20nuclear%20physics
+p: Mallika R. Sinha | NCS | https://orcid.org/0009-0008-0906-6328
+
+#unit Theoretical particle physics
+parent: Australian National University (ANU)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://physics.anu.edu.au/
+src: https://api.crossref.org/works?query.affiliation=Australian%20National%20University%20nuclear%20physics
+p: A. A. Gopakumar | NCS | https://orcid.org/0009-0002-2114-1307
+p: A. J. Mitchell | PGS | https://orcid.org/0000-0002-6742-695X
+p: Andrew Wade | PD | https://orcid.org/0000-0002-5360-7215
+p: Dana Jones | NCS | https://orcid.org/0000-0003-3987-068X
+p: Daniel Shaddock | GS | https://orcid.org/0000-0002-6885-3494
+p: G. Busoni | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0002-8527-0768
+p: G.J. Lane | GS | https://orcid.org/0000-0003-2244-182X
+p: H. Lee | NCS | https://orcid.org/0009-0008-6365-7348
+p: J. A. Woodside | NCS | https://orcid.org/0009-0000-3587-2368
+p: Karl Wette | PD | https://orcid.org/0000-0002-4394-7179
+p: L. J. McKie | NCS | https://orcid.org/0000-0002-8176-498X
+p: L.J. Bignell | PD | https://orcid.org/0000-0001-9013-3058
+p: M. M. Webber | NCS | https://orcid.org/0009-0005-4246-9063
+p: V. U. Bashu | NCS | https://orcid.org/0009-0009-2784-6309
+p: B. J. Coombes | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4947-3664
+p: Kirk McKenzie | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1463-4595
+p: M. K. Lakelin | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0004-2744-1604
+p: P. Linardakis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4689-4823
+p: Susan M. Scott | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9875-7700
+p: T. Tran | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6153-1401
+pp: Chưa rõ chức danh (nguồn không phân loại) | N. J. Spinks

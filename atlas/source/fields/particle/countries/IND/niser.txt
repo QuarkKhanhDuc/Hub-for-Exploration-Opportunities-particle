@@ -1,0 +1,78 @@
+@city bhubaneswar | Bhubaneswar | 85.82, 20.3
+@inst National Institute of Science Education and Research (NISER)
+city: bhubaneswar
+type: institute
+url: https://www.niser.ac.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Institute of Science Education and Research (NISER).
+structureUrl: https://www.niser.ac.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: National Institute of Science Education and Research (NISER)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.niser.ac.in/
+src: https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics
+p: Amaresh Jaiswal | PGS | https://orcid.org/0000-0001-5692-9167
+p: Hiranmaya Mishra | Khách mời / thỉnh giảng | https://orcid.org/0000-0001-8128-1382
+p: Kamal Krishna Nath | PD | https://orcid.org/0000-0002-4657-8794
+p: Manas Debnath | NCS | https://orcid.org/0009-0003-8488-7146
+p: Najmul Haque | PGS | https://orcid.org/0000-0001-6448-089X
+p: Partha Bagchi | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-9696-4629
+p: Victor Roy | PGS | https://orcid.org/0000-0002-3741-9249
+p: Ankit Kumar Panda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-9394-6094
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: National Institute of Science Education and Research (NISER)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.niser.ac.in/
+src: https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics
+p: S. Das | NCS | https://orcid.org/0000-0003-0181-2863
+p: Bedangadas Mohanty | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9610-2914
+p: V. K. S. Kashyap | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8001-7261
+
+#unit Detector & Accelerator R&D
+parent: National Institute of Science Education and Research (NISER)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.niser.ac.in/
+src: https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics
+p: D. Mondal | NCS | https://orcid.org/0009-0007-1583-1885
+p: M. Chaudhuri | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6591-0951
+
+#unit Theoretical particle physics
+parent: National Institute of Science Education and Research (NISER)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.niser.ac.in/
+src: https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics
+p: Kunal Shukre | NCS | https://orcid.org/0009-0005-8312-7019
+p: Mousumi Maitra | PD | https://orcid.org/0000-0002-9813-1759
+p: Narayan Rana | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1686-640X
+p: Nishant Gupta | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6341-0029
+p: Parashar Chatterjee | NCS | https://orcid.org/0000-0002-5077-3154
+p: Pulak Banerjee | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-4897-4149
+p: Raju Mandal | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8503-5664
+p: Reghukrishnan Gangadharan | NCS | https://orcid.org/0000-0002-2967-5269
+p: Sachin Kala | NCS | https://orcid.org/0009-0000-4301-9703
+p: Sagnik Misra | PD | https://orcid.org/0009-0007-4939-0686
+p: Shamik Banerjee | PGS | https://orcid.org/0000-0002-8782-8155
+p: Shuvayu Roy | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-5725-5712
+p: Sonali Patnaik | PD | https://orcid.org/0000-0003-4293-3725
+p: Sourav Dey | PD | https://orcid.org/0009-0006-4272-755X
+p: Subhodip Bandyopadhyay | NCS | https://orcid.org/0009-0001-0178-9440
+p: Suman Guchait | NCS | https://orcid.org/0009-0007-5263-4805
+p: Taniya Mandal | PD | https://orcid.org/0000-0002-6678-0105
+p: Tanmoy Pati | NCS | https://orcid.org/0009-0003-0325-5623
+p: Aishwarya Bhatta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5656-613X
+p: Deeptak Biswas | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0140-9900
+p: Lopamudra Nayak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0770-0152
+p: Mahammad Sabir Ali | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1207-0607
+p: Priyanka Sadangi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8005-4145
+p: Sanjay Kumar Swain | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6871-3937
+p: Sourav Pal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8900-8310
+p: Subhasish Basak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4233-2751
+p: Sudhakar Panda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9434-0505
+p: Sukanya Mitra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2401-957X
+p: Tuhin Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6088-3034
+p: Yogesh Kumar Srivastava | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-5959-5844
+pp: Chưa rõ chức danh (nguồn không phân loại) | Partha Paul; Sayantani Bhattacharyya

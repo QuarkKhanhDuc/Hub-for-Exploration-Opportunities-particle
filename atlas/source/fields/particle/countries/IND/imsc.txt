@@ -1,0 +1,80 @@
+@inst Institute of Mathematical Sciences (IMSc Chennai)
+city: chennai
+type: institute
+url: https://www.imsc.res.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Institute of Mathematical Sciences (IMSc Chennai).
+structureUrl: https://www.imsc.res.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Institute of Mathematical Sciences (IMSc Chennai)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://www.imsc.res.in/
+src: https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai
+p: Sanatan Digal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6539-0626
+p: Sayantan Sharma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5775-4805
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Institute of Mathematical Sciences (IMSc Chennai)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.imsc.res.in/
+src: https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai
+p: D. Indumathi | GS | https://orcid.org/0000-0001-6685-4760
+p: Sayak Guin | NCS | https://orcid.org/0009-0009-5247-8982
+p: Tousik Samui | PD | https://orcid.org/0000-0002-1485-6155
+
+#unit Detector & Accelerator R&D
+parent: Institute of Mathematical Sciences (IMSc Chennai)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.imsc.res.in/
+src: https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai
+p: Akavoor Manu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2617-2180
+p: Yu-fan Zheng | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7405-582X
+
+#unit Theoretical particle physics
+parent: Institute of Mathematical Sciences (IMSc Chennai)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.imsc.res.in/
+src: https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai
+p: Arkajyoti Manna | PD | https://orcid.org/0000-0002-4772-1150
+p: B. Sathiapalan | EM | https://orcid.org/0000-0002-7978-3874
+p: Bhabani Sankar Tripathy | NCS | https://orcid.org/0000-0001-7759-2778
+p: Dhiraj Kumar Hazra | GS | https://orcid.org/0000-0001-7041-4143
+p: Harshit Pandey | NCS | https://orcid.org/0009-0000-2805-4420
+p: M. Padmanath | PGS | https://orcid.org/0000-0001-6877-7578
+p: Manjari Bagchi | GS | https://orcid.org/0000-0001-8640-8186
+p: Nemani V. Suryanarayana | GS | https://orcid.org/0009-0008-5578-6094
+p: Rahul Sinha | GS | https://orcid.org/0000-0001-8625-1481
+p: Sanhita Parihar | PD | https://orcid.org/0009-0005-6511-3406
+p: Sayanjit Banerjee | NCS | https://orcid.org/0009-0004-5993-0517
+p: Shankha Banerjee | PGS | https://orcid.org/0000-0002-6493-7295
+p: Shrihari Gopalakrishna | GS | https://orcid.org/0000-0002-3476-0011
+p: Siddhartha Paul | NCS | https://orcid.org/0009-0002-9919-9445
+p: Subramanya Hegde | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-0666-0785
+p: Sumit Shaw | NCS | https://orcid.org/0009-0000-8552-2833
+p: Tanmoy Sengupta | PD | https://orcid.org/0000-0003-0220-8705
+p: V. Ravindran | GS | https://orcid.org/0000-0002-4273-0429
+p: Adarsh Sudhakar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-4817-8659
+p: Adarsh Vishwakarma | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-1320-3205
+p: Alejandro Torres-Orjuela | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5467-3505
+p: Amit Suthar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-2706-2047
+p: Bowen Zhao | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-5926-8116
+p: Hongfei Shu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1890-7762
+p: Juntao Wang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0008-0261
+p: Kimyeong Lee | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3451-1514
+p: Krishna Jalan | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8291-1083
+p: Laurentiu Rodina | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7775-6370
+p: Luis Apolo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3072-3758
+p: Manish Ramchander | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8510-6554
+p: Nirmal Ghorai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-1789-9432
+p: Ravi Shanker | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-7424-3960
+p: Roji Pius | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6027-6178
+p: Sujay K. Ashok | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5744-4839
+p: Tanishk Shrimal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-9568-0294
+p: Vaibhav Pathak | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0005-5622-6679
+p: Vinod Mamale | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4398-8306
+p: Wei Cui | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-5121-5798
+p: Xiaoyue Sun | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-4443-4779
+p: Yong Li | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-8566-2158

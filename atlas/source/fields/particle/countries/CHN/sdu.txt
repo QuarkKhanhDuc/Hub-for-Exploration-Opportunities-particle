@@ -7,42 +7,53 @@ research: BESIII, ATLAS, STAR, Theoretical particle physics, JUNO, PandaX, Detec
 coverage: limited
 structure: Shandong University — Institute of Frontier and Interdisciplinary Science và School of Physics.
 structureUrl: https://www.en.sdu.edu.cn/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shandong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shandong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit BESIII
 parent: Shandong University
 topics: BESIII
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Xingtao Huang; Zhiqing Liu; Lianliang Ma; Hao Guo; Mengjiao Guo; Xu Guo; Xiaoqian Jia; Jianbin Jiao; Jingwen Li; Mengting Li; Q. Li; Teng Li; Xiaoling Li; Peilian Liu; Yan Niu; Xiaoshuai Qin; Zhentian Sun; Maiyu Wang; Yong Xie; Zhipeng Yao; Fanrui Zeng; Yuncong Zhai; Xueyao Zhang; Hang Zhou; Ming Zhuge; Rupan Guo; Shaojie Wang; Jiajia Cui
+p: Zhiqing Liu | GS | https://orcid.org/0000-0002-0290-3022
+p: Peilian Liu | GS | https://orcid.org/0000-0002-9815-8898
+p: Xiaoshuai Qin | PGS | https://orcid.org/0000-0002-5357-2294
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xingtao Huang; Lianliang Ma; Hao Guo; Mengjiao Guo; Xu Guo; Xiaoqian Jia; Jianbin Jiao; Jingwen Li; Mengting Li; Q. Li; Teng Li; Xiaoling Li; Yan Niu; Zhentian Sun; Maiyu Wang; Yong Xie; Zhipeng Yao; Fanrui Zeng; Yuncong Zhai; Xueyao Zhang; Hang Zhou; Ming Zhuge; Rupan Guo; Shaojie Wang; Jiajia Cui
 
 #unit ATLAS
 parent: Shandong University
 topics: ATLAS
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Cunfeng Feng; Chengguang Zhu; Zhiqing Philippe Zhang; Mourad Hidaoui; Boyun Li; Haifeng Li; Shanjia Liu; Xiaotian Liu; Yanhui Ma; Lu Zheng; Yujing Jin; Tongbin Zhao; Kun Hu; Chao Wang; Dengfeng Zhang; Jingyi Han; Chen Jia
+p: Kun Hu | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7906-1495
+p: Dengfeng Zhang | PGS | https://orcid.org/0000-0001-7335-4983
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cunfeng Feng; Chengguang Zhu; Zhiqing Philippe Zhang; Mourad Hidaoui; Boyun Li; Haifeng Li; Shanjia Liu; Xiaotian Liu; Yanhui Ma; Lu Zheng; Yujing Jin; Tongbin Zhao; Chao Wang; Jingyi Han; Chen Jia
 
 #unit STAR
 parent: Shandong University
 topics: STAR
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Qinghua Xu; Chi Yang; Maowu Nie; Jiabin Wang; Xianwen Bao; Tong Fu; Taoya Gao; Ting Lin; Li-ke Liu; Dandan Shen; Gaoguo Yan; L. Yi; Yingnan Xu; Xiaofeng Wang; Xingrui Gou; Qian Yang; Yingying Shi; Yang He; Yi Yu
+p: Qinghua Xu | GS | https://orcid.org/0000-0001-5735-2988
+p: Ting Lin | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-1288-7350
+p: Xingrui Gou | PD | https://orcid.org/0009-0009-5617-4804
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chi Yang; Maowu Nie; Jiabin Wang; Xianwen Bao; Tong Fu; Taoya Gao; Li-ke Liu; Dandan Shen; Gaoguo Yan; L. Yi; Yingnan Xu; Xiaofeng Wang; Qian Yang; Yingying Shi; Yang He; Yi Yu
 
 #unit Theoretical particle physics
 parent: Shandong University
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Zong-Guo Si; Ya-jin Zhou; Long Chen; Shi-Yuan Li; Jian Zhou; Peng-Cheng Lu; Zhe Li; Shuo Lin; Dong Liu; Guang-Shang Chen; Xuan Chen; Jun Jiang; Hong Zhang; Shu-Yi Wei; Jing Zhao; Ke Yang; Wen-Hao Yao; Yan-Rui Liu; Jian-Hui Zhang
+p: Jun Jiang | NCS | https://orcid.org/0009-0008-5510-345X
+p: Ke Yang | PD | https://orcid.org/0009-0002-6179-9875
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zong-Guo Si; Ya-jin Zhou; Long Chen; Shi-Yuan Li; Jian Zhou; Peng-Cheng Lu; Zhe Li; Shuo Lin; Dong Liu; Guang-Shang Chen; Xuan Chen; Hong Zhang; Shu-Yi Wei; Jing Zhao; Wen-Hao Yao; Yan-Rui Liu; Jian-Hui Zhang
 
 #unit JUNO
 parent: Shandong University
 topics: JUNO
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yaoguang Wang; Qianqian Wu; Hongyue Duyang; Bangzheng Ma; Wing Yan Ma; Xiaohan Tan; Wenyuan Wang; Jushang Wei; Xiaoyu Ding
+p: Wing Yan Ma | PD | https://orcid.org/0000-0003-1251-5493
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yaoguang Wang; Qianqian Wu; Hongyue Duyang; Bangzheng Ma; Xiaohan Tan; Wenyuan Wang; Jushang Wei; Xiaoyu Ding
 
 #unit PandaX
 parent: Shandong University
@@ -56,5 +67,7 @@ parent: Shandong University
 topics: Detector development, instrumentation
 url: https://www.en.sdu.edu.cn/
 src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Weizhi Xiong; Tianbo Liu; Xikun Sun; Leyi Li; Yuan Li
+p: Weizhi Xiong | GS | https://orcid.org/0000-0002-7315-3986
+p: Tianbo Liu | GS | https://orcid.org/0000-0002-4276-0599
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xikun Sun; Leyi Li; Yuan Li
 

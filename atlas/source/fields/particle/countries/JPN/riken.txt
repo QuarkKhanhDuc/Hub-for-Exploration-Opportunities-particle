@@ -7,26 +7,47 @@ research: Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPH
 coverage: limited
 structure: RIKEN — Nishina Center for Accelerator-Based Science, iTHEMS và RIKEN BNL Research Center.
 structureUrl: https://www.riken.jp/en/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation RIKEN (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation RIKEN (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR)
 parent: RIKEN
 topics: Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR)
 url: https://www.riken.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yuji Goto; Itaru Nakagawa; Y. Akiba; Hideto En'yo; R. Seidl; Akitomo Enokizono; Yutaka X. Watanabe; Kaito Watanabe; Genki Nukazuka; K. Aoki; H. Asano; S. Baumgart; K. Hashimoto; T. Ichihara; Y. Ikeda; Y. Imazu; M. Kurosawa; S. Miyasaka; S. Mizuno; B. Mulilo; Tomoki N. Murakami; J. Murata; S. Nagamiya; K.R. Nakamura; T. Nakamura; Kenichi Nakano; M. Nihashi; S. Park; Toshi-Aki Shibata; K. Shoji; A. Taketani; T. Todoroki; Satoshi Yokkaichi; Takashi Hachiya; Y.L. Yamaguchi; H. Nakagomi; T. Sumita; Yuko Sekiguchi; T. Harada; Seunghwan Lee
+p: Yuji Goto | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-2973-7458
+p: Itaru Nakagawa | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-7408-6204
+p: Genki Nukazuka | Khách mời / thỉnh giảng | https://orcid.org/0000-0002-4327-9676
+p: Satoshi Yokkaichi | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0003-2336-3878
+p: Takashi Hachiya | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0001-7544-0156
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Akiba; Hideto En'yo; R. Seidl; Akitomo Enokizono; Yutaka X. Watanabe; Kaito Watanabe; K. Aoki; H. Asano; S. Baumgart; K. Hashimoto; T. Ichihara; Y. Ikeda; Y. Imazu; M. Kurosawa; S. Miyasaka; S. Mizuno; B. Mulilo; Tomoki N. Murakami; J. Murata; S. Nagamiya; K.R. Nakamura; T. Nakamura; Kenichi Nakano; M. Nihashi; S. Park; Toshi-Aki Shibata; K. Shoji; A. Taketani; T. Todoroki; Y.L. Yamaguchi; H. Nakagomi; T. Sumita; Yuko Sekiguchi; T. Harada; Seunghwan Lee
 
 #unit TH (iTHEMS, RBRC, Nishina Center)
 parent: RIKEN
 topics: TH (iTHEMS, RBRC, Nishina Center)
 url: https://www.riken.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuo Hatsuda; Emiko Hiyama; Makoto Oka; Atsushi Hosaka; Yoshimasa Hidaka; Masazumi Honda; Takumi Doi; Etsuko Itou; Jinyang Li; Yang-yang Tan; Lingxiao Wang; Kanato Goto; Yuya Kusuki; Masahito Yamazaki; Masamichi Miyaji; Gabriele Di Ubaldo; Kei Iida; Kotaro Murakami; Qianteng Zhu; Shuntaro Aoki; Liang Zhang; Yan Lyu; Duc Truyen Le; Yuki Yokokura; Shinichi Nakajima; Okuto Morikawa; Osamu Fukushima; Kazuya Mameda; Gergely Fejős; Jan Schütte-Engel; Hidetoshi Taya; Yuta Hamada; Daichi Takeda; Ritsuki Ito; Toshifumi Noumi; Kai Murai; Asher Jennings; Yuki Fujimoto; Wren A. Yamada; Osamu Morimatsu; Koichi Yazaki; Sotaro Sugishita; Yasunori Nomura; Tianyin Li; Álvaro Pastor-Gutiérrez; Wei-Hsiang Shao; Tomona Kinugawa; Nodoka Yamanaka
+p: Shuntaro Aoki | Nghiên cứu viên | https://ithems.riken.jp/en/members/shuntaro-aoki
+p: Yasunori Nomura | Nghiên cứu viên | https://ithems.riken.jp/en/members/yasunori-nomura
+p: Yoshimasa Hidaka | GS | https://orcid.org/0000-0001-7534-6418
+p: Masazumi Honda | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-6935-5609
+p: Etsuko Itou | PGS | https://orcid.org/0000-0002-9951-3468
+p: Lingxiao Wang | GS | https://orcid.org/0000-0003-3757-3403
+p: Kanato Goto | PD | https://orcid.org/0000-0001-7269-9023
+p: Kei Iida | Giảng viên (chưa xác nhận hướng dẫn TS) | https://orcid.org/0000-0001-7130-8705
+p: Okuto Morikawa | PD | https://orcid.org/0000-0002-0044-4491
+p: Osamu Fukushima | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0001-7205-5324
+p: Kazuya Mameda | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-0103-0239
+p: Hidetoshi Taya | PD | https://orcid.org/0000-0002-0013-2447
+p: Kai Murai | Trợ lý giáo sư (Jokyo / Assistant Professor) | https://orcid.org/0000-0003-2879-1724
+p: Tianyin Li | PD | https://orcid.org/0000-0002-3484-1268
+p: Tomona Kinugawa | PD | https://orcid.org/0000-0002-8865-2753
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuo Hatsuda; Emiko Hiyama; Makoto Oka; Atsushi Hosaka; Takumi Doi; Jinyang Li; Yang-yang Tan; Yuya Kusuki; Masahito Yamazaki; Masamichi Miyaji; Gabriele Di Ubaldo; Kotaro Murakami; Qianteng Zhu; Liang Zhang; Yan Lyu; Duc Truyen Le; Yuki Yokokura; Shinichi Nakajima; Gergely Fejős; Jan Schütte-Engel; Yuta Hamada; Daichi Takeda; Ritsuki Ito; Toshifumi Noumi; Asher Jennings; Yuki Fujimoto; Wren A. Yamada; Osamu Morimatsu; Koichi Yazaki; Sotaro Sugishita; Álvaro Pastor-Gutiérrez; Wei-Hsiang Shao; Nodoka Yamanaka
 
 #unit Hadron physics, Belle II và DET
 parent: RIKEN
 topics: Hadron physics, Belle II và DET
 url: https://www.riken.jp/en/
 src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Yoki Aramaki; Shunnosuke Nagafusa; Yue Ma; Makoto Takizawa; Cheng-Wei Shih; G. Nakano; H. Tsujibata; T. Matsuzaki
+p: Yue Ma | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0001-8412-8308
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoki Aramaki; Shunnosuke Nagafusa; Makoto Takizawa; Cheng-Wei Shih; G. Nakano; H. Tsujibata; T. Matsuzaki
 

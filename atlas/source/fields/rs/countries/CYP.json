@@ -1,0 +1,281 @@
+{
+  "cities": [
+    {
+      "id": "limassol",
+      "city": "Limassol",
+      "coordinates": [
+        33.04,
+        34.68
+      ],
+      "institutions": [
+        {
+          "name": "ERATOSTHENES Centre of Excellence (Cyprus University of Technology)",
+          "type": "institute",
+          "research": "Quan sát Trái Đất (EO), viễn thám khí quyển (lidar/aerosol), SAR/InSAR, quang học/siêu phổ, giảm nhẹ rủi ro thiên tai, nông nghiệp thông minh, di sản số và phân tích dữ liệu lớn Trái Đất (Big Earth Data).",
+          "url": "https://eratosthenes.org.cy/our-team/departments/",
+          "coverage": "full",
+          "structure": "Trung tâm Xuất sắc ERATOSTHENES (đồng tài trợ bởi H2020 & Cyprus University of Technology) gồm Ban Điều hành và 3 khoa nghiên cứu: Môi trường & Khí hậu, Xã hội Bền vững, và Phân tích Dữ liệu lớn Trái Đất.",
+          "structureUrl": "https://eratosthenes.org.cy/our-team/management/",
+          "scopeNote": "Đã rà soát toàn bộ danh bạ management và 3 khoa nghiên cứu (30/12/2026); chỉ giữ giáo sư và nhà nghiên cứu có học vị tiến sĩ (PhD+/Dr./Prof.), loại nhân sự hành chính, kỹ thuật và nghiên cứu sinh chưa có học vị tiến sĩ.",
+          "units": [
+            {
+              "name": "Executive Management & Research Departments",
+              "kind": "Trung tâm nghiên cứu",
+              "parent": "ERATOSTHENES Centre of Excellence",
+              "topics": "Viễn thám khí quyển, SAR/InSAR, quang học/siêu phổ, giảm nhẹ thiên tai, nông nghiệp, đô thị, tài nguyên nước và Big Earth Data.",
+              "url": "https://eratosthenes.org.cy/our-team/departments/",
+              "tags": [
+                "atmos_climate_eo",
+                "sar_microwave",
+                "optical_hyperspectral",
+                "geoai_data_hazards",
+                "land_forest_urban",
+                "gnss_geodesy_gis"
+              ],
+              "researchers": {
+                "people": [
+                  {
+                    "name": "Diofantos G. Hadjimitsis",
+                    "role": "Giám đốc",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Silas Michaelides",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Kyriacos Themistocleous",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Christos Danezis",
+                    "role": "Phó giáo sư",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Nicholas Kyriakides",
+                    "role": "Trợ lý giáo sư",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Andreas Anayiotos",
+                    "role": "Giáo sư",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Kyriacos Neocleous",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Andreas Christofe",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Ioannis Gitas",
+                    "role": "Giáo sư",
+                    "url": "https://eratosthenes.org.cy/our-team/management/"
+                  },
+                  {
+                    "name": "Albert Ansmann",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Haris Kontoes",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Christiana Papoutsa",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Rodanthi Elisavet Mamouri",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Argyro Nisantzi",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "George Kotsias",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Hossein Panahifar",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Menelaos Stavrinides",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Loukas Kanetis",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Eleni Loulli",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Maria Prantsidou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Maria Dimitra Tsolakidou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Marinos Eliades",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Ioannis Varvaris",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "George Themistokleous",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Kudzai Shaun Mpakairi",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/"
+                  },
+                  {
+                    "name": "Christodoulos Mettas",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Marios Tzouvaras",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Thomaida Polydorou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Renos Votsis",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Evagoras Evagorou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Constantinos Panayiotou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Neophytos Stylianou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Maria Prodromou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Galatia Photiou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Miltiadis Chatzinikos",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Nikoletta Tsiarta",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Polychronis Kolokoussis",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Dante Abate",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Konstantinos Roussos",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Mahmoud Mardini",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Maria Cristina Salvi",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Muhammad Amjad Iqbal",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Efthymios Georgiou",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/"
+                  },
+                  {
+                    "name": "Thomas Krauss",
+                    "role": "Nghiên cứu viên",
+                    "url": "https://eratosthenes.org.cy/departments-functional-areas/big-earth-data-analytics/"
+                  }
+                ],
+                "external": [],
+                "sources": [
+                  "https://eratosthenes.org.cy/our-team/management/",
+                  "https://eratosthenes.org.cy/departments-functional-areas/environment-climate-department/",
+                  "https://eratosthenes.org.cy/departments-functional-areas/resilient-society-department/",
+                  "https://eratosthenes.org.cy/departments-functional-areas/big-earth-data-analytics/"
+                ],
+                "note": "",
+                "checked": "2026-12-30"
+              }
+            }
+          ],
+          "networks": []
+        }
+      ]
+    }
+  ],
+  "networks": {},
+  "country": "CYP",
+  "checked": "2026-12-30",
+  "pin": 5,
+  "coordinateNote": "Approximate city center coordinates.",
+  "listSource": "https://eratosthenes.org.cy/our-team/departments/"
+}

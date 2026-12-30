@@ -1,0 +1,39 @@
+@city prayagraj | Prayagraj | 81.85, 25.44
+@inst Harish-Chandra Research Institute (HRI Prayagraj)
+city: prayagraj
+type: institute
+url: https://www.hri.res.in/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Harish-Chandra Research Institute (HRI Prayagraj).
+structureUrl: https://www.hri.res.in/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Harish-Chandra Research Institute (HRI Prayagraj)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.hri.res.in/
+src: https://api.crossref.org/works?query.affiliation=Harish-Chandra%20Research%20Institute%20Allahabad
+p: Agnivo Sarkar | GS | https://orcid.org/0000-0001-9596-1936
+p: Saumyen Kundu | PD | https://orcid.org/0000-0003-3795-5348
+p: Sudip Manna | NCS | https://orcid.org/0009-0000-2162-0506
+p: Anjan Kumar Barik | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6649-9033
+p: AseshKrishna Datta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1704-5005
+p: Santosh Kumar Rai | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4130-6992
+p: Shyamashish Dey | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2163-3961
+p: Tathagata Ghosh | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8259-0328
+
+#unit Theoretical particle physics
+parent: Harish-Chandra Research Institute (HRI Prayagraj)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.hri.res.in/
+src: https://api.crossref.org/works?query.affiliation=Harish-Chandra%20Research%20Institute%20Allahabad
+p: Abhik Bhattacharjee | NCS | https://orcid.org/0009-0004-1810-7591
+p: Aman Chauhan | NCS | https://orcid.org/0009-0009-0596-0928
+p: Anshuman Maharana | GS | https://orcid.org/0000-0001-8627-6398
+p: Kousik Loho | PD | https://orcid.org/0000-0001-6330-9505
+p: Souvik Ghose | PD | https://orcid.org/0000-0002-2475-0186
+p: Apashanka Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-6841-9604
+p: Dileep P. Jatkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7232-3787
+p: Sourav Maji | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2963-2497
+p: Tapas K. Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7013-0383

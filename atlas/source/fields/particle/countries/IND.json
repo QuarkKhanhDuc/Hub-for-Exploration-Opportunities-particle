@@ -1,0 +1,5005 @@
+{
+ "cities": [
+  {
+   "id": "newdelhi",
+   "city": "New Delhi",
+   "coordinates": [
+    77.21,
+    28.61
+   ],
+   "institutions": [
+    {
+     "name": "University of Delhi — Department of Physics and Astrophysics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.physics.du.ac.in/",
+     "coverage": "limited",
+     "structure": "University of Delhi — Department of Physics and Astrophysics.",
+     "structureUrl": "https://www.physics.du.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Delhi",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.physics.du.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Debajyoti Choudhury",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8124-0043"
+         },
+         {
+          "name": "Vineet K. Jha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2605-2544"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=University%20of%20Delhi%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Delhi",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.physics.du.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Parihari",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4879-6020"
+         },
+         {
+          "name": "Astha Kakkar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0009-2464-8446"
+         },
+         {
+          "name": "Hrishabh Bharadwaj",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-9410-182X"
+         },
+         {
+          "name": "Sarvesh Kumar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-0663-2482"
+         },
+         {
+          "name": "Sourav Sur",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7911-4451"
+         },
+         {
+          "name": "Sukanta Dutta",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9925-2085"
+         },
+         {
+          "name": "Narayan Singh Yadav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-7461-3061"
+         },
+         {
+          "name": "Phurba Sherpa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0060-0300"
+         },
+         {
+          "name": "Vandana Sahdev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7020-0126"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=University%20of%20Delhi%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "prayagraj",
+   "city": "Prayagraj",
+   "coordinates": [
+    81.85,
+    25.44
+   ],
+   "institutions": [
+    {
+     "name": "Harish-Chandra Research Institute (HRI Prayagraj)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.hri.res.in/",
+     "coverage": "limited",
+     "structure": "Harish-Chandra Research Institute (HRI Prayagraj).",
+     "structureUrl": "https://www.hri.res.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Harish-Chandra Research Institute (HRI Prayagraj)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.hri.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Agnivo Sarkar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9596-1936"
+         },
+         {
+          "name": "Saumyen Kundu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-3795-5348"
+         },
+         {
+          "name": "Sudip Manna",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2162-0506"
+         },
+         {
+          "name": "Anjan Kumar Barik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6649-9033"
+         },
+         {
+          "name": "AseshKrishna Datta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1704-5005"
+         },
+         {
+          "name": "Santosh Kumar Rai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4130-6992"
+         },
+         {
+          "name": "Shyamashish Dey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2163-3961"
+         },
+         {
+          "name": "Tathagata Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8259-0328"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Harish-Chandra%20Research%20Institute%20Allahabad"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Harish-Chandra Research Institute (HRI Prayagraj)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.hri.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhik Bhattacharjee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-1810-7591"
+         },
+         {
+          "name": "Aman Chauhan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-0596-0928"
+         },
+         {
+          "name": "Anshuman Maharana",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8627-6398"
+         },
+         {
+          "name": "Kousik Loho",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6330-9505"
+         },
+         {
+          "name": "Souvik Ghose",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2475-0186"
+         },
+         {
+          "name": "Apashanka Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6841-9604"
+         },
+         {
+          "name": "Dileep P. Jatkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7232-3787"
+         },
+         {
+          "name": "Sourav Maji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2963-2497"
+         },
+         {
+          "name": "Tapas K. Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7013-0383"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Harish-Chandra%20Research%20Institute%20Allahabad"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bengaluru",
+   "city": "Bengaluru",
+   "coordinates": [
+    77.59,
+    12.97
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Science (IISc Bengaluru) — CHEP",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://chep.iisc.ac.in/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Science (IISc Bengaluru) — CHEP.",
+     "structureUrl": "https://chep.iisc.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Science (IISc Bengaluru)",
+       "topics": "ATLAS experiment: collider physics, Higgs, electroweak, BSM searches, detector upgrades.",
+       "url": "https://chep.iisc.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Biswarup Mukhopadhyaya",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0009-2279-9777"
+         },
+         {
+          "name": "Deep Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6674-9079"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Science (IISc Bengaluru)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://chep.iisc.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Asim Kumar Saha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-8375-4833"
+         },
+         {
+          "name": "Deepak Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9292-3598"
+         },
+         {
+          "name": "Ritam Mallick",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2943-6388"
+         },
+         {
+          "name": "Shamim Haque",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9335-5713"
+         },
+         {
+          "name": "Sourav Gope",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-1165-9452"
+         },
+         {
+          "name": "Ujjal Kumar Dey",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-9620-7561"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Science (IISc Bengaluru)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://chep.iisc.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhishek Dubey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2788-5617"
+         },
+         {
+          "name": "Abhishek Kumar Jha",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-3473-2464"
+         },
+         {
+          "name": "Akash Kumar Saha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3033-2589"
+         },
+         {
+          "name": "Ambresh Shivaji",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-9862-2219"
+         },
+         {
+          "name": "Anirban Majumdar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1229-7951"
+         },
+         {
+          "name": "Arijit Das",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3116-0571"
+         },
+         {
+          "name": "Golam Mortuza Hossain",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8032-638X"
+         },
+         {
+          "name": "Hemant Kumar Prajapati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-5104-9427"
+         },
+         {
+          "name": "Manish Tamta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-7088-8705"
+         },
+         {
+          "name": "Mathew Thomas Arun",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-3264-3628"
+         },
+         {
+          "name": "Nirmal Raj",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-4378-1201"
+         },
+         {
+          "name": "Prateek Sharma",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2635-4643"
+         },
+         {
+          "name": "Rahul Pandit",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0948-8834"
+         },
+         {
+          "name": "Rahul Srivastava",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-7023-5727"
+         },
+         {
+          "name": "Siddhartha Bandyopadhyay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-3455-643X"
+         },
+         {
+          "name": "Subhadip Bouri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4971-8916"
+         },
+         {
+          "name": "Subhendra Mohanty",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0003-0070-6647"
+         },
+         {
+          "name": "Sudhir K. Vempati",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6304-6514"
+         },
+         {
+          "name": "Tanumoy Mandal",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7268-549X"
+         },
+         {
+          "name": "Ujjwal Basumatary",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-7256-940X"
+         },
+         {
+          "name": "Warsimakram Katapur",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-3668-8306"
+         },
+         {
+          "name": "Aadarsh Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-9261-8563"
+         },
+         {
+          "name": "Ayan Chattaraj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-3561-7049"
+         },
+         {
+          "name": "Banibrata Mukhopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3020-9513"
+         },
+         {
+          "name": "Biprajit Mondal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-0844-2578"
+         },
+         {
+          "name": "Diptimoy Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1211-4107"
+         },
+         {
+          "name": "Mriganka Dutta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-3694-9240"
+         },
+         {
+          "name": "Ranjan Laha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7104-5730"
+         },
+         {
+          "name": "Rinchen Sherpa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-4611-1044"
+         },
+         {
+          "name": "Sushant Yadav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5567-4094"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Science (IISc Bengaluru)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://chep.iisc.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Biplob Bhattacherjee",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-3668-8305"
+         },
+         {
+          "name": "Harkirat Singh Sahota",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9389-0932"
+         },
+         {
+          "name": "Kinjalk Lochan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6543-8773"
+         },
+         {
+          "name": "Mayusree Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-6340-9337"
+         },
+         {
+          "name": "Nivedita Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8469-3227"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Science (IISc Bengaluru)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://chep.iisc.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aakash Kumar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-1399-5787"
+         },
+         {
+          "name": "Abhinava Bhattacharjee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-1119-2402"
+         },
+         {
+          "name": "Abhisek Praharaj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-8246-8796"
+         },
+         {
+          "name": "Aninda Sinha",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8857-4716"
+         },
+         {
+          "name": "Aradhana Panday",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5616-9468"
+         },
+         {
+          "name": "Arhum Ansari",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0004-3602-620X"
+         },
+         {
+          "name": "Arka Banerjee",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5209-1173"
+         },
+         {
+          "name": "Arnab Priya Saha",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4034-1147"
+         },
+         {
+          "name": "Arnab Rudra",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0009-0007-4742-6569"
+         },
+         {
+          "name": "Arnab Samanta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-6120-082X"
+         },
+         {
+          "name": "Arun M. Thalapillil",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-1903-4174"
+         },
+         {
+          "name": "Aswini Bala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-1888-5597"
+         },
+         {
+          "name": "Bindusar Sahoo",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2968-4306"
+         },
+         {
+          "name": "Brijesh Kanodia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-8999-8708"
+         },
+         {
+          "name": "C. M. Chandrashekar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4820-2317"
+         },
+         {
+          "name": "Deep Mazumdar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-7901-7697"
+         },
+         {
+          "name": "Dhruva K.S.",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0000-8990-4855"
+         },
+         {
+          "name": "Elaf Ansari",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0009-0000-4565-0849"
+         },
+         {
+          "name": "Gaurav Niraj Rachh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-3099-6731"
+         },
+         {
+          "name": "Justin R. David",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0006-4154-1868"
+         },
+         {
+          "name": "K. Rajesh Nayak",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-6814-7792"
+         },
+         {
+          "name": "Kadambini Menduli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-2401-0792"
+         },
+         {
+          "name": "Lalit Singh Bhandari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-4346-7236"
+         },
+         {
+          "name": "Madhukar Deb",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-9068-0980"
+         },
+         {
+          "name": "Md. Nasim",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-1071-7630"
+         },
+         {
+          "name": "Mohd Ali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-1223-9409"
+         },
+         {
+          "name": "Nabamita Banerjee",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-5147-2898"
+         },
+         {
+          "name": "Natasha Sharma",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-8046-1752"
+         },
+         {
+          "name": "Navdeep Arya",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0730-4835"
+         },
+         {
+          "name": "Nipun Bhave",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-3787-6762"
+         },
+         {
+          "name": "Pradipta S. Pathak",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-7793-3817"
+         },
+         {
+          "name": "Prajwal Shivanna",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-5672-7726"
+         },
+         {
+          "name": "Pranjal Barik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-2490-8552"
+         },
+         {
+          "name": "Prasanjit Aich",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-6606-505X"
+         },
+         {
+          "name": "Raghotham A Kulkarni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-0098-9327"
+         },
+         {
+          "name": "Rahul Shaw",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-7478-1514"
+         },
+         {
+          "name": "Rajeev Kumar Jain",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-1856-1258"
+         },
+         {
+          "name": "Rejish Nath",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-7164-5741"
+         },
+         {
+          "name": "Ritesh K. Singh",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-7838-6191"
+         },
+         {
+          "name": "Rituparna Ghosh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0187-4987"
+         },
+         {
+          "name": "S. R. Haridev",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9841-0590"
+         },
+         {
+          "name": "Sandeep K. Goyal",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-4337-6142"
+         },
+         {
+          "name": "Shruti Menon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-8748-8086"
+         },
+         {
+          "name": "Shubhashis Mallik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-4086-8685"
+         },
+         {
+          "name": "Siddharth Seetharaman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-1811-4831"
+         },
+         {
+          "name": "Soumava Kundu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-2491-9826"
+         },
+         {
+          "name": "Soureek Mitra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3060-2278"
+         },
+         {
+          "name": "Suvashis Maity",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-9960-7802"
+         },
+         {
+          "name": "Tanmoy Modak",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4409-7767"
+         },
+         {
+          "name": "Vibhor Singh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-9775-945X"
+         },
+         {
+          "name": "Vishal Gayari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2569-7287"
+         },
+         {
+          "name": "Abir Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-4951-7234"
+         },
+         {
+          "name": "Adinath Mahalingam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-1224-9115"
+         },
+         {
+          "name": "Anirudh Verma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-6945-1909"
+         },
+         {
+          "name": "Ankit Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4953-1614"
+         },
+         {
+          "name": "Asit Karan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-3070-2729"
+         },
+         {
+          "name": "Brijesh Thakkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-3526-7383"
+         },
+         {
+          "name": "Camellia Bose",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5950-3380"
+         },
+         {
+          "name": "Chethan Krishnan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6760-4883"
+         },
+         {
+          "name": "Debapriyo Chowdhury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7184-9883"
+         },
+         {
+          "name": "Eswar Krishnan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-4961-670X"
+         },
+         {
+          "name": "Gaurav Narain",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0079-0455"
+         },
+         {
+          "name": "Harsh Rathod",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-8325-8542"
+         },
+         {
+          "name": "Himanshu Sahu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9522-6592"
+         },
+         {
+          "name": "Indra Kumar Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3900-735X"
+         },
+         {
+          "name": "Jay Desai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-5186-7156"
+         },
+         {
+          "name": "Joseph P. Johnson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4618-2092"
+         },
+         {
+          "name": "Kaiser Shafi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-4306-8877"
+         },
+         {
+          "name": "Manishankar Ailiga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-9534-500X"
+         },
+         {
+          "name": "Mohansai Balusu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5737-8886"
+         },
+         {
+          "name": "Pingal Pratyush Nath",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5311-7729"
+         },
+         {
+          "name": "Ritik Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-5711-7094"
+         },
+         {
+          "name": "Rounak Mukherjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-4243-9555"
+         },
+         {
+          "name": "Sachin Jain",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-0934-4147"
+         },
+         {
+          "name": "Sachindeo Vaidya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9697-1869"
+         },
+         {
+          "name": "Sakil Khan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-0593-5768"
+         },
+         {
+          "name": "Sandeep Chatterjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3914-782X"
+         },
+         {
+          "name": "Sarthak Tripathy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-7635-4650"
+         },
+         {
+          "name": "Saurabh Pant",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3289-3275"
+         },
+         {
+          "name": "Sharun Shanmughan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-1378-4966"
+         },
+         {
+          "name": "Shivang Yadav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5617-7479"
+         },
+         {
+          "name": "Shyam M",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-2541-5998"
+         },
+         {
+          "name": "Supritha Bhowmick",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-5411-1853"
+         },
+         {
+          "name": "Suvankar Dutta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8815-6787"
+         },
+         {
+          "name": "Ujjwal Upadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9657-331X"
+         },
+         {
+          "name": "Vardarajan Suneeta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8735-2361"
+         },
+         {
+          "name": "Fayez Abu-Ajamieh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Indian%20Institute%20of%20Science%20Bangalore%20HEP"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guwahati",
+   "city": "Guwahati",
+   "coordinates": [
+    91.74,
+    26.14
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.iitg.ac.in/phy/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Technology Guwahati (IIT Guwahati).",
+     "structureUrl": "https://www.iitg.ac.in/phy/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.iitg.ac.in/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anupam Ghosh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4163-4491"
+         },
+         {
+          "name": "Arkadip Bhowmik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-4946-4917"
+         },
+         {
+          "name": "Avijit Chowdhury",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-7235-5076"
+         },
+         {
+          "name": "Debasish Borah",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-8375-282X"
+         },
+         {
+          "name": "Dipankar Pradhan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2450-6677"
+         },
+         {
+          "name": "Niloy Mondal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-5837-9772"
+         },
+         {
+          "name": "Pankaj Kumar Mishra",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-1566-0012"
+         },
+         {
+          "name": "Rajesh Mondal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3951-2666"
+         },
+         {
+          "name": "Santabrata Das",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4399-5047"
+         },
+         {
+          "name": "Sayan Chakrabarti",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-1332-0006"
+         },
+         {
+          "name": "Abhik Sarkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1449-2934"
+         },
+         {
+          "name": "Arunansu Sil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9732-8958"
+         },
+         {
+          "name": "Debaprasad Maity",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5458-7121"
+         },
+         {
+          "name": "Disha Bandyopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-0871-8538"
+         },
+         {
+          "name": "Gargi Sen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7929-1634"
+         },
+         {
+          "name": "Indrajit Saha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7459-0838"
+         },
+         {
+          "name": "Lipika Kolay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0715-6668"
+         },
+         {
+          "name": "Nayan Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7627-0889"
+         },
+         {
+          "name": "Soumitra Nandi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6567-0302"
+         },
+         {
+          "name": "Sourav Mondal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0811-4881"
+         },
+         {
+          "name": "Subhaditya Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8841-603X"
+         },
+         {
+          "name": "Sovan Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=IIT%20Guwahati%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Guwahati%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.iitg.ac.in/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Banashree Baishya",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6696-6882"
+         },
+         {
+          "name": "Bhera Ram",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-9180-2750"
+         },
+         {
+          "name": "Bibhas Ranjan Majhi",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-8621-1324"
+         },
+         {
+          "name": "Esha Bhatia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-9562-7129"
+         },
+         {
+          "name": "Harpreet Singh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-8379-0313"
+         },
+         {
+          "name": "Kaustubh Mukund Vispute",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-1276-8774"
+         },
+         {
+          "name": "Kuntal Nayek",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0001-9633-2242"
+         },
+         {
+          "name": "Mainak Dutta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-5265-6689"
+         },
+         {
+          "name": "Malay K. Nandy",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2640-0497"
+         },
+         {
+          "name": "Nihar Ranjan Ghosh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-0683-2701"
+         },
+         {
+          "name": "Niraj Koirala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-5603-2642"
+         },
+         {
+          "name": "Shantanu Sahoo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6303-270X"
+         },
+         {
+          "name": "Subhajit Kala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-5915-0212"
+         },
+         {
+          "name": "Udit Raha",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-0234-8767"
+         },
+         {
+          "name": "Utsab Dey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6228-741X"
+         },
+         {
+          "name": "Vaibhav Pandey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-2468-0499"
+         },
+         {
+          "name": "Ayan Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-2556-9893"
+         },
+         {
+          "name": "Bhoomika Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-4883-525X"
+         },
+         {
+          "name": "Hrishikesh Deka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-3848-7401"
+         },
+         {
+          "name": "Jitumani Kalita",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5681-6194"
+         },
+         {
+          "name": "M. C. Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5425-735X"
+         },
+         {
+          "name": "Rakshanda Goswami",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2671-8447"
+         },
+         {
+          "name": "Sounak Dutta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-8179-5261"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Guwahati%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kanpur",
+   "city": "Kanpur",
+   "coordinates": [
+    80.33,
+    26.45
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.iitk.ac.in/phy/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Technology Kanpur (IIT Kanpur).",
+     "structureUrl": "https://www.iitk.ac.in/phy/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.iitk.ac.in/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arjun Bagchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6481-5933"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.iitk.ac.in/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Debashis Pachhar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-6387-0941"
+         },
+         {
+          "name": "Debtosh Chowdhury",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-4302-7356"
+         },
+         {
+          "name": "Arpan Hait",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7540-0111"
+         },
+         {
+          "name": "Md Sariful Islam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-7174-7369"
+         },
+         {
+          "name": "Sudipta Show",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0436-6483"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.iitk.ac.in/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amartya Saha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4576-6208"
+         },
+         {
+          "name": "Bheemsehan Gurjar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7388-3455"
+         },
+         {
+          "name": "Debanjan Balui",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-0917-2078"
+         },
+         {
+          "name": "Debmalya Dey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-7475-9850"
+         },
+         {
+          "name": "Deepanshu Bisht",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-7047-773X"
+         },
+         {
+          "name": "Dipankar Chakrabarti",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0558-3132"
+         },
+         {
+          "name": "Gautam Sengupta",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1118-6926"
+         },
+         {
+          "name": "Kaushik Bhattacharya",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-2014-551X"
+         },
+         {
+          "name": "Nilay Kundu",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0003-2070-6257"
+         },
+         {
+          "name": "Prateksh Dhivakar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-4209-846X"
+         },
+         {
+          "name": "Pushkar Soni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-8514-0859"
+         },
+         {
+          "name": "Ritwika Ghoshal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-1651-0457"
+         },
+         {
+          "name": "Sabyasachi Chakraborty",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5356-7607"
+         },
+         {
+          "name": "Sabyasachi Maulik",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4132-2666"
+         },
+         {
+          "name": "Sachin Grover",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8309-3588"
+         },
+         {
+          "name": "Saikat Mondal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-1645-1477"
+         },
+         {
+          "name": "Sharang Rajesh Iyer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-5080-3117"
+         },
+         {
+          "name": "Subrata Samanta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9256-7762"
+         },
+         {
+          "name": "Supratik Biswas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-9313-1752"
+         },
+         {
+          "name": "Tisa Biswas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5034-2680"
+         },
+         {
+          "name": "Ankit Anand",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8832-3212"
+         },
+         {
+          "name": "Arkachur Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-3153-6470"
+         },
+         {
+          "name": "Debanjan Debnath",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5341-2506"
+         },
+         {
+          "name": "Debarshi Basu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3315-2708"
+         },
+         {
+          "name": "Himanshu Chourasiya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2774-7660"
+         },
+         {
+          "name": "Joydeep Chakrabortty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8709-916X"
+         },
+         {
+          "name": "Shibam Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2733-7603"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Kanpur%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "chennai",
+   "city": "Chennai",
+   "coordinates": [
+    80.27,
+    13.08
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Technology Madras (IIT Madras)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://physics.iitm.ac.in/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Technology Madras (IIT Madras).",
+     "structureUrl": "https://physics.iitm.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Madras (IIT Madras)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://physics.iitm.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Md Riajul Haque",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6618-4899"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Madras (IIT Madras)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://physics.iitm.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dawood Kothawala",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6540-6405"
+         },
+         {
+          "name": "L. Sriramkumar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1168-990X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Madras (IIT Madras)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://physics.iitm.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Akhila Sadanandan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-3320-5761"
+         },
+         {
+          "name": "Dibya Chakraborty",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0001-1645"
+         },
+         {
+          "name": "Hareram Swain",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4878-4524"
+         },
+         {
+          "name": "Ipsita Saha",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-2108-9134"
+         },
+         {
+          "name": "Jagannath Santara",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2458-1730"
+         },
+         {
+          "name": "Prasanta K. Tripathy",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6265-2301"
+         },
+         {
+          "name": "Raghuveer Garani",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-7553-9914"
+         },
+         {
+          "name": "S. Ramanan",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-9316-874X"
+         },
+         {
+          "name": "Soham Bhattacharyya",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8753-7799"
+         },
+         {
+          "name": "Subhajit Barman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9941-9957"
+         },
+         {
+          "name": "Sukrut Mondkar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9212-4366"
+         },
+         {
+          "name": "Suresh Govindarajan",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0702-0288"
+         },
+         {
+          "name": "Chandra Kant Mishra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8115-8728"
+         },
+         {
+          "name": "Hardik Vamshi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4635-7078"
+         },
+         {
+          "name": "Pavan Dharanipragada",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8228-7364"
+         },
+         {
+          "name": "Rimo Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-8388-0922"
+         },
+         {
+          "name": "Tanay Kibe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0571-1712"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Madras%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Mathematical Sciences (IMSc Chennai)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.imsc.res.in/",
+     "coverage": "limited",
+     "structure": "Institute of Mathematical Sciences (IMSc Chennai).",
+     "structureUrl": "https://www.imsc.res.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Mathematical Sciences (IMSc Chennai)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.imsc.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sanatan Digal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6539-0626"
+         },
+         {
+          "name": "Sayantan Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5775-4805"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Mathematical Sciences (IMSc Chennai)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.imsc.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "D. Indumathi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6685-4760"
+         },
+         {
+          "name": "Sayak Guin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-5247-8982"
+         },
+         {
+          "name": "Tousik Samui",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-1485-6155"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Mathematical Sciences (IMSc Chennai)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.imsc.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Akavoor Manu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2617-2180"
+         },
+         {
+          "name": "Yu-fan Zheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7405-582X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Mathematical Sciences (IMSc Chennai)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.imsc.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arkajyoti Manna",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4772-1150"
+         },
+         {
+          "name": "B. Sathiapalan",
+          "role": "Danh dự",
+          "url": "https://orcid.org/0000-0002-7978-3874"
+         },
+         {
+          "name": "Bhabani Sankar Tripathy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7759-2778"
+         },
+         {
+          "name": "Dhiraj Kumar Hazra",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-7041-4143"
+         },
+         {
+          "name": "Harshit Pandey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2805-4420"
+         },
+         {
+          "name": "M. Padmanath",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-6877-7578"
+         },
+         {
+          "name": "Manjari Bagchi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8640-8186"
+         },
+         {
+          "name": "Nemani V. Suryanarayana",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0008-5578-6094"
+         },
+         {
+          "name": "Rahul Sinha",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8625-1481"
+         },
+         {
+          "name": "Sanhita Parihar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0005-6511-3406"
+         },
+         {
+          "name": "Sayanjit Banerjee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-5993-0517"
+         },
+         {
+          "name": "Shankha Banerjee",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-6493-7295"
+         },
+         {
+          "name": "Shrihari Gopalakrishna",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3476-0011"
+         },
+         {
+          "name": "Siddhartha Paul",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-9919-9445"
+         },
+         {
+          "name": "Subramanya Hegde",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-0666-0785"
+         },
+         {
+          "name": "Sumit Shaw",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-8552-2833"
+         },
+         {
+          "name": "Tanmoy Sengupta",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0220-8705"
+         },
+         {
+          "name": "V. Ravindran",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4273-0429"
+         },
+         {
+          "name": "Adarsh Sudhakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-4817-8659"
+         },
+         {
+          "name": "Adarsh Vishwakarma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-1320-3205"
+         },
+         {
+          "name": "Alejandro Torres-Orjuela",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5467-3505"
+         },
+         {
+          "name": "Amit Suthar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-2706-2047"
+         },
+         {
+          "name": "Bowen Zhao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-5926-8116"
+         },
+         {
+          "name": "Hongfei Shu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1890-7762"
+         },
+         {
+          "name": "Juntao Wang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0008-0261"
+         },
+         {
+          "name": "Kimyeong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3451-1514"
+         },
+         {
+          "name": "Krishna Jalan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8291-1083"
+         },
+         {
+          "name": "Laurentiu Rodina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7775-6370"
+         },
+         {
+          "name": "Luis Apolo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3072-3758"
+         },
+         {
+          "name": "Manish Ramchander",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8510-6554"
+         },
+         {
+          "name": "Nirmal Ghorai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-1789-9432"
+         },
+         {
+          "name": "Ravi Shanker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-7424-3960"
+         },
+         {
+          "name": "Roji Pius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6027-6178"
+         },
+         {
+          "name": "Sujay K. Ashok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5744-4839"
+         },
+         {
+          "name": "Tanishk Shrimal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-9568-0294"
+         },
+         {
+          "name": "Vaibhav Pathak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-5622-6679"
+         },
+         {
+          "name": "Vinod Mamale",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4398-8306"
+         },
+         {
+          "name": "Wei Cui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5121-5798"
+         },
+         {
+          "name": "Xiaoyue Sun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-4443-4779"
+         },
+         {
+          "name": "Yong Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-8566-2158"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Institute%20of%20Mathematical%20Sciences%20Chennai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "roorkee",
+   "city": "Roorkee",
+   "coordinates": [
+    77.89,
+    29.85
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://ph.iitr.ac.in/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Technology Roorkee (IIT Roorkee).",
+     "structureUrl": "https://ph.iitr.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://ph.iitr.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Subhrajit Sahoo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8000-2150"
+         },
+         {
+          "name": "Praveen C. Srivastava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8719-1548"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://ph.iitr.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhishek Tiwari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0004-6074-8683"
+         },
+         {
+          "name": "Puneet Jain",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8162-7758"
+         },
+         {
+          "name": "Shivam Singh Kushwah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-6052-1338"
+         },
+         {
+          "name": "Binoy Krishna Patra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://ph.iitr.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. K. Jain",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4716-7567"
+         },
+         {
+          "name": "A. Y. Deo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-4561-3401"
+         },
+         {
+          "name": "Aalok Misra",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5718-4686"
+         },
+         {
+          "name": "Adya Shukla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-7058-5539"
+         },
+         {
+          "name": "Dhananjaya Sahoo",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6954-4335"
+         },
+         {
+          "name": "Dibakar Roychowdhury",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-0602-425X"
+         },
+         {
+          "name": "Gayatri Sarkar",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5892-2081"
+         },
+         {
+          "name": "Mohd Aariyan Khan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-6848-6679"
+         },
+         {
+          "name": "Moumita Maiti",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9460-4347"
+         },
+         {
+          "name": "Paramasivan Arumugam",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9624-8024"
+         },
+         {
+          "name": "Rajdeep Chatterjee",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1615-2637"
+         },
+         {
+          "name": "Rishabh Kumar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-4160-4607"
+         },
+         {
+          "name": "S. S. Tiwary",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-1347-0098"
+         },
+         {
+          "name": "S. Sarkar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9923-1743"
+         },
+         {
+          "name": "Himanshu Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1531-7852"
+         },
+         {
+          "name": "Jitendra Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-6271-0112"
+         },
+         {
+          "name": "Pavneet Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6548-5318"
+         },
+         {
+          "name": "Ranojit Barman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-4648-5317"
+         },
+         {
+          "name": "Shweta Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4146-383X"
+         },
+         {
+          "name": "Ankur Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Roorkee%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bhubaneswar",
+   "city": "Bhubaneswar",
+   "coordinates": [
+    85.82,
+    20.3
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Physics (IOP Bhubaneswar)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.iopb.res.in/",
+     "coverage": "limited",
+     "structure": "Institute of Physics (IOP Bhubaneswar).",
+     "structureUrl": "https://www.iopb.res.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics (IOP Bhubaneswar)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.iopb.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Snehashis Parashar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-0731-4569"
+         },
+         {
+          "name": "Kirtiman Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2707-3448"
+         },
+         {
+          "name": "Rameswar Sahu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6587-951X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Institute%20of%20Physics%20Bhubaneswar"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Institute of Science Education and Research (NISER)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.niser.ac.in/",
+     "coverage": "limited",
+     "structure": "National Institute of Science Education and Research (NISER).",
+     "structureUrl": "https://www.niser.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Institute of Science Education and Research (NISER)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.niser.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amaresh Jaiswal",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-5692-9167"
+         },
+         {
+          "name": "Hiranmaya Mishra",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0001-8128-1382"
+         },
+         {
+          "name": "Kamal Krishna Nath",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4657-8794"
+         },
+         {
+          "name": "Manas Debnath",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-8488-7146"
+         },
+         {
+          "name": "Najmul Haque",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-6448-089X"
+         },
+         {
+          "name": "Partha Bagchi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-9696-4629"
+         },
+         {
+          "name": "Victor Roy",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3741-9249"
+         },
+         {
+          "name": "Ankit Kumar Panda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9394-6094"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Institute of Science Education and Research (NISER)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.niser.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S. Das",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0181-2863"
+         },
+         {
+          "name": "Bedangadas Mohanty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9610-2914"
+         },
+         {
+          "name": "V. K. S. Kashyap",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8001-7261"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Institute of Science Education and Research (NISER)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.niser.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "D. Mondal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-1583-1885"
+         },
+         {
+          "name": "M. Chaudhuri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6591-0951"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Institute of Science Education and Research (NISER)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.niser.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kunal Shukre",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-8312-7019"
+         },
+         {
+          "name": "Mousumi Maitra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9813-1759"
+         },
+         {
+          "name": "Narayan Rana",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-1686-640X"
+         },
+         {
+          "name": "Nishant Gupta",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6341-0029"
+         },
+         {
+          "name": "Parashar Chatterjee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-5077-3154"
+         },
+         {
+          "name": "Pulak Banerjee",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4897-4149"
+         },
+         {
+          "name": "Raju Mandal",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-8503-5664"
+         },
+         {
+          "name": "Reghukrishnan Gangadharan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2967-5269"
+         },
+         {
+          "name": "Sachin Kala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-4301-9703"
+         },
+         {
+          "name": "Sagnik Misra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0007-4939-0686"
+         },
+         {
+          "name": "Shamik Banerjee",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8782-8155"
+         },
+         {
+          "name": "Shuvayu Roy",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-5725-5712"
+         },
+         {
+          "name": "Sonali Patnaik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4293-3725"
+         },
+         {
+          "name": "Sourav Dey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0006-4272-755X"
+         },
+         {
+          "name": "Subhodip Bandyopadhyay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-0178-9440"
+         },
+         {
+          "name": "Suman Guchait",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0007-5263-4805"
+         },
+         {
+          "name": "Taniya Mandal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-6678-0105"
+         },
+         {
+          "name": "Tanmoy Pati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-0325-5623"
+         },
+         {
+          "name": "Aishwarya Bhatta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5656-613X"
+         },
+         {
+          "name": "Deeptak Biswas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0140-9900"
+         },
+         {
+          "name": "Lopamudra Nayak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0770-0152"
+         },
+         {
+          "name": "Mahammad Sabir Ali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1207-0607"
+         },
+         {
+          "name": "Priyanka Sadangi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8005-4145"
+         },
+         {
+          "name": "Sanjay Kumar Swain",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6871-3937"
+         },
+         {
+          "name": "Sourav Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8900-8310"
+         },
+         {
+          "name": "Subhasish Basak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4233-2751"
+         },
+         {
+          "name": "Sudhakar Panda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9434-0505"
+         },
+         {
+          "name": "Sukanya Mitra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2401-957X"
+         },
+         {
+          "name": "Tuhin Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6088-3034"
+         },
+         {
+          "name": "Yogesh Kumar Srivastava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-5959-5844"
+         },
+         {
+          "name": "Partha Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+         },
+         {
+          "name": "Sayantani Bhattacharyya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=NISER%20Bhubaneswar%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "chandigarh",
+   "city": "Chandigarh",
+   "coordinates": [
+    76.78,
+    30.73
+   ],
+   "institutions": [
+    {
+     "name": "Panjab University — Department of Physics",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://physics.puchd.ac.in/",
+     "coverage": "limited",
+     "structure": "Panjab University — Department of Physics.",
+     "structureUrl": "https://physics.puchd.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Panjab University",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://physics.puchd.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "M. Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3440-2767"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Panjab University",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://physics.puchd.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sakshi Gautam",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-2811-1859"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Panjab University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://physics.puchd.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amandeep Kaur",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0002-8084-2883"
+         },
+         {
+          "name": "I. Aggarwal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-4646-9683"
+         },
+         {
+          "name": "Lokesh Kumar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-2746-9840"
+         },
+         {
+          "name": "Meenu Thakur",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-6463-9597"
+         },
+         {
+          "name": "B. R. Behera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9156-6397"
+         },
+         {
+          "name": "Bharti Rohila",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-2514-9565"
+         },
+         {
+          "name": "J. Tanwar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-8372-6280"
+         },
+         {
+          "name": "Raghav Aggarwal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2524-7101"
+         },
+         {
+          "name": "S. Sihotra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3353-0545"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Panjab%20University%20Chandigarh%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mohanpur",
+   "city": "Kolkata",
+   "coordinates": [
+    88.36,
+    22.57
+   ],
+   "institutions": [
+    {
+     "name": "Saha Institute of Nuclear Physics (SINP)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.saha.ac.in/",
+     "coverage": "limited",
+     "structure": "Saha Institute of Nuclear Physics (SINP).",
+     "structureUrl": "https://www.saha.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saha Institute of Nuclear Physics (SINP)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.saha.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "B. K. Agrawal",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-5032-9435"
+         },
+         {
+          "name": "Pradip Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-7233-4408"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saha Institute of Nuclear Physics (SINP)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.saha.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anil Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-8367-8401"
+         },
+         {
+          "name": "Anirban Das",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-7880-9454"
+         },
+         {
+          "name": "Arunava Mukherjee",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-1274-5846"
+         },
+         {
+          "name": "Md. Emanuel Hoque",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-8488-8758"
+         },
+         {
+          "name": "Vimal Kumar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-8972-2645"
+         },
+         {
+          "name": "Nilanjan Biswas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-1636-9488"
+         },
+         {
+          "name": "Susmita Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-5062-2325"
+         },
+         {
+          "name": "Utkarsh Patel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9368-1180"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saha Institute of Nuclear Physics (SINP)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.saha.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nayana Majumdar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-4178-3000"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saha Institute of Nuclear Physics (SINP)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.saha.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Banerjee",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0001-8284-8838"
+         },
+         {
+          "name": "A. Karmakar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-8409-503X"
+         },
+         {
+          "name": "Ashish Shukla",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-4315-3424"
+         },
+         {
+          "name": "Gourab Banerjee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-1773-6168"
+         },
+         {
+          "name": "Hemant Rathi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0009-0006-9444-6987"
+         },
+         {
+          "name": "M. Shareef",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-7217-331X"
+         },
+         {
+          "name": "Parthajit Biswas",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-7354-842X"
+         },
+         {
+          "name": "S. Ali",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-5595-0092"
+         },
+         {
+          "name": "Sukhendu Saha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-9053-146X"
+         },
+         {
+          "name": "Tanmoy Bar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9680-0165"
+         },
+         {
+          "name": "U. Datta",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8192-1407"
+         },
+         {
+          "name": "A. Mukherjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2479-2191"
+         },
+         {
+          "name": "Arnab Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1994-3346"
+         },
+         {
+          "name": "Chiranjeeb Singha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0441-318X"
+         },
+         {
+          "name": "Debodirna Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1258-1071"
+         },
+         {
+          "name": "Jayashish Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-8199-8901"
+         },
+         {
+          "name": "Nemai Chandra Sarkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-0275-7705"
+         },
+         {
+          "name": "Pabitra Tripathy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-4786-6897"
+         },
+         {
+          "name": "S. Chattopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8789-0004"
+         },
+         {
+          "name": "A. Goswami",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+         },
+         {
+          "name": "A. Gupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+         },
+         {
+          "name": "A. K. Verma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+         },
+         {
+          "name": "M. Twisha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Saha%20Institute%20of%20Nuclear%20Physics%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Variable Energy Cyclotron Centre (VECC)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.vecc.gov.in/",
+     "coverage": "limited",
+     "structure": "Variable Energy Cyclotron Centre (VECC).",
+     "structureUrl": "https://www.vecc.gov.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Variable Energy Cyclotron Centre (VECC)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.vecc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deepak Pandit",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2640-6151"
+         },
+         {
+          "name": "Haimanti Mandal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-0727-0970"
+         },
+         {
+          "name": "Pratap Roy",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0002-4838-4467"
+         },
+         {
+          "name": "S. Bhattacharya",
+          "role": "Danh dự",
+          "url": "https://orcid.org/0009-0004-1468-1828"
+         },
+         {
+          "name": "T. K. Ghosh",
+          "role": "Nhà khoa học biên chế (Staff Scientist)",
+          "url": "https://orcid.org/0000-0003-2676-5258"
+         },
+         {
+          "name": "Ajmira Sultana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-8278-3871"
+         },
+         {
+          "name": "Debasish Mondal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-8804-7398"
+         },
+         {
+          "name": "Ekata Nandy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1137-844X"
+         },
+         {
+          "name": "Gargi Chaudhuri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8913-0658"
+         },
+         {
+          "name": "K. Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7731-8389"
+         },
+         {
+          "name": "Nilanjan Chaudhuri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7776-3503"
+         },
+         {
+          "name": "Pankaj Pant",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-5512-2709"
+         },
+         {
+          "name": "Rupa Chatterjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5663-7631"
+         },
+         {
+          "name": "S. Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-3759-3562"
+         },
+         {
+          "name": "S. Ranjan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-8042-2023"
+         },
+         {
+          "name": "S. S. Nayak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5892-4829"
+         },
+         {
+          "name": "Santu Manna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8439-4577"
+         },
+         {
+          "name": "Sourav Duari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-0795-5186"
+         },
+         {
+          "name": "Sourav Sarkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2952-3767"
+         },
+         {
+          "name": "Suman Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-5944-4261"
+         },
+         {
+          "name": "Sushant K. Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8585-7382"
+         },
+         {
+          "name": "T. K. Rana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7585-0753"
+         },
+         {
+          "name": "A. Sen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         },
+         {
+          "name": "S. Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Variable Energy Cyclotron Centre (VECC)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.vecc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shahariar Sarkar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-9923-1743"
+         },
+         {
+          "name": "Amlan Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1457-4999"
+         },
+         {
+          "name": "Arindam Kumar Sikdar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6300-5533"
+         },
+         {
+          "name": "Shantonu Sahoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4997-6552"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Variable Energy Cyclotron Centre (VECC)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.vecc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ananya Das",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0009-0000-2155-9127"
+         },
+         {
+          "name": "Arun Kumar Yadav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-9300-0439"
+         },
+         {
+          "name": "D. Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1923-2074"
+         },
+         {
+          "name": "G. Mukherjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0457-4012"
+         },
+         {
+          "name": "M. Barman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-6255-3552"
+         },
+         {
+          "name": "Rajkumar Mondal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1446-6560"
+         },
+         {
+          "name": "S. Basak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2885-0413"
+         },
+         {
+          "name": "S. Bhattacharyya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1712-5825"
+         },
+         {
+          "name": "S. Dalal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-3562-1484"
+         },
+         {
+          "name": "S. Nandi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0574-8467"
+         },
+         {
+          "name": "Sanjib Muhuri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1181-3061"
+         },
+         {
+          "name": "T. Bhattacharjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1813-5424"
+         },
+         {
+          "name": "Rajkumar Santra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Variable Energy Cyclotron Centre (VECC)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.vecc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "K. Atreya",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6314-2933"
+         },
+         {
+          "name": "Payel Karmakar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2269-3739"
+         },
+         {
+          "name": "R. Banik",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-6969-0458"
+         },
+         {
+          "name": "Ratnesh Pandey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-7984-5329"
+         },
+         {
+          "name": "S. Basu",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-5302-9155"
+         },
+         {
+          "name": "S. Chakraborty",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-9310-2342"
+         },
+         {
+          "name": "Somenath Pal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8986-9746"
+         },
+         {
+          "name": "A. K. Mandal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-5914-659X"
+         },
+         {
+          "name": "Chandrani Sen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5304-917X"
+         },
+         {
+          "name": "D. Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2158-9163"
+         },
+         {
+          "name": "J. Datta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3110-7885"
+         },
+         {
+          "name": "Jhilam Sadhukhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1963-1390"
+         },
+         {
+          "name": "Kavita Rani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6880-2286"
+         },
+         {
+          "name": "S. Mallik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0008-2213"
+         },
+         {
+          "name": "Samir Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8813-7084"
+         },
+         {
+          "name": "Saumanti Sadhukhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-4421-4842"
+         },
+         {
+          "name": "Sneha Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1047-697X"
+         },
+         {
+          "name": "Snigdha Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-0965-5090"
+         },
+         {
+          "name": "Soumik Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7198-660X"
+         },
+         {
+          "name": "Souvik Chattopadhay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5241-7412"
+         },
+         {
+          "name": "Suchorita Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-1278-0803"
+         },
+         {
+          "name": "A. Dhal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         },
+         {
+          "name": "Arijit Sen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         },
+         {
+          "name": "C. Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         },
+         {
+          "name": "Md. Moin Shaikh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         },
+         {
+          "name": "R. Pandey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Variable%20Energy%20Cyclotron%20Centre%20Kolkata"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "city": "Mumbai",
+   "coordinates": [
+    72.88,
+    19.08
+   ],
+   "institutions": [
+    {
+     "name": "Bhabha Atomic Research Centre (BARC)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.barc.gov.in/",
+     "coverage": "limited",
+     "structure": "Bhabha Atomic Research Centre (BARC).",
+     "structureUrl": "https://www.barc.gov.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bhabha Atomic Research Centre (BARC)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.barc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pawan Singh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-2144-836X"
+         },
+         {
+          "name": "B. K. Nayak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1850-9828"
+         },
+         {
+          "name": "G. K. Prajapati",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1607-2578"
+         },
+         {
+          "name": "H. Vyas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-3468-086X"
+         },
+         {
+          "name": "N. Sirswal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-7038-3459"
+         },
+         {
+          "name": "Y. K. Gupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-6730-5670"
+         },
+         {
+          "name": "B. N. Joshi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bhabha Atomic Research Centre (BARC)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.barc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pratik Majumdar",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-5481-5040"
+         },
+         {
+          "name": "Satyaki Bhattacharya",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8110-4957"
+         },
+         {
+          "name": "Suraj Shaw",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-9623-1242"
+         },
+         {
+          "name": "Tanay Dey",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-7996-044X"
+         },
+         {
+          "name": "Kirtikesh Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-6743-9194"
+         },
+         {
+          "name": "Prashant Shukla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8118-5331"
+         },
+         {
+          "name": "Ritabrata Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-9137-4873"
+         },
+         {
+          "name": "S. P. Behera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0919-6575"
+         },
+         {
+          "name": "S. Panda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-7099-6151"
+         },
+         {
+          "name": "V. Jha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-5621-5436"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bhabha Atomic Research Centre (BARC)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.barc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-8202-2418"
+         },
+         {
+          "name": "A. Tolamatti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5010-4217"
+         },
+         {
+          "name": "G. Mohanto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6992-4963"
+         },
+         {
+          "name": "K. K. Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5818-8195"
+         },
+         {
+          "name": "Rajesh Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-2736-9412"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bhabha Atomic Research Centre (BARC)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.barc.gov.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "K. Mahata",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-7224-0212"
+         },
+         {
+          "name": "Manoj Meher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0006-3852-5496"
+         },
+         {
+          "name": "Prabhat Mishra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-4415-4401"
+         },
+         {
+          "name": "Prachi Sharma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-8928-9117"
+         },
+         {
+          "name": "S. K. Pandit",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-3437-783X"
+         },
+         {
+          "name": "S. Mukhopadhyay",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-8721-855X"
+         },
+         {
+          "name": "S. V. Suryanarayana",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0001-5046-9200"
+         },
+         {
+          "name": "T. Santhosh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2632-8824"
+         },
+         {
+          "name": "Tanya Singh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0001-9990-416X"
+         },
+         {
+          "name": "A. Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1790-5837"
+         },
+         {
+          "name": "A. Shrivastava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4420-1782"
+         },
+         {
+          "name": "Abhijit Baishya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1790-6119"
+         },
+         {
+          "name": "Ashique Yoosaf S. A",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-2870-7656"
+         },
+         {
+          "name": "Chandan Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-0658-9977"
+         },
+         {
+          "name": "D. C. Biswas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-8435-955X"
+         },
+         {
+          "name": "H. Kumawat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1926-0625"
+         },
+         {
+          "name": "Jagannath Datta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3110-7885"
+         },
+         {
+          "name": "Jose V. Mathew",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4417-0821"
+         },
+         {
+          "name": "P. C. Rout",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9284-0506"
+         },
+         {
+          "name": "P. K. Nayak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0007-8672-1595"
+         },
+         {
+          "name": "Payal Taya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9452-466X"
+         },
+         {
+          "name": "Prashant N. Patil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7667-3031"
+         },
+         {
+          "name": "R. R. Sahu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-3769-3835"
+         },
+         {
+          "name": "R. Tripathi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9122-6552"
+         },
+         {
+          "name": "Rajni Pande",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-5961-5491"
+         },
+         {
+          "name": "Ramandeep Gandhi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8290-2953"
+         },
+         {
+          "name": "S. C. Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-1115-5673"
+         },
+         {
+          "name": "S. Ganesan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5951-4899"
+         },
+         {
+          "name": "S. Santra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-3751-3411"
+         },
+         {
+          "name": "Sandipan Dasgupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1446-8988"
+         },
+         {
+          "name": "U. S. Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5747-861X"
+         },
+         {
+          "name": "V. V. Parkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6639-4450"
+         },
+         {
+          "name": "Vineet Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8694-8326"
+         },
+         {
+          "name": "Y. Sawant",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-2141-2998"
+         },
+         {
+          "name": "Zubayer Ahammed",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6170-2909"
+         },
+         {
+          "name": "A. Saxena",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         },
+         {
+          "name": "B. J. Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         },
+         {
+          "name": "B. V. John",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         },
+         {
+          "name": "K. Ramachandran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         },
+         {
+          "name": "L. S. Danu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         },
+         {
+          "name": "Satbir Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Bhabha%20Atomic%20Research%20Centre%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Homi Bhabha National Institute (HBNI — các đơn vị khác)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.hbni.ac.in/",
+     "coverage": "limited",
+     "structure": "Homi Bhabha National Institute (HBNI — các đơn vị khác).",
+     "structureUrl": "https://www.hbni.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Homi Bhabha National Institute (HBNI",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.hbni.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manimala Mitra",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8032-5125"
+         },
+         {
+          "name": "Mrutunjaya Bhuyan",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-8677-4220"
+         },
+         {
+          "name": "Sadashiv Sahoo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-6719-7723"
+         },
+         {
+          "name": "Sanjib Kumar Agarwalla",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-9714-8866"
+         },
+         {
+          "name": "Subham Saha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-1183-3271"
+         },
+         {
+          "name": "Ritam Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3258-4357"
+         },
+         {
+          "name": "Debottam Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Homi Bhabha National Institute (HBNI",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.hbni.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "K. Suresh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6252-9562"
+         },
+         {
+          "name": "R. Govindaraj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Homi Bhabha National Institute (HBNI",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.hbni.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Chauhan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0009-0596-0928"
+         },
+         {
+          "name": "A. Maharana",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-8627-6398"
+         },
+         {
+          "name": "Md. Abhishek",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3688-2637"
+         },
+         {
+          "name": "Varsha Siju",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-0978-1053"
+         },
+         {
+          "name": "A. K. Sikdar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6300-5533"
+         },
+         {
+          "name": "Bhupendra Bhushan Shrivastava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-1527-6387"
+         },
+         {
+          "name": "Julius Julius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4626-6643"
+         },
+         {
+          "name": "Suraj Prakash",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-1140-3616"
+         },
+         {
+          "name": "Sudipta Mukherji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+         },
+         {
+          "name": "Suman Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Homi%20Bhabha%20National%20Institute%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Indian Institute of Technology Bombay (IIT Bombay)",
+     "type": "university",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.phy.iitb.ac.in/",
+     "coverage": "limited",
+     "structure": "Indian Institute of Technology Bombay (IIT Bombay).",
+     "structureUrl": "https://www.phy.iitb.ac.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Bombay (IIT Bombay)",
+       "topics": "LHCb flavour physics experiment: CP violation, rare B/charm decays, exotic hadrons.",
+       "url": "https://www.phy.iitb.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S. Uma Sankar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-2462-8479"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Bombay (IIT Bombay)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.phy.iitb.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amol Pawar",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-0806-8432"
+         },
+         {
+          "name": "Asmita Mukherjee",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-0229-5565"
+         },
+         {
+          "name": "Khatiza Banu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4028-6341"
+         },
+         {
+          "name": "Rahul Kashyap",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-5700-282X"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Bombay (IIT Bombay)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.phy.iitb.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Indranil Chakraborty",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9812-2166"
+         },
+         {
+          "name": "Lekhika Malhotra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-8710-9663"
+         },
+         {
+          "name": "Manibrata Sen",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-7948-4332"
+         },
+         {
+          "name": "S. Shankaranarayanan",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7666-4116"
+         },
+         {
+          "name": "Soumen Kumar Manna",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-1933-9330"
+         },
+         {
+          "name": "Zafri Ahmed Borboruah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4454-271X"
+         },
+         {
+          "name": "Tausif Parvez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Bombay (IIT Bombay)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.phy.iitb.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anowar Shaikh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-8484-4731"
+         },
+         {
+          "name": "Debarshi Dey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-4386-5234"
+         },
+         {
+          "name": "Sayantan Ghosh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-2884-6836"
+         },
+         {
+          "name": "Archana Pai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-3476-4589"
+         },
+         {
+          "name": "C. Majumder",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4868-6577"
+         },
+         {
+          "name": "Sadhana Dash",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5008-6859"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Indian Institute of Technology Bombay (IIT Bombay)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.phy.iitb.ac.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Akhila Kumar Pradhan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-3797-7064"
+         },
+         {
+          "name": "Archit Vidyarthi",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-4269-7128"
+         },
+         {
+          "name": "Arpit Singh",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0001-9724-1000"
+         },
+         {
+          "name": "Basanta Kumar Nandi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0007-3988-5095"
+         },
+         {
+          "name": "Deependra Sharma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0001-9105-0729"
+         },
+         {
+          "name": "K. Hari",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9012-6464"
+         },
+         {
+          "name": "Kumar Rao",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0009-0000-6084-043X"
+         },
+         {
+          "name": "Munshi G. Mustafa",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7874-6932"
+         },
+         {
+          "name": "Purushottam Sahu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0001-6272-0925"
+         },
+         {
+          "name": "Ravi Singh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0001-3111-4559"
+         },
+         {
+          "name": "Sudhanwa Patra",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-7469-2279"
+         },
+         {
+          "name": "Sushovan Mondal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3657-8256"
+         },
+         {
+          "name": "Susobhan Mandal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5369-7759"
+         },
+         {
+          "name": "Urjit A. Yajnik",
+          "role": "Khách mời / thỉnh giảng",
+          "url": "https://orcid.org/0000-0002-0949-994X"
+         },
+         {
+          "name": "Vikram Rentala",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-8394-2006"
+         },
+         {
+          "name": "Himanshu Gaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-7261-0471"
+         },
+         {
+          "name": "Jai More",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5571-7477"
+         },
+         {
+          "name": "Jai Prakash",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0328-1165"
+         },
+         {
+          "name": "Nitesh Jaiswal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4148-477X"
+         },
+         {
+          "name": "Pulkit Bansal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-9203-8811"
+         },
+         {
+          "name": "Ramadevi Pichai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4331-8222"
+         },
+         {
+          "name": "Yash Patley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-9928-3971"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=IIT%20Bombay%20physics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Tata Institute of Fundamental Research (TIFR)",
+     "type": "institute",
+     "research": "Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).",
+     "url": "https://www.tifr.res.in/",
+     "coverage": "limited",
+     "structure": "Tata Institute of Fundamental Research (TIFR).",
+     "structureUrl": "https://www.tifr.res.in/",
+     "scopeNote": "Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tata Institute of Fundamental Research (TIFR)",
+       "topics": "CMS experiment: collider physics, Higgs, electroweak, BSM searches, detector upgrades.",
+       "url": "https://www.tifr.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aravind Thacahayath Sugunan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6545-0350"
+         },
+         {
+          "name": "Pranav Keshav Govekar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-7255-9417"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tata Institute of Fundamental Research (TIFR)",
+       "topics": "Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.",
+       "url": "https://www.tifr.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Naosad Alam",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3654-1680"
+         },
+         {
+          "name": "Rishi Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8774-3138"
+         },
+         {
+          "name": "Subrata Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5969-6001"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Neutrino, Astroparticle & Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tata Institute of Fundamental Research (TIFR)",
+       "topics": "Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.",
+       "url": "https://www.tifr.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amol Dighe",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6639-0951"
+         },
+         {
+          "name": "Aniket Nath",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9429-8973"
+         },
+         {
+          "name": "Girish Kulkarni",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0001-5829-4716"
+         },
+         {
+          "name": "Monoranjan Guchait",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0009-0004-0928-7922"
+         },
+         {
+          "name": "Poulami Mondal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4164-6057"
+         },
+         {
+          "name": "Pritam Sen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-0751-5560"
+         },
+         {
+          "name": "Prolay Chanda",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3940-6062"
+         },
+         {
+          "name": "Rick S. Gupta",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-4398-4698"
+         },
+         {
+          "name": "Samik Mitra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5730-0376"
+         },
+         {
+          "name": "Siddhartha Karmakar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0009-0003-0609-9689"
+         },
+         {
+          "name": "Susobhan Chattopadhyay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0000-2346-2273"
+         },
+         {
+          "name": "Suvam Maharana",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9313-4064"
+         },
+         {
+          "name": "Tripurari Srivastava",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-6856-9517"
+         },
+         {
+          "name": "B. Hariharan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4496-7163"
+         },
+         {
+          "name": "Basudeb Dasgupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6714-0014"
+         },
+         {
+          "name": "Dwaipayan Mukherjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-2204-2249"
+         },
+         {
+          "name": "Nabendu Kumar Khan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-7052-3012"
+         },
+         {
+          "name": "Sudip Bhattacharyya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6351-5808"
+         },
+         {
+          "name": "Sulagna Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4034-177X"
+         },
+         {
+          "name": "Tuhin S. Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1291-426X"
+         },
+         {
+          "name": "K. Ramesh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "M. Rameez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "P. Jagadeesan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "Rishi Khatri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Detector & Accelerator R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tata Institute of Fundamental Research (TIFR)",
+       "topics": "Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.",
+       "url": "https://www.tifr.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ashoke Sen",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-0449-8312"
+         },
+         {
+          "name": "R. Palit",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0001-9564-5431"
+         },
+         {
+          "name": "Sayantan Bhattacharya",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-8572-8241"
+         },
+         {
+          "name": "Babli Khatun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-2463-7423"
+         },
+         {
+          "name": "Debanjan Karan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-2105-0951"
+         },
+         {
+          "name": "Omkar Shetye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-3786-6142"
+         },
+         {
+          "name": "R. Loganayagam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-5240-3077"
+         },
+         {
+          "name": "F. S. Babra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tata Institute of Fundamental Research (TIFR)",
+       "topics": "Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.",
+       "url": "https://www.tifr.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhijit Gadde",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-0784-9616"
+         },
+         {
+          "name": "Abhimanyu Susobhanan",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-2820-0931"
+         },
+         {
+          "name": "Achamveedu Gopakumar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4274-4369"
+         },
+         {
+          "name": "Ajay Mohan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0003-4015-0062"
+         },
+         {
+          "name": "Ajit Kumar Mehta",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-7351-6724"
+         },
+         {
+          "name": "Amiya Mishra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2418-3863"
+         },
+         {
+          "name": "Ankur Barsode",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0002-3054-7237"
+         },
+         {
+          "name": "Anuj Mishra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-2580-2339"
+         },
+         {
+          "name": "Anurag Kaushal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9028-4451"
+         },
+         {
+          "name": "Archana Radhakrishnan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-9357-1360"
+         },
+         {
+          "name": "Ashik H",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0008-9113-2936"
+         },
+         {
+          "name": "Avi Wadhwa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6724-0872"
+         },
+         {
+          "name": "B. Das",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-6133-9820"
+         },
+         {
+          "name": "D. Negi",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-3513-1177"
+         },
+         {
+          "name": "Gargi Shaw",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0003-4615-8009"
+         },
+         {
+          "name": "Gautam Mandal",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-8065-8931"
+         },
+         {
+          "name": "J. S. Bagla",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-7749-4155"
+         },
+         {
+          "name": "Joydeep Chakravarty",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-4244-1966"
+         },
+         {
+          "name": "M. V. S. Saketh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0003-2777-7891"
+         },
+         {
+          "name": "Muktajyoti Saha",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-7342-3616"
+         },
+         {
+          "name": "Nathan McStay",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0001-5295-1463"
+         },
+         {
+          "name": "Navdeep Singh Dhindsa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-3133-6979"
+         },
+         {
+          "name": "Neha Sharma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0009-0005-2928-5411"
+         },
+         {
+          "name": "Nilmani Mathur",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-2422-7317"
+         },
+         {
+          "name": "P. V. Athira",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-8672-2746"
+         },
+         {
+          "name": "Pranaba K. Nayak",
+          "role": "Nghiên cứu viên (Research Scientist)",
+          "url": "https://orcid.org/0000-0002-6223-4385"
+         },
+         {
+          "name": "Pratik Rath",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0003-1450-7753"
+         },
+         {
+          "name": "Pravata K. Mohanty",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-3435-7492"
+         },
+         {
+          "name": "Prayush Kumar",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0001-5523-4603"
+         },
+         {
+          "name": "Priyadarshini Pandit",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-5513-8600"
+         },
+         {
+          "name": "R. Prasad",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-6602-3913"
+         },
+         {
+          "name": "Rajat Raj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9727-3405"
+         },
+         {
+          "name": "Rajesh Gopakumar",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0003-4944-3403"
+         },
+         {
+          "name": "S. Alam",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3757-6359"
+         },
+         {
+          "name": "S. Thorat",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0002-9287-7082"
+         },
+         {
+          "name": "Samadrita Mukherjee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-2373-6614"
+         },
+         {
+          "name": "Samanwaya Mukherjee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-9055-5784"
+         },
+         {
+          "name": "Sandip P. Trivedi",
+          "role": "Giáo sư",
+          "url": "https://orcid.org/0000-0002-1106-2165"
+         },
+         {
+          "name": "Sarthak Duary",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://orcid.org/0000-0002-4535-3198"
+         },
+         {
+          "name": "Shreyansh S. Dave",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://orcid.org/0000-0002-0717-9037"
+         },
+         {
+          "name": "Sourav Chatterjee",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3680-2684"
+         },
+         {
+          "name": "Sriram Akella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://orcid.org/0000-0003-1557-8019"
+         },
+         {
+          "name": "Suvodip Mukherjee",
+          "role": "Phó giáo sư",
+          "url": "https://orcid.org/0000-0002-3373-5236"
+         },
+         {
+          "name": "A. Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4802-0580"
+         },
+         {
+          "name": "Akash Maurya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-9399-9168"
+         },
+         {
+          "name": "Akashdeep Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-1028-6977"
+         },
+         {
+          "name": "Anirban Ganguly",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-4716-3347"
+         },
+         {
+          "name": "Chandramouli Chowdhury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4893-4948"
+         },
+         {
+          "name": "Debsubhra Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-5815-4182"
+         },
+         {
+          "name": "Dhruv Sood",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-5555-9723"
+         },
+         {
+          "name": "Diksha Jain",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-7405-631X"
+         },
+         {
+          "name": "Eunwoo Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-4993-1021"
+         },
+         {
+          "name": "Farman Ullah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1491-3041"
+         },
+         {
+          "name": "Godwin Martin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-6616-1411"
+         },
+         {
+          "name": "Harshit Rajgadia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-8685-1734"
+         },
+         {
+          "name": "Indranil Dey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-2688-972X"
+         },
+         {
+          "name": "Kanhu Kishore Nanda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2802-1896"
+         },
+         {
+          "name": "Kaustubh Singhi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-1062-8567"
+         },
+         {
+          "name": "Koustav N. Maity",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-0624-5096"
+         },
+         {
+          "name": "Lalit Pathak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-9523-7945"
+         },
+         {
+          "name": "Md. S. R. Laskar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2250-6649"
+         },
+         {
+          "name": "Mrinmoy Basak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-8965-0824"
+         },
+         {
+          "name": "Naveen S. Prabhakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-9470-7143"
+         },
+         {
+          "name": "Onkar Parrikar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-0435-2217"
+         },
+         {
+          "name": "P. Shanmugapriya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-6936-5767"
+         },
+         {
+          "name": "Rahul Metya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-4101-7648"
+         },
+         {
+          "name": "Rajes Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-1264-938X"
+         },
+         {
+          "name": "Rishabh Kaushik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-7616-1835"
+         },
+         {
+          "name": "Ritam Basu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0005-6281-9390"
+         },
+         {
+          "name": "Rushikesh Suroshe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0008-7840-831X"
+         },
+         {
+          "name": "Sanjoy Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0003-9515-9515"
+         },
+         {
+          "name": "Shivam K. Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2743-7275"
+         },
+         {
+          "name": "Shivansh Tomar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0004-3080-391X"
+         },
+         {
+          "name": "Siddharth G. Prabhu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6216-8229"
+         },
+         {
+          "name": "Souparna Nath",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-4562-6068"
+         },
+         {
+          "name": "Sourav Bera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0009-3206-9970"
+         },
+         {
+          "name": "Subhajit Dandapat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0003-4965-9220"
+         },
+         {
+          "name": "Suprakash Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0000-4075-7911"
+         },
+         {
+          "name": "Suvrat Raju",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-0675-5661"
+         },
+         {
+          "name": "Tuneer Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2365-4723"
+         },
+         {
+          "name": "Upasana Gupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0006-4538-402X"
+         },
+         {
+          "name": "V. Nanal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0002-2122-5191"
+         },
+         {
+          "name": "Vaishak Prasad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0000-0001-6712-2457"
+         },
+         {
+          "name": "Vedant Bhutra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0002-9517-6430"
+         },
+         {
+          "name": "Vyshakh B. R.",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://orcid.org/0009-0001-3862-6661"
+         },
+         {
+          "name": "A. V. Thomas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "A.H. Anupam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "B. S. Naidu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "S. Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "S. V. Jadhav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         },
+         {
+          "name": "Spenta R. Wadia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://api.crossref.org/works?query.affiliation=Tata%20Institute%20of%20Fundamental%20Research%20Mumbai"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IND",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.tifr.res.in/"
+}

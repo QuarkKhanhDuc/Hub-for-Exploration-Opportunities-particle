@@ -1,0 +1,103 @@
+@city saopaulo | São Paulo | -46.73, -23.56
+@inst Universidade de São Paulo (USP) — Instituto de Física
+city: saopaulo
+type: university
+url: https://portal.if.usp.br/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Universidade de São Paulo (USP) — Instituto de Física.
+structureUrl: https://portal.if.usp.br/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Heavy-ion & Nuclear Physics (FAIR, CBM, HADES, STAR, EIC)
+parent: Universidade de São Paulo (USP)
+topics: Heavy-ion collisions, nuclear physics, QCD phase diagram, quark-gluon plasma, FAIR/CBM/HADES/STAR/EIC.
+url: https://portal.if.usp.br/
+src: https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica
+p: Elcio Abdalla | GS | https://orcid.org/0000-0002-9814-1690
+p: Fernando S. Navarra | GS | https://orcid.org/0000-0002-8250-1671
+p: Frédérique Grassi | GS | https://orcid.org/0000-0003-0932-5998
+p: J. A. S. Lima | GS | https://orcid.org/0000-0001-5426-3197
+p: Jonas P. Pereira | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-9385-5176
+p: Jorge E. Horvath | GS | https://orcid.org/0000-0003-4089-3440
+p: Kai Lin | PD | https://orcid.org/0000-0001-9631-3586
+p: L. R. Gasques | PGS | https://orcid.org/0000-0002-0963-1816
+p: Matthew Luzum | PGS | https://orcid.org/0000-0002-0367-7055
+p: V. Scarduelli | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-9993-0659
+p: W. A. Y. Hatano | NCS | https://orcid.org/0000-0002-4650-3098
+p: A. Martínez Torres | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3656-5834
+p: Ana Julia Mizher | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9502-9815
+p: F. C. Sobrinho | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-4138-6790
+p: J. K. L. Chaves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6070-7997
+p: L. C. Chamon | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9624-0882
+p: L. F. Araújo | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1749-8354
+p: L. M. Abreu | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7408-1913
+p: L. M. Martinis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0006-3815-2052
+p: Marcelo Gameiro Munhoz | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-3695-3180
+p: Thiago S. Domingues | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6756-8600
+p: Wei-Liang Qian | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-3450-1984
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Universidade de São Paulo (USP)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://portal.if.usp.br/
+src: https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica
+p: Aion Viana | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-9253-1850
+p: Ana Luisa Foguel | NCS | https://orcid.org/0000-0002-4130-1200
+p: Disha Bhatia | PD | https://orcid.org/0000-0001-8758-8799
+p: Luighi P. S. Leal | NCS | https://orcid.org/0000-0002-4786-8013
+p: Pedro Dedin Neto | PD | https://orcid.org/0000-0002-1831-3801
+p: Renata Zukanovich Funchal | GS | https://orcid.org/0000-0001-6749-0022
+p: Gabriel M. Salla | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4283-6637
+p: Gustavo F. S. Alves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8269-5365
+p: Igor Reis | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0771-3332
+
+#unit Detector & Accelerator R&D
+parent: Universidade de São Paulo (USP)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://portal.if.usp.br/
+src: https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica
+p: Bertha Cuadros-Melgar | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0001-8111-2431
+p: C. Molina | PGS | https://orcid.org/0000-0003-2916-4415
+p: João C. A. Barata | GS | https://orcid.org/0000-0001-8576-4939
+p: Daniel A. T. Vanzella | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-2512-1290
+p: Victor Hugo M. Ramos | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1763-8663
+
+#unit Theoretical particle physics
+parent: Universidade de São Paulo (USP)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://portal.if.usp.br/
+src: https://api.crossref.org/works?query.affiliation=Universidade%20de%20S%C3%A3o%20Paulo%20Instituto%20de%20F%C3%ADsica
+p: A. Lépine-Szily | GS | https://orcid.org/0000-0001-6640-8824
+p: A. S. de Jesus | PD | https://orcid.org/0000-0002-4749-9107
+p: Andre Lessa | GS | https://orcid.org/0000-0002-5251-7891
+p: Eduardo Casali | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-5840-6498
+p: Elisabete M. de Gouveia Dal Pino | GS | https://orcid.org/0000-0001-8058-4752
+p: J. R. B. Oliveira | GS | https://orcid.org/0000-0003-1362-7382
+p: K. C. C. Pires | GS | https://orcid.org/0000-0002-7966-2570
+p: Luiz A. Ferreira | GS | https://orcid.org/0000-0003-3679-4722
+p: O. C. B. Santos | GS | https://orcid.org/0000-0002-0516-6953
+p: Oscar J. P. Éboli | GS | https://orcid.org/0000-0003-4107-6012
+p: Parth Bambhaniya | PD | https://orcid.org/0000-0001-8424-3357
+p: Paulo A. Faria da Veiga | GS | https://orcid.org/0000-0003-0739-069X
+p: R. Lichtenthäler Filho | GS | https://orcid.org/0000-0001-8317-2630
+p: Rafiqul Rahaman | PD | https://orcid.org/0000-0002-3907-829X
+p: Riccardo Giordana Pozzi | NCS | https://orcid.org/0009-0001-3297-3347
+p: S. Martins-Filho | PD | https://orcid.org/0000-0003-4195-2713
+p: T. L. Campos | PD | https://orcid.org/0000-0001-6417-8367
+p: A. S. Serra | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7631-8803
+p: B. P. Monteiro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7721-9313
+p: D. Apolonio | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0000-9421-7742
+p: Diogo Boito | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4426-7984
+p: F. R. Loureiro | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-4532-5963
+p: F. T. Brandt | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7873-7684
+p: G. S. Gonçalves | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2681-2257
+p: H. F. G. Arruda | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-2685-0674
+p: Henrique Malavazzi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-7676-825X
+p: L. R. Livramento | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-0228-388X
+p: M. Gomes | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-8892-0749
+p: Matheus Martines | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4106-4882
+p: S. D. Olorunfunmi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1116-7995
+p: U. Umbelino | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1867-6319
+p: Yuri N. Lima | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8560-5222
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. J. da Silva; J. Frenkel

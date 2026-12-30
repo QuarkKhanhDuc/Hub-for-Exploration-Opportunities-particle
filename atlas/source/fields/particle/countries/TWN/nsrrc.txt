@@ -1,0 +1,20 @@
+@inst National Synchrotron Radiation Research Center (NSRRC)
+city: hsinchu
+type: institute
+url: https://www.nsrrc.org.tw/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: National Synchrotron Radiation Research Center (NSRRC).
+structureUrl: https://www.nsrrc.org.tw/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Detector & Accelerator R&D
+parent: National Synchrotron Radiation Research Center (NSRRC)
+topics: Particle detector R&D (silicon, calorimeters, TPC, SiPM), radiation-hard electronics, superconducting magnets & accelerator physics.
+url: https://www.nsrrc.org.tw/
+src: https://api.crossref.org/works?query.affiliation=National%20Synchrotron%20Radiation%20Research%20Center%20Taiwan
+p: Ping-Shun Chuang | Kỹ sư / nhân viên kỹ thuật | https://orcid.org/0000-0003-2570-199X
+p: Yu-Chun Chuang | NCS | https://orcid.org/0000-0002-2879-5381
+p: Chih-Sheng Yang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-1697-717X
+p: Jui-Che Huang | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-4943-1253
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chih-Wei Chen

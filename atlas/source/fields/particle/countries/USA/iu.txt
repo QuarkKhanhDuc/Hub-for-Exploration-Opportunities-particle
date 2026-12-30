@@ -7,40 +7,56 @@ research: ATLAS, Neutrino physics (DUNE, MicroBooNE, NOvA), Hadron physics (BESI
 coverage: limited
 structure: Indiana University Bloomington — Department of Physics.
 structureUrl: https://physics.indiana.edu/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Indiana (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Indiana (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS
 parent: Indiana
 topics: ATLAS
 url: https://physics.indiana.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Hal Evans; Sabine Wedam Lammers; Fred Luehring; Adriana Sandra Cruz; Casey Dominik Bellgraph; Jammel Brooks; Jae Jin Hong; Hsuan-Chu Lien; Jared Little; Christopher Meyer; Rabia Omar; Daniil Ponomarenko; Simone Sottocornola; Oleksii Toldaiev; Konstantin Zhukov; Gabriel Palacino
+p: Christopher Meyer | PGS | https://orcid.org/0000-0003-3552-6566
+p: Rabia Omar | NCS | https://orcid.org/0009-0002-5222-3057
+p: Oleksii Toldaiev | PD | https://orcid.org/0000-0002-8286-8780
+p: Konstantin Zhukov | Trợ lý giáo sư (assistant professor) | https://orcid.org/0009-0003-9893-1582
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hal Evans; Sabine Wedam Lammers; Fred Luehring; Adriana Sandra Cruz; Casey Dominik Bellgraph; Jammel Brooks; Jae Jin Hong; Hsuan-Chu Lien; Jared Little; Daniil Ponomarenko; Simone Sottocornola; Gabriel Palacino
 
 #unit Neutrino physics (DUNE, MicroBooNE, NOvA)
 parent: Indiana
 topics: Neutrino physics (DUNE, MicroBooNE, NOvA)
 url: https://physics.indiana.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Mark Messier; Jon Urheim; Rex Tayloe; Tanaz Mohayai; Ahmad Alqaisi; Casey Borden; Chuan-Yu Chang; Erin Ewart; Hannah Lemoine; Christopher Thomas Macias; Maria Manrique Plata; Francisco Martínez López; Brenna McConnell; Natalie Mujica-Schwahn; Alejandro Oranday; Tristan Schefke; Shuaixiang Zhang; A. Back; M. Rabelhofer; Amelia Binau; Albrun Marina Johnson; Anthony Kelly; H. Chen; T. Lackey
+p: Jon Urheim | GS | https://orcid.org/0000-0002-6857-0312
+p: Rex Tayloe | GS | https://orcid.org/0000-0002-3732-6093
+p: Tanaz Mohayai | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-0578-752X
+p: Ahmad Alqaisi | NCS | https://orcid.org/0009-0005-9154-973X
+p: Francisco Martínez López | PD | https://orcid.org/0000-0002-3711-8403
+p: Albrun Marina Johnson | NCS | https://orcid.org/0009-0008-2687-0000
+p: Anthony Kelly | NCS | https://orcid.org/0000-0002-3899-005X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark Messier; Casey Borden; Chuan-Yu Chang; Erin Ewart; Hannah Lemoine; Christopher Thomas Macias; Maria Manrique Plata; Brenna McConnell; Natalie Mujica-Schwahn; Alejandro Oranday; Tristan Schefke; Shuaixiang Zhang; A. Back; M. Rabelhofer; Amelia Binau; H. Chen; T. Lackey
 
 #unit Hadron physics (BESIII, JPAC, STAR)
 parent: Indiana
 topics: Hadron physics (BESIII, JPAC, STAR)
 url: https://physics.indiana.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Ryan Mitchell; Adam P. Szczepaniak; William Jacobs; Scott Wissink; Vanamali Shastry; Jonathan Gutierrez; Joshua Jackson; Vladimir Khachatryan; Benjamin Moses; Hong-Fei Shen; Zilong Chang
+p: Scott Wissink | GS | https://orcid.org/0000-0002-7697-5731
+p: Joshua Jackson | PD | https://orcid.org/0009-0009-0959-3045
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ryan Mitchell; Adam P. Szczepaniak; William Jacobs; Vanamali Shastry; Jonathan Gutierrez; Vladimir Khachatryan; Benjamin Moses; Hong-Fei Shen; Zilong Chang
 
 #unit TH (Lorentz violation, pheno)
 parent: Indiana
 topics: TH (Lorentz violation, pheno)
 url: https://physics.indiana.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | V. Alan Kostelecky; Emilie Passemar; Raymond T. Co; Jorge S. Diaz; Ralf Lehnert; Matthew Mewes; Taegyu Lee; Xiangyu Jiang; W. Michael Snow
+p: Raymond T. Co | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-8395-7056
+p: Xiangyu Jiang | PD | https://orcid.org/0000-0002-5953-0490
+pp: Chưa rõ chức danh (nguồn không phân loại) | V. Alan Kostelecky; Emilie Passemar; Jorge S. Diaz; Ralf Lehnert; Matthew Mewes; Taegyu Lee; W. Michael Snow
 
 #unit LHCb
 parent: Indiana
 topics: LHCb
 url: https://physics.indiana.edu/
 src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Boettcher; Jiazhao Lin
+p: Thomas Boettcher | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0002-2439-9955
+p: Jiazhao Lin | PD | https://orcid.org/0009-0001-8169-1020
 

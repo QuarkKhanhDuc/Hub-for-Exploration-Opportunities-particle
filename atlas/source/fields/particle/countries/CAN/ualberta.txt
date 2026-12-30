@@ -7,26 +7,33 @@ research: ATLAS và MoEDAL, Neutrino và dark matter (IceCube, SNO+, DEAP, DarkS
 coverage: limited
 structure: University of Alberta — Department of Physics.
 structureUrl: https://www.ualberta.ca/physics/
-scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Alberta (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Alberta (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bổ sung chức danh qua đối chiếu chéo Atlas, danh bạ chính thức và ORCID (2026-12-30).
 
 #unit ATLAS và MoEDAL
 parent: Alberta
 topics: ATLAS và MoEDAL
 url: https://www.ualberta.ca/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | James L. Pinfold; Douglas M. Gingrich; Furong Yan; Jack Lindon; Nishu Nishu; Marc de Montigny; Abhinab Mukhopadhyay; Ameir Shaa; Richard Soluk; Jack Adam Tuszynski
+p: Douglas M. Gingrich | GS | https://orcid.org/0000-0002-2552-1449
+p: Jack Adam Tuszynski | GS | https://orcid.org/0000-0001-9976-0429
+pp: Chưa rõ chức danh (nguồn không phân loại) | James L. Pinfold; Furong Yan; Jack Lindon; Nishu Nishu; Marc de Montigny; Abhinab Mukhopadhyay; Ameir Shaa; Richard Soluk
 
 #unit Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)
 parent: Alberta
 topics: Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)
 url: https://www.ualberta.ca/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Aksel Hallin; C.E. Bina; C.B. Krauss; M.-C. Piro; Roger Moore; Juan Pablo Yañez; D. Durnford; A. Katil; M. Liubarska; David J. Auty; Danial Papi; Byungju Park; Jie Hu; B. Beltran; J.F. Bueno; S.S. Farahani; M. Khoshraftar Yazdi; T. McElroy; Courtney T. Mielnichuk; C. Ng; S. Pal; J. Soukup; J. Tang; M. Rangen; T. Martin; A. Maunder; N. Molberg; B. Veenstra; M.S. Esmaeilian; A. Gaur; M. Mubasher; J.D. Wilson; S. Yang; Marvin Hirschel; Steven H. Robertson
+p: Roger Moore | GS | https://orcid.org/0000-0003-4160-4700
+p: David J. Auty | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-8884-0017
+p: Marvin Hirschel | NCS | https://orcid.org/0000-0002-4896-1631
+p: Steven H. Robertson | PGS | https://orcid.org/0000-0003-4096-8393
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aksel Hallin; C.E. Bina; C.B. Krauss; M.-C. Piro; Juan Pablo Yañez; D. Durnford; A. Katil; M. Liubarska; Danial Papi; Byungju Park; Jie Hu; B. Beltran; J.F. Bueno; S.S. Farahani; M. Khoshraftar Yazdi; T. McElroy; Courtney T. Mielnichuk; C. Ng; S. Pal; J. Soukup; J. Tang; M. Rangen; T. Martin; A. Maunder; N. Molberg; B. Veenstra; M.S. Esmaeilian; A. Gaur; M. Mubasher; J.D. Wilson; S. Yang
 
 #unit Theoretical particle physics
 parent: Alberta
 topics: Particle phenomenology, QFT, lattice QCD, string theory
 url: https://www.ualberta.ca/physics/
 src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
-pp: Chưa rõ chức danh (nguồn không phân loại) | Andrzej Czarnecki; Alexander A. Penin; Nassim Bozorgnia; Wan-Li Ju; Artem O. Davydov; Ting Gao; A. Rehman; Federica Fragomeno; Jorden Roberts; Shafakat Arifeen; Michael Staelens; Rongchao Ma
+p: Alexander A. Penin | GS | https://orcid.org/0000-0003-0958-2302
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrzej Czarnecki; Nassim Bozorgnia; Wan-Li Ju; Artem O. Davydov; Ting Gao; A. Rehman; Federica Fragomeno; Jorden Roberts; Shafakat Arifeen; Michael Staelens; Rongchao Ma
 

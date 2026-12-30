@@ -1,0 +1,67 @@
+@city guwahati | Guwahati | 91.74, 26.14
+@inst Indian Institute of Technology Guwahati (IIT Guwahati)
+city: guwahati
+type: university
+url: https://www.iitg.ac.in/phy/
+research: Particle physics, phenomenology, collider/flavour/neutrino/heavy-ion experiments, detector R&D và lý thuyết trường lượng tử (xác định qua Crossref HEP journals 2023–2026).
+coverage: limited
+structure: Indian Institute of Technology Guwahati (IIT Guwahati).
+structureUrl: https://www.iitg.ac.in/phy/
+scope: Dựng từ Crossref (9 tạp chí HEP cốt lõi, 2023–2026, bài ≤60 tác giả, lọc ≥2 bài hoặc 1 bài có ORCID đang làm việc tại nước/viện) và bổ sung chức danh qua ORCID /activities (2026-12-30). Chưa đối chiếu toàn bộ trang nhân sự chính thức.
+
+#unit Neutrino, Astroparticle & Dark Matter
+parent: Indian Institute of Technology Guwahati (IIT Guwahati)
+topics: Neutrino oscillations (DUNE, T2K, Hyper-K, JUNO, IceCube, KM3NeT), dark matter & astroparticle physics.
+url: https://www.iitg.ac.in/phy/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Guwahati%20physics
+p: Anupam Ghosh | PD | https://orcid.org/0000-0003-4163-4491
+p: Arkadip Bhowmik | NCS | https://orcid.org/0009-0002-4946-4917
+p: Avijit Chowdhury | PD | https://orcid.org/0000-0002-7235-5076
+p: Debasish Borah | PGS | https://orcid.org/0000-0001-8375-282X
+p: Dipankar Pradhan | PD | https://orcid.org/0000-0002-2450-6677
+p: Niloy Mondal | NCS | https://orcid.org/0009-0006-5837-9772
+p: Pankaj Kumar Mishra | PGS | https://orcid.org/0000-0003-1566-0012
+p: Rajesh Mondal | PD | https://orcid.org/0000-0002-3951-2666
+p: Santabrata Das | GS | https://orcid.org/0000-0003-4399-5047
+p: Sayan Chakrabarti | PGS | https://orcid.org/0000-0003-1332-0006
+p: Abhik Sarkar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-1449-2934
+p: Arunansu Sil | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-9732-8958
+p: Debaprasad Maity | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5458-7121
+p: Disha Bandyopadhyay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0002-0871-8538
+p: Gargi Sen | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7929-1634
+p: Indrajit Saha | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7459-0838
+p: Lipika Kolay | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0715-6668
+p: Nayan Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-7627-0889
+p: Soumitra Nandi | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0001-6567-0302
+p: Sourav Mondal | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0003-0811-4881
+p: Subhaditya Bhattacharya | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-8841-603X
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sovan Chakraborty
+
+#unit Theoretical particle physics
+parent: Indian Institute of Technology Guwahati (IIT Guwahati)
+topics: Particle phenomenology, QFT, lattice QCD, effective field theory, BSM, string theory & quantum gravity.
+url: https://www.iitg.ac.in/phy/
+src: https://api.crossref.org/works?query.affiliation=IIT%20Guwahati%20physics
+p: Banashree Baishya | PD | https://orcid.org/0000-0002-6696-6882
+p: Bhera Ram | NCS | https://orcid.org/0009-0004-9180-2750
+p: Bibhas Ranjan Majhi | PGS | https://orcid.org/0000-0001-8621-1324
+p: Esha Bhatia | NCS | https://orcid.org/0000-0001-9562-7129
+p: Harpreet Singh | NCS | https://orcid.org/0000-0002-8379-0313
+p: Kaustubh Mukund Vispute | NCS | https://orcid.org/0009-0009-1276-8774
+p: Kuntal Nayek | Khách mời / thỉnh giảng | https://orcid.org/0000-0001-9633-2242
+p: Mainak Dutta | NCS | https://orcid.org/0009-0009-5265-6689
+p: Malay K. Nandy | PGS | https://orcid.org/0000-0002-2640-0497
+p: Nihar Ranjan Ghosh | NCS | https://orcid.org/0009-0008-0683-2701
+p: Niraj Koirala | NCS | https://orcid.org/0009-0003-5603-2642
+p: Shantanu Sahoo | Nghiên cứu viên (Research Scientist) | https://orcid.org/0000-0002-6303-270X
+p: Subhajit Kala | NCS | https://orcid.org/0000-0001-5915-0212
+p: Udit Raha | Trợ lý giáo sư (assistant professor) | https://orcid.org/0000-0003-0234-8767
+p: Utsab Dey | PD | https://orcid.org/0000-0002-6228-741X
+p: Vaibhav Pandey | NCS | https://orcid.org/0009-0001-2468-0499
+p: Ayan Chakraborty | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0003-2556-9893
+p: Bhoomika Das | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-4883-525X
+p: Hrishikesh Deka | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0009-3848-7401
+p: Jitumani Kalita | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0001-5681-6194
+p: M. C. Kumar | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0000-0002-5425-735X
+p: Rakshanda Goswami | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0008-2671-8447
+p: Sounak Dutta | Chưa rõ chức danh (nguồn không phân loại) | https://orcid.org/0009-0007-8179-5261
