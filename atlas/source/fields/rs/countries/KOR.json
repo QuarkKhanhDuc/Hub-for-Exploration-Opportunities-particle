@@ -95,9 +95,8 @@
        "topics": "Viễn thám khí quyển vệ tinh, khí tượng động lực, sol khí và mô hình hóa khí hậu.",
        "url": "https://atmos.yonsei.ac.kr/teams/faculty/",
        "tags": [
-        "atmosphere_weather",
-        "optical_multispectral",
-        "climate_atmosphere"
+        "atmos_climate_eo",
+        "optical_hyperspectral"
        ],
        "researchers": {
         "people": [
@@ -275,9 +274,9 @@
        "topics": "Viễn thám vệ tinh, UAV, GNSS/3D-GIS và quan trắc quang học khí quyển.",
        "url": "https://www.pknu.ac.kr/",
        "tags": [
-        "optical_multispectral",
-        "gnss_geodesy",
-        "land_ecosystem"
+        "optical_hyperspectral",
+        "gnss_geodesy_gis",
+        "land_forest_urban"
        ],
        "researchers": {
         "people": [
@@ -340,9 +339,9 @@
        "topics": "Viễn thám vệ tinh AI/deep learning, quan trắc bụi mịn, khí tượng cực đoan và khí hậu động lực.",
        "url": "https://uee.unist.ac.kr/app/board/list.do?catId=210103",
        "tags": [
-        "optical_multispectral",
-        "atmosphere_weather",
-        "eo_ai_data"
+        "optical_hyperspectral",
+        "atmos_climate_eo",
+        "geoai_data_hazards"
        ],
        "researchers": {
         "people": [

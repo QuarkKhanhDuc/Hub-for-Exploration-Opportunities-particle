@@ -1,0 +1,744 @@
+@inst CERN — Accelerators & Technology Sector (BE, SY, TE)
+city: geneve
+type: institute
+url: https://beams.cern/
+research: Accelerator and beam physics, HL-LHC optics, collimation, RF cavities, beam instrumentation, beam transfer, targets/ISOLDE, AWAKE, superconducting magnets (Nb-Ti, Nb3Sn, HTS), normal conducting magnets, cryostats, cryogenics, ultra-high vacuum & machine protection.
+coverage: partial
+structure: Khối Máy gia tốc & Công nghệ (ATS) của CERN gồm các khoa BE (Beams), SY (Accelerator Systems) và TE (Technology: TE-MSC, TE-VSC, TE-CRG, TE-MPE).
+structureUrl: https://beams.cern/
+scope: Giám đốc khoa TE, 8 trưởng bộ phận TE-MSC và nhân sự dẫn đầu TE/BE tại CERN QTI lấy trực tiếp từ các trang công khai te-dep.web.cern.ch, te-msc-group-webpage.web.cern.ch và quantum.cern/our-people (2026-12-30). Danh sách nhà nghiên cứu được dựng từ OpenAlex 2023–2026 (article, conference-paper, preprint, review, report), chỉ giữ tác giả thuần CERN đang hoạt động (sole_2326 >= 2, sole_2426 >= 1, sole > dual) thuộc nhóm ngành STEM để loại Users bên ngoài; đã khử trùng với CERN TH, EP và IT/QTI. edms.cern.ch/organigram.cern.ch/phonebook.cern.ch yêu cầu SSO nên chưa đối chiếu hết chức danh. Đã lọc bỏ các tác giả có last_known_institutions trên OpenAlex chỉ trỏ tới cơ quan ngoài CERN (vd. đã chuyển công tác hoặc chấm dứt hợp tác CERN–Nga 2024).
+
+#unit BE-ABP & SY — Accelerators, Beam Physics, RF & Beam Instrumentation
+parent: CERN
+topics: Beam dynamics, accelerator optics, HL-LHC, collimation, RF cavities, beam instrumentation, beam transfer, targets, White Rabbit & AWAKE.
+url: https://be-dep-abp.web.cern.ch/
+src: https://be-dep-abp.web.cern.ch/ ; https://openalex.org/I67311998
+p: Javier Serrano | Trưởng nhóm White Rabbit (BE/CERN QTI) | https://quantum.cern/our-people
+p: A. Dermenev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5619-376X
+p: A. Masi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9237-3140
+p: A. Perillo Marcone | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5826-5074
+p: A. Romero Francia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-6989-5500
+p: A. S. Zhevlakov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7775-5917
+p: A. Schloegelhofer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-6374-5353
+p: Aboubakr Ebn Rahmoun | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5083017207
+p: Ahmed Chérif | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5016268862
+p: Alberto Ribon | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5105359013
+p: Alessandra Lombardi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6448-8015
+p: Alessandro Zimmaro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2126-4913
+p: Alexander Huschauer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5255-4246
+p: Alexander I. Malakhov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8569-8409
+p: Alexander Malyzhenkov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0023-9279
+p: Alexander Schmidt | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1885-6822
+p: Alexander Toropin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2106-4041
+p: Alexandr G. Chumakov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6012-2435
+p: Alexandre Lasheen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6377-2823
+p: Alexandros Koliatos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5054383354
+p: Alexey Kurepin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1851-4136
+p: Amelia Edwards | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5024317450
+p: Ana Karen Reascos Portilla | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-0790-4697
+p: Andrea Boccardi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1774-0756
+p: Andrea Latina | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0256-418X
+p: Andrey Abramov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4764-771X
+p: Angelo Infantino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7854-3502
+p: Ans Pardons | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0004-4689-2558
+p: Anton Karneyeu | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9983-1004
+p: Anton Lechner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9798-2834
+p: Antonio Gilardi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4773-5798
+p: Arnaud Devienne | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-4837-3810
+p: Arthur Spierer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-0915-0725
+p: Athanasios Topaloudis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6073-0337
+p: Avni Aksoy | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6926-1522
+p: Axel Poyet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7670-1490
+p: B. A. Marsh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6184-5619
+p: B. Arias Alonso | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5124792882
+p: B. Schönfelder | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5162832774
+p: Barbara Humann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5106634388
+p: Bart Verlaat | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5995-8331
+p: Bastien Rae | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5048569411
+p: Beatrice Mandelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4343-4613
+p: Belen Salvachua | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2664-6806
+p: Benjamin Woolley | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-0352-2769
+p: Benoit Riffaud | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5003401187
+p: Benoit Teissandier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5073340148
+p: Bernard Crepieux | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5017512995
+p: Bernhard Holzer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8972-2883
+p: Bettina Mikulec | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108083373
+p: Bichu Bhaskar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1353-4370
+p: Björn Hans Filip Lindström | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4146-6870
+p: Borja Fernández Adiego | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-9318-7285
+p: Brennan Goddard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9902-2431
+p: Bruno Balhan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5088543416
+p: C. Ahdida | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2387-2413
+p: C García-Jaimes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093796096
+p: C J Sharp | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0818-9667
+p: C. Järmyr Eriksson | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-6444-5817
+p: C. Mastrostefano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5076855205
+p: C. Tetrault | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093796077
+p: Carina Kanitz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-2322-570X
+p: Carlo Rossi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9105-1406
+p: Carlos Lourenço | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0885-6711
+p: Carmelo Barbagallo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7594-5840
+p: Charlotte Duchemin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3661-7833
+p: Chiara Bracco | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4698-5429
+p: Chris Theis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6831-1388
+p: Christian Carli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9309-0775
+p: Christophe Machado | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5008296212
+p: Christophe Sigaud | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6970-8187
+p: Christophe Tromel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-9144-903X
+p: Christos Zamantzas | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7389-8788
+p: Collette Pakuza | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0799-3343
+p: Csaba Soos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5107251990
+p: D. A. Shchukin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-5508-3615
+p: D. Alves | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4833-6692
+p: D. Butti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-3761-3010
+p: D. Küchler | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1067-4602
+p: D. V. Peshekhonov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-9018-5884
+p: Daniel Perrin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4340-8551
+p: Daniel Ricci | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5422-5553
+p: Daniel Schulte | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5114-9759
+p: Daniel Söderström | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8457-5404
+p: Daniel Turner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5150819958
+p: Daniele Calzolari | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9058-8412
+p: David Amorim | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9128-9326
+p: Davide Gamba | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1985-1847
+p: Diego Barrientos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9693-2942
+p: Diego Di Francesca | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8504-0922
+p: Dipanwita Banerjee | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0531-1679
+p: Djunes Janssens | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1155-9710
+p: Dmitry V. Kirpichnikov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7177-077X
+p: Dominik Dannheim | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8325-7650
+p: Dylan Standen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5117500031
+p: E. A. Kasianova | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5092070254
+p: E Berthomé | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7282-8323
+p: E Gousiou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5084590545
+p: E. Guran | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5038336072
+p: E. Piselli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5056187224
+p: E. Poimendidou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5092654059
+p: E. Sargsyan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-8091-6581
+p: Edda Gschwendtner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5122772091
+p: Edgar Mahner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5025265233
+p: Edoardo Maria Farina | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3037-9288
+p: Edouard Grenier-Boley | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5020104646
+p: Eduardo Granados | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6549-9303
+p: Edward Mactavish | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119814021
+p: Elena Shaposhnikova | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5111998253
+p: Eleonora Pasino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5133093411
+p: Elias Métral | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7156-192X
+p: Elisabetta Giulia Parozzi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5088-6079
+p: Elleanor Lamb | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5013495690
+p: Enrica Soria | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5114642377
+p: Eric Chevallay | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8529-3038
+p: Eric Montesinos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5037514457
+p: Eugenio Senes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9810-1878
+p: Evgeny Kashirin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6062-7997
+p: Ewa Oponowicz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1551-9473
+p: Ewald Effinger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5067229087
+p: Ewen Hamish Maclean | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1578-5176
+p: F. Bordon | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093272021
+p: F. Brunbauer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0514-8189
+p: F. Gerigk | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8158-7920
+p: F. Sánchez Galán | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5057607202
+p: F. Wenander | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7877-8555
+p: Fabian Batsch | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6254-6557
+p: Fabio Cerutti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9669-9642
+p: Fabio Pozzi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3980-5303
+p: Fabiola Gianotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5105469790
+p: Fanouria Antoniou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0004-3183-6430
+p: Federico Roncarolo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-6313-073X
+p: Felix Carlier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5112344533
+p: Foteini Asvesta | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3188-7893
+p: Francesc Salvat–Pujol | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-3839-8213
+p: Francesco Brizioli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2047-441X
+p: Francesco Di Lorenzo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5124557773
+p: Francesco Maria Velotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7815-6011
+p: François‐Xavier Nuiry | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0476-8845
+p: Frank Zimmermann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9787-8917
+p: Frédérick BORDRY | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129587296
+p: Frederik F. Van der Veken | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0301-821X
+p: Fritz Caspers | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5569-9811
+p: Fritz Motschmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9217-5737
+p: Fulvio Boattini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0125-0672
+p: G. A. Feofilov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3700-8623
+p: G. Anelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5072657006
+p: G. Cipolla | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5043463620
+p: G. Dal Maso | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6493-0317
+p: G.I. Smirnov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5109434827
+p: G. J. Wegrzyn | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4132-4939
+p: G. L. Melkumov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0004-2074-6755
+p: G. Tranquille | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5022893477
+p: Georges Trad | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-5334-3019
+p: Gérald Dumont | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8114-6391
+p: Gerard McMonagle | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4893-4043
+p: Gerd Kotzian | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-5017-9300
+p: Gianluigi Arduini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5790-5156
+p: Gianmario Bergamin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8575-8704
+p: Giorgia Favia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-9947-2675
+p: Giovanni Iadarola | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7445-007X
+p: Giulia Bellodi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6036-9702
+p: Giulia Papotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5084803970
+p: Giuliano Gustavino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5938-4921
+p: Giuseppe Mazzola | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-2138-6402
+p: Gregoire Hagmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-0745-6983
+p: Guido Sterbini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7450-8865
+p: H. Constantinou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5117770871
+p: Hampus Sandberg | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5053100141
+p: Hamza Boukabache | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6243-8401
+p: Hanne Heylen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-7278-2115
+p: Hannes Bartosik | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4251-7118
+p: Hannes Pahl | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0498-1339
+p: Heinz Vincke | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3593-4818
+p: Hélène Mainaud Durand | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5064290494
+p: Helga Timko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2720-9651
+p: Helmut Vincke | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4534-8989
+p: Hikmet Bursali | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9844-1792
+p: Holger Neupert | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0004-2916-3433
+p: I. Kozsar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5069342179
+p: I.N. Aleksandrov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7381-6762
+p: I. Ortega | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6629-0165
+p: I. Tlisova | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1552-2015
+p: I. V. Voronchikhin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3037-636X
+p: Igor Syratchev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7938-8607
+p: Ilias Efthymiopoulos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9237-4015
+p: Ismael Posada Trobo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5003294601
+p: Ivan Karpov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9484-3230
+p: J. Alozy | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-6994-2967
+p: J. Bauche | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0031-3595
+p: J. Coupard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108110510
+p: J. M. Arnesano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5021666174
+p: J. Poole | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5061311032
+p: Jacqueline Keintzel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5023322147
+p: Jacques Lettry | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110041027
+p: Jake Flowerdew | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7623-0855
+p: James William Storey | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110894908
+p: Javier Olivares Herrador | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8141-8801
+p: Jean-Baptiste Lallement | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5042457523
+p: Jean-Louis Grenard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1014-1611
+p: Jean-Paul Burnet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110562552
+p: Jean-Philippe Tock | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5795-6466
+p: Jéssica Meyer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5004867539
+p: Joanna Sylwia Swieszek | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5013361946
+p: Johan Pierre LEYGONIE | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5161262993
+p: Johannes Bernhard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9256-971X
+p: Johannes Gutleber | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-2462-4504
+p: Jorg Wenninger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9612-327X
+p: Jose Antonio Ferreira Somoza | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0060-4050
+p: Judy Etheridge | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5069109166
+p: Julien Thiboud | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5033325431
+p: Juri Joul | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-5983-4770
+p: K. D. J. André | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-0028-0852
+p: Kacper Biłko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0825-8255
+p: Kacper Lasocha | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0383-5957
+p: Katarzyna Turaj | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5087256131
+p: Katerina Chrysalidis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2908-8424
+p: Katsunobu OIDE | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9694-7738
+p: Kay Dewhurst | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9132-0525
+p: Keith Kershaw | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7322-2160
+p: Kristóf Brunner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0294-3726
+p: Kurt Artoos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1821-2426
+p: Kyriacos Skoufaris | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5567-5580
+p: L. Flores Sanz De Acedo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4006-3597
+p: L. Le | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-7803-3246
+p: L. S. Esposito | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8771-7690
+p: L. von Freeden | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-1889-6431
+p: Laura-Iuliana Munteanu | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2074-8898
+p: Laura Lambert | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8494-0590
+p: Laurence M. Wroe | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6751-1353
+p: Laurent Ducimetiere | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085022546
+p: Lauri Olanterä | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5819-1186
+p: Laurie Nevay | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7225-9327
+p: Leandro Intelisano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1821-8820
+p: Lee Millar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129496447
+p: Leonard Watrelot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4584-7099
+p: Leonid V Kravchuk | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8631-4200
+p: Leszek Ropelewski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9750-7451
+p: Lisa Theresa Glöggler | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0194-8680
+p: Lorena Vega Cid | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5993-9464
+p: Lorenzo Pezzotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3802-8944
+p: Lotta Mether | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3710-1281
+p: Lucian Scharenberg | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-9583-0131
+p: Luis Miguel Coralejo Feliciano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5081260578
+p: Luisa Ulrici | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-6042-0159
+p: Luke Dyks | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-2316-6973
+p: M. Baszczyk | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5000167436
+p: M. Duraffourg | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085288815
+p: M. Lisowska | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5133116904
+p: M. Moreira | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7083-7952
+p: M. O’Neil | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5026198762
+p: M. Parodi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5070637017
+p: M. Saccani | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9420-4535
+p: M. van Stenis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5106294197
+p: Maciej Lipiński | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3676-8252
+p: Małgorzata Grosbart | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-2580-8825
+p: Manfred Wendt | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0401-9879
+p: Manoel Barros Marin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5103390089
+p: Marc Andre Jebramcik | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1160-5051
+p: Marco Calviani | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8213-8358
+p: Marco Silari | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8851-0950
+p: Maria Elena Angoletta | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5071608819
+p: Mark Butcher | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2035-002X
+p: Mark L. Bissell | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0144-5015
+p: Markus Brugger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3645-7091
+p: Markus Widorski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7117-7602
+p: Marlene Turner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8861-1521
+p: Mathieu Therasse | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5082548652
+p: Matteo Magistris | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8490-6664
+p: Matteo Solfaroli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108272768
+p: Matteo Solfaroli Camillocci | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5023680342
+p: Matthew A C Lamont | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0715-1763
+p: Matthew Alexander Fraser | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6949-0261
+p: Mattia Busato | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5016923070
+p: Mauro Paoluzzi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0805-1016
+p: Michael Bacak | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9501-0997
+p: Michael Benedikt | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2848-0742
+p: Michael Campbell | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3359-2922
+p: Michaël Hofer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6173-0232
+p: Michael J. Barnes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8073-4845
+p: Michael Lazzaroni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5006976450
+p: Michał Krupa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0093-2249
+p: Michele Martino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4483-4563
+p: Miguel Cerqueira Bastos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4937-608X
+p: Miguel Martin Nieto | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0646-1620
+p: Miguel Martínez-Calderón | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8410-5496
+p: Mikhail Kirsanov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8879-6538
+p: Milou van Rijnbach | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3728-5102
+p: N. Thaus | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5089617978
+p: N. Triantafyllou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6651-9532
+p: Nabil Menaa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8509-9665
+p: Natalia Emriskova | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5834-8515
+p: Niall Stapley | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5063959571
+p: Nicola Solieri | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8489-7921
+p: Nicolas Mounet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1433-1017
+p: Nicolò Biancacci | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0639-1981
+p: Nikiforos Nikiforou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1267-7740
+p: Nikolai Krasnikov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8717-6492
+p: Nuria Valverde Alonso | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5050770420
+p: O. Petukhov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8872-8324
+p: Ofelia Capatina | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5088246587
+p: Oliver Brüning | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9639-6908
+p: P. Arrutia Sota | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2670-683X
+p: P. Kruyt | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7242-5575
+p: Pablo Arrutia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5021883210
+p: Pablo Barham Alzás | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9640-8219
+p: Pablo Martinez-Reviriego | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2524-6184
+p: Pascal Dominik Hermes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9444-1576
+p: Patrick Bestmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085085017
+p: Patrycja Dyrcz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-6735-7030
+p: Pavlina Trubacova | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-6616-4972
+p: Paz Alonso-Arias | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5689-6876
+p: Pedro Morales Sanchez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5077576927
+p: Peter Sievers | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5009320802
+p: Petr Volkov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7668-3691
+p: Philippa Hazell | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1270-5297
+p: Philippe Baudrenghien | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8433-5438
+p: Philippe Bertreix | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0786-2688
+p: Philippe Schoofs | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5927-292X
+p: Pierre Minginette | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5005855462
+p: Ping Wang | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5297-0063
+p: Piotr Skowroński | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4753-2237
+p: Quentin Demassieux | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5029367159
+p: R. R. Dusaev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6147-8038
+p: Rafael Ballabriga Sune | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5041044778
+p: Ralf Erik Rossel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4322-4392
+p: Rama Calaga | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7649-4073
+p: Regis Seidenbinder | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-4347-3034
+p: Reinhard Heinke | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6053-1346
+p: Renaud Mouret | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5092006519
+p: Reyes Alemany Fernandez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5053042005
+p: Riccardo De Maria | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7929-7422
+p: Richard Scrivens | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5003873168
+p: Rob Veenhof | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5786-1205
+p: Roberto Corsini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0934-8199
+p: Roberto Guida | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8413-9672
+p: Roberto Losito | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1660-9932
+p: Rodrigo Sierra | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5111999519
+p: Rogelio Tomás | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9857-1703
+p: Rogelio Tomás García | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9857-1703
+p: Rolf Wegner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3936-9302
+p: Rui Franqueira Ximenes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6228-0066
+p: S. Benítez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5390-2516
+p: S. Bertolo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5051806390
+p: S. Can Ozdogan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5045655328
+p: S Chemli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5010274047
+p: S. Doebert | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8053-2466
+p: S. Fartoukh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2829-7040
+p: S. Girod | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5076836025
+p: S Grillot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5033409353
+p: S. Haider | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-4275-3791
+p: S. Orfanelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7432-6634
+p: S. Schuh-Erhard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093796095
+p: Safouane El-Idrissi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5092006518
+p: Said Atieh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5051255160
+p: Samuel Niang | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0481-252X
+p: Santiago Solis Paiva | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3474-406X
+p: Sara Domingo Gomez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5150843120
+p: Sarath Kundumattathil Mohanan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9053-1179
+p: Sebastian Haberl | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-7367-7129
+p: Sebastian Rothe | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5727-7754
+p: Sebastien Jerome Calvo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5150857479
+p: Serge Mathot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4802-8251
+p: Sergey V. Donskov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3988-7687
+p: Simon Albright | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108542033
+p: Simon Barriere | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5010764184
+p: Simon Stegemann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-4176-9289
+p: Simone Gilardoni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5113841742
+p: Sofia Kostoglou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7387-904X
+p: Stefan Biereigel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6949-4318
+p: Stefan Roesler | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5920-0459
+p: Stefano Marzari | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5013390874
+p: Steffen Döbert | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8053-2466
+p: Steinar Stapnes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0254-8198
+p: Stephane Bart Pedersen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5049385734
+p: Stephane Burger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5103866066
+p: Stephane Detraz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110907265
+p: Suitbert Ramberger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7418-0265
+p: Sven de Man | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-8542-1518
+p: Sylvain Fargier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5048190865
+p: Szymon Kulis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2755-6370
+p: T. Coiffet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-1554-4763
+p: T Guillén-Hernández | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093796006
+p: T.L. Watson | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5113855765
+p: T. Pajero | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9630-2000
+p: Tatiana Pieloni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3218-0048
+p: Teddy Capelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5041055409
+p: Theodoros Argyropoulos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5016293308
+p: Thierry Storà | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4308-1002
+p: Thomas Krämer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8545-0099
+p: Thomas Levens | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8984-1882
+p: Thomas Otto | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6182-8659
+p: Thomas Pugnat | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6988-923X
+p: Tim Wolz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6810-2404
+p: Tirsi Prebibaj | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-4475-8338
+p: Tobias Persson | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5035457463
+p: Tobias Stadlbauer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-3131-8089
+p: Tommaso Lorenzon | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-3898-0704
+p: Tomohiro Inada | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6923-9314
+p: Tristan Gingold | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5083652238
+p: V. A. Kramarenko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8625-5586
+p: V. A. Polyakov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5989-0990
+p: V. A. Sansipersico | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119587292
+p: V. Matveev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2745-5908
+p: Valentin Giglia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4239-2332
+p: Valentin N. Fedosseev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8767-1445
+p: Valter Furman | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5105940792
+p: Vasco Gomes Namora | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5072173848
+p: Vasilis Vlachoudis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3213-5885
+p: Vassili Kachanov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3062-010X
+p: Verena Kain | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3135-2004
+p: Vladimir D. Samoylenko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2960-0355
+p: Vladimir Nikolaevich Kovalenko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6012-6615
+p: Vladimir.O Tikhomirov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9634-0581
+p: Vladimir V. Lyubushkin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0136-233X
+p: Volodymyr Rodin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3602-881X
+p: Wilfrid Farabolini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108442669
+p: Wolfgang Bartmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110541683
+p: Xavier Buffat | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2338-8808
+p: Xoán Cosmed | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119885906
+p: Yacine Kadi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5618-4644
+p: Yann Dutheil | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8300-3236
+p: Yasemin Askar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5147028623
+p: Ygor Quadros de Aguiar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4416-2610
+p: Yu. M. Andreev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7397-9665
+
+#unit TE-MSC — Magnets, Superconductors & Cryostats
+parent: CERN
+topics: Superconducting accelerator magnets (Nb-Ti, Nb3Sn, HTS), normal conducting magnets, cryostats & magnetic measurements.
+url: https://te-msc-group-webpage.web.cern.ch/
+src: https://te-msc-group-webpage.web.cern.ch/ ; https://openalex.org/I67311998
+p: Thierry Boutboul | Trưởng bộ phận TE-MSC-LSC (Low-Temperature Superconductors) | https://orcid.org/0009-0008-4266-3685
+p: Susana Izquierdo Bermudez | Trưởng bộ phận TE-MSC-LMF (Large SC Magnet Facility) | https://orcid.org/0000-0003-2157-4751
+p: Sergio Calatroni | Nhà vật lý ứng dụng cao cấp (Principal Applied Physicist, TE); đại diện CERN QTI | https://orcid.org/0000-0002-2769-8029
+p: Rhodri Jones | Giám đốc khoa TE (Department Head) | https://openalex.org/A5170577377
+p: Marco Buzio | Trưởng bộ phận TE-MSC-MMM (Magnetic Measurements & Modelling) | https://orcid.org/0000-0002-5752-1865
+p: Gerard Willering | Trưởng bộ phận TE-MSC-MQA (Magnet Qualification & Analysis) | https://orcid.org/0000-0002-0514-7488
+p: Ezio Todesco | Trưởng bộ phận TE-MSC-SMT (Superconducting Magnet Technology) | https://orcid.org/0000-0001-5518-4191
+p: Delio Ramos | Trưởng bộ phận TE-MSC-CMI (Cryostats & Machine Integration) | https://orcid.org/0000-0002-2774-4160
+p: Daniel Schoerling | Trưởng bộ phận TE-MSC-NCM (Normal Conducting Magnets) | https://orcid.org/0000-0002-0613-1939
+p: Amalia Ballarino | Trưởng bộ phận TE-MSC-HSD (High-Temperature Superconductors Devices) | https://orcid.org/0000-0002-1705-4537
+p: A. Herty | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6074-3071
+p: A. P. Bernardes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4081-2567
+p: Adrià Gallifa Terricabras | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8640-2673
+p: Agnieszka Chmielińska | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4243-6083
+p: Alban Sublet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3165-7449
+p: Alessandro Bertarelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3953-220X
+p: Alisdair Seller | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5116161890
+p: Andrea Gaddi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0422-6739
+p: Andrea Vitrano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9661-3925
+p: Angelo Bonasia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5059284633
+p: Antoine Kosmicki | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5004860533
+p: Antti Kolehmainen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5053093619
+p: Ariel Haziot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7434-2423
+p: Arjan Verweij | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6945-8608
+p: Arnaud Devred | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5753-1580
+p: Arnaud P. Foussat | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8598-7446
+p: Attilio Milanese | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6482-5886
+p: B. Panev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5020490315
+p: Benjamin Bradu | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2245-5028
+p: Bentejui Medina-Clavijo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0603-1361
+p: Bernardo Bordini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7122-623X
+p: Carlo Petrone | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4226-8756
+p: Carlotta Accettura | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4804-1325
+p: Cédric Garion | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3147-9128
+p: Cedric Urscheler | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5104215637
+p: Christian Barth | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9476-8595
+p: Christian Scheuerlein | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8512-7187
+p: Christoph Wiesner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4082-8892
+p: Corentin Allaire | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4745-538X
+p: D. Perini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-5893-3688
+p: D. Rinaldoni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-9756-0731
+p: Daniel Wollmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8584-1567
+p: Davide Bozzini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5081324421
+p: Davide Tommasini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9771-4242
+p: Dorota Jelen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5034578711
+p: E. Benedetto | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0510-6085
+p: E. Gautheron | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5973-2925
+p: E. Siesling | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5011474211
+p: Elena Fernandez Mora | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5283-2613
+p: Emmanuele Ravaioli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7651-5313
+p: Estrella Vergara Fernandez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085910409
+p: F. Sanda | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5114732335
+p: Federico Ravotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5709-6934
+p: Felix Rodriguez-Mateos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5107854828
+p: Franco Julio Mangiarotti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8299-0711
+p: Francois-Olivier Pincot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5113937491
+p: Frederic Savary | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7703-6840
+p: Friedrich Lackner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1670-4726
+p: Gabriele Ceruti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7301-417X
+p: Gerard Ferlin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5058063795
+p: Gert-Jan Coelingh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5074553353
+p: Gianluca Vernassa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1662-2472
+p: Giuseppe Pezzullo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5025723048
+p: Glyn A. Kirby | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1699-1860
+p: Gonzalo Arnau Izquierdo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1428-0712
+p: Guzman Martin Garcia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0004-7554-9687
+p: Herve Prin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-6001-7755
+p: Hugues Thiesen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5107859585
+p: Ignacio Aviles Santillana | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3768-8377
+p: Jacob Bertsch | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5102660245
+p: Jacob Finkenrath | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2122-2249
+p: Jan Borburgh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3536-3867
+p: Jan Uythoven | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-4578-8408
+p: Javier Osuna | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5114206917
+p: Jens Steckert | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4648-9724
+p: Jerome Axensalva | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0289-8112
+p: Jerome Feuvrier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5012138575
+p: Jerome Fleiter | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2659-6351
+p: Jose Ferradás Troitiño | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7874-9722
+p: Josef Baumann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3996-749X
+p: Juan Carlos Perez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8001-3770
+p: Julien Dular | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0503-7526
+p: Karl Johnston | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0513-6869
+p: Karol Scibor | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5060489841
+p: Klaus Geiger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-4923-0847
+p: Krzysztof Brodzinski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5036106323
+p: Leonel Marques Antunes Ferreira | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7885-0417
+p: Luca Gentini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-2835-7721
+p: Lucie Baudin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1847-6416
+p: Lucio Fiscarelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9845-7820
+p: M. Grigorov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5057087947
+p: M. Koratzinos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6040-3248
+p: Maciej Ostrega | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4565-2497
+p: Marco Garlaschè | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1923-7417
+p: Marco Masci | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0005-6721-7268
+p: Marco Morrone | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5771-4835
+p: Maria Chioteli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-1681-3434
+p: Mariano Pentella | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0707-4569
+p: Mariusz Woźniak | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3588-426X
+p: Marta Bajko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4611-0219
+p: Massimo Giovannozzi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2093-9395
+p: Mateusz Jakub Bednarek | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9551-7720
+p: Mathieu Favre | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8522-8105
+p: Matthias Bonora | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5112298752
+p: Melvin Liebsch | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2022-105X
+p: Michael Guinchard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7818-6560
+p: Michael Struik | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5035328438
+p: Michal Dalemir Celuch | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5005286393
+p: Michi Hostettler | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110479205
+p: Mickael Denis Crouvizier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0113-6757
+p: Mikko Karppinen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7336-031X
+p: Mirko Pojer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-4253-3354
+p: Miroslav Georgiev Atanasov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2395-5590
+p: Nicholas Lusa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9710-6220
+p: Nicola Sala | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7540-6548
+p: Nicolas Bourcey | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9103-1264
+p: Nicolas Heredia Garcia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-3987-0248
+p: Nuria Catalán Lasheras | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7089-8854
+p: Oliver Aberle | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5051488810
+p: Óscar Sacristán De Frutos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6104-0730
+p: Oussama Id Bahmane | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5066279188
+p: Patricia Borges de Sousa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1802-2959
+p: Paul Cruikshank | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5026534854
+p: Pierre Alexandre Thonet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4079-9032
+p: Pierre Moyret | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5027021851
+p: Piotr Rogacki | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2040-593X
+p: Rafal Kulaga | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5030112093
+p: Reiner Denz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2389-9034
+p: Rob van Weelderen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2174-4167
+p: Roland Piccin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-0151-835X
+p: Rosario Principe | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5558-3616
+p: Rudy Ferraro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6486-1668
+p: Ruth Diaz Vez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5114855186
+p: S. Blanchard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5075618760
+p: S. Fabbri | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7435-0634
+p: Salvador Ferradas Troitino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2278-5481
+p: Samer Yammine | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0847-3721
+p: Simon C. Hopkins | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0245-8627
+p: Simon Straarup | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-0033-9491
+p: Spyridon Georgakakis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6332-6188
+p: Stefan Höll | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-5111-7356
+p: Stephan Pfeiffer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2085-0390
+p: Stephan Russenschuck | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3370-7419
+p: Stephane Triquet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5110596564
+p: Stephen Pemberton | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5033094719
+p: Sylvain Mugnier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0687-4927
+p: Tavis Bampton | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-3698-7736
+p: Tomasz Podżorny | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2704-4850
+p: Vanessa Gahier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093007021
+p: Vasja Pirc | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6132-7515
+p: Vincenzo Di Capua | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7547-3839
+p: W. Maan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5046960000
+p: W. Venturini Delsolaro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1183-9675
+p: William L. Millar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1536-2269
+p: Yann Leclercq | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5067429151
+p: Yoav Afik | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8102-356X
+p: Zinour Charifoulline | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7056-5424
+
+#unit TE-VSC, TE-CRG & TE-MPE — Vacuum, Cryogenics & Machine Protection
+parent: CERN
+topics: Ultra-high vacuum, cryogenics, Cryolab, machine protection, quench protection, power converters & accelerator electrical integrity.
+url: https://te-dep.web.cern.ch/about/
+src: https://te-dep.web.cern.ch/about/ ; https://openalex.org/I67311998
+p: A. V. Anisenkov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7201-5936
+p: Adriana Rossi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4414-5848
+p: Adrien Blanchet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4992-0161
+p: Adrien Parchet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5059928062
+p: Alexej Grudiev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9759-2572
+p: Alexey Dudarev | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8713-8162
+p: Andreas Höcker | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6596-9395
+p: Andrew Lees | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5051403520
+p: Antonio Perin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7564-5538
+p: Bernard Henrist | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4537-1839
+p: Berta Ruiz-Palenzuela | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-3781-7566
+p: Berthold Jenninger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7784-0890
+p: Boyan Naydenov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-3313-7267
+p: C. Fabre | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-2212-6125
+p: C. Vazquez Pelaez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-4261-2090
+p: Carlo Scarcia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-4767-7946
+p: Carlo Zannini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6418-7586
+p: Carlos Veiga Almagro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5599-1476
+p: Chiara Antuono | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-7225-9072
+p: Chiara Pasquino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5109404428
+p: Christopher McGreavy | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8424-1941
+p: Christos Kouzios | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0903-2880
+p: Cristina Castro Sequeiro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1970-8557
+p: David Carrillo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2333-4567
+p: Davide Aguglia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9014-6868
+p: Dimitar Mladenov | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0692-0495
+p: Dimitri Delikaris | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5020299117
+p: Diogo Reis Santos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0167-6953
+p: Dirk Mergelkuhl | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3399-4289
+p: Eloise Matheson | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1294-2076
+p: Emmanuel Monneret | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5012682130
+p: F. Merli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5117770984
+p: Fabre Caroline | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5113083745
+p: Federico Carra | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8584-7918
+p: Felix Erben | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8406-1307
+p: Franck Peauger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5014123713
+p: Frederic Ferrand | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085528465
+p: Gaelle Ninet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5074902318
+p: Georgios Bantemits | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-8852-1398
+p: Gerhard Schneider | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-9316-7978
+p: Giacomo Ripamonti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8401-0390
+p: Gilles Foucard | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-5347-6650
+p: Gilles Le Godec | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5074507349
+p: Giovanni Rumolo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1543-0914
+p: Giuseppe Lerner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0976-4993
+p: Gregory Pigny | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5047596428
+p: Harry Sullivan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5123393554
+p: Heiko Damerau | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1443-0429
+p: Herman H.J. ten Kate | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5597-3190
+p: Ivo Wevers | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-9755-3339
+p: J.W. Metselaar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5010809774
+p: Jean-Christophe Gayde | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5109407851
+p: Jelena Spasic | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3104-5036
+p: Jerome Lendaro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5014042068
+p: Johan Bremer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5439-8953
+p: Jonathan Emery | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0691-4113
+p: Jordan Gery | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5065872060
+p: Jorge Guardia-Valenzuela | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6222-4091
+p: Jose Rodriguez-Nogueira | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8733-2355
+p: Juan Casas-Cubillos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5035246217
+p: Justus Tobias Tsang | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8778-3543
+p: K. Sidorowski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-8618-647X
+p: Keziban Kandemir | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6374-7393
+p: Khalil Khalife | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5116734872
+p: L. Herblin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5053933774
+p: L. Tavian | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5021351770
+p: L. Zygaropoulos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-0653-6453
+p: Laurent Delprat | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0907-6576
+p: Lorenzo Giacomel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1750-9757
+p: Lorenzo Giusti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2410-6657
+p: Louis de Mallac | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8623-3515
+p: Luca Bottura | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-0520-5331
+p: Luca Dassa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5978-1003
+p: Luigi Serio | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9346-2663
+p: Lukas Felsberger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8383-8770
+p: M. Mentink | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9769-0578
+p: M. Vilén | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0375-2502
+p: Manuel Colmenero | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0001-1520-5020
+p: Marc Timmins | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5002652370
+p: Marcel Himmerlich | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8833-044X
+p: Marcello Losasso | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-0279-1212
+p: Marco Pezzetti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8046-6761
+p: Maria Carmen Giordano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6976-8224
+p: Mario Di Castro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2513-967X
+p: Markus Zerlauth | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9828-4130
+p: Martin Aleksa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1936-9217
+p: Martino Rimoldi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2036-3648
+p: Matteo Cecchetto | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0557-4586
+p: Maurizio Vretenar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7682-9040
+p: Mauro Taborelli | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9514-1022
+p: Michel Chalifour | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3335-6930
+p: Michele Sisti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5025504229
+p: Nagore Pinillos Zamorano | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0990-1780
+p: Nicolas Guillotin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5052152592
+p: Nicolas Vauthier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5013176365
+p: Nikolaos Chatzigeorgiou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-6549-5570
+p: Nikolaos Trikoupis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5065797443
+p: Olga Beltramello | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5106668313
+p: Olivier Brunner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4470-9025
+p: Olivier Michels | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5003261338
+p: Olivier Pirotte | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0724-7482
+p: P. Chambouvet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5099758263
+p: Paolo Chiggiato | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3301-8082
+p: Patrick Krkotić | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1892-0350
+p: R. Mauny | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5159760103
+p: Raffaello Secondo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6667-6340
+p: Raul Murillo Garcia | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6194-166X
+p: Raymond Veness | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-5480-5723
+p: Roberto Kersevan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8506-1803
+p: Rubén García Alía | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8030-1804
+p: S. Dolan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2410-6550
+p: S. Rorison | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5093796084
+p: Salvatore Danzeca | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5517-521X
+p: Salvatore Fiore | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9933-3961
+p: Serge Claudet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5077368086
+p: Serge Pittet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6352-3234
+p: Sergio Di Giovannantonio | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-1871-9458
+p: Shahnam Gorgi Zadeh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2486-6207
+p: Shuvay Singh | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1479-4345
+p: Simon Kuberski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0955-9228
+p: Sokratis Koseoglou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5115619998
+p: Stefan Hoell | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5091979518
+p: Stefano Mazzoni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5176-4391
+p: T Barbe | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5035039019
+p: Tetiana Pridii | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0000-5783-0871
+p: Thibaut Lefèvre | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2976-5811
+p: Thierry Dupont | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5021517904
+p: Torsten Koettig | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-3723-5201
+p: Udo Wagner | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5065539624
+p: Valentine Petit | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6179-1016
+p: Vincent Baglin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3336-0304
+p: Vittorio Parma | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1261-5435
+p: Walter Wuensch | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7378-5345
+p: William Andreazza | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5015344177
+p: Yannis Papaphilippou | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2649-6708

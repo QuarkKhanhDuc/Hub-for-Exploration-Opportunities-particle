@@ -1,0 +1,276 @@
+{
+ "cities": [
+  {
+   "id": "zagreb",
+   "city": "Zagreb",
+   "coordinates": [
+    15.9819,
+    45.815
+   ],
+   "institutions": [
+    {
+     "name": "Ruđer Bošković Institute (IRB) — Laboratory for Astroparticle Physics and Astrophysics",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến tần số thấp (LOFAR, SKA), môi trường liên sao, khảo sát biến thiên (Gaia, LSST), tia gamma (MAGIC).",
+     "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics",
+     "coverage": "full",
+     "structure": "Phòng thí nghiệm Vật lý hạt thiên văn và Vật lý thiên văn (Ban Vật lý Thực nghiệm, IRB)",
+     "structureUrl": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Laboratory for Astroparticle Physics and Astrophysics (LAPA)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "Division of Experimental Physics, Ruđer Bošković Institute",
+       "topics": "Thiên văn vô tuyến tần số thấp (LOFAR, SKA), môi trường liên sao, khảo sát biến thiên (Gaia, LSST), tia gamma (MAGIC)",
+       "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics",
+       "note": "Đội ngũ nghiên cứu chính thức của LAPA (IRB).",
+       "tags": [
+        "cosmology",
+        "stars_ism",
+        "high_energy_gw",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Vibor Jelić",
+          "role": "Trưởng phòng thí nghiệm; Nghiên cứu viên cao cấp",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics"
+         },
+         {
+          "name": "Lovro Palaversa",
+          "role": "Nghiên cứu viên cao cấp (Gaia, LSST)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics"
+         },
+         {
+          "name": "Lovorka Gajović",
+          "role": "Trợ lý nghiên cứu cao cấp",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics"
+         },
+         {
+          "name": "Carolin Janet Höfer",
+          "role": "Cộng tác viên dự án",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hvar",
+   "city": "Hvar",
+   "coordinates": [
+    16.4411,
+    43.1725
+   ],
+   "institutions": [
+    {
+     "name": "Hvar Observatory — Faculty of Geodesy, University of Zagreb",
+     "type": "institute",
+     "research": "Vật lý Mặt Trời, bùng phát Mặt Trời, CME, thời tiết vũ trụ, trắc quang sao.",
+     "url": "https://oh.geof.unizg.hr/index.php/en/staff",
+     "coverage": "full",
+     "structure": "Đài thiên văn quốc gia chuyên về vật lý Mặt Trời, thời tiết vũ trụ và sao biến quang",
+     "structureUrl": "https://oh.geof.unizg.hr/index.php/en/staff",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Hvar Observatory (toàn đài)",
+       "kind": "Đài thiên văn nghiên cứu",
+       "parent": "Faculty of Geodesy, University of Zagreb",
+       "topics": "Vật lý Mặt Trời, bùng phát Mặt Trời, CME, thời tiết vũ trụ, trắc quang sao",
+       "url": "https://oh.geof.unizg.hr/index.php/en/staff",
+       "note": "Danh sách nhân sự chính thức trên trang Staff của Đài thiên văn Hvar.",
+       "tags": [
+        "stars_ism",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Roman Brajša",
+          "role": "Cố vấn khoa học thường trực",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Domagoj Ruždjak",
+          "role": "Trưởng đài thiên văn; Nghiên cứu viên",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Bojan Vršnak",
+          "role": "Cố vấn khoa học thường trực",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Davor Sudar",
+          "role": "Cố vấn khoa học",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Jaša Čalogović",
+          "role": "Nghiên cứu viên",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Mateja Dumbović",
+          "role": "Phó trưởng đài; Nghiên cứu viên cao cấp",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Toni Visković",
+          "role": "Nghiên cứu viên / Kỹ sư",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Filip Matković",
+          "role": "Nghiên cứu viên / Kỹ sư",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Akshay Kumar Remeshan",
+          "role": "Nghiên cứu viên / Kỹ sư",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Melike Tirnakci",
+          "role": "Nghiên cứu viên / Kỹ sư",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         },
+         {
+          "name": "Hrvoje Božić",
+          "role": "Nghiên cứu viên / Kỹ sư",
+          "url": "https://oh.geof.unizg.hr/index.php/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://oh.geof.unizg.hr/index.php/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rijeka",
+   "city": "Rijeka",
+   "coordinates": [
+    14.4422,
+    45.3271
+   ],
+   "institutions": [
+    {
+     "name": "University of Rijeka — Faculty of Physics (Division of Theoretical Physics and Astrophysics)",
+     "type": "institute",
+     "research": "Thiên văn tia gamma (MAGIC, CTAO, SWGO), vật lý sao, vật lý Mặt Trời, LSST.",
+     "url": "https://www.phy.uniri.hr/en/",
+     "coverage": "full",
+     "structure": "Ban Vật lý lý thuyết & Vật lý thiên văn và Phòng thí nghiệm Vật lý hạt thiên văn",
+     "structureUrl": "https://www.phy.uniri.hr/en/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Division of Theoretical Physics and Astrophysics",
+       "kind": "Khoa / Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Rijeka",
+       "topics": "Thiên văn tia gamma (MAGIC, CTAO, SWGO), vật lý sao, vật lý Mặt Trời, LSST",
+       "url": "https://www.phy.uniri.hr/en/",
+       "note": "Danh sách đầy đủ giảng viên, postdoc và nghiên cứu sinh nhóm Vật lý thiên văn tại ĐH Rijeka.",
+       "tags": [
+        "cosmology",
+        "stars_ism",
+        "high_energy_gw",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomislav Terzić",
+          "role": "Phó giáo sư; Trưởng ban",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Marina Manganaro",
+          "role": "Phó giáo sư; Trưởng phòng thí nghiệm Hạt thiên văn",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Dijana Dominis Prester",
+          "role": "Giáo sư",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Rajka Jurdana-Šepić",
+          "role": "Giáo sư",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Tomislav Jurkić",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Saša Mićanović",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Ivana Poljančić Beljan",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Mateo Paulišić",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Karlo Mrakovčić",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.phy.uniri.hr/en/"
+         },
+         {
+          "name": "Filip Reščić",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.phy.uniri.hr/en/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.phy.uniri.hr/en/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HRV",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "",
+ "listSource": ""
+}

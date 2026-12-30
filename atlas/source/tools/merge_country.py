@@ -1,4 +1,6 @@
-"""Build countries/<ISO3>.json from compact DSL files in countries/<ISO3>/*.txt.
+"""Build <root>/<ISO3>.json from compact DSL files in <root>/<ISO3>/*.txt.
+
+Default root: fields/astro/countries (all 5 fields share fields/<field>/countries/).
 
 Country header (in _country.txt):
 @country NLD
@@ -6,9 +8,21 @@ checked: 2026-11-22
 coordinateNote: ...
 listSource: url
 pin: 5
+viewBox: 140 0 480 460   (optional)
+listOnlyCity: makes      (optional)
 
 City lines (any file, before @inst):
-@city <id> | <Tên thành phố> | <lon>, <lat> [| dx, dy]
+@city <id> | <City name> | <lon>, <lat> [| dx, dy]
+
+Network blocks (optional, for cross-institution networks):
+@net <key>
+name: ...
+kind: ...
+topics: ...
+url: ...
+note: ...
+additionalSources: url1 ; url2
+tags: t1; t2
 
 Institution blocks:
 @inst <full name>
@@ -20,8 +34,9 @@ coverage: full | partial | leaders | limited
 structure: ...
 structureUrl: ...
 scope: ...
+networks: net1; net2     (optional)
 #unit <unit name>
-kind / parent / topics / url / note / src   (as in merge_de.py)
+kind / parent / topics / url / note / location / additionalSources / tags / src
 p: Name | role | url
 pp: ROLE | n1; n2
 x / xx: external members
@@ -30,32 +45,50 @@ import json, sys, glob, os
 sys.path.insert(0, os.path.dirname(__file__))
 ROLE = {"GS": "Giáo sư", "GSTN": "Giáo sư; trưởng nhóm", "JP": "Giáo sư trẻ", "BC": "Nghiên cứu viên biên chế / trưởng nhóm",
         "NCV": "Nghiên cứu viên", "PD": "Nghiên cứu sau tiến sĩ", "NCS": "Nghiên cứu sinh", "THS": "Học viên thạc sĩ",
-        "SV": "Sinh viên", "GD": "Giám đốc", "TN": "Trưởng nhóm nghiên cứu", "EM": "Danh dự (emeritus)", "KM": "Khách mời",
+        "SV": "Sinh viên", "GD": "Giám đốc", "TN": "Trưởng nhóm nghiên cứu", "EM": "Danh dự", "KM": "Khách mời",
         "LK": "Thành viên liên kết", "TL": "Trợ lý nghiên cứu", "NH": "Đã nghỉ hưu", "TBP": "Trưởng bộ phận",
-        "PGS": "Phó giáo sư", "TrGS": "Trợ lý giáo sư (assistant professor)", "GV": "Giảng viên"}
+        "PGS": "Phó giáo sư", "TrGS": "Trợ lý giáo sư", "GV": "Giảng viên"}
 
 def parse(folder):
     country = {"cities": [], "networks": {}}
     cities = {}
     insts = []
     for f in sorted(glob.glob(os.path.join(folder, "*.txt"))):
-        inst = None; unit = None
+        inst = None; unit = None; net_key = None; net = None
         def close_unit():
-            if unit is not None: inst["_units"].append(unit)
+            nonlocal unit
+            if unit is not None:
+                inst["_units"].append(unit)
+                unit = None
+        def close_block():
+            nonlocal inst, net_key, net
+            if isinstance(inst, dict):
+                close_unit(); insts.append(inst); inst = None
+            if net is not None:
+                country["networks"][net_key] = net; net_key = None; net = None
         for n, raw in enumerate(open(f, encoding="utf8"), 1):
-            line = raw.rstrip("\n")
+            line = raw.rstrip("\r\n")
             if not line.strip() or line.startswith("//"): continue
             where = f"{os.path.basename(f)}:{n}"
             if line.startswith("@country "):
+                close_block()
                 country["country"] = line[9:].strip(); inst = "COUNTRY"; continue
             if line.startswith("@city "):
                 parts = [s.strip() for s in line[6:].split("|")]
                 lon, lat = [float(x) for x in parts[2].split(",")]
                 c = {"id": parts[0], "city": parts[1], "coordinates": [lon, lat], "institutions": []}
-                if len(parts) > 3 and parts[3]: c["offset"] = [float(x) for x in parts[3].split(",")]
+                for extra in parts[3:]:
+                    if extra.startswith("state="): c["state"] = extra[6:].strip()
+                    elif extra: c["offset"] = [float(x) for x in extra.split(",")]
                 cities[parts[0]] = c; continue
+            if line.startswith("@net "):
+                close_block()
+                net_key = line[5:].strip()
+                net = {"name": "", "kind": "", "topics": "", "url": ""}
+                inst = "NET"
+                continue
             if line.startswith("@inst "):
-                if isinstance(inst, dict): close_unit(); insts.append(inst)
+                close_block()
                 inst = {"name": line[6:].strip(), "_units": [], "structure": "", "structureUrl": "", "scope": ""}; unit = None; continue
             if line.startswith("#unit "):
                 close_unit()
@@ -63,12 +96,22 @@ def parse(folder):
                 continue
             k, _, v = line.partition(":"); k = k.strip(); v = v.strip()
             if inst == "COUNTRY":
-                country[k] = int(v) if k == "pin" else v; continue
+                country[k] = (float(v) if "." in v else int(v)) if k == "pin" else v; continue
+            if inst == "NET":
+                if k == "additionalSources":
+                    net["additionalSources"] = [s.strip() for s in v.split(" ; ") if s.strip()]
+                elif k == "tags":
+                    net["tags"] = [s.strip() for s in v.split(";") if s.strip()]
+                else:
+                    net[k] = v
+                continue
             if inst is None: raise SystemExit(f"{where}: key outside block")
             if unit is None:
                 inst[k] = v; continue
             if k in ("kind", "parent", "topics", "url", "note", "location"):
                 unit["u"][k] = v
+            elif k == "additionalSources":
+                unit["u"]["additionalSources"] = [s.strip() for s in v.split(" ; ") if s.strip()]
             elif k == "src":
                 unit["src"] = [s.strip() for s in v.split(" ; ") if s.strip()]
             elif k == "tags":
@@ -86,11 +129,16 @@ def parse(folder):
                 unit[k].append(person)
             else:
                 raise SystemExit(f"{where}: unknown key {k}")
-        if isinstance(inst, dict): close_unit(); insts.append(inst)
+        close_block()
     checked = country.get("checked", "")
     for inst in insts:
         cid = inst.pop("city", None)
         if cid not in cities: raise SystemExit(f"{inst['name']}: unknown city {cid}")
+        nets_raw = inst.pop("networks", "")
+        inst_nets = [s.strip() for s in nets_raw.split(";") if s.strip()] if nets_raw else []
+        for nk in inst_nets:
+            if nk not in country["networks"]:
+                raise SystemExit(f"{inst['name']}: unknown network {nk}")
         units = []
         for u in inst.pop("_units"):
             if not u["u"]["url"]: u["u"]["url"] = u["src"][0] if u["src"] else inst.get("url", "")
@@ -104,18 +152,21 @@ def parse(folder):
                 seen.add(key)
             u["u"]["researchers"] = {"people": u["p"], "external": u["x"], "sources": u["src"], "note": "", "checked": checked}
             units.append(u["u"])
-        out = {"name": inst["name"], "type": inst.get("type", "institute"), "research": inst.get("research", ""), "url": inst.get("url", ""),
+        out = {"name": inst["name"], "type": "university" if inst.get("type") == "university" else "institute", "research": inst.get("research", ""), "url": inst.get("url", ""),
                "coverage": inst.get("coverage", "full"), "structure": inst["structure"], "structureUrl": inst["structureUrl"] or (units[0]["url"] if units else inst.get("url", "")),
-               "scopeNote": inst["scope"], "units": units, "networks": []}
+               "scopeNote": inst["scope"], "units": units, "networks": inst_nets}
         if inst.get("note"): out["note"] = inst["note"]
         cities[cid]["institutions"].append(out)
     country["cities"] = [c for c in cities.values() if c["institutions"]]
     return country
 
 if __name__ == "__main__":
-    root = sys.argv[1] if len(sys.argv) > 1 else "countries"
+    root = sys.argv[1] if len(sys.argv) > 1 else os.path.join("fields", "astro", "countries")
+    filter_codes = set(sys.argv[2:])
     for folder in sorted(glob.glob(os.path.join(root, "*", ""))):
         code = os.path.basename(os.path.dirname(folder))
+        if filter_codes and code not in filter_codes:
+            continue
         c = parse(folder)
         assert c.get("country") == code, f"{folder}: @country must be {code}"
         json.dump(c, open(os.path.join(root, code + ".json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)

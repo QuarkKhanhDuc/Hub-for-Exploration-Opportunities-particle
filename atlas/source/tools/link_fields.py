@@ -14,7 +14,7 @@ from apply_links import keys
 
 field = sys.argv[1]
 root = pathlib.Path('.')
-base = root / 'countries' if field == 'astro' else root / 'fields' / field / 'countries'
+base = root / 'fields' / field / 'countries'
 
 def load(d, tag=''):
     out = []

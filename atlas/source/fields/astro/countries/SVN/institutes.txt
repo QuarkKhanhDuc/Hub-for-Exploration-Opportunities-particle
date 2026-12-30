@@ -1,0 +1,69 @@
+@city ljubljana | Ljubljana | 14.5058, 46.0569
+@city nova-gorica | Nova Gorica | 13.6484, 45.956
+
+@inst University of Ljubljana — Faculty of Mathematics and Physics (UL FMF)
+city: ljubljana
+type: institute
+url: https://astro.fmf.uni-lj.si/
+research: Vũ trụ học quan sát (JWST), thấu kính hấp dẫn, quang phổ sao (RAVE, GALAH, 4MOST), vật lý thiên văn lý thuyết.
+coverage: partial
+structure: Nhóm Thiên văn học thuộc Khoa Vật lý (FMF) và Đài thiên văn Golovec
+structureUrl: https://astro.fmf.uni-lj.si/
+scope: 
+
+#unit Astronomy Group (Katedra za astronomijo)
+kind: Nhóm nghiên cứu & đào tạo
+parent: Faculty of Mathematics and Physics, University of Ljubljana
+topics: Vũ trụ học quan sát (JWST), thấu kính hấp dẫn, quang phổ sao (RAVE, GALAH, 4MOST), vật lý thiên văn lý thuyết
+url: https://astro.fmf.uni-lj.si/
+note: Danh sách giảng viên và nghiên cứu viên chủ chốt của Nhóm Thiên văn UL FMF.
+tags: cosmology; stars_ism; instrumentation_methods
+src: https://astro.fmf.uni-lj.si/ ; https://www.fmf.uni-lj.si/
+p: Tomaž Zwitter | Giáo sư (Quang phổ sao, RAVE/GALAH) | https://astro.fmf.uni-lj.si/
+p: Maruša Bradač | Giáo sư (Vũ trụ học, JWST, thấu kính hấp dẫn) | https://astro.fmf.uni-lj.si/
+p: Dunja Fabjan | Trợ lý giáo sư (Vật lý thiên văn lý thuyết) | https://astro.fmf.uni-lj.si/
+p: Gregor Traven | Nghiên cứu viên (4MOST) | https://astro.fmf.uni-lj.si/
+p: Janez Kos | Nghiên cứu viên (Khảo sát bầu trời) | https://astro.fmf.uni-lj.si/
+p: Sonja Jejčič | Nghiên cứu viên / Giảng viên | https://astro.fmf.uni-lj.si/
+p: Herman Mikuž | Nhà quan sát viên | https://astro.fmf.uni-lj.si/
+p: Gregor Rihtaršič | Nghiên cứu viên (JWST, vật chất tối) | https://astro.fmf.uni-lj.si/
+
+@inst University of Nova Gorica (UNG) — Center for Astrophysics and Cosmology
+city: nova-gorica
+type: institute
+url: https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+research: Vật lý hạt thiên văn, tia gamma năng lượng cao (CTAO), chớp tia gamma, vật chất tối, LSST.
+coverage: full
+structure: Trung tâm nghiên cứu vật lý thiên văn hạt, tia gamma (CTAO) và thiên văn miền thời gian (Rubin/LSST)
+structureUrl: https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+scope: 
+
+#unit Center for Astrophysics and Cosmology (CAC)
+kind: Trung tâm nghiên cứu
+parent: University of Nova Gorica
+topics: Vật lý hạt thiên văn, tia gamma năng lượng cao (CTAO), chớp tia gamma, vật chất tối, LSST
+url: https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+note: Đầy đủ đội ngũ giảng viên, nghiên cứu sau tiến sĩ SMASH và trợ lý nghiên cứu của CAC UNG.
+tags: cosmology; stars_ism; high_energy_gw; instrumentation_methods
+src: https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Samo Stanič | Giáo sư; Giám đốc trung tâm | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Danilo Zavrtanik | Giáo sư | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Andrej Filipčič | Giáo sư | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Andreja Gomboc | Giáo sư (Chớp tia gamma, thiên văn miền thời gian) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Gabrijela Zaharijaš | Giáo sư (Vật lý thiên văn năng lượng cao, vật chất tối) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Marko Zavrtanik | Giáo sư | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Boštjan Golob | Giáo sư | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Serguei Vorobiov | Phó giáo sư | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Tanja Petrushevska | Trợ lý giáo sư (Siêu tân tinh, sóng hấp dẫn) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Saptashwa Bhattacharyya | Trợ lý nghiên cứu tiến sĩ | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Taj Jankovič | Trợ lý nghiên cứu tiến sĩ | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Emilio Bellini | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Pooja Bhattacharjee | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Saqib Hussain | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Oleksandra Razim | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Ilia Musco | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Konstantinos Tanidis | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Pieternella Nikki Arendse | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Carina Fian | Nghiên cứu sau tiến sĩ (SMASH Fellow) | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Shima Ujjani Shivashankara | Trợ lý nghiên cứu | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/
+p: Mario Aguilar Faúndez | Trợ lý nghiên cứu / Giảng viên | https://www.ung.si/en/research/center-for-astrophysics-and-cosmology/

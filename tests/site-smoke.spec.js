@@ -51,6 +51,11 @@ const pages = [
     title: /Scientific writing and communication/,
     checks: [[".resource-sidebar", 1], [".resource-link", 19], [".resource-detail", 1], [".resource-detail li", 5]]
   },
+  {
+    path: "/vi/resources/software-general.html",
+    title: /Guide to Software — Phần mềm chung \| Tài nguyên$/,
+    checks: [[".resource-sidebar", 1], ["#resource-sidebar .resource-link", 7], [".resource-detail", 1], [".resource-detail li", 10]]
+  },
   { path: "/vi/opportunities/bachelor-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 6], [".resource-detail", 1]] },
   { path: "/vi/opportunities/graduate-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
   { path: "/vi/opportunities/internships.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
@@ -87,9 +92,9 @@ test.describe("site smoke checks", () => {
     await expect(panel).toBeVisible();
     await expect(panel.locator('a[href$="/vi/news.html"]')).toBeVisible();
 
-    await panel.locator(".nav-item.has-submenu").filter({ has: page.locator('a[href$="/vi/resources/software-astrophysics.html"]') }).locator("button").click();
+    await panel.locator(".nav-item.has-submenu").filter({ has: page.locator('a[href$="/vi/resources/software-general.html"]') }).locator("button").click();
     await expect(panel.locator('a[href$="/vi/resources.html"]')).toBeVisible();
-    await expect(panel.locator('a[href$="/vi/resources/software-astrophysics.html"]')).toBeVisible();
+    await expect(panel.locator('a[href$="/vi/resources/software-general.html"]')).toBeVisible();
 
     await panel.locator(".nav-item.has-submenu").filter({ has: page.locator('a[href$="/vi/fields/space-physics.html"]') }).locator("button").click();
     await expect(panel.locator('a[href$="/vi/fields/astrophysics-and-cosmology.html"]')).toBeVisible();

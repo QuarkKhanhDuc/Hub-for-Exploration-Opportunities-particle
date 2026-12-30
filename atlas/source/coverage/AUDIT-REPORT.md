@@ -1,52 +1,68 @@
 # Space-Verse Atlas — Automated Audit Report
 
-Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-29.
+Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-30.
 
 - Hard errors: **0**
-- Programme institution name variants: **0**
-- Intra-institution subset near-duplicates (review): **16**
-- Single-word names (review): **35**
+- Programme institution name variants: **1**
+- Intra-institution subset near-duplicates (review): **23**
+- Single-word names (review): **41**
 
 ## Researcher Coverage & Quality Metrics
 
 | Field | Region | Countries | Active inst. | Empty inst. | Registry buckets | Unique people | Fuzzy unique | Confirmed supervisors (`staff`) | Unverified research staff (`researcher`) | `profile` % | Root URL % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `astro` | `eu` | 43 | 448 | 6 | 0 | 13528 | 13500 | 3736 | 2125 | 39.9% | 5.0% |
-| `astro` | `na` | 3 | 401 | 0 | 0 | 9852 | 9844 | 2822 | 2033 | 13.9% | 15.3% |
-| `astro` | `apac` | 13 | 113 | 0 | 0 | 4573 | 4571 | 1560 | 1560 | 57.4% | 1.0% |
-| `astro` | `latam` | 2 | 2 | 0 | 0 | 104 | 104 | 54 | 0 | 100.0% | 0.0% |
+| `astro` | `eu` | 43 | 450 | 6 | 0 | 13691 | 13662 | 3796 | 2218 | 38.3% | 5.2% |
+| `astro` | `na` | 3 | 419 | 0 | 0 | 10222 | 10214 | 2926 | 2210 | 16.7% | 14.7% |
+| `astro` | `apac` | 13 | 118 | 0 | 0 | 4776 | 4774 | 1617 | 1567 | 55.4% | 1.0% |
+| `astro` | `latam` | 2 | 5 | 0 | 0 | 232 | 232 | 104 | 0 | 58.6% | 0.0% |
 | `astro` | `mena_af` | 2 | 2 | 0 | 0 | 48 | 48 | 42 | 3 | 100.0% | 0.0% |
-| `astro` | `world` | 63 | 966 | 6 | 0 | 27829 | 27781 | 8184 | 5704 | 34.0% | 7.9% |
-| `earth` | `eu` | 24 | 93 | 0 | 0 | 6673 | 6671 | 2138 | 2291 | 58.8% | 0.3% |
+| `astro` | `world` | 63 | 994 | 6 | 0 | 28675 | 28625 | 8453 | 5981 | 33.8% | 7.8% |
+| `earth` | `eu` | 24 | 103 | 0 | 0 | 7387 | 7384 | 2705 | 2417 | 55.9% | 7.3% |
 | `earth` | `na` | 3 | 358 | 0 | 0 | 8075 | 8073 | 3988 | 1527 | 5.7% | 20.0% |
-| `earth` | `apac` | 9 | 36 | 0 | 0 | 1457 | 1457 | 871 | 453 | 63.8% | 0.9% |
-| `earth` | `latam` | 1 | 1 | 0 | 0 | 36 | 36 | 36 | 0 | 100.0% | 0.0% |
+| `earth` | `apac` | 9 | 42 | 0 | 0 | 1966 | 1963 | 1080 | 606 | 70.8% | 0.7% |
+| `earth` | `latam` | 1 | 3 | 0 | 0 | 147 | 147 | 129 | 0 | 59.9% | 0.0% |
 | `earth` | `mena_af` | 1 | 1 | 0 | 0 | 32 | 32 | 32 | 0 | 100.0% | 0.0% |
-| `earth` | `world` | 38 | 489 | 0 | 0 | 16238 | 16233 | 7059 | 4269 | 33.3% | 10.1% |
-| `rs` | `eu` | 32 | 331 | 0 | 149 | 4404 | 4397 | 2147 | 446 | 72.7% | 3.8% |
+| `earth` | `world` | 38 | 507 | 0 | 0 | 17555 | 17545 | 7923 | 4546 | 34.9% | 12.2% |
+| `rs` | `eu` | 32 | 332 | 0 | 149 | 4425 | 4417 | 2151 | 468 | 72.0% | 3.9% |
 | `rs` | `na` | 3 | 263 | 0 | 0 | 3800 | 3800 | 1630 | 960 | 6.4% | 36.7% |
-| `rs` | `apac` | 9 | 21 | 0 | 0 | 387 | 387 | 204 | 121 | 29.7% | 1.0% |
-| `rs` | `world` | 44 | 615 | 0 | 149 | 8568 | 8561 | 3974 | 1526 | 41.5% | 18.2% |
-| `sat` | `eu` | 28 | 193 | 0 | 38 | 4008 | 4008 | 1189 | 363 | 44.7% | 2.7% |
+| `rs` | `apac` | 9 | 28 | 0 | 0 | 524 | 524 | 289 | 166 | 34.9% | 0.8% |
+| `rs` | `latam` | 1 | 1 | 0 | 0 | 21 | 21 | 18 | 0 | 95.2% | 0.0% |
+| `rs` | `world` | 45 | 624 | 0 | 149 | 8741 | 8733 | 4080 | 1591 | 41.5% | 17.9% |
+| `sat` | `eu` | 28 | 194 | 0 | 38 | 4048 | 4048 | 1213 | 370 | 45.1% | 2.6% |
 | `sat` | `na` | 3 | 227 | 0 | 0 | 3778 | 3778 | 1754 | 504 | 5.0% | 23.9% |
-| `sat` | `apac` | 7 | 24 | 0 | 0 | 596 | 596 | 549 | 45 | 46.1% | 4.9% |
-| `sat` | `world` | 38 | 444 | 0 | 38 | 8375 | 8375 | 3489 | 912 | 26.9% | 12.4% |
+| `sat` | `apac` | 7 | 30 | 0 | 0 | 728 | 728 | 618 | 46 | 39.7% | 4.0% |
+| `sat` | `latam` | 1 | 1 | 0 | 0 | 24 | 24 | 23 | 0 | 0.0% | 0.0% |
+| `sat` | `world` | 39 | 452 | 0 | 38 | 8569 | 8569 | 3605 | 920 | 26.9% | 12.1% |
+| `particle` | `eu` | 38 | 234 | 0 | 0 | 12734 | 12715 | 1855 | 620 | 15.9% | 2.6% |
+| `particle` | `na` | 2 | 129 | 0 | 0 | 5059 | 5058 | 0 | 0 | 0.0% | 0.0% |
+| `particle` | `apac` | 4 | 107 | 0 | 0 | 3414 | 3414 | 0 | 0 | 0.0% | 0.0% |
+| `particle` | `world` | 44 | 470 | 0 | 0 | 20987 | 20961 | 1855 | 620 | 9.5% | 1.6% |
 
 ## Master's Programmes Summary
 
-- Total entries: **295** (**293** active, **2** paused)
-- Scopes: `track`: 111, `programme`: 171, `physics`: 13
-- Unknown tuition: **103/295** · Unknown deadline: **87/295**
+- Total entries: **432** (**430** active, **2** paused)
+- Scopes: `track`: 136, `programme`: 212, `physics`: 37, `phd`: 47
+- Unknown tuition: **176/432** · Unknown deadline: **156/432**
+
+### Programme Institution Variants
+
+- Софийски университет <> Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών
 
 ### Intra-Institution Subset Near-Duplicates (Review)
 
-- astro/DEU: Max-Planck-Institut für Astronomie — "Peter Smith" vs "Peter James Smith"
-- astro/DEU: Ludwig-Maximilians-Universität München — Universitäts-Sternwarte — "Louise Nielsen" vs "Marie-Louise Lykke Nielsen"
-- astro/POL: Nicolaus Copernicus Astronomical Center (CAMK PAN) — "Samuel Habtemariam" vs "Samuel Belayneh Habtemariam"
 - astro/CAN: Canadian Institute for Theoretical Astrophysics (CITA) — "Aris Lalakos" vs "Aretaios (Aris) Lalakos"
 - astro/CAN: University of British Columbia (UBC) – Department of Physics and Astronomy — "Van Waerbeke" vs "Ludovic Van Waerbeke"
+- astro/DEU: Max-Planck-Institut für Astronomie — "Peter Smith" vs "Peter James Smith"
+- astro/DEU: Ludwig-Maximilians-Universität München — Universitäts-Sternwarte — "Louise Nielsen" vs "Marie-Louise Lykke Nielsen"
 - astro/GBR: Institute of Astronomy, University of Cambridge (IoA) — "Wyn Evans" vs "Dafydd Wyn Evans"
 - astro/ITA: INAF – Osservatorio Astrofisico di Catania (OACT) — "Francesco Schillirò" vs "Francesco Saverio Schilliro'"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Lotfi Chaouach" vs "Lotfi Mustapha Chaouach"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Megan Lewis" vs "Megan Olivia Lewis"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Konstantinos Migkas" vs "Konstantinos Nikolas Migkas"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Iason Skretas" vs "Iason Michail Skretas"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Zak Smith" vs "Zak Luka Smith"
+- astro/NLD: Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory) — "Solène Ulmer-Moll" vs "Solène Chloé Ulmer-Moll"
+- astro/POL: Nicolaus Copernicus Astronomical Center (CAMK PAN) — "Samuel Habtemariam" vs "Samuel Belayneh Habtemariam"
 - astro/USA: UCLA – Department of Physics and Astronomy — "Sam Yee" vs "Samuel 'Sam' Yee"
 - astro/USA: Caltech – Division of Physics, Mathematics and Astronomy — "Jim Fuller" vs "James (Jim) Fuller"
 - astro/USA: Caltech – Division of Physics, Mathematics and Astronomy — "Bruce Berriman" vs "Graham (Bruce) Berriman"
@@ -56,9 +72,11 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 - astro/USA: University of Notre Dame – Dept. of Physics and Astronomy — "Arielle Phillips" vs "Lara Arielle Phillips"
 - astro/USA: University of Kansas – Dept. of Physics and Astronomy — "Kim Conger" vs "Kimberly (Kim) Conger"
 - earth/KOR: Korea Institute of Ocean Science & Technology (KIOST) — UST School of Ocean Science — "Sung Kim" vs "Sung-Han Kim,"
+- particle/CHN: Shandong University — Institute of Frontier and Interdisciplinary Science và School of Physics — "Yuan Li" vs "Shi-Yuan Li"
 
 ### Single-Word Names (Review)
 
+- astro/AUS: ANU — Research School of Astronomy and Astrophysics (RSAA) — "Yashowardhani"
 - astro/DEU: Max-Planck-Institut für Radioastronomie — "Saurabh"
 - astro/DEU: ESO — European Southern Observatory (trụ sở Garching) — "Khushboo"
 - astro/DEU: Max-Planck-Institut für Kernphysik — "Preetham"
@@ -70,13 +88,12 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 - astro/DEU: Friedrich-Alexander-Universität Erlangen-Nürnberg — Erlangen Centre for Astroparticle Physics (ECAP) — "Thiemann"
 - astro/DEU: Friedrich-Alexander-Universität Erlangen-Nürnberg — Erlangen Centre for Astroparticle Physics (ECAP) — "Giesel"
 - astro/DEU: Friedrich-Alexander-Universität Erlangen-Nürnberg — Erlangen Centre for Astroparticle Physics (ECAP) — "Sahlmann"
-- astro/UKR: Taras Shevchenko National University of Kyiv — Astronomical Observatory — "Choliy"
-- astro/AUS: ANU — Research School of Astronomy and Astrophysics (RSAA) — "Yashowardhani"
 - astro/GBR: University of Birmingham — Astrophysics & Space Research / Gravitational Wave Astronomy — "Dimple"
 - astro/GBR: University of Surrey — Astrophysics Research Group — "Astha"
 - astro/GEO: Ilia State University — Center for Theoretical Astrophysics — "Machabeli"
 - astro/ITA: INAF – Osservatorio Astronomico di Trieste (OATs) — "Chaitra"
 - astro/RUS: Special Astrophysical Observatory of the Russian Academy of Sciences (SAO RAS) — "Sirazieva"
+- astro/UKR: Taras Shevchenko National University of Kyiv — Astronomical Observatory — "Choliy"
 - astro/USA: Indiana University Bloomington – Department of Astronomy — "Abdurro'uf"
 - astro/USA: University of Oklahoma — Homer L. Dodge Department of Physics and Astronomy — "Sameer"
 - astro/USA: University of Wyoming – Department of Physics and Astronomy — "Khushboo"
@@ -94,4 +111,10 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 - sat/KOR: Konkuk University — Department of Aerospace and Mobility Engineering — "Contact"
 - sat/KOR: Konkuk University — Department of Aerospace and Mobility Engineering — "Email"
 - sat/TUR: TÜBİTAK Uzay Teknolojileri Araştırma Enstitüsü — "Avenoğlu"
+- particle/CAN: University of Manitoba — Department of Physics and Astronomy — "Tushar"
+- particle/CHN: Institute of Theoretical Physics, Chinese Academy of Sciences (ITP-CAS) — "Pirzada"
+- particle/GBR: University of Glasgow — School of Physics & Astronomy (PPE, PPT) — "Anisha"
+- particle/GBR: University of Liverpool — Particle Physics Group và Theoretical Physics group — "Pawan"
+- particle/SWE: KTH Royal Institute of Technology — Division of Particle Physics, Astrophysics and Medical Imaging — "Varun"
+- particle/USA: Kent State University — Department of Physics — "Shilpa"
 

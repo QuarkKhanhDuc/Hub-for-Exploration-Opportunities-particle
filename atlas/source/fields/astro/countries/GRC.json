@@ -1,0 +1,711 @@
+{
+ "cities": [
+  {
+   "id": "heraklion",
+   "city": "Heraklion",
+   "coordinates": [
+    25.1442,
+    35.3387
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Astrophysics — FORTH (IA-FORTH) & University of Crete",
+     "type": "institute",
+     "research": "Vật lý thiên văn năng lượng cao, blazar, nhân thiên hà hoạt động (AGN), sao xung, phân cực quang học.",
+     "url": "https://www.ia.forth.gr/",
+     "coverage": "full",
+     "structure": "Viện Vật lý thiên văn quốc gia tại Crete, vận hành Đài thiên văn Skinakas",
+     "structureUrl": "https://www.ia.forth.gr/structure",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Institute of Astrophysics (IA-FORTH)",
+       "kind": "Viện nghiên cứu",
+       "parent": "Foundation for Research and Technology – Hellas (FORTH)",
+       "topics": "Vật lý thiên văn năng lượng cao, blazar, nhân thiên hà hoạt động (AGN), sao xung, phân cực quang học",
+       "url": "https://www.ia.forth.gr/our_team",
+       "note": "Trích xuất trực tiếp từ danh bạ thành viên chính thức của IA-FORTH.",
+       "tags": [
+        "galaxies",
+        "stars_ism",
+        "high_energy_gw",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Vasiliki Pavlidou",
+          "role": "Viện trưởng; Giáo sư liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "John Antoniadis",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Carolina Casadio",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Vassilis Charmandaris",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Tanio Diaz-Santos",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Nick Kylafis",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Ioannis Liodakis",
+          "role": "Nghiên cứu viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Iossif Papadakis",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Ioannis Papamastorakis",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Achilleas Porfyriadis",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Pablo Reig",
+          "role": "Giám đốc nghiên cứu",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Kostas Tassis",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Andreas Zezas",
+          "role": "Giảng viên liên kết",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Beatriz Agis-Gonzalez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Dmitry Blinov",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Megan Davis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Lankeswar Dey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Anna Konstantinou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "John Kypriotakis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Ioanna Leonidaki",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Eugene Malygin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Grigoris Maravelias",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Christos Panagiotou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Polina Petrov",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Felix Poetzl",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Dimitrios Souropanis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Namita Uppal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ia.forth.gr/our_team"
+         }
+        ],
+        "external": [
+         {
+          "name": "Maria Charisi",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Manos Chatzopoulos",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Gerard Gilmore",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Gerhard Haerendel",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Paul Kalas",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Takis Kontos",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Anamparambu Ramaprakash",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Anthony Readhead",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         },
+         {
+          "name": "Jean-Luc Starck",
+          "role": "Nghiên cứu viên liên kết / Danh dự",
+          "url": "https://www.ia.forth.gr/our_team"
+         }
+        ],
+        "sources": [
+         "https://www.ia.forth.gr/our_team"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "thessaloniki",
+   "city": "Thessaloniki",
+   "coordinates": [
+    22.9444,
+    40.6401
+   ],
+   "institutions": [
+    {
+     "name": "Aristotle University of Thessaloniki (AUTh) — Section of Astrophysics, Astronomy and Mechanics",
+     "type": "institute",
+     "research": "Thuyết tương đối rộng, sóng hấp dẫn, cơ học thiên thể, vũ trụ học lý thuyết, vật lý plasma Mặt Trời.",
+     "url": "https://www.astro.auth.gr/",
+     "coverage": "full",
+     "structure": "Bộ môn Vật lý thiên văn, Thiên văn và Cơ học (Khoa Vật lý, AUTh)",
+     "structureUrl": "https://www.astro.auth.gr/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Section of Astrophysics, Astronomy and Mechanics",
+       "kind": "Bộ môn nghiên cứu & đào tạo",
+       "parent": "Department of Physics, Aristotle University of Thessaloniki",
+       "topics": "Thuyết tương đối rộng, sóng hấp dẫn, cơ học thiên thể, vũ trụ học lý thuyết, vật lý plasma Mặt Trời",
+       "url": "https://www.astro.auth.gr/",
+       "note": "Danh sách đầy đủ giảng viên và nghiên cứu viên sau tiến sĩ của Bộ môn Thiên văn AUTh.",
+       "tags": [
+        "cosmology",
+        "exoplanets_planetary",
+        "high_energy_gw",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Manolis Plionis",
+          "role": "Giáo sư (Vũ trụ học quan sát)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Nikolaos Stergioulas",
+          "role": "Giáo sư (Thuyết tương đối, sóng hấp dẫn)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Christos Tsagas",
+          "role": "Giáo sư (Vũ trụ học lý thuyết)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Kleomenis Tsiganis",
+          "role": "Giáo sư (Cơ học thiên thể, động lực học Hệ Mặt Trời)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "George Voyatzis",
+          "role": "Giáo sư (Cơ học thiên thể)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Christos Efthymiopoulos",
+          "role": "Giáo sư (Động lực học thiên hà)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Efthymia Meletlidou",
+          "role": "Phó giáo sư",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Padelis Papadopoulos",
+          "role": "Phó giáo sư (Thiên văn vô tuyến, hóa học vũ trụ)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "George Pappas",
+          "role": "Phó giáo sư (Sao neutron tương đối tính)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Ioannis Gkolias",
+          "role": "Trợ lý giáo sư (Cơ học quỹ đạo)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Aggelos Tsiaras",
+          "role": "Trợ lý giáo sư (Ngoại hành tinh)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Vassilis Oikonomou",
+          "role": "Giảng viên thực hành (EDIP)",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Heinz Isliker",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Thomas Kotoulas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Jamal-Odysseas Maaita",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.auth.gr/"
+         },
+         {
+          "name": "Iosif Panagiotis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.auth.gr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.auth.gr/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "athens",
+   "city": "Athens",
+   "coordinates": [
+    23.7275,
+    37.9838
+   ],
+   "institutions": [
+    {
+     "name": "National Observatory of Athens (NOA) — IAASARS",
+     "type": "institute",
+     "research": "Thiên văn tia X, tiến hóa thiên hà, tinh vân hành tinh, vật lý Mặt Trời - Trái Đất, viễn thám.",
+     "url": "https://www.astro.noa.gr/",
+     "coverage": "leaders",
+     "structure": "Viện Thiên văn học, Vật lý thiên văn, Ứng dụng Vũ trụ và Viễn thám (quản lý Đài thiên văn Helmos 2.3m)",
+     "structureUrl": "https://www.astro.noa.gr/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Institute for Astronomy, Astrophysics, Space Applications and Remote Sensing",
+       "kind": "Viện nghiên cứu quốc gia",
+       "parent": "National Observatory of Athens",
+       "topics": "Thiên văn tia X, tiến hóa thiên hà, tinh vân hành tinh, vật lý Mặt Trời - Trái Đất, viễn thám",
+       "url": "https://www.astro.noa.gr/",
+       "note": "Cổng astro.noa.gr bị timeout khi tải tự động; ghi nhận các lãnh đạo và nghiên cứu viên chủ chốt đã xác minh.",
+       "tags": [
+        "galaxies",
+        "stars_ism",
+        "exoplanets_planetary",
+        "high_energy_gw",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Ioannis Georgantopoulos",
+          "role": "Giám đốc nghiên cứu (Thiên văn tia X, AGN)",
+          "url": "https://www.astro.noa.gr/"
+         },
+         {
+          "name": "Apostolos Georgakakis",
+          "role": "Nghiên cứu viên cao cấp (Khảo sát tia X sâu)",
+          "url": "https://www.astro.noa.gr/"
+         },
+         {
+          "name": "Panagiotis Boumis",
+          "role": "Nghiên cứu viên cao cấp (Tinh vân hành tinh)",
+          "url": "https://www.astro.noa.gr/"
+         },
+         {
+          "name": "Eleni Vardoulaki",
+          "role": "Nghiên cứu viên (AGN vô tuyến, OAE Greece)",
+          "url": "https://www.astro.noa.gr/"
+         },
+         {
+          "name": "Elias Koulouridis",
+          "role": "Nghiên cứu viên (Cụm thiên hà, OAE Greece)",
+          "url": "https://www.astro.noa.gr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.noa.gr/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National and Kapodistrian University of Athens (NKUA) — Section of Astrophysics, Astronomy and Mechanics",
+     "type": "institute",
+     "research": "Thuyết tương đối, vật lý không gian, plasma vật lý thiên văn, tiến hóa thiên hà, sao biến quang.",
+     "url": "https://www.phys.uoa.gr/",
+     "coverage": "full",
+     "structure": "Bộ môn Vật lý thiên văn, Thiên văn và Cơ học (Khoa Vật lý, ĐH Quốc gia Athens)",
+     "structureUrl": "https://www.phys.uoa.gr/",
+     "scopeNote": "",
+     "units": [
+      {
+       "name": "Section of Astrophysics, Astronomy and Mechanics",
+       "kind": "Bộ môn đào tạo & nghiên cứu",
+       "parent": "Department of Physics, National and Kapodistrian University of Athens",
+       "topics": "Thuyết tương đối, vật lý không gian, plasma vật lý thiên văn, tiến hóa thiên hà, sao biến quang",
+       "url": "https://www.phys.uoa.gr/",
+       "note": "Đội ngũ giảng viên chính thức và giáo sư danh dự của Bộ môn Thiên văn NKUA.",
+       "tags": [
+        "galaxies",
+        "stars_ism",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Theocharis Apostolatos",
+          "role": "Giáo sư; Trưởng bộ môn (Thuyết tương đối)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Ioannis Daglis",
+          "role": "Giáo sư; Giám đốc Đài thiên văn ĐH (Vật lý không gian)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Despina Hatzidimitriou",
+          "role": "Giáo sư (Quần thể sao, thiên hà)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Nektarios Vlahakis",
+          "role": "Giáo sư; Giám đốc Phòng thí nghiệm Vật lý thiên văn (MHD)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Kalliopi Dasyra",
+          "role": "Phó giáo sư (Tiến hóa thiên hà, AGN)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Stelios Kazantzidis",
+          "role": "Trợ lý giáo sư (Vũ trụ học, động lực học thiên hà)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Maria Petropoulou",
+          "role": "Trợ lý giáo sư (Vật lý thiên văn năng lượng cao)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Kosmas Gazeas",
+          "role": "Giảng viên (Thiên văn quan sát, sao biến quang)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Mary Kontizas",
+          "role": "Nghiên cứu viên liên kết (Cụm sao, thiên hà)",
+          "url": "https://www.phys.uoa.gr/"
+         }
+        ],
+        "external": [
+         {
+          "name": "George Contopoulos",
+          "role": "Giáo sư danh dự (Viện Hàn lâm Athens)",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Apostolos Mastichiadis",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.phys.uoa.gr/"
+         },
+         {
+          "name": "Kanaris Tsinganos",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.phys.uoa.gr/"
+         }
+        ],
+        "sources": [
+         "https://www.phys.uoa.gr/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Academy of Athens — Research Center for Astronomy and Applied Mathematics (RCAAM)",
+     "type": "institute",
+     "research": "Vật lý Mặt Trời, động lực học thiên hà, toán ứng dụng.",
+     "url": "https://www.academyofathens.gr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.academyofathens.gr",
+     "scopeNote": "Theo trang RCAAM và báo cáo năm 2020; chưa xác nhận ban lãnh đạo năm 2026.",
+     "units": [
+      {
+       "name": "Người giám sát và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Academy of Athens",
+       "topics": "Động lực học thiên hà và hình thái thiên hà, động lực phi tuyến và hỗn loạn trong thiên văn, vật lý Mặt Trời, từ thủy động lực học, vũ trụ học và hấp dẫn.",
+       "url": "https://www.academyofathens.gr",
+       "tags": [
+        "cosmology",
+        "galaxies",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "George Contopoulos",
+          "role": "Người giám sát trung tâm (từ 1997); viện sĩ",
+          "url": "https://www.astro.noa.gr/en/?p=4816"
+         },
+         {
+          "name": "Panos Patsis",
+          "role": "Quyền giám đốc (theo báo cáo 2020); giám đốc nghiên cứu",
+          "url": "https://www.astro.noa.gr/en/?p=4816"
+         },
+         {
+          "name": "Ioannis Contopoulos",
+          "role": "Giám đốc nghiên cứu (theo báo cáo 2020)",
+          "url": "https://www.astro.noa.gr/en/?p=4816"
+         },
+         {
+          "name": "Spyros Basilakos",
+          "role": "Giám đốc nghiên cứu (nay là giám đốc Đài thiên văn Quốc gia Athens từ 06/2025)",
+          "url": "https://www.astro.noa.gr/en/?p=4816"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.noa.gr/en/?p=4816"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "patras",
+   "city": "Patras",
+   "coordinates": [
+    21.79,
+    38.29
+   ],
+   "institutions": [
+    {
+     "name": "University of Patras — Department of Physics (Astronomy Laboratory)",
+     "type": "university",
+     "research": "Thiên văn, vật lý thiên văn.",
+     "url": "https://www.physics.upatras.gr",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.physics.upatras.gr",
+     "scopeNote": "Không tìm thấy tên trưởng phòng thí nghiệm.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Patras",
+       "topics": "Khối Vật lý lý thuyết và toán học, Thiên văn và Vật lý thiên văn của Khoa Vật lý (lập 1964): thiên văn quan sát và vật lý thiên văn.",
+       "url": "https://www.physics.upatras.gr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christopoulou P-E",
+          "role": "Chưa rõ — giảng viên thiên văn",
+          "url": "https://www.astro.upatras.gr/?p=501"
+         },
+         {
+          "name": "Athanasios Papageorgiou",
+          "role": "Chưa rõ — thành viên Khối Thiên văn và Vật lý thiên văn",
+          "url": "https://www.astro.upatras.gr/?p=501"
+         },
+         {
+          "name": "Gregorios Antonacopoulos",
+          "role": "Giáo sư danh dự Thiên văn",
+          "url": "https://www.astro.upatras.gr/?p=501"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.upatras.gr/?p=501"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ioannina",
+   "city": "Ioannina",
+   "coordinates": [
+    20.85,
+    39.66
+   ],
+   "institutions": [
+    {
+     "name": "University of Ioannina — Department of Physics (Astrogeophysics)",
+     "type": "university",
+     "research": "Vật lý Mặt Trời, thời tiết không gian, vật lý thiên văn.",
+     "url": "https://www.physics.uoi.gr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.physics.uoi.gr",
+     "scopeNote": "Theo trang Khối và trang Phòng thí nghiệm Thiên văn.",
+     "units": [
+      {
+       "name": "Trưởng khối và giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Ioannina",
+       "topics": "Khối Thiên văn–Địa vật lý gồm Phòng thí nghiệm Thiên văn và Phòng thí nghiệm Khí tượng–Khí hậu; Phòng thí nghiệm Thiên văn nghiên cứu vật lý Mặt Trời, thời tiết vũ trụ và vật lý plasma.",
+       "url": "https://www.physics.uoi.gr",
+       "tags": [
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander Nindos",
+          "role": "Trưởng Khối Thiên văn–Địa vật lý; giáo sư Vật lý Mặt Trời và vũ trụ",
+          "url": "https://sites.google.com/view/astronomy-lab-uoi/people/professors-emeriti"
+         },
+         {
+          "name": "Vasileios Archontis",
+          "role": "Giáo sư Vật lý thiên văn",
+          "url": "https://sites.google.com/view/astronomy-lab-uoi/people/professors-emeriti"
+         },
+         {
+          "name": "Spyridon Patsourakos",
+          "role": "Giáo sư Vật lý plasma Mặt Trời và môi trường liên hành tinh",
+          "url": "https://sites.google.com/view/astronomy-lab-uoi/people/professors-emeriti"
+         },
+         {
+          "name": "Costas Alissandrakis",
+          "role": "Giáo sư danh dự",
+          "url": "https://sites.google.com/view/astronomy-lab-uoi/people/professors-emeriti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sites.google.com/view/astronomy-lab-uoi/people/professors-emeriti"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GRC",
+ "checked": "2026-12-30",
+ "pin": 5,
+ "coordinateNote": "",
+ "listSource": "",
+ "viewBox": "140 0 480 460"
+}

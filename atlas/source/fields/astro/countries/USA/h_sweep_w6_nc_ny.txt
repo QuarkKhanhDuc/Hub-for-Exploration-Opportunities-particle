@@ -1,0 +1,44 @@
+// Wave 6 sequential US state-by-state astro sweep (2026-12-30): NC, ND, NE, NH, NJ, NM, NV, NY
+
+@city newark_nj | Newark (NJ) | -74.18, 40.74
+
+@inst New Jersey Institute of Technology (NJIT) — Center for Solar-Terrestrial Research (CSTR) & Dept. of Physics
+city: newark_nj
+type: university
+url: https://physics.njit.edu/people
+research: Vật lý Mặt Trời, nhật chấn học, bùng nổ Mặt Trời, thiên văn vô tuyến Mặt Trời (EOVSA), Big Bear Solar Observatory (BBSO), vật lý từ quyển–tầng điện ly, thời tiết không gian và thiên văn hồng ngoại.
+coverage: full
+structure: Trung tâm Nghiên cứu Mặt Trời–Trái Đất (CSTR) thuộc Khoa Vật lý NJIT, vận hành Big Bear Solar Observatory (BBSO) và Expanded Owens Valley Solar Array (EOVSA).
+structureUrl: https://research.njit.edu/cstr/people
+scope: Đã rà soát toàn bộ danh bạ physics.njit.edu/people và research.njit.edu/cstr/people (30/12/2026); chỉ giữ giảng viên, giáo sư nghiên cứu và hậu tiến sĩ mảng Mặt Trời, không gian và thiên văn (đã loại nhân sự vật liệu/quang học ngưng tụ, giảng viên bán thời gian, hành chính).
+
+#unit Center for Solar-Terrestrial Research (CSTR) & Astronomy Faculty
+kind: Trung tâm nghiên cứu & khoa
+parent: New Jersey Institute of Technology
+topics: Vật lý Mặt Trời, nhật chấn học, bùng nổ Mặt Trời, vô tuyến Mặt Trời (EOVSA), BBSO, thời tiết không gian, từ quyển–tầng điện ly và thiên văn hồng ngoại.
+url: https://physics.njit.edu/people
+src: https://physics.njit.edu/people ; https://research.njit.edu/cstr/people
+tags: solar_space_physics; instrumentation_methods
+p: Andrew Gerrard | TN | https://people.njit.edu/profile/gerrard
+p: Alexander Kosovichev | GS | https://people.njit.edu/profile/sasha
+p: Haimin Wang | GS | https://people.njit.edu/profile/wangha
+p: Wenda Cao | GS | https://people.njit.edu/profile/cao
+p: Bin Chen | GS | https://people.njit.edu/profile/binchen
+p: Hyomin Kim | PGS | https://people.njit.edu/profile/hmkim
+p: Gareth Perry | PGS | https://people.njit.edu/profile/gperry
+p: Satoshi Inoue | TrGS | https://people.njit.edu/profile/si22
+p: Lindsay Goodwin | TrGS | https://people.njit.edu/profile/lvg4
+p: Sijie Yu | TrGS | https://people.njit.edu/profile/sjyu
+p: Gregory Fleishman | GS | https://people.njit.edu/profile/gfleishm
+p: Philip Goode | GS | https://people.njit.edu/profile/pgoode
+p: Louis Lanzerotti | GS | https://people.njit.edu/profile/ljl
+p: Ju Jing | GS | https://people.njit.edu/profile/jj4
+p: Jeongwoo Lee | GS | https://people.njit.edu/profile/leej
+p: William Longley | GS | https://people.njit.edu/profile/wl68
+p: Gelu Nita | GS | https://people.njit.edu/profile/gnita
+p: Yan Xu | GS | https://people.njit.edu/profile/yx2
+p: Ian Gatley | GS | https://people.njit.edu/profile/gatley
+p: Vasyl Yurchyshyn | GS | https://people.njit.edu/profile/yurchysh
+p: Ilya Kuzichev | TrGS | https://people.njit.edu/profile/ilya1987
+p: John Stefan | TrGS | https://people.njit.edu/profile/jts25
+p: Nian Liu | PD | https://people.njit.edu/profile/nl244

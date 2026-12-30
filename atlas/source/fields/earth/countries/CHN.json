@@ -204,6 +204,2896 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "beijing",
+   "city": "Beijing",
+   "coordinates": [
+    116.41,
+    39.9
+   ],
+   "institutions": [
+    {
+     "name": "China University of Geosciences (Beijing) — School of Earth Sciences and Resources",
+     "type": "university",
+     "research": "Địa chất cấu tạo, tiến hóa vỏ Trái Đất, thạch học, địa hóa và tài nguyên địa chất.",
+     "url": "https://sesr.cugb.edu.cn/dxywz/sz/ysfc/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sesr.cugb.edu.cn/dxywz/sz/ysfc/",
+     "scopeNote": "Chức danh đối chiếu với tin chính thức có ngày. Danh bạ toàn khoa có nhiều ngạch và còn cần kiểm tra từng trang.",
+     "units": [
+      {
+       "name": "Địa chất cấu tạo và tiến hóa vỏ Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chất cấu tạo, tiến hóa vỏ Trái Đất, thạch học, địa hóa và tài nguyên địa chất.",
+       "url": "https://www.cugb.edu.cn/xshd/50174.jhtml",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lei Gao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.cugb.edu.cn/xshd/50174.jhtml"
+         },
+         {
+          "name": "Zhaoliang Hou",
+          "role": "Phó giáo sư (Specially Appointed Associate Professor)",
+          "url": "https://www.cugb.edu.cn/xshd/50174.jhtml"
+         },
+         {
+          "name": "Genhou Wang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://sesr.cugb.edu.cn/c/2026/11/11/861520.shtml"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cugb.edu.cn/xshd/50174.jhtml"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Beijing Normal University — Institute of Earth System Science",
+     "type": "university",
+     "research": "Mô hình hệ Trái Đất, khí hậu, quá trình khí quyển và bề mặt lục địa, biến đổi toàn cầu.",
+     "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html",
+     "scopeNote": "Đã đối chiếu 26 hồ sơ được niêm yết trong danh bạ của viện. Còn rà các viện Trái Đất khác thuộc BNU.",
+     "units": [
+      {
+       "name": "Institute of Earth System Science",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Mô hình hệ Trái Đất, khí hậu, quá trình khí quyển và bề mặt lục địa, biến đổi toàn cầu.",
+       "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ziyue Chen",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Huaqiong Cheng",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Guoying Dong",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Tianyi Fan",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Juan Feng",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Duoying Ji",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Xiaoxiao Jiang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Dongxing Li",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Xianglan Li",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Xiuhong Li",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Yaokun Li",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Yan Liu",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Qian Ma",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Yuna Mao",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Cheng Sun",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Huaiyu Tian",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Lanning Wang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Zengmiao Wang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Guocan Wu",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Qizhong Wu",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Chi Yang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Xin Yang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Yun Yang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Baogang Zhang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Jing Zhang",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         },
+         {
+          "name": "Liyun Zhao",
+          "role": "Thành viên Viện Khoa học Hệ Trái Đất (Institute Member)",
+          "url": "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geo.bnu.edu.cn/jgsz/dqxtkxyjy/dqxtkxryzc/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CAS — Institute of Geology and Geophysics",
+     "type": "institute",
+     "research": "Địa chất, địa vật lý, địa hóa, kiến tạo, địa chấn, khí hậu cổ, địa chất công trình và tài nguyên.",
+     "url": "https://igg.cas.cn/rcjy/zgjgwry/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://igg.cas.cn/rcjy/zgjgwry/",
+     "scopeNote": "Hai danh bạ 10 trang theo ngạch, đối chiếu chức danh trong hồ sơ. Hai người cùng tên Xu Wang có tiểu sử và hồ sơ khác nhau. Còn rà các ngạch khác và danh sách sau tiến sĩ, nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Senior Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chất, địa vật lý, địa hóa, kiến tạo, địa chấn, khí hậu cổ, địa chất công trình và tài nguyên.",
+       "url": "https://igg.cas.cn/rcjy/zgjgwry/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yinshuang Ai",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065566.html"
+         },
+         {
+          "name": "Songjian Ao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130326_3804497.htm"
+         },
+         {
+          "name": "Shuhui Cai",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201811/t20181123_5191858.htm"
+         },
+         {
+          "name": "Mingjian Cao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160321_4568522.htm"
+         },
+         {
+          "name": "Zuoling Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201703/t20170303_4754838.htm"
+         },
+         {
+          "name": "Yang Chu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201502/t20150210_4311553.htm"
+         },
+         {
+          "name": "Zhuyin Chu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065475.htm"
+         },
+         {
+          "name": "Jingbo Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065478.htm"
+         },
+         {
+          "name": "Lin Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201408/t20140829_4194016.htm"
+         },
+         {
+          "name": "Ling Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065480.htm"
+         },
+         {
+          "name": "Qifu Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201111/t20111116_3397235.html"
+         },
+         {
+          "name": "Yi Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201112/t20111205_3407603.htm"
+         },
+         {
+          "name": "Yiding Chen",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201203/t20120302_3448401.htm"
+         },
+         {
+          "name": "Guoqiang Chu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065476.html"
+         },
+         {
+          "name": "Yanhui Dong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201410/t20141011_4222181.htm"
+         },
+         {
+          "name": "Chenglong Deng",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065557.html"
+         },
+         {
+          "name": "Qingyun Di",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065556.html"
+         },
+         {
+          "name": "Feng Ding",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065474.html"
+         },
+         {
+          "name": "Zhongli Ding",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065567.htm"
+         },
+         {
+          "name": "Aimin Du",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065473.html"
+         },
+         {
+          "name": "Hongrui Fan",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065554.html"
+         },
+         {
+          "name": "Jun Gao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065551.html"
+         },
+         {
+          "name": "Yasong Ge",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201504/t20150409_4334358.htm"
+         },
+         {
+          "name": "Songfeng Guo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201803/t20180302_4969210.htm"
+         },
+         {
+          "name": "Guangjun Guo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065549.html"
+         },
+         {
+          "name": "Jinghui Guo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065548.html"
+         },
+         {
+          "name": "Shun Guo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130325_3803620.htm"
+         },
+         {
+          "name": "Zhengtang Guo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065546.html"
+         },
+         {
+          "name": "Fei He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201703/t20170306_4755479.htm"
+         },
+         {
+          "name": "Hongqing He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201403/t20140304_4044952.htm"
+         },
+         {
+          "name": "Guangyu Huang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202102/t20210208_5891270.htm"
+         },
+         {
+          "name": "Tianming Huang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130321_3802839.htm"
+         },
+         {
+          "name": "Shoudong Huo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201604/t20160411_4580980.htm"
+         },
+         {
+          "name": "Qingzhen Hao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065469.html"
+         },
+         {
+          "name": "Huaiyu He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065467.html"
+         },
+         {
+          "name": "Jianming He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201203/t20120302_3448658.htm"
+         },
+         {
+          "name": "Lijuan He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065543.html"
+         },
+         {
+          "name": "Yumei He",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065468.htm"
+         },
+         {
+          "name": "Shengbiao Hu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065541.html"
+         },
+         {
+          "name": "Lei Jiang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160321_4568264.htm"
+         },
+         {
+          "name": "Shujuan Jiao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160328_4575591.htm"
+         },
+         {
+          "name": "Chunsheng Jin",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201202/t20120222_3443507.htm"
+         },
+         {
+          "name": "Weiqiang Ji",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130329_3807335.htm"
+         },
+         {
+          "name": "Neng Jiang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065462.html"
+         },
+         {
+          "name": "Wenying Jiang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065461.htm"
+         },
+         {
+          "name": "Yanlong Kong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160315_4549978.htm"
+         },
+         {
+          "name": "Haiqiang Lan",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160321_4568174.htm"
+         },
+         {
+          "name": "Huijun Le",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201202/t20120229_3447574.htm"
+         },
+         {
+          "name": "Guozhu Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201002/t20100224_2783244.html"
+         },
+         {
+          "name": "Jilei Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201702/t20170222_4749457.htm"
+         },
+         {
+          "name": "Jinhua Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201312/t20131202_3988571.htm"
+         },
+         {
+          "name": "Juan Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065459.html"
+         },
+         {
+          "name": "Qiuli Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065456.html"
+         },
+         {
+          "name": "Xianhua Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065535.html"
+         },
+         {
+          "name": "Xiaochun Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202004/t20200423_5561051.htm"
+         },
+         {
+          "name": "Xiaofeng Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201409/t20140929_4217347.html"
+         },
+         {
+          "name": "Yang Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201801/t20180121_4936583.htm"
+         },
+         {
+          "name": "Xiaofeng Liang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201204/t20120405_3549624.htm"
+         },
+         {
+          "name": "Wei Lin",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065533.html"
+         },
+         {
+          "name": "Chuanzhou Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201001/t20100126_2735977.htm"
+         },
+         {
+          "name": "Lijun Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202409/t20240927_7382380.htm"
+         },
+         {
+          "name": "Peng Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202005/t20200526_5590034.htm"
+         },
+         {
+          "name": "Wenjing Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201702/t20170222_4749503.htm"
+         },
+         {
+          "name": "Hao Luo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201502/t20150211_4312462.htm"
+         },
+         {
+          "name": "Lihui Li",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201004/t20100412_2817896.htm"
+         },
+         {
+          "name": "Jiaqi Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065569.htm"
+         },
+         {
+          "name": "Libo Liu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065525.html"
+         },
+         {
+          "name": "Yan Lü",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201401/t20140129_4030862.htm"
+         },
+         {
+          "name": "Laicheng Miao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065447.htm"
+         },
+         {
+          "name": "Yongxin Pan",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065518.html"
+         },
+         {
+          "name": "Zhonghe Pang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065517.html"
+         },
+         {
+          "name": "Patrick Rioual",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201211/t20121108_3679742.html"
+         },
+         {
+          "name": "Peng Peng",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065446.html"
+         },
+         {
+          "name": "Shengwen Qi",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065445.htm"
+         },
+         {
+          "name": "Qing Qian",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065444.htm"
+         },
+         {
+          "name": "Xiaoguang Qin",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065442.htm"
+         },
+         {
+          "name": "Kezhang Qin",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065516.html"
+         },
+         {
+          "name": "Siqing Qin",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065515.html"
+         },
+         {
+          "name": "Zhaojin Rong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130325_3804210.htm"
+         },
+         {
+          "name": "Zhipeng Ren",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201202/t20120229_3447217.html"
+         },
+         {
+          "name": "Feng Shi",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201501/t20150123_4304083.htm"
+         },
+         {
+          "name": "Dongfang Song",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201603/t20160315_4549938.htm"
+         },
+         {
+          "name": "Benxun Su",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130321_3802840.htm"
+         },
+         {
+          "name": "Yanjun Shang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065514.html"
+         },
+         {
+          "name": "Jimin Sun",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065513.html"
+         },
+         {
+          "name": "Weijia Sun",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130329_3808019.htm"
+         },
+         {
+          "name": "Dongmei Tang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201402/t20140227_4041534.htm"
+         },
+         {
+          "name": "Jiwen Teng",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065572.htm"
+         },
+         {
+          "name": "Lanxiang Tian",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201111/t20111129_3403560.htm"
+         },
+         {
+          "name": "Xiaobo Tian",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065436.html"
+         },
+         {
+          "name": "Bo Wan",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201202/t20120220_3442297.htm"
+         },
+         {
+          "name": "Changle Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201803/t20180305_4969772.htm"
+         },
+         {
+          "name": "Hao Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201703/t20170302_4754110.htm"
+         },
+         {
+          "name": "Huajian Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202603/t20260311_8158239.htm"
+         },
+         {
+          "name": "Jiamin Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201803/t20180306_4969876.htm"
+         },
+         {
+          "name": "Jian Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065434.htm"
+         },
+         {
+          "name": "Jiyang Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065574.htm"
+         },
+         {
+          "name": "Wang Luo",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065427.htm"
+         },
+         {
+          "name": "Xiangli Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202112/t20211230_6330796.htm"
+         },
+         {
+          "name": "Xin Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202011/t20201103_5735368.htm"
+         },
+         {
+          "name": "Xu Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065433.htm"
+         },
+         {
+          "name": "Xueliang Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201504/t20150413_4336055.htm"
+         },
+         {
+          "name": "Yanfei Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065429.html"
+         },
+         {
+          "name": "Yibo Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201004/t20100423_2828269.html"
+         },
+         {
+          "name": "Yongli Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201805/t20180522_5015481.htm"
+         },
+         {
+          "name": "Zhihong Wang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065507.html"
+         },
+         {
+          "name": "Shengji Wei",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202603/t20260310_8153293.htm"
+         },
+         {
+          "name": "Yong Wei",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201401/t20140117_4024387.html"
+         },
+         {
+          "name": "Fuyuan Wu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065506.html"
+         },
+         {
+          "name": "Haibin Wu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065505.html"
+         },
+         {
+          "name": "Jule Xiao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065501.html"
+         },
+         {
+          "name": "Wenjiao Xiao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065500.html"
+         },
+         {
+          "name": "Shangfa Xiong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065499.html"
+         },
+         {
+          "name": "Bing Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065419.htm"
+         },
+         {
+          "name": "Chenxi Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201606/t20160623_4626811.htm"
+         },
+         {
+          "name": "Tao Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065423.htm"
+         },
+         {
+          "name": "Xingwang Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065421.htm"
+         },
+         {
+          "name": "Ya Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201111/t20111101_3388371.htm"
+         },
+         {
+          "name": "Zhifang Xu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065420.html"
+         },
+         {
+          "name": "Guoqiang Xue",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065418.html"
+         },
+         {
+          "name": "Changchun Yang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065498.html"
+         },
+         {
+          "name": "Jianfeng Yang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202203/t20220301_6379944.htm"
+         },
+         {
+          "name": "Jinhui Yang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065496.html"
+         },
+         {
+          "name": "Shiling Yang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065416.html"
+         },
+         {
+          "name": "Jifeng Ying",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065415.html"
+         },
+         {
+          "name": "Xinan Yue",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201604/t20160412_4581783.htm"
+         },
+         {
+          "name": "Zhenxing Yao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065571.htm"
+         },
+         {
+          "name": "Danian Ye",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065575.htm"
+         },
+         {
+          "name": "Qingyu You",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065414.html"
+         },
+         {
+          "name": "Luqing Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065410.htm"
+         },
+         {
+          "name": "Zhaobin Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201703/t20170306_4755492.htm"
+         },
+         {
+          "name": "Zhendong Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202306/t20230627_6788730.htm"
+         },
+         {
+          "name": "Zhigang Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065406.htm"
+         },
+         {
+          "name": "Lianfeng Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065403.htm"
+         },
+         {
+          "name": "Mingyu Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202206/t20220630_6468644.htm"
+         },
+         {
+          "name": "Pan Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201912/t20191216_5458890.htm"
+         },
+         {
+          "name": "Yikang Zheng",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/202004/t20200424_5562187.htm"
+         },
+         {
+          "name": "Jun Zhong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201604/t20160427_4592118.htm"
+         },
+         {
+          "name": "Qingdong Ceng",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065413.html"
+         },
+         {
+          "name": "Mingguo Di",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065491.htm"
+         },
+         {
+          "name": "Chunxia Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201112/t20111206_3408758.htm"
+         },
+         {
+          "name": "Hui Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201203/t20120327_3518894.html"
+         },
+         {
+          "name": "Jianping Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201303/t20130320_3796105.htm"
+         },
+         {
+          "name": "Jinhai Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201001/t20100119_2728795.htm"
+         },
+         {
+          "name": "Xiaohui Zhang",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065407.html"
+         },
+         {
+          "name": "Biqiang Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065404.html"
+         },
+         {
+          "name": "Liang Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065405.html"
+         },
+         {
+          "name": "Xinmiao Zhao",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/201112/t20111212_3411093.htm"
+         },
+         {
+          "name": "Dalai Zhong",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/yjy/200907/t20090713_2065570.htm"
+         },
+         {
+          "name": "Rixiang Zhu",
+          "role": "Nghiên cứu viên chính (Professor / Senior Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065568.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://igg.cas.cn/rcjy/zgjgwry/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Associate Researchers and Appointed Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chất, địa vật lý, địa hóa, kiến tạo, địa chấn, khí hậu cổ, địa chất công trình và tài nguyên.",
+       "url": "https://igg.cas.cn/rcjy/fgjgwry/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wenling An",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201804/t20180426_5003678.html"
+         },
+         {
+          "name": "Zhiguo An",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201410/t20141011_4222041.html"
+         },
+         {
+          "name": "Zhiming Bai",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201004/t20100409_2817202.html"
+         },
+         {
+          "name": "Xiujuan Bao",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202405/t20240509_7156199.html"
+         },
+         {
+          "name": "Hongran Chen",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230313_6696810.html"
+         },
+         {
+          "name": "Weiying Chen",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201803/t20180306_4970335.html"
+         },
+         {
+          "name": "Yuanzhi Cheng",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202412/t20241230_7511852.html"
+         },
+         {
+          "name": "Zhangqian Cao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201408/t20140821_4189436.html"
+         },
+         {
+          "name": "Xin Cao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201305/t20130521_3843470.html"
+         },
+         {
+          "name": "Lihui Chai",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201603/t20160311_4549109.html"
+         },
+         {
+          "name": "Yun Chen",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201103/t20110325_3094833.html"
+         },
+         {
+          "name": "Zhendong Cui",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201410/t20141011_4222095.html"
+         },
+         {
+          "name": "Miao Dong",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202103/t20210309_5971536.html"
+         },
+         {
+          "name": "Yajie Dong",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220303_6382236.html"
+         },
+         {
+          "name": "Wuhui Duan",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170223_4749856.html"
+         },
+         {
+          "name": "Kai Fan",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240122_6962502.html"
+         },
+         {
+          "name": "Haoxuan Feng",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202602/t20260210_8142527.html"
+         },
+         {
+          "name": "Ya Gao",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202607/t20260706_8242465.html"
+         },
+         {
+          "name": "Zhi Geng",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220308_6386337.html"
+         },
+         {
+          "name": "Licheng Guo",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230313_6696764.html"
+         },
+         {
+          "name": "Hongwei Gao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065472.html"
+         },
+         {
+          "name": "Xiaohua Han",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250109_7516110.html"
+         },
+         {
+          "name": "Zhilin He",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240124_6969854.html"
+         },
+         {
+          "name": "Xiaokun Hou",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202406/t20240626_7197181.html"
+         },
+         {
+          "name": "Fangyang Hu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210208_5891117.html"
+         },
+         {
+          "name": "Beixiu Huang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250115_7518321.html"
+         },
+         {
+          "name": "Can Huang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201803/t20180302_4969200.html"
+         },
+         {
+          "name": "Shengxuan Huang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202503/t20250319_7560628.html"
+         },
+         {
+          "name": "Xiaofang Huang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202402/t20240202_6985154.html"
+         },
+         {
+          "name": "Jinlai Hao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201502/t20150210_4311909.html"
+         },
+         {
+          "name": "Song Huang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201410/t20141010_4221419.html"
+         },
+         {
+          "name": "Xiaoge Huang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065465.html"
+         },
+         {
+          "name": "Hehe Jiang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202210/t20221019_6535714.html"
+         },
+         {
+          "name": "Mingming Jiang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201303/t20130325_3804133.html"
+         },
+         {
+          "name": "Zhongwu Lan",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201404/t20140403_4085783.html"
+         },
+         {
+          "name": "Chao Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250120_7520598.html"
+         },
+         {
+          "name": "Guang Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202402/t20240206_6987329.html"
+         },
+         {
+          "name": "Hai Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202003/t20200302_5507239.html"
+         },
+         {
+          "name": "Shaoyang Li",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202112/t20211213_6298063.html"
+         },
+         {
+          "name": "Xinghui Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230307_6689294.html"
+         },
+         {
+          "name": "Yiman Li",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201703/t20170306_4755521.html"
+         },
+         {
+          "name": "Yongchao Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260107_8096981.html"
+         },
+         {
+          "name": "Youjuan Li",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250123_7522211.html"
+         },
+         {
+          "name": "Yu Li",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220302_6380684.html"
+         },
+         {
+          "name": "Pengfei Liang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250115_7518314.html"
+         },
+         {
+          "name": "Honglei Lin",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202101/t20210129_5879128.html"
+         },
+         {
+          "name": "Mu Lin",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202411/t20241105_7422495.html"
+         },
+         {
+          "name": "Boda Liu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230314_6697133.html"
+         },
+         {
+          "name": "Jiawei Liu",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202207/t20220715_6481608.html"
+         },
+         {
+          "name": "Mu Liu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230313_6696855.html"
+         },
+         {
+          "name": "Qiancheng Liu",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220302_6381842.html"
+         },
+         {
+          "name": "Tong Liu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220301_6379879.html"
+         },
+         {
+          "name": "Xiaochi Liu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170222_4749431.html"
+         },
+         {
+          "name": "Xiaoning Liu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202603/t20260318_8161246.html"
+         },
+         {
+          "name": "Youshan Liu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201803/t20180309_4971282.html"
+         },
+         {
+          "name": "Fengjiang Li",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065458.html"
+         },
+         {
+          "name": "Linong Liu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065450.html"
+         },
+         {
+          "name": "Yajing Mao",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201902/t20190201_5239302.html"
+         },
+         {
+          "name": "Qingfeng Mei",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240131_6982087.html"
+         },
+         {
+          "name": "Lingtong Meng",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202412/t20241230_7511867.html"
+         },
+         {
+          "name": "Wenyong Pan",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202004/t20200426_5563530.html"
+         },
+         {
+          "name": "Zhengjie Qiu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220308_6386358.html"
+         },
+         {
+          "name": "Huafeng Qin",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201207/t20120713_3615710.html"
+         },
+         {
+          "name": "Jiaoyang Ruan",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202603/t20260303_8147322.html"
+         },
+         {
+          "name": "Lican Shan",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170221_4748551.html"
+         },
+         {
+          "name": "Jie Shao",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202610/t20261021_8295871.html"
+         },
+         {
+          "name": "Haidong She",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260121_8114966.html"
+         },
+         {
+          "name": "Qibin Shi",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202612/t20261201_8318400.html"
+         },
+         {
+          "name": "Bin Su",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210202_5880391.html"
+         },
+         {
+          "name": "Chunqing Sun",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202003/t20200320_5517933.html"
+         },
+         {
+          "name": "Huiguo Sun",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201203/t20120323_3515591.html"
+         },
+         {
+          "name": "Xiukuo Sun",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202603/t20260311_8158341.html"
+         },
+         {
+          "name": "Ning Tan",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202103/t20210323_5981915.html"
+         },
+         {
+          "name": "Xiaolei Tu",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202602/t20260203_8122592.html"
+         },
+         {
+          "name": "Zihua Tang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201303/t20130320_3796051.html"
+         },
+         {
+          "name": "Chong Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230306_6688759.html"
+         },
+         {
+          "name": "Le Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230303_6688326.html"
+         },
+         {
+          "name": "Lei Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202402/t20240201_6982754.html"
+         },
+         {
+          "name": "Liheng Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210207_5889821.html"
+         },
+         {
+          "name": "Ruo Wang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201604/t20160427_4592333.html"
+         },
+         {
+          "name": "Song Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260122_8115396.html"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202305/t20230509_6750891.html"
+         },
+         {
+          "name": "Wenyang Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202403/t20240304_7009527.html"
+         },
+         {
+          "name": "Xinxin Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202501/t20250114_7517716.html"
+         },
+         {
+          "name": "Xu Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240131_6982205.html"
+         },
+         {
+          "name": "Yibo Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202412/t20241231_7512560.html"
+         },
+         {
+          "name": "Youwei Wang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202603/t20260303_8147524.html"
+         },
+         {
+          "name": "Wei Wei",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201703/t20170308_4756203.html"
+         },
+         {
+          "name": "Chenglong Wu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202104/t20210419_5994654.html"
+         },
+         {
+          "name": "Jing Wu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202403/t20240301_7008278.html"
+         },
+         {
+          "name": "Shaojiang Wu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202412/t20241209_7453266.html"
+         },
+         {
+          "name": "Xin Wu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210207_5890568.html"
+         },
+         {
+          "name": "Yadong Wu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202407/t20240716_7220089.html"
+         },
+         {
+          "name": "Zhaopeng Wu",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230314_6697308.html"
+         },
+         {
+          "name": "Guangjie Wang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065430.html"
+         },
+         {
+          "name": "Jiangang Wang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201503/t20150319_4324245.html"
+         },
+         {
+          "name": "Wei Wei (魏伟)",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201502/t20150215_4314240.html"
+         },
+         {
+          "name": "Ruilin Wen",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201206/t20120602_3589698.html"
+         },
+         {
+          "name": "Jing Wu (吴晶)",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201303/t20130321_3802423.html"
+         },
+         {
+          "name": "Yuqing Xie",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202611/t20261106_8304186.html"
+         },
+         {
+          "name": "Zhangyi Xu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202103/t20210315_5974617.html"
+         },
+         {
+          "name": "Yan Xiao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201203/t20120308_3450929.html"
+         },
+         {
+          "name": "Deke Xu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201403/t20140319_4059945.html"
+         },
+         {
+          "name": "Lei Xue",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201603/t20160318_4561306.html"
+         },
+         {
+          "name": "Limei Yan",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202003/t20200325_5518896.html"
+         },
+         {
+          "name": "Lei Yang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202304/t20230426_6745813.html"
+         },
+         {
+          "name": "Tingting Yu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240130_6978145.html"
+         },
+         {
+          "name": "Xin Yu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202502/t20250210_7525641.html"
+         },
+         {
+          "name": "Yanyan Yu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201405/t20140514_4120262.html"
+         },
+         {
+          "name": "You Yu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201603/t20160315_4549840.html"
+         },
+         {
+          "name": "Zhiqiang Yu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202402/t20240229_7006264.html"
+         },
+         {
+          "name": "Chongjing Yuan",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201709/t20170901_4854202.html"
+         },
+         {
+          "name": "Jie Yuan",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202602/t20260211_8143312.html"
+         },
+         {
+          "name": "Hongyong Yan",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201502/t20150210_4311534.html"
+         },
+         {
+          "name": "Kuifeng Yang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201202/t20120213_3439354.html"
+         },
+         {
+          "name": "Liekun Yang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201502/t20150212_4312851.html"
+         },
+         {
+          "name": "Chang Zhang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210207_5890431.html"
+         },
+         {
+          "name": "Chaoqun Zhang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202503/t20250303_7545503.html"
+         },
+         {
+          "name": "Hui Zhang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202203/t20220301_6379405.html"
+         },
+         {
+          "name": "Lei Zhang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202302/t20230207_6672417.html"
+         },
+         {
+          "name": "Lijuan Zhang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202504/t20250428_7618412.html"
+         },
+         {
+          "name": "Lili Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065412.html"
+         },
+         {
+          "name": "Qian Zhang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260107_8096488.html"
+         },
+         {
+          "name": "Qian Zhang (张倩)",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260122_8117202.html"
+         },
+         {
+          "name": "Qiang Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202503/t20250318_7560205.html"
+         },
+         {
+          "name": "Ruilong Zhang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202102/t20210210_5892001.html"
+         },
+         {
+          "name": "Xiaoran Zhang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202103/t20210301_5963994.html"
+         },
+         {
+          "name": "Yan Zhang",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170223_4749920.html"
+         },
+         {
+          "name": "Ying Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201304/t20130423_3825423.html"
+         },
+         {
+          "name": "Yuran Zhang",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230315_6697758.html"
+         },
+         {
+          "name": "Junxing Zhao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201703/t20170303_4754885.html"
+         },
+         {
+          "name": "Lei Zhao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170221_4748609.html"
+         },
+         {
+          "name": "Wenbin Zhao",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202601/t20260121_8115094.html"
+         },
+         {
+          "name": "Xu Zhao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201811/t20181112_5169127.html"
+         },
+         {
+          "name": "Nannan Zhou",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170220_4748289.html"
+         },
+         {
+          "name": "Xiqiang Zhou",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201703/t20170303_4754510.html"
+         },
+         {
+          "name": "Xu Zhou",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202401/t20240118_6959984.html"
+         },
+         {
+          "name": "Mingshuai Zhu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201702/t20170222_4749415.html"
+         },
+         {
+          "name": "Weiwei Zhu",
+          "role": "Nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202405/t20240524_7169535.html"
+         },
+         {
+          "name": "Xiyan Zhu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201402/t20140220_4034868.html"
+         },
+         {
+          "name": "Yusheng Zhu",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202103/t20210302_5965912.html"
+         },
+         {
+          "name": "Yi Zou",
+          "role": "Phó nghiên cứu viên được bổ nhiệm đặc biệt (Specially Appointed Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/202303/t20230307_6689328.html"
+         },
+         {
+          "name": "Chi Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201301/t20130114_3749790.html"
+         },
+         {
+          "name": "Jien Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201305/t20130530_3853542.html"
+         },
+         {
+          "name": "Jiangjie Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201410/t20141010_4221365.html"
+         },
+         {
+          "name": "Likuan Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201203/t20120322_3515028.html"
+         },
+         {
+          "name": "Meigen Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/200907/t20090713_2065408.html"
+         },
+         {
+          "name": "Xi Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201206/t20120625_3604484.html"
+         },
+         {
+          "name": "Yanbin Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201005/t20100518_2847329.html"
+         },
+         {
+          "name": "Zhiyong Zhang",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/fyjy/201503/t20150306_4318712.html"
+         },
+         {
+          "name": "Haijun Zhao",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201303/t20130327_3805530.html"
+         },
+         {
+          "name": "Yanyan Zhou",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201502/t20150204_4309182.html"
+         },
+         {
+          "name": "Mingtian Zhu",
+          "role": "Phó nghiên cứu viên (Associate Researcher)",
+          "url": "https://igg.cas.cn/sourcedb_igg_cas/cn/zjrck/201502/t20150203_4308320.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://igg.cas.cn/rcjy/fgjgwry/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "qingdao",
+   "city": "Qingdao",
+   "coordinates": [
+    120.48,
+    36.16
+   ],
+   "institutions": [
+    {
+     "name": "Ocean University of China — Key Laboratory of Physical Oceanography",
+     "type": "university",
+     "research": "Hải dương học vật lý, động lực học đại dương, tương tác biển–khí quyển, khí hậu và quá trình vùng cực.",
+     "url": "https://pol.ouc.edu.cn/ryzc/list.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://pol.ouc.edu.cn/ryzc/list.htm",
+     "scopeNote": "Danh bạ khoa học của phòng thí nghiệm, gộp các mục giải thưởng lặp tên. Có ghi rõ các bổ nhiệm kép. Còn rà các khoa và phòng thí nghiệm khác của trường.",
+     "units": [
+      {
+       "name": "Key Laboratory of Physical Oceanography",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hải dương học vật lý, động lực học đại dương, tương tác biển–khí quyển, khí hậu và quá trình vùng cực.",
+       "url": "https://pol.ouc.edu.cn/ryzc/list.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lixin Wu",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18670&articleId=288346"
+         },
+         {
+          "name": "Jianping Li",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18670&articleId=288344"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18667a288321/page.htm"
+         },
+         {
+          "name": "Xianyao Chen",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18670a536994/page.htm"
+         },
+         {
+          "name": "Zhaohui Chen",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18670&articleId=541398"
+         },
+         {
+          "name": "Zhao Jing",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2026/1029/c18670a540767/page.htm"
+         },
+         {
+          "name": "Yu Zhang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18670&articleId=288350"
+         },
+         {
+          "name": "Bolan Gan",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18670a541709/page.htm"
+         },
+         {
+          "name": "Zhengguang Zhang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "http://pol.ouc.edu.cn/2020/0526/c18924a305560/page.htm"
+         },
+         {
+          "name": "Fengfei Song",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/1125/c18671a357663/page.htm"
+         },
+         {
+          "name": "Lu Dong",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/1125/c18671a357673/page.htm"
+         },
+         {
+          "name": "Haiyuan Yang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18924a288522/page.htm"
+         },
+         {
+          "name": "Xiaohui Ma",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/0628/c18670a538280/page.htm"
+         },
+         {
+          "name": "Shaoqing Zhang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18670&articleId=288345"
+         },
+         {
+          "name": "Xiujun Sun",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/0628/c18669a340450/page.htm"
+         },
+         {
+          "name": "Dehai Song",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18669&articleId=422684"
+         },
+         {
+          "name": "Lixiao Xu",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/_redirect?siteId=429&columnId=18669&articleId=422685"
+         },
+         {
+          "name": "Haosen Xu",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/0126/c18669a483010/page.htm"
+         },
+         {
+          "name": "Li Zhang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2021/0126/c18671a313214/page.htm"
+         },
+         {
+          "name": "Haihong Guo",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2026/0327/c18671a523376/page.htm"
+         },
+         {
+          "name": "Shujun Li",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2022/0115/c18671a361907/page.htm"
+         },
+         {
+          "name": "Dapeng Li",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2022/1128/c18671a383343/page.htm"
+         },
+         {
+          "name": "Jinping Wang",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2022/0304/c18671a363825/page.htm"
+         },
+         {
+          "name": "Lei Chen",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2026/0511/c18671a525991/page.htm"
+         },
+         {
+          "name": "Qian Shi",
+          "role": "Giảng viên hoặc nghiên cứu viên (Academic or Research Staff)",
+          "url": "https://pol.ouc.edu.cn/2022/0115/c18671a524983/page.htm"
+         },
+         {
+          "name": "Yu Liang",
+          "role": "Giảng viên hoặc nghiên cứu viên (Academic or Research Staff)",
+          "url": "https://pol.ouc.edu.cn/2026/1009/c18671a538585/page.htm"
+         },
+         {
+          "name": "Xuan Shan",
+          "role": "Giảng viên hoặc nghiên cứu viên (Academic or Research Staff)",
+          "url": "https://pol.ouc.edu.cn/2026/1009/c18671a538626/page.htm"
+         },
+         {
+          "name": "Xin Ma",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288394/page.htm"
+         },
+         {
+          "name": "Changwei Bian",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288393/page.htm"
+         },
+         {
+          "name": "Yang Ding",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288383/page.htm"
+         },
+         {
+          "name": "Jingkai Li",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288379/page.htm"
+         },
+         {
+          "name": "Mingkui Li",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288397/page.htm"
+         },
+         {
+          "name": "Xiaoyu Wang",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288382/page.htm"
+         },
+         {
+          "name": "Wenli Zhong",
+          "role": "Người hướng dẫn sau đại học (Graduate Supervisor)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288525/page.htm"
+         },
+         {
+          "name": "Weiwei Ma",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0908/c18909a536771/page.htm"
+         },
+         {
+          "name": "Yue Wang",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288392/page.htm"
+         },
+         {
+          "name": "Zedong Liu",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288533/page.htm"
+         },
+         {
+          "name": "Biao Shen",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288395/page.htm"
+         },
+         {
+          "name": "Jingjie Yu",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2022/1128/c18909a383377/page.htm"
+         },
+         {
+          "name": "Shutong Song",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0930/c18909a538390/page.htm"
+         },
+         {
+          "name": "Mingfang Miao",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0914/c18909a537092/page.htm"
+         },
+         {
+          "name": "Yanqin Li",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0908/c18909a536765/page.htm"
+         },
+         {
+          "name": "Yueqi Zhang",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0910/c18909a536924/page.htm"
+         },
+         {
+          "name": "Xinning Ni",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0908/c18909a536782/page.htm"
+         },
+         {
+          "name": "Qianqian Ren",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://pol.ouc.edu.cn/2026/0908/c18909a536779/page.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://pol.ouc.edu.cn/ryzc/list.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Joint Appointments",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hải dương học vật lý, động lực học đại dương, tương tác biển–khí quyển, khí hậu và quá trình vùng cực.",
+       "url": "https://pol.ouc.edu.cn/ryzc/list.htm",
+       "researchers": {
+        "people": [],
+        "external": [
+         {
+          "name": "Dexing Wu",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288456/page.htm"
+         },
+         {
+          "name": "Jilin Sun",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288441/page.htm"
+         },
+         {
+          "name": "Changlong Guan",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288455/page.htm"
+         },
+         {
+          "name": "Jiwei Tian",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288454/page.htm"
+         },
+         {
+          "name": "Ruijin Hu",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288401/page.htm"
+         },
+         {
+          "name": "Jinping Zhao",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288453/page.htm"
+         },
+         {
+          "name": "Xianwen Bao",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288452/page.htm"
+         },
+         {
+          "name": "Suping Zhang",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288440/page.htm"
+         },
+         {
+          "name": "Lifang Sheng",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288445/page.htm"
+         },
+         {
+          "name": "Xu Chen",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288449/page.htm"
+         },
+         {
+          "name": "Shanhong Gao",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288400/page.htm"
+         },
+         {
+          "name": "Gang Fu",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288442/page.htm"
+         },
+         {
+          "name": "Jie Su",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288446/page.htm"
+         },
+         {
+          "name": "Kejian Wu",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288447/page.htm"
+         },
+         {
+          "name": "Xianqing Lv",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288451/page.htm"
+         },
+         {
+          "name": "Jian Sun",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288443/page.htm"
+         },
+         {
+          "name": "Dongliang Zhao",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288448/page.htm"
+         },
+         {
+          "name": "Qingxuan Yang",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288444/page.htm"
+         },
+         {
+          "name": "Chao Ma",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0527/c18909a288450/page.htm"
+         },
+         {
+          "name": "Chun Li",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288399/page.htm"
+         },
+         {
+          "name": "Xiaotong Zheng",
+          "role": "Nghiên cứu viên kiêm nhiệm (Joint Appointment)",
+          "url": "https://pol.ouc.edu.cn/2020/0526/c18909a288398/page.htm"
+         }
+        ],
+        "sources": [
+         "https://pol.ouc.edu.cn/ryzc/list.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wuhan",
+   "city": "Wuhan",
+   "coordinates": [
+    114.31,
+    30.59
+   ],
+   "institutions": [
+    {
+     "name": "China University of Geosciences (Wuhan) — School of Earth Sciences",
+     "type": "university",
+     "research": "Cấu tạo và tiến hóa Trái Đất, địa hóa, trầm tích, cổ sinh và khoa học hệ bề mặt.",
+     "url": "https://dxy.cug.edu.cn/szdw/jszy1/sdxtkxx.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://dxy.cug.edu.cn/szdw/jszy1/sdxtkxx.htm",
+     "scopeNote": "Danh bạ cấp khoa, đã khử trùng và đối chiếu danh sách nghỉ hưu, chuyển công tác. Còn rà các khoa khác, nhóm nghiên cứu và sau tiến sĩ.",
+     "units": [
+      {
+       "name": "Deep Earth System Science",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu tạo và tiến hóa Trái Đất, địa hóa, trầm tích, cổ sinh và khoa học hệ bề mặt.",
+       "url": "https://dxy.cug.edu.cn/szdw/jszy1/sdxtkxx.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jianping Zheng",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/9576.htm"
+         },
+         {
+          "name": "Yuanbao Wu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10056.htm"
+         },
+         {
+          "name": "Junhong Zhao",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/zhaojunhong/zh_CN/index.htm"
+         },
+         {
+          "name": "Junfeng Zhang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10516.htm"
+         },
+         {
+          "name": "Timothy Kusky",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10546.htm"
+         },
+         {
+          "name": "Shuyun Cao",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10606.htm"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wangwei/"
+         },
+         {
+          "name": "Zaicong Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wangzaicong/zh_CN/index.htm"
+         },
+         {
+          "name": "Dun Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wangdun/"
+         },
+         {
+          "name": "Qiang Ma",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/maqiang/zh_CN/index.htm"
+         },
+         {
+          "name": "Chunfei Chen",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/chenchunfei/zh_CN/index.htm"
+         },
+         {
+          "name": "Hongfei Zhang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10066.htm"
+         },
+         {
+          "name": "Wenli Ling",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10076.htm"
+         },
+         {
+          "name": "Guocan Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1147/10556.htm"
+         },
+         {
+          "name": "Shanrong Zhao",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/zhaoshanrong/zh_CN/index.htm"
+         },
+         {
+          "name": "Yuping Su",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/suyuping"
+         },
+         {
+          "name": "Yongfeng Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/yongfeng/zh_CN/index.htm"
+         },
+         {
+          "name": "Yi Cao",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/caoyi/"
+         },
+         {
+          "name": "Qiwei Li",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/liqiwei"
+         },
+         {
+          "name": "Haihao Guo",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/guohaihao"
+         },
+         {
+          "name": "Feng Zhu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/zhufeng/zh_CN/index.htm"
+         },
+         {
+          "name": "Jingliang Guo",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/guojl/zh_CN/index.htm"
+         },
+         {
+          "name": "Liang Guo",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/guoliang/zh_CN/index.htm"
+         },
+         {
+          "name": "Guangyan Zhou",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/GuangyanZhou/zh_CN/index.htm"
+         },
+         {
+          "name": "Liang Yuan",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/yuanliang/zh_CN/index.htm"
+         },
+         {
+          "name": "Dong Fu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/fudong"
+         },
+         {
+          "name": "Rong Liu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1157/9736.htm"
+         },
+         {
+          "name": "Haijun Xu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/xuhaijun/zh_CN/index.htm"
+         },
+         {
+          "name": "Xianquan Ping",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/pingxianquan/"
+         },
+         {
+          "name": "Zhenhua Xue",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/xuezhenhua/"
+         },
+         {
+          "name": "Penglei Liu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/liupenglei/zh_CN/index/26293/list/index.htm"
+         },
+         {
+          "name": "Hao Deng",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/denghao/zh_CN/index.htm"
+         },
+         {
+          "name": "Huayun Tang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1157/10276.htm"
+         },
+         {
+          "name": "Tianyi Shen",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/~63Y36b/zh_CN/index.htm"
+         },
+         {
+          "name": "Xiang Zhou",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/zhouxiang"
+         },
+         {
+          "name": "Bin Xia",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/xiabin/"
+         },
+         {
+          "name": "Ming Chen",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/chenming/"
+         },
+         {
+          "name": "Botao Li",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/libotao/zh_CN/index.htm"
+         },
+         {
+          "name": "Detao He",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/HeDetao/zh_CN/index.htm"
+         },
+         {
+          "name": "Jian Wang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/wangjian/zh_CN/index.htm"
+         },
+         {
+          "name": "Chuanmao Yang",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/~eiIFVv/zh_CN/index.htm"
+         },
+         {
+          "name": "Wenlong Liu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/liuwenlong/zh_CN/index.htm"
+         },
+         {
+          "name": "Ying Yu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1167/10756.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dxy.cug.edu.cn/szdw/jszy1/sdxtkxx.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Surface Earth System Science",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu tạo và tiến hóa Trái Đất, địa hóa, trầm tích, cổ sinh và khoa học hệ bề mặt.",
+       "url": "https://dxy.cug.edu.cn/szdw/jszy1/bcxtkxx.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shucheng Xie",
+          "role": "Viện sĩ; giảng viên (Academician)",
+          "url": "http://grzy.cug.edu.cn/xieshucheng/"
+         },
+         {
+          "name": "Jinnan Tong",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1197/9846.htm"
+         },
+         {
+          "name": "Zongmin Zhu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/zhuzongmin/"
+         },
+         {
+          "name": "Haijun Song",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/songhaijun/"
+         },
+         {
+          "name": "Xulong Lai",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1197/9886.htm"
+         },
+         {
+          "name": "Qinglai Feng",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1197/9926.htm"
+         },
+         {
+          "name": "Hanlie Hong",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/honghanlie/zh_CN/index.htm"
+         },
+         {
+          "name": "Jianxin Yu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1197/9916.htm"
+         },
+         {
+          "name": "Fei Wu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wufei/zh_CN/index.htm"
+         },
+         {
+          "name": "Jiaxin Yan",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/Yanjiaxin/zh_CN/index/27640/list/index.htm"
+         },
+         {
+          "name": "Weihong He",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1197/9896.htm"
+         },
+         {
+          "name": "Bin Wen",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/wenbin/zh_CN/index.htm"
+         },
+         {
+          "name": "Daoliang Chu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/chudaoliang"
+         },
+         {
+          "name": "Wenshuai Li",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/wenshuai/zh_CN/index.htm"
+         },
+         {
+          "name": "Xiaoping Yuan",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/yuanxiaoping1/zh_CN/index.htm"
+         },
+         {
+          "name": "Kai Cao",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/KaiCao/zh_CN/index.htm"
+         },
+         {
+          "name": "Xu Dai",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/Daixu/zh_CN/index.htm"
+         },
+         {
+          "name": "Zhaoyi Dai",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/daizhaoyi/zh_CN/index.htm"
+         },
+         {
+          "name": "Yiming Ma",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/mayiming"
+         },
+         {
+          "name": "Qin Ye",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/yeqin/zh_CN/index.htm"
+         },
+         {
+          "name": "Ruoying Fan",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/fanruoying/zh_CN/index.htm"
+         },
+         {
+          "name": "Fenglu Han",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1207/10026.htm"
+         },
+         {
+          "name": "Weizhe Chen",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/chenweizhe"
+         },
+         {
+          "name": "Min Shi",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/shimin/"
+         },
+         {
+          "name": "Aihua Yuan",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/AihuaYUAN/zh_CN/index/4414/list/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dxy.cug.edu.cn/szdw/jszy1/bcxtkxx.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Earth Information Science and Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu tạo và tiến hóa Trái Đất, địa hóa, trầm tích, cổ sinh và khoa học hệ bề mặt.",
+       "url": "https://dxy.cug.edu.cn/szdw/jszy1/dqxxkxyjsx.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shenghong Hu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1247/10176.htm"
+         },
+         {
+          "name": "Wu Xiang",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/xiangwu/"
+         },
+         {
+          "name": "Shuyun Xie",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/xieshuyun/zh_CN/index.htm"
+         },
+         {
+          "name": "Yajun Xu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/xuyajun/zh_CN/index.htm"
+         },
+         {
+          "name": "Keqing Zong",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/KeqingZong/zh_CN/index/27288/list/index.htm"
+         },
+         {
+          "name": "Junpeng Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wangjunpeng/"
+         },
+         {
+          "name": "Lianxun Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wanglianxun"
+         },
+         {
+          "name": "Yilong Li",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/liyilong/zh_CN/index/9996/list/index.htm"
+         },
+         {
+          "name": "Haishui Jiang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/jianghaishui/"
+         },
+         {
+          "name": "Jinling Liu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/liujinling/zh_CN/index.htm"
+         },
+         {
+          "name": "Xinshui Wang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/wangxinshui/zh_CN/index.htm"
+         },
+         {
+          "name": "Wei Wei",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://grzy.cug.edu.cn/weiwei1/zh_CN/index/80834/list/index.htm"
+         },
+         {
+          "name": "Xiaokang Liu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/liuxiaokang/zh_CN/index.htm"
+         },
+         {
+          "name": "Yufang Zhong",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/9706.htm"
+         },
+         {
+          "name": "Mingyu Yang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/yangmingyu/zh_CN/index.htm"
+         },
+         {
+          "name": "Guoqing Wang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/wangguoqing/zh_CN/index.htm"
+         },
+         {
+          "name": "Wenchao Yu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/yuwenchao/"
+         },
+         {
+          "name": "Sen Yan",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/yansen/#"
+         },
+         {
+          "name": "Baozhong Yang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/yangbaozhong/zh_CN/index.htm"
+         },
+         {
+          "name": "Ke Yin",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/9716.htm"
+         },
+         {
+          "name": "Songzhu Gu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/9986.htm"
+         },
+         {
+          "name": "Demin Liu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://grzy.cug.edu.cn/liudemin"
+         },
+         {
+          "name": "Xianbing Xu",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/XianbingXu/"
+         },
+         {
+          "name": "Zhiyong Li",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/lizhiyong/"
+         },
+         {
+          "name": "Hui Li",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/10466.htm"
+         },
+         {
+          "name": "Wangchun Xu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/10256.htm"
+         },
+         {
+          "name": "Tianyu Zhao",
+          "role": "Giảng viên (Faculty)",
+          "url": "http://grzy.cug.edu.cn/TianyuZhao"
+         },
+         {
+          "name": "Xiangyang Bi",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/10266.htm"
+         },
+         {
+          "name": "Yadong Xu",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1257/9996.htm"
+         },
+         {
+          "name": "Lin Chen",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1267/10766.htm"
+         },
+         {
+          "name": "Limin Ren",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1267/10296.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dxy.cug.edu.cn/szdw/jszy1/dqxxkxyjsx.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Planetary Science — Geology and Geobiology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cấu tạo và tiến hóa Trái Đất, địa hóa, trầm tích, cổ sinh và khoa học hệ bề mặt.",
+       "url": "https://dxy.cug.edu.cn/szdw/jszy1/xxkxx.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Kemp",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1297/10396.htm"
+         },
+         {
+          "name": "Chunju Huang",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/huangchunju/"
+         },
+         {
+          "name": "Genming Luo",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/luogenming/"
+         },
+         {
+          "name": "Songbai Peng",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1297/10636.htm"
+         },
+         {
+          "name": "Zhenbing She",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "http://grzy.cug.edu.cn/She_ZhenBing/"
+         },
+         {
+          "name": "Qianqian Yu",
+          "role": "Người hướng dẫn tiến sĩ (Doctoral Supervisor)",
+          "url": "https://dxy.cug.edu.cn/info/1297/10436.htm"
+         },
+         {
+          "name": "An Wang",
+          "role": "Giảng viên (Faculty)",
+          "url": "https://dxy.cug.edu.cn/info/1307/10686.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dxy.cug.edu.cn/szdw/jszy1/xxkxx.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "zhuhai",
+   "city": "Zhuhai",
+   "coordinates": [
+    113.58,
+    22.27
+   ],
+   "institutions": [
+    {
+     "name": "Sun Yat-sen University — School of Atmospheric Sciences",
+     "type": "university",
+     "research": "Khí tượng động lực, khí hậu, hóa học khí quyển, aerosol, tương tác biển–khí và viễn thám khí quyển.",
+     "url": "https://atmos.sysu.edu.cn/Professors",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://atmos.sysu.edu.cn/Professors",
+     "scopeNote": "Các giáo sư thuộc mảng khoa học khí quyển Trái Đất từ danh bạ công khai. Còn rà các trang sau, các ngạch khác và các viện Trái Đất khác.",
+     "units": [
+      {
+       "name": "Atmospheric and Climate Sciences",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khí tượng động lực, khí hậu, hóa học khí quyển, aerosol, tương tác biển–khí và viễn thám khí quyển.",
+       "url": "https://atmos.sysu.edu.cn/Professors",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yongjiu Dai",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Xiuzhi Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Guixing Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Tinghui Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Tingwei Cui",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Wenjie Dong",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Yu Du",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Ke Fan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors"
+         },
+         {
+          "name": "Qi Fan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors?page=1"
+         },
+         {
+          "name": "Bo Han",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors?page=1"
+         },
+         {
+          "name": "Yong Han",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors?page=1"
+         },
+         {
+          "name": "Jian Hang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/Professors?page=1"
+         },
+         {
+          "name": "Weixin Xu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://atmos.sysu.edu.cn/teacher/1413"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://atmos.sysu.edu.cn/Professors"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

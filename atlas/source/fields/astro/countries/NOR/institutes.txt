@@ -1,0 +1,247 @@
+@city oslo | Oslo | 10.75, 59.91
+@city bergen | Bergen | 5.32, 60.39
+@city trondheim | Trondheim | 10.4, 63.43
+@city tromso | Tromsø | 18.96, 69.65
+
+@net rocs
+name: Rosseland Centre for Solar Physics (RoCS)
+kind: Trung tâm Xuất sắc Na Uy (RCN CoE)
+topics: Giải mã cấu trúc và động lực học khí quyển Mặt Trời (sắc cầu, nhật hoa) bằng mô phỏng số và quan sát SST, IRIS, Solar Orbiter.
+url: https://www.mn.uio.no/rocs/english/people/allpeople/
+note: Đặt tại Viện Vật lý thiên văn Lý thuyết (ITA), Đại học Oslo.
+tags: solar_space_physics; instrumentation_methods
+
+@inst University of Oslo — Institute of Theoretical Astrophysics (ITA) & RoCS
+city: oslo
+type: university
+url: https://www.mn.uio.no/astro/english/people/aca/
+research: Vũ trụ học (Planck, Euclid, LiteBIRD, Cosmoglobe), vật lý thiên văn ngoài thiên hà (AtLAST), vật lý Mặt Trời tại trung tâm Xuất sắc RoCS (SST, IRIS, Solar Orbiter) và vật lý thiên văn tính toán.
+coverage: full
+structure: Faculty of Mathematics and Natural Sciences → Institute of Theoretical Astrophysics (ITA) & Rosseland Centre for Solar Physics (RoCS)
+structureUrl: https://www.mn.uio.no/astro/english/people/aca/
+scope: Gồm toàn bộ danh bạ Academic staff của ITA (4 trang) và danh bạ All affiliated people của RoCS (2 trang); loại trừ nhân sự hành chính, kỹ thuật thuần tuý, tách khách mời và giáo sư danh dự.
+networks: rocs
+
+#unit Institute of Theoretical Astrophysics (ITA)
+kind: Viện nghiên cứu đại học
+parent: University of Oslo
+topics: Vũ trụ học quan sát và lý thuyết (CMB, Planck, Euclid, Cosmoglobe), thiên văn ngoài thiên hà và vật lý Mặt Trời.
+url: https://www.mn.uio.no/astro/english/people/aca/
+tags: cosmology; galaxies; solar_space_physics
+src: https://www.mn.uio.no/astro/english/people/aca/ ; https://www.mn.uio.no/astro/english/people/aca/guillaau/index.html ; https://www.mn.uio.no/astro/english/people/aca/alinerb/index.html ; https://www.mn.uio.no/astro/english/people/aca/matsc/index.html ; https://www.mn.uio.no/astro/english/people/aca/bdp/index.html ; https://www.mn.uio.no/astro/english/people/aca/poojade/index.html ; https://www.mn.uio.no/astro/english/people/aca/carlosjd/index.html ; https://www.mn.uio.no/astro/english/people/aca/oengvold/index.html ; https://www.mn.uio.no/astro/english/people/aca/lyndsayf/index.html ; https://www.mn.uio.no/astro/english/people/aca/oliveflo/index.html ; https://www.mn.uio.no/astro/english/people/aca/boris/index.html ; https://www.mn.uio.no/astro/english/people/aca/viggoh/index.html ; https://www.mn.uio.no/astro/english/people/aca/shahinj/index.html ; https://www.mn.uio.no/astro/english/people/aca/reetikaj/index.html ; https://www.mn.uio.no/astro/english/people/aca/matski/index.html ; https://www.mn.uio.no/astro/english/people/aca/olavm/index.html ; https://www.mn.uio.no/astro/english/people/aca/petrako/index.html ; https://www.mn.uio.no/astro/english/people/aca/egill/index.html ; https://www.mn.uio.no/astro/english/people/aca/valerili/index.html ; https://www.mn.uio.no/astro/english/people/aca/harshm/index.html ; https://www.mn.uio.no/astro/english/people/aca/ake-nordlund/index.html ; https://www.mn.uio.no/astro/english/people/aca/momang/index.html ; https://www.mn.uio.no/astro/english/people/aca/tiago/index.html ; https://www.mn.uio.no/astro/english/people/aca/rouppe/index.html ; https://www.mn.uio.no/astro/english/people/aca/oscarso/index.html ; https://www.mn.uio.no/astro/english/people/aca/ijpoquet/index.html ; https://www.mn.uio.no/astro/english/people/aca/jtrulsen/index.html ; https://www.mn.uio.no/astro/english/people/aca/semyaat/index.html ; https://www.mn.uio.no/astro/english/people/aca/svenwe/index.html ; https://www.mn.uio.no/astro/english/people/aca/yixiaoz/index.html ; https://www.mn.uio.no/astro/english/people/aca/guoyinc/index.html
+p: Guillaume Aulanier | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/guillaau/index.html
+p: Abdolali Banihashemi | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/abdolalb/index.html
+p: Jonas Broe Bendtsen | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/jonasbbe/index.html
+p: Leo Alessandro Bianchi | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/leoab/index.html
+p: Angela Bonato | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/angelbo/index.html
+p: Jakob Borg | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/jakobbor/index.html
+p: Aline Rangøy Brunvoll | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/alinerb/index.html
+p: Mats Carlsson | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/matsc/index.html
+p: Claudia Cicone | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/claudici/index.html
+p: José Ricardo Correia | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/joserco/index.html
+p: Bart Walter De Pontieu | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/bdp/index.html
+p: Pooja Devi | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/poojade/index.html
+p: Carlos José Díaz Baso | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/carlosjd/index.html
+p: Øystein Elgarøy | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/oelgaroy/index.html
+p: Oddbjørn Engvold | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/oengvold/index.html
+p: Hans Kristian Kamfjord Eriksen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/hke/index.html
+p: Lyndsay Fletcher | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/lyndsayf/index.html
+p: Oliver Flor | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/oliveflo/index.html
+p: David Fonseca Mota | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/mota/index.html
+p: Dennis Fremstad | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/dennisfr/index.html
+p: Mathew Galloway | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/mathewg/index.html
+p: Eirik Gjerløw | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/eirikgje/index.html
+p: Katrine Glasscock | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/katrinag/index.html
+p: Boris Vilhelm Gudiksen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/boris/index.html
+p: Frode Kristian Hansen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/frodekh/index.html
+p: Viggo Haraldson Hansteen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/viggoh/index.html
+p: Farbod Hassani | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/hassanif/index.html
+p: Shahin Jafarzadeh | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/shahinj/index.html
+p: Reetika Joshi | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/reetikaj/index.html
+p: Synne Sigstad Jørgensen | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/synnesjo/index.html
+p: Reijo Keskitalo | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/reijotk/index.html
+p: Mats Kirkaune | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/matski/index.html
+p: Olav Elias Kjeldseth-Moe | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/olavm/index.html
+p: Petra Kohutova | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/petrako/index.html
+p: Boy Lankhaar | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/boyl/index.html
+p: Akhil Ignatius Lasrado | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/akhill/index.html
+p: Egil Leer | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/egill/index.html
+p: Valeriia Liakh | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/valerili/index.html
+p: Per Barth Lilje | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/lilje/index.html
+p: Gaojian Liu | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/gaojianl/index.html
+p: Jonas Gahr Sturtzel Lunde | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/jonassl/index.html
+p: Jane Luu | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/janeluu/index.html
+p: Juan Martinez Sykora | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/juanms/index.html
+p: Ana Isabel Silva Martins | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/aimartin/index.html
+p: Harsh Mathur | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/harshm/index.html
+p: Stephen John Molyneux | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/stephjm/index.html
+p: Åke Nordlund | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/ake-nordlund/index.html
+p: Sigurd Kirkevold Næss | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/sigurdkn/index.html
+p: Marianne Gjestvold Omang | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/momang/index.html
+p: Tiago Pereira | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/tiago/index.html
+p: Andrius Popovas | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/andriusp/index.html
+p: Luc Rouppe van der Voort | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/rouppe/index.html
+p: Maryam Saberi | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/maryasab/index.html
+p: Sijing Shen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/shens/index.html
+p: Herman Sletmoen | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/hermasl/index.html
+p: Oscar Soler | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/oscarso/index.html
+p: Ignasi Josep Soler Poquet | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/ijpoquet/index.html
+p: Nils-Ole Stutzer | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/nilsoles/index.html
+p: Tong Su | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/tongsu/index.html
+p: Raelyn Sullivan | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/raelynsu/index.html
+p: Andrius Tamosiunas | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/andriust/index.html
+p: Jan Karsten Trulsen | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/jtrulsen/index.html
+p: Semya Amouche Tønnessen | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/semyaat/index.html
+p: Vetle Amundsen Vikenes | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/vetleav/index.html
+p: Duncan Watts | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/duncanwa/index.html
+p: Sven Wedemeyer | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/svenwe/index.html
+p: Ingunn Kathrine Wehus | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/ingunnkw/index.html
+p: Hans Arnold Winther | Phó giáo sư | https://www.mn.uio.no/astro/english/people/aca/hansw/index.html
+p: Robert Bleckert Nils Håkan Wissing | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/robertwi/index.html
+p: Yixiao Zhou | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/yixiaoz/index.html
+x: Guoyin Chen | Nhà nghiên cứu khách mời | https://www.mn.uio.no/astro/english/people/aca/guoyinc/index.html
+x: Daniel Elias Nóbrega Siverio | Nhà nghiên cứu khách mời | https://www.mn.uio.no/astro/english/people/aca/desiveri/index.html
+x: Johannes Røsok Eskilt | Nhà nghiên cứu khách mời | https://www.mn.uio.no/astro/english/people/aca/johanres/index.html
+
+#unit Rosseland Centre for Solar Physics (RoCS)
+kind: Trung tâm Xuất sắc quốc gia
+parent: Institute of Theoretical Astrophysics, University of Oslo
+topics: Vật lý khí quyển Mặt Trời, từ thuỷ động lực học (MHD), bùng phát Mặt Trời và quan sát SST / IRIS / Solar Orbiter.
+url: https://www.mn.uio.no/rocs/english/people/allpeople/
+tags: solar_space_physics
+src: https://www.mn.uio.no/rocs/english/people/allpeople/ ; https://www.mn.uio.no/astro/english/people/aca/guillaau/index.html ; https://www.mn.uio.no/astro/english/people/aca/alinerb/index.html ; https://www.mn.uio.no/astro/english/people/aca/matsc/index.html ; https://www.mn.uio.no/astro/english/people/aca/bdp/index.html ; https://www.mn.uio.no/astro/english/people/aca/poojade/index.html ; https://www.mn.uio.no/astro/english/people/aca/carlosjd/index.html ; https://www.mn.uio.no/astro/english/people/aca/oengvold/index.html ; https://www.mn.uio.no/astro/english/people/aca/lyndsayf/index.html ; https://www.mn.uio.no/astro/english/people/aca/oliveflo/index.html ; https://www.mn.uio.no/astro/english/people/aca/boris/index.html ; https://www.mn.uio.no/astro/english/people/aca/viggoh/index.html ; https://www.mn.uio.no/astro/english/people/aca/shahinj/index.html ; https://www.mn.uio.no/astro/english/people/aca/reetikaj/index.html ; https://www.mn.uio.no/astro/english/people/aca/matski/index.html ; https://www.mn.uio.no/astro/english/people/aca/olavm/index.html ; https://www.mn.uio.no/astro/english/people/aca/petrako/index.html ; https://www.mn.uio.no/astro/english/people/aca/egill/index.html ; https://www.mn.uio.no/astro/english/people/aca/valerili/index.html ; https://www.mn.uio.no/astro/english/people/aca/harshm/index.html ; https://www.mn.uio.no/astro/english/people/aca/ake-nordlund/index.html ; https://www.mn.uio.no/astro/english/people/aca/momang/index.html ; https://www.mn.uio.no/astro/english/people/aca/tiago/index.html ; https://www.mn.uio.no/astro/english/people/aca/rouppe/index.html ; https://www.mn.uio.no/astro/english/people/aca/oscarso/index.html ; https://www.mn.uio.no/astro/english/people/aca/ijpoquet/index.html ; https://www.mn.uio.no/astro/english/people/aca/jtrulsen/index.html ; https://www.mn.uio.no/astro/english/people/aca/semyaat/index.html ; https://www.mn.uio.no/astro/english/people/aca/svenwe/index.html ; https://www.mn.uio.no/astro/english/people/aca/yixiaoz/index.html ; https://www.mn.uio.no/astro/english/people/aca/guoyinc/index.html
+p: Guillaume Aulanier | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/guillaau/index.html
+p: Souvik Bose | Nghiên cứu viên | https://www.mn.uio.no/astro/personer/vit/souvikb/index.html
+p: Aline Rangøy Brunvoll | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/alinerb/index.html
+p: Mats Carlsson | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/matsc/index.html
+p: Bart Walter De Pontieu | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/bdp/index.html
+p: Pooja Devi | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/poojade/index.html
+p: Carlos José Díaz Baso | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/carlosjd/index.html
+p: Oddbjørn Engvold | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/oengvold/index.html
+p: Lyndsay Fletcher | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/lyndsayf/index.html
+p: Oliver Flor | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/oliveflo/index.html
+p: Boris Vilhelm Gudiksen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/boris/index.html
+p: Viggo Haraldson Hansteen | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/viggoh/index.html
+p: Shahin Jafarzadeh | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/shahinj/index.html
+p: Reetika Joshi | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/reetikaj/index.html
+p: Mats Kirkaune | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/matski/index.html
+p: Olav Elias Kjeldseth-Moe | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/olavm/index.html
+p: Petra Kohutova | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/petrako/index.html
+p: Egil Leer | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/egill/index.html
+p: Valeriia Liakh | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/valerili/index.html
+p: Juan Martinez Sykora | Phó giáo sư | https://www.mn.uio.no/rocs/english/people/allpeople/scientific/juanms/index.html
+p: Harsh Mathur | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/harshm/index.html
+p: Åke Nordlund | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/ake-nordlund/index.html
+p: Marianne Gjestvold Omang | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/momang/index.html
+p: Tiago Pereira | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/tiago/index.html
+p: Luc Rouppe van der Voort | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/rouppe/index.html
+p: Maryam Saberi | Nghiên cứu viên | https://www.mn.uio.no/rocs/english/people/allpeople/scientific/maryasab/index.html
+p: Oscar Soler | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/oscarso/index.html
+p: Ignasi Josep Soler Poquet | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/ijpoquet/index.html
+p: Mikolaj Szydlarski | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/adm/mikolajs/index.html
+p: Jan Karsten Trulsen | Nghiên cứu viên | https://www.mn.uio.no/astro/english/people/aca/jtrulsen/index.html
+p: Semya Amouche Tønnessen | Nghiên cứu sinh | https://www.mn.uio.no/astro/english/people/aca/semyaat/index.html
+p: Sven Wedemeyer | Giáo sư | https://www.mn.uio.no/astro/english/people/aca/svenwe/index.html
+p: Yixiao Zhou | Nghiên cứu sau tiến sĩ | https://www.mn.uio.no/astro/english/people/aca/yixiaoz/index.html
+x: Guoyin Chen | Nhà nghiên cứu khách mời | https://www.mn.uio.no/astro/english/people/aca/guoyinc/index.html
+
+@inst University of Bergen — Space Physics Group (BCSS)
+city: bergen
+type: university
+url: https://birkeland.uib.no/people/
+research: Vật lý không gian, động lực học địa không gian bất đối xứng, mưa hạt năng lượng cao, bức xạ cứng từ dông bão khí quyển (ASIM) và thời tiết không gian.
+coverage: full
+structure: Department of Physics and Technology → Space Physics Group / Birkeland Centre for Space Science (BCSS)
+structureUrl: https://birkeland.uib.no/people/
+scope: Lấy từ danh bạ chính thức birkeland.uib.no/people/; loại trừ điều phối viên hành chính.
+
+#unit Space Physics Group / Birkeland Centre for Space Science (BCSS)
+kind: Nhóm nghiên cứu & trung tâm chuyên đề
+parent: Department of Physics and Technology, University of Bergen
+topics: Vật lý địa không gian, tương tác Mặt Trời–Trái Đất, mưa hạt năng lượng cao và tia gamma từ dông bão.
+url: https://birkeland.uib.no/people/
+tags: cosmology; high_energy_gw; solar_space_physics
+src: https://birkeland.uib.no/people/
+p: Nikolai Østgaard | Giáo sư | https://birkeland.uib.no/people/
+p: Lisa Baddeley | Phó giáo sư | https://birkeland.uib.no/people/
+p: Ingrid Bjørge-Engeland | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Margot Decotte | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Reham Elhawary | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Nina Kristine Eriksen | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Patrick Espy | Giáo sư | https://birkeland.uib.no/people/
+p: Anders Nødland Fuglestad | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Sara Gasparini | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Spencer Hatch | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Katie Herlingshaw | Nghiên cứu sau tiến sĩ | https://birkeland.uib.no/people/
+p: Jens Christian Hessen | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Robert Hibbins | Giáo sư | https://birkeland.uib.no/people/
+p: Jia Jia | Nghiên cứu sau tiến sĩ | https://birkeland.uib.no/people/
+p: Karl M. Laundal | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Nikolai Lehtinen | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Dag Lorentzen | Giáo sư | https://birkeland.uib.no/people/
+p: Michael Madelaire | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Martino Marisaldi | Giáo sư | https://birkeland.uib.no/people/
+p: Andrey Mezentsev | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Hilde Nesse | Giáo sư | https://birkeland.uib.no/people/
+p: Kjellmar Oksavik | Giáo sư | https://birkeland.uib.no/people/
+p: Kjartan Olafsson | Phó giáo sư | https://birkeland.uib.no/people/
+p: Yvan Orsolini | Giáo sư | https://birkeland.uib.no/people/
+p: Kavitha Østgaard | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Noora Partamies | Giáo sư | https://birkeland.uib.no/people/
+p: Bilal Hasan Qureshi | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Jone Reistad | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Maja Rostad | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Josephine Salice | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: David Sarria | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Fred Sigernes | Giáo sư | https://birkeland.uib.no/people/
+p: Mikko Syrjäsuo | Nghiên cứu viên | https://birkeland.uib.no/people/
+p: Kjetil Ullaland | Giáo sư | https://birkeland.uib.no/people/
+p: Charlotte van Hazendonk | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Simon James Walker | Nghiên cứu sinh | https://birkeland.uib.no/people/
+p: Shiming Yang | Nghiên cứu viên | https://birkeland.uib.no/people/
+x: Finn Søraas | Giáo sư danh dự (emeritus) | https://birkeland.uib.no/people/
+x: Johan Stadsnes | Giáo sư danh dự (emeritus) | https://birkeland.uib.no/people/
+
+@inst NTNU — Department of Physics (Astrophysics and Theoretical Physics)
+city: trondheim
+type: university
+url: https://www.ntnu.edu/physics
+research: Vật lý thiên văn năng lượng cao (sao neutron, lỗ đen, hệ sao đôi tia X), vật lý hạt thiên văn, vũ trụ học và vật lý lý thuyết.
+coverage: leaders
+structure: Faculty of Natural Sciences → Department of Physics (IFY) → Section of Astrophysics and Theoretical Physics
+structureUrl: https://www.ntnu.edu/physics
+scope: Trang nhân sự của bộ môn Astrophysics and Theoretical Physics trên ntnu.edu trả mã 404 khi tải tĩnh nên hiện ghi ban lãnh đạo bộ môn đã xác minh.
+
+#unit Section of Astrophysics and Theoretical Physics
+kind: Bộ môn đại học
+parent: Department of Physics, NTNU
+topics: Vật lý thiên văn năng lượng cao (sao neutron, lỗ đen, hệ sao đôi tia X), vật lý hạt thiên văn và vật lý lý thuyết.
+url: https://www.ntnu.edu/physics
+tags: cosmology; stars_ism; high_energy_gw
+src: https://www.ntnu.edu/physics
+p: Jens Oluf Andersen | Trưởng bộ môn; Giáo sư | https://www.ntnu.edu/physics
+p: Manuel Linares Alegret | Phó trưởng bộ môn; Giáo sư | https://www.ntnu.edu/physics
+
+@inst UiT The Arctic University of Norway — Space Physics Group
+city: tromso
+type: university
+url: https://uit.no/enhet/ift
+research: Vật lý cực quang, tầng điện ly vùng cực, radar tán xạ không kết hợp EISCAT / EISCAT_3D, bụi vũ trụ và plasma không gian.
+coverage: leaders
+structure: Department of Physics and Technology (IFT) → Space Physics Group
+structureUrl: https://uit.no/enhet/ift
+scope: Trang nhóm nghiên cứu trên uit.no trả lỗi máy chủ 503 khi tải tĩnh nên hiện ghi trưởng nhóm và các giáo sư chủ chốt đã xác minh.
+
+#unit Space Physics Group
+kind: Nhóm nghiên cứu đại học
+parent: Department of Physics and Technology, UiT
+topics: Cực quang, tầng điện ly vùng cực, radar EISCAT / EISCAT_3D, bụi vũ trụ và vật lý plasma.
+url: https://uit.no/enhet/ift
+tags: stars_ism; solar_space_physics
+src: https://uit.no/enhet/ift
+p: Andres Spicher | Trưởng nhóm nghiên cứu; Giáo sư | https://uit.no/enhet/ift
+p: Ingrid Mann | Giáo sư | https://uit.no/enhet/ift
+p: Björn Johan Gustavsson | Giáo sư | https://uit.no/enhet/ift
+p: Patrick Guio | Giáo sư / Nghiên cứu viên | https://uit.no/enhet/ift
+p: Juha Vierinen | Giáo sư | https://uit.no/enhet/ift
+x: Asgeir Brekke | Giáo sư danh dự (emeritus) | https://uit.no/enhet/ift

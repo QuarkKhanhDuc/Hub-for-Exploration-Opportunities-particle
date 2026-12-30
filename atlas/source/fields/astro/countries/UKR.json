@@ -1,0 +1,1284 @@
+{
+ "cities": [
+  {
+   "id": "kyiv",
+   "city": "Kyiv",
+   "coordinates": [
+    30.52,
+    50.45
+   ],
+   "institutions": [
+    {
+     "name": "Main Astronomical Observatory of the NAS of Ukraine (MAO NASU)",
+     "type": "institute",
+     "research": "Trắc lượng thiên văn và địa động lực không gian, vật lý Mặt Trời, vật lý sao và thiên hà, vũ trụ học và quang học khí quyển.",
+     "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem",
+     "coverage": "full",
+     "structure": "National Academy of Sciences of Ukraine → Main Astronomical Observatory (7 khoa nghiên cứu)",
+     "structureUrl": "https://www.mao.kiev.ua/index.php/en/observatory/departments",
+     "scopeNote": "Lấy toàn bộ danh bạ staffitem của MAO NASU (117 nhân sự).",
+     "units": [
+      {
+       "name": "MAO NASU (toàn viện)",
+       "kind": "Viện nghiên cứu viện hàn lâm",
+       "parent": "National Academy of Sciences of Ukraine",
+       "topics": "Trắc lượng thiên văn, vật lý Mặt Trời, sao, thiên hà, vũ trụ học và plasma vũ trụ.",
+       "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem",
+       "tags": [
+        "cosmology",
+        "galaxies",
+        "stars_ism",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Maksim Andreev",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Andriyiv",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vitaliy Andruk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Tetyana Artemenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Babyk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Peter Berczik",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Iryna Bondarenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Serhiy Borysenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Tamara Bulba",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vasyl Choliy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Svetlana Chornogor",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vasyl Danylevsky",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Tetiana Davydovska",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Alexandr Delets",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Zhanna Dlugach",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Daria Dobrycheva",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Andrii Elyiv",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Fedorov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nataliya Gladkih",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Larissa Gladkohata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Marina Gladkohata",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Glushchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Anna Goncharenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Marina Ishchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Daniel Ivanov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuri Ivanov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Aleksandra Ivanova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Oseksiy Ivanyuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Ivashchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Inna Izvekova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Bogdan Kaminskiy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Valentyna Karachentseva",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Victor Karbivskiy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Oleg Khoda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Lyubov Kisyun",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olga Klymenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Volodymyr Klymenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Sergiy Kolesnikov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuriy Kolesnyk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olena Kompaniets",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nina Kondrashova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Roman Kostik",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Valeriy Kostyuchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "George Kovalchuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Sergei Kravchuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Victoria Krushevska",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Ivan Kryachko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Irina Kulyk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Juliana Kuznetzova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yurij Kyzyurov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olga Laptienko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Mykhaylo Lashko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Galina Lazorenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Petro Lazorenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Valentyn Lobortas",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yuri Lyubchik",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Volodymyr Masliukh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Mikhail Medvedsky",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Gennadiy Milinevsky",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nina Mykhailytska",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Kateryna Nenakhova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Tetiana Nykytyuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Stanislav Onipchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Sergei Osipov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Roman Osypenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Oleksandr Ovsak",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Lyudmila Pakuliak",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Victor Pap",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Grigoriy Parusimov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nina Parusimova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Margarita Pasechnik",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olena Pastoven",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nataliya Pecheroga",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vladymyr Petukhov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Leonid Pilyugin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Mykola Pishkalo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Sergii Pokhvala",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nadiya Pulatova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yaroslav Romanyuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vera Rosenbush",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vyacheslav Semenenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Volodymyr Semikhov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olga Sergienko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Svetlana Shatokhina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vitalij Shavlovskij",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Nataliya Shchukina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Valentina Sheminova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Oleksandr Shevchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olena Shubina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Valentyna Skvortsova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Oleksandr Sobodar",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Margarita Sobolenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Mikhail Sosonkin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Andriy Sukhorukov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Lidiya Svachii",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Ivan Syniavskyi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olena Torbaniuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Irina Vasiljeva",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Anatoliy Vasylenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Maksym Vasylenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Irina Vavilova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Irina Vedenicheva",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Alex Veles",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Irina Verlyuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Anatoliy Vidmachenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Kateryna Vovk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yaroslav Yatskiv",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olena Yizhakevych",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Yulia Yukhymchuk",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Volodymyr Yushchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Olga Zakhozhay",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Vitaliy Zhaborovsky",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Boris Zhilyaev",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Igor Zinchenko",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Anastasia Zolotukhina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         },
+         {
+          "name": "Mao Nasu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Taras Shevchenko National University of Kyiv — Astronomical Observatory",
+     "type": "university",
+     "research": "Đài quan sát đại học: thiên hà và vũ trụ học, sao chổi và vật thể nhỏ, vật lý Mặt Trời; đào tạo thiên văn.",
+     "url": "https://observ.univ.kiev.ua/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://observ.univ.kiev.ua/",
+     "scopeNote": "Không tìm thấy tên giám đốc đài hiện tại.",
+     "units": [
+      {
+       "name": "Người được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Taras Shevchenko National University of Kyiv",
+       "topics": "Đài thiên văn đại học (175 năm năm 2019; 48 nhân viên năm 2019): đo sao học và các thiên thể nhỏ của hệ Mặt Trời, vật lý thiên văn.",
+       "url": "https://observ.univ.kiev.ua/",
+       "tags": [
+        "stars_ism",
+        "exoplanets_planetary",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Nataliya Kovalenko",
+          "role": "Điều phối viên Giáo dục Thiên văn Quốc gia (IAU)",
+          "url": "https://space.knu.ua/Choliy/"
+         },
+         {
+          "name": "Volodymyr Efimenko",
+          "role": "Chưa rõ — nhà nghiên cứu, tác giả lịch sử đài",
+          "url": "https://space.knu.ua/Choliy/"
+         },
+         {
+          "name": "Choliy",
+          "role": "Phó giáo sư, Khoa Thiên văn và Vật lý vũ trụ",
+          "url": "https://space.knu.ua/Choliy/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.knu.ua/Choliy/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Bogolyubov Institute for Theoretical Physics of the NAS of Ukraine — Department of Astrophysics and Elementary Particles",
+     "type": "institute",
+     "research": "Vũ trụ học, vật lý thiên văn lý thuyết.",
+     "url": "https://bitp.kiev.ua",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://bitp.kiev.ua",
+     "scopeNote": "Theo trang ban của BITP; trang danh sách nhân sự ghi Shtanov là trưởng ban, trang giới thiệu ghi Gusynin.",
+     "units": [
+      {
+       "name": "Trưởng ban và nghiên cứu viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bogolyubov Institute",
+       "topics": "Lý thuyết trường lượng tử, vật lý thiên văn, vũ trụ học và lý thuyết hấp dẫn, vật lý chất ngưng tụ (graphene, siêu dẫn); có Phòng thí nghiệm Vật lý thiên văn và Vũ trụ học.",
+       "url": "https://bitp.kiev.ua",
+       "tags": [
+        "cosmology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Valery P. Gusynin",
+          "role": "Trưởng ban; viện sĩ NAS Ukraine",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Yuri V. Shtanov",
+          "role": "Trưởng Phòng thí nghiệm Vật lý thiên văn và Vũ trụ học",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Yuri I. Izotov",
+          "role": "Nghiên cứu viên chính; viện sĩ NAS Ukraine",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Eduard V. Gorbar",
+          "role": "Nghiên cứu viên chủ chốt",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bitp.kiev.ua/en/staff/letter/6"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kharkiv",
+   "city": "Kharkiv",
+   "coordinates": [
+    36.23,
+    49.99
+   ],
+   "institutions": [
+    {
+     "name": "V. N. Karazin Kharkiv National University — Institute of Astronomy",
+     "type": "university",
+     "research": "Vật lý tiểu hành tinh và sao chổi, phân cực kế hành tinh, vật lý thiên văn (thấu kính hấp dẫn, thiên hà) và trắc lượng thiên văn.",
+     "url": "https://www.astron.kharkov.ua/staff/",
+     "coverage": "full",
+     "structure": "V. N. Karazin Kharkiv National University → Institute of Astronomy",
+     "structureUrl": "https://www.astron.kharkov.ua/staff/",
+     "scopeNote": "Lấy từ danh bạ chính thức astron.kharkov.ua/staff/; loại trừ kỹ thuật viên và nhân sự hành chính.",
+     "units": [
+      {
+       "name": "Institute of Astronomy (Karazin Kharkiv University)",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "V. N. Karazin Kharkiv National University",
+       "topics": "Tiểu hành tinh, sao chổi, vật lý thiên văn và trắc lượng thiên văn.",
+       "url": "https://www.astron.kharkov.ua/staff/",
+       "tags": [
+        "stars_ism",
+        "exoplanets_planetary"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Kaydash Vadym Grigor'evich",
+          "role": "Viện trưởng; Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Akhmetov Volodymyr S.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "http://www.astron.kharkov.ua/astrometry/html/AkhmetV_en.html"
+         },
+         {
+          "name": "Bannikova Elena Yu",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "http://physics.karazin.ua/en/pers_pages/bannikova_e_y.html"
+         },
+         {
+          "name": "Belskaya Irina Nikolayevna",
+          "role": "Trưởng bộ môn / phòng",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Chiorny Vasilij Grigor'evich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Fedorov Peter Nikolaevich",
+          "role": "Trưởng bộ môn / phòng",
+          "url": "http://www.astron.kharkov.ua/astrometry/html/FedorovP_en.html"
+         },
+         {
+          "name": "Golubov Oleksiy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Hromakina Tetiana",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Konichek Vladimir V.",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Korokhin Viktor Valentinovich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Krugly Yurij Nikolajevich",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Lupishko Dmitrij Fedorovich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Marchenko Gennagy Petrovich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Mikhalchenko Olga Ivanovna",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Opanasenko Nikolay Viktorovich",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Psarev Vladimir Alexandrovich",
+          "role": "Viện trưởng; Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Rohachova Larysa V.",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Sergeyev Alexey V.",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Sinelnikov Igor Ye.",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Shevchenko Vasilij Grigor'evich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Shkuratov Yuriy Grigor'evich",
+          "role": "Trưởng bộ môn / phòng",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Slyusarev Ivan Grigor'evich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Velichko Anna Borysivna",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Velichko Sergey Fedorovich",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Zheleznyak Alexander P.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Starukhina Larisa V.",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         },
+         {
+          "name": "Velikodsky Yuri Ivanovich",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.astron.kharkov.ua/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astron.kharkov.ua/staff/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Radio Astronomy of the NAS of Ukraine (IRA NASU)",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến tần số thấp (kính UTR-2 và mạng lưới URAN): phát xạ Mặt Trời, hành tinh, pulsar và vũ trụ sơ khai.",
+     "url": "https://www.nas.gov.ua/",
+     "coverage": "leaders",
+     "structure": "National Academy of Sciences of Ukraine → Institute of Radio Astronomy",
+     "structureUrl": "https://www.nas.gov.ua/",
+     "scopeNote": "Máy chủ rian.kharkov.ua từ chối kết nối khi tải trực tiếp nên hiện ghi viện trưởng đã xác minh từ nas.gov.ua.",
+     "units": [
+      {
+       "name": "Institute of Radio Astronomy NASU",
+       "kind": "Viện nghiên cứu viện hàn lâm",
+       "parent": "NAS of Ukraine",
+       "topics": "Thiên văn vô tuyến decamet (UTR-2, URAN), hành tinh, Mặt Trời và vũ trụ sơ khai.",
+       "url": "https://www.nas.gov.ua/",
+       "tags": [
+        "cosmology",
+        "exoplanets_planetary",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Viacheslav Zakharenko",
+          "role": "Viện trưởng IRA NASU",
+          "url": "https://www.nas.gov.ua/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nas.gov.ua/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lviv",
+   "city": "Lviv",
+   "coordinates": [
+    24.03,
+    49.84
+   ],
+   "institutions": [
+    {
+     "name": "Ivan Franko National University of Lviv — Astronomical Observatory",
+     "type": "university",
+     "research": "Vật lý Mặt Trời, khí quyển sao và thành phần hoá học sao, vật lý thiên văn tương đối tính và vũ trụ học, vật lý cận Trái Đất.",
+     "url": "https://astro.lnu.edu.ua/staff/",
+     "coverage": "full",
+     "structure": "Ivan Franko National University of Lviv → Astronomical Observatory (4 khoa nghiên cứu)",
+     "structureUrl": "https://astro.lnu.edu.ua/staff/",
+     "scopeNote": "Lấy từ trang nhân sự chính thức astro.lnu.edu.ua/staff/; loại trừ kỹ sư và thư ký.",
+     "units": [
+      {
+       "name": "Astronomical Observatory (Lviv University)",
+       "kind": "Đài thiên văn đại học",
+       "parent": "Ivan Franko National University of Lviv",
+       "topics": "Vật lý Mặt Trời, sao, vật lý thiên văn tương đối tính và vũ trụ học.",
+       "url": "https://astro.lnu.edu.ua/staff/",
+       "tags": [
+        "cosmology",
+        "stars_ism",
+        "high_energy_gw",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Гірняк М. Б.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Баран О. А.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Присяжний А. І.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Карнаушенко В.О.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Чорнодольський Я.М.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Сорока О.С.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Вовчик Є. Б.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Сорока К. О.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Шпирка Л. Ю.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Новосядлий Б. С.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Апуневич С. Є.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Неоменко Р. Г.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Ціж М. Б.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Патрій М.В.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Мелех Б. Я.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Бугаєнко О. С.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Берікашвілі М. Ш.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Кошмак І. О.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Чудик С. В.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Кузьо Т. В.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Тишко Н. Л.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Ваврух М. В.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Дзіковський Д. В.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Петрук О. Л.",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         },
+         {
+          "name": "Сальніков І. В.",
+          "role": "Nghiên cứu viên",
+          "url": "https://astro.lnu.edu.ua/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.lnu.edu.ua/staff/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "odesa",
+   "city": "Odesa",
+   "coordinates": [
+    30.73,
+    46.48
+   ],
+   "institutions": [
+    {
+     "name": "Odesa I. I. Mechnikov National University — Astronomical Observatory",
+     "type": "university",
+     "research": "Sao biến quang, hệ sao đôi, sao chủ hành tinh ngoài Hệ Mặt Trời và kho ảnh kính thiên văn lịch sử.",
+     "url": "https://onu.edu.ua/",
+     "coverage": "leaders",
+     "structure": "Odesa I. I. Mechnikov National University → Astronomical Observatory",
+     "structureUrl": "https://onu.edu.ua/",
+     "scopeNote": "Trang chi tiết trên onu.edu.ua trả lỗi 404 khi tải trực tiếp; ghi thông tin tổng hợp từ cổng onu.edu.ua.",
+     "units": [
+      {
+       "name": "Odesa Astronomical Observatory",
+       "kind": "Đài thiên văn đại học",
+       "parent": "Odesa I. I. Mechnikov National University",
+       "topics": "Sao biến quang, hệ sao đôi và hành tinh ngoài Hệ Mặt Trời.",
+       "url": "https://onu.edu.ua/",
+       "tags": [
+        "stars_ism",
+        "exoplanets_planetary",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergey Andrievsky",
+          "role": "Giám đốc Đài thiên văn Odesa",
+          "url": "https://onu.edu.ua/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://onu.edu.ua/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mykolaiv",
+   "city": "Mykolaiv",
+   "coordinates": [
+    31.99,
+    46.97
+   ],
+   "institutions": [
+    {
+     "name": "Mykolaiv Astronomical Observatory (MAO)",
+     "type": "institute",
+     "research": "Động lực học vật thể Hệ Mặt Trời, vật thể gần Trái Đất, theo dõi mảnh vỡ không gian và trắc lượng thiên văn.",
+     "url": "https://www.mao.mk.ua/",
+     "coverage": "leaders",
+     "structure": "MAO NASU → Mykolaiv Astronomical Observatory",
+     "structureUrl": "https://www.mao.mk.ua/",
+     "scopeNote": "Trang chủ mao.mk.ua không công khai danh bạ nhân sự tĩnh.",
+     "units": [
+      {
+       "name": "Mykolaiv Astronomical Observatory",
+       "kind": "Đài thiên văn nghiên cứu",
+       "parent": "MAO NASU",
+       "topics": "Động lực học vật thể gần Trái Đất và theo dõi mảnh vỡ không gian.",
+       "url": "https://www.mao.mk.ua/",
+       "tags": [
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Oleksandr Shulga",
+          "role": "Giám đốc Đài thiên văn Mykolaiv",
+          "url": "https://www.mao.mk.ua/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mao.mk.ua/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "uzhhorod",
+   "city": "Uzhhorod",
+   "coordinates": [
+    22.29,
+    48.62
+   ],
+   "institutions": [
+    {
+     "name": "Uzhhorod National University — Laboratory of Space Research",
+     "type": "university",
+     "research": "Quan sát vệ tinh nhân tạo và tiểu hành tinh.",
+     "url": "https://www.uzhnu.edu.ua",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.uzhnu.edu.ua",
+     "scopeNote": "Trưởng phòng theo bài năm 2016; chưa xác nhận năm 2026.",
+     "units": [
+      {
+       "name": "Trưởng phòng và chủ nhiệm đề tài",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uzhhorod National University",
+       "topics": "Phòng thí nghiệm lập từ năm 1957 (quan sát vệ tinh nhân tạo đầu tiên): đánh giá đặc tính bề mặt và quỹ đạo của vệ tinh nhân tạo, hợp tác với Trung tâm Quốc gia Điều khiển và Thử nghiệm Phương tiện Vũ trụ; có hai điểm quan sát.",
+       "url": "https://www.uzhnu.edu.ua",
+       "tags": [
+        "exoplanets_planetary"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Vitaliy Yepishev",
+          "role": "Trưởng phòng thí nghiệm (theo bài phỏng vấn 2016)",
+          "url": "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+         },
+         {
+          "name": "Victor I. Kudak",
+          "role": "Chủ nhiệm đề tài xác định hướng vật thể vũ trụ (2020)",
+          "url": "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "UKR",
+ "checked": "2026-11-22",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (Kyiv, Kharkiv, Lviv, Odesa, Mykolaiv).",
+ "listSource": "https://www.mao.kiev.ua/index.php/en/observatory/staffitem"
+}

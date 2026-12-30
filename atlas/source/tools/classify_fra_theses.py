@@ -31,7 +31,7 @@ DEFAULT_OUT = (
 )
 
 FIELD_TXT = {
-    "astro": os.path.join(SOURCE_DIR, "countries", "FRA", "institutes.txt"),
+    "astro": os.path.join(SOURCE_DIR, "fields", "astro", "countries", "FRA", "institutes.txt"),
     "rs": os.path.join(SOURCE_DIR, "fields", "rs", "countries", "FRA", "institutes.txt"),
     "sat": os.path.join(SOURCE_DIR, "fields", "sat", "countries", "FRA", "institutes.txt"),
 }

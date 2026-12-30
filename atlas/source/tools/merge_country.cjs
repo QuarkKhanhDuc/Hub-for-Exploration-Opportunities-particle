@@ -1,5 +1,6 @@
 /**
- * Build countries/<ISO3>.json from compact DSL files in countries/<ISO3>/*.txt.
+ * Build <root>/<ISO3>.json from compact DSL files in <root>/<ISO3>/*.txt.
+ * Default root: fields/astro/countries (all 5 fields share fields/<field>/countries/).
  * Usage: node tools/merge_country.cjs [rootDir] [ISO3 ...]
  */
 const fs = require('fs');
@@ -17,14 +18,14 @@ const ROLE = {
   SV: 'Sinh viên',
   GD: 'Giám đốc',
   TN: 'Trưởng nhóm nghiên cứu',
-  EM: 'Danh dự (emeritus)',
+  EM: 'Danh dự',
   KM: 'Khách mời',
   LK: 'Thành viên liên kết',
   TL: 'Trợ lý nghiên cứu',
   NH: 'Đã nghỉ hưu',
   TBP: 'Trưởng bộ phận',
   PGS: 'Phó giáo sư',
-  TrGS: 'Trợ lý giáo sư (assistant professor)',
+  TrGS: 'Trợ lý giáo sư',
   GV: 'Giảng viên',
 };
 
@@ -40,8 +41,25 @@ function parseCountryFolder(folder) {
   for (const f of files) {
     let inst = null;
     let unit = null;
+    let netKey = null;
+    let net = null;
     const closeUnit = () => {
-      if (unit !== null) inst._units.push(unit);
+      if (unit !== null) {
+        inst._units.push(unit);
+        unit = null;
+      }
+    };
+    const closeBlock = () => {
+      if (inst && typeof inst === 'object') {
+        closeUnit();
+        insts.push(inst);
+        inst = null;
+      }
+      if (net !== null) {
+        country.networks[netKey] = net;
+        netKey = null;
+        net = null;
+      }
     };
     const lines = fs.readFileSync(f, 'utf8').split(/\r?\n/);
     for (let i = 0; i < lines.length; i++) {
@@ -49,6 +67,7 @@ function parseCountryFolder(folder) {
       if (!line.trim() || line.startsWith('//')) continue;
       const where = `${path.basename(f)}:${i + 1}`;
       if (line.startsWith('@country ')) {
+        closeBlock();
         country.country = line.slice(9).trim();
         inst = 'COUNTRY';
         continue;
@@ -63,11 +82,15 @@ function parseCountryFolder(folder) {
         cities.set(parts[0], c);
         continue;
       }
+      if (line.startsWith('@net ')) {
+        closeBlock();
+        netKey = line.slice(5).trim();
+        net = { name: '', kind: '', topics: '', url: '' };
+        inst = 'NET';
+        continue;
+      }
       if (line.startsWith('@inst ')) {
-        if (inst && typeof inst === 'object') {
-          closeUnit();
-          insts.push(inst);
-        }
+        closeBlock();
         inst = { name: line.slice(6).trim(), _units: [], structure: '', structureUrl: '', scope: '' };
         unit = null;
         continue;
@@ -89,6 +112,16 @@ function parseCountryFolder(folder) {
         country[k] = k === 'pin' ? parseInt(v, 10) : v;
         continue;
       }
+      if (inst === 'NET') {
+        if (k === 'additionalSources') {
+          net.additionalSources = v.split(' ; ').map(s => s.trim()).filter(Boolean);
+        } else if (k === 'tags') {
+          net.tags = v.split(';').map(s => s.trim()).filter(Boolean);
+        } else {
+          net[k] = v;
+        }
+        continue;
+      }
       if (inst === null) {
         throw new Error(`${where}: key outside block`);
       }
@@ -98,8 +131,12 @@ function parseCountryFolder(folder) {
       }
       if (['kind', 'parent', 'topics', 'url', 'note', 'location'].includes(k)) {
         unit.u[k] = v;
+      } else if (k === 'additionalSources') {
+        unit.u.additionalSources = v.split(' ; ').map(s => s.trim()).filter(Boolean);
       } else if (k === 'src') {
         unit.src = v.split(' ; ').map(s => s.trim()).filter(Boolean);
+      } else if (k === 'tags') {
+        unit.u.tags = v.split(';').map(s => s.trim()).filter(Boolean);
       } else if (k === 'pp' || k === 'xx') {
         const pipeIdx = v.indexOf('|');
         const role = (pipeIdx >= 0 ? v.slice(0, pipeIdx) : v).trim();
@@ -124,10 +161,7 @@ function parseCountryFolder(folder) {
         throw new Error(`${where}: unknown key ${k}`);
       }
     }
-    if (inst && typeof inst === 'object') {
-      closeUnit();
-      insts.push(inst);
-    }
+    closeBlock();
   }
 
   const checked = country.checked || '';
@@ -136,6 +170,13 @@ function parseCountryFolder(folder) {
     delete inst.city;
     if (!cities.has(cid)) {
       throw new Error(`${inst.name}: unknown city ${cid}`);
+    }
+    const instNets = inst.networks ? inst.networks.split(';').map(s => s.trim()).filter(Boolean) : [];
+    delete inst.networks;
+    for (const nk of instNets) {
+      if (!(nk in country.networks)) {
+        throw new Error(`${inst.name}: unknown network ${nk}`);
+      }
     }
     const units = [];
     const rawUnits = inst._units;
@@ -167,7 +208,7 @@ function parseCountryFolder(folder) {
     }
     const out = {
       name: inst.name,
-      type: inst.type || 'institute',
+      type: inst.type === 'university' ? 'university' : 'institute',
       research: inst.research || '',
       url: inst.url || '',
       coverage: inst.coverage || 'full',
@@ -175,7 +216,7 @@ function parseCountryFolder(folder) {
       structureUrl: inst.structureUrl || (units.length ? units[0].url : (inst.url || '')),
       scopeNote: inst.scope,
       units,
-      networks: [],
+      networks: instNets,
     };
     if (inst.note) out.note = inst.note;
     cities.get(cid).institutions.push(out);
@@ -186,7 +227,7 @@ function parseCountryFolder(folder) {
 }
 
 if (require.main === module) {
-  const root = process.argv[2] || 'countries';
+  const root = process.argv[2] || path.join('fields', 'astro', 'countries');
   const filterCodes = process.argv.slice(3);
   const dirs = fs.readdirSync(root, { withFileTypes: true })
     .filter(d => d.isDirectory())

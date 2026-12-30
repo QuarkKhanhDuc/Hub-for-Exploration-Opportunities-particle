@@ -1,0 +1,143 @@
+// Wave 8 sequential US state-by-state astro sweep (2026-12-30): TX, UT, VA, VT, WA, WI, WV, WY
+
+@city commerce_tx | Commerce (TX) | -95.90, 33.25
+@city richmond_va | Richmond (VA) | -77.44, 37.54
+@city huntington_wv | Huntington (WV) | -82.45, 38.42
+
+@inst NASA Johnson Space Center — Astromaterials Research and Exploration Science (ARES)
+city: houston
+type: government
+url: https://ares.jsc.nasa.gov/people/
+research: Khoa học hành tinh, vật liệu vũ trụ, địa chất và địa hóa học Mặt Trăng–Sao Hỏa, thiên thạch, thiên thể nhỏ (tiểu hành tinh, sao chổi), bụi vũ trụ và hóa học vũ trụ đồng vị.
+coverage: full
+structure: Phòng Nghiên cứu Vật liệu vũ trụ và Khoa học Thám hiểm (ARES) tại Trung tâm Vũ trụ Johnson của NASA, Houston (TX).
+structureUrl: https://ares.jsc.nasa.gov/people/
+scope: Đã rà soát toàn bộ danh bạ chính thức ares.jsc.nasa.gov/people/ (30/12/2026): chỉ giữ các nhà khoa học nghiên cứu hành tinh, vật liệu vũ trụ, Mặt Trăng, Sao Hỏa, thiên thể nhỏ và hóa học vũ trụ (đã loại kỹ thuật viên, chuyên viên bảo quản mẫu thuần túy, kỹ sư ảnh bệ phóng ISS, chuyên gia mảnh vỡ quỹ đạo và nhân sự hành chính).
+
+#unit Planetary Science & Astromaterials Research
+kind: Phòng nghiên cứu
+parent: NASA Johnson Space Center (ARES)
+topics: Khoa học hành tinh, địa chất Sao Hỏa và Mặt Trăng, thiên thạch, tiểu hành tinh và sao chổi, vật liệu vũ trụ và hóa học vũ trụ đồng vị.
+url: https://ares.jsc.nasa.gov/people/
+src: https://ares.jsc.nasa.gov/people/
+tags: exoplanets_planetary
+p: Paul Abell | NCV | https://ares.jsc.nasa.gov/people/bios/paul-a-abell/
+p: Brendan Anzures | NCV | https://ares.jsc.nasa.gov/people/bios/brendan-a-anzures/
+p: Doug Archer | NCV | https://ares.jsc.nasa.gov/people/
+p: Eve L. Berger | GD | https://ares.jsc.nasa.gov/people/bios/eve-l-berger/
+p: Jeff Berger | NCV | https://ares.jsc.nasa.gov/people/
+p: Jeremy Boyce | NCV | https://ares.jsc.nasa.gov/people/bios/jeremy-w-boyce/
+p: Andrew Britton | NCV | https://ares.jsc.nasa.gov/people/bios/andrew-w-britton/
+p: Patrick Casbeer | NCV | https://ares.jsc.nasa.gov/people/
+p: Joanna Clark | NCV | https://ares.jsc.nasa.gov/people/bios/joanna-v-clark/
+p: Brittany Cymes | NCV | https://ares.jsc.nasa.gov/people/
+p: Hunter Danque | NCV | https://ares.jsc.nasa.gov/people/bios/hunter-a-danque/
+p: Jemma Davidson | GD | https://ares.jsc.nasa.gov/people/bios/jemma-davidson/
+p: Jannatul Ferdous | NCV | https://ares.jsc.nasa.gov/people/bios/jannatul-ferdous/
+p: Angela Garcia | NCV | https://ares.jsc.nasa.gov/people/bios/angela-h-garcia/
+p: Jennifer Gorce | NCV | https://ares.jsc.nasa.gov/people/
+p: Trevor Graff | NCV | https://ares.jsc.nasa.gov/people/bios/trevor-g-graff/
+p: Jangmi Han | NCV | https://ares.jsc.nasa.gov/people/
+p: Justin Hayles | NCV | https://ares.jsc.nasa.gov/people/bios/justin-a-hayles/
+p: Lindsay Keller | NCV | https://ares.jsc.nasa.gov/people/bios/lindsay-p-keller/
+p: Bum Soo Kim | NCV | https://ares.jsc.nasa.gov/people/bios/bumsoo-kim/
+p: Rostislav Kovtun | NCV | https://ares.jsc.nasa.gov/people/
+p: Samuel Lawrence | NCV | https://ares.jsc.nasa.gov/people/bios/samuel-j-lawrence/
+p: Susan Lederer | NCV | https://ares.jsc.nasa.gov/people/bios/susan-m-lederer/
+p: Carina Lee | NCV | https://ares.jsc.nasa.gov/people/
+p: Jon Lima-Zaloumis | NCV | https://ares.jsc.nasa.gov/people/bios/jonathan-zaloumis/
+p: Nicole Lunning | NCV | https://ares.jsc.nasa.gov/people/bios/nicole-g-lunning/
+p: Francis McCubbin | NCV | https://ares.jsc.nasa.gov/people/bios/francis-m-mccubbin/
+p: Richard Morris | NCV | https://ares.jsc.nasa.gov/people/bios/richard-v-morris/
+p: Megan Mouser | NCV | https://ares.jsc.nasa.gov/people/bios/megan-d-mouser/
+p: Ann Nguyen | NCV | https://ares.jsc.nasa.gov/people/bios/lan-anh-n-nguyen/
+p: Paul Niles | NCV | https://ares.jsc.nasa.gov/people/bios/paul-b-niles/
+p: Silas Ralston | NCV | https://ares.jsc.nasa.gov/people/bios/silas-ralston/
+p: Aaron Regberg | NCV | https://ares.jsc.nasa.gov/people/bios/aaron-b-regberg/
+p: Devin Schrader | NCV | https://ares.jsc.nasa.gov/people/bios/devin-l-schrader/
+p: Jacob Setera | NCV | https://ares.jsc.nasa.gov/people/bios/jacob-b-setera/
+p: Kei Shimizu | NCV | https://ares.jsc.nasa.gov/people/bios/kei-shimizu/
+p: Justin Simon | NCV | https://ares.jsc.nasa.gov/people/bios/justin-i-simon/
+p: Sarah Simpson | NCV | https://ares.jsc.nasa.gov/people/bios/sarah-l-simpson/
+p: Valerie Tu | NCV | https://ares.jsc.nasa.gov/people/bios/valerie-m-tu/
+p: Ryan Zeigler | NCV | https://ares.jsc.nasa.gov/people/bios/ryan-a-zeigler/
+p: Michael Zolensky | NCV | https://ares.jsc.nasa.gov/people/bios/michael-e-zolensky/
+
+@inst East Texas A&M University — Department of Physics and Astronomy
+city: commerce_tx
+type: university
+url: https://www.etamu.edu/people/matt-wood/
+research: Vật lý thiên văn sao và thủy động lực học vật lý thiên văn.
+coverage: partial
+structure: Khoa Vật lý & Thiên văn, East Texas A&M University (trước đây là Texas A&M University–Commerce).
+structureUrl: https://www.etamu.edu/people/matt-wood/
+scope: Mới xác minh trực tiếp hồ sơ Regents Professor Matt Wood (HTTP 200 ngày 30/12/2026); các URL giảng viên khác trong kết quả tìm kiếm trả 404 nên đánh dấu partial.
+
+#unit Astronomy & Astrophysics Faculty
+kind: Nhóm giảng viên
+parent: East Texas A&M University
+topics: Vật lý thiên văn sao, thủy động lực học vật lý thiên văn và thiên văn học.
+url: https://www.etamu.edu/people/matt-wood/
+src: https://www.etamu.edu/people/matt-wood/
+tags: stars_ism
+p: Matt Wood | GS | https://www.etamu.edu/people/matt-wood/
+
+@inst University of Richmond — Department of Physics (Astrophysics & Cosmology)
+city: richmond_va
+type: university
+url: https://physics.richmond.edu/faculty/index.html
+research: Vũ trụ học Big Bang (lý thuyết và phân tích dữ liệu), vật lý thiên văn đa bước sóng, khảo sát bầu trời lớn và nền vô tuyến khuếch tán.
+coverage: full
+structure: Khoa Vật lý, Trường Nghệ thuật và Khoa học, Đại học Richmond.
+structureUrl: https://physics.richmond.edu/faculty/index.html
+scope: Đã rà soát toàn bộ danh bạ faculty/index.html (30/12/2026); chỉ giữ giảng viên và hậu tiến sĩ mảng vũ trụ học và vật lý thiên văn (loại vật lý chất rắn/hạt nhân/y sinh).
+
+#unit Astrophysics & Cosmology Group
+kind: Nhóm nghiên cứu
+parent: University of Richmond
+topics: Vũ trụ học Big Bang, thiên văn đa bước sóng, nền vô tuyến khuếch tán và khoa học dữ liệu khảo sát bầu trời lớn.
+url: https://physics.richmond.edu/faculty/index.html
+src: https://physics.richmond.edu/faculty/index.html
+tags: cosmology; galaxies
+p: Emory F. Bunn | GS | https://physics.richmond.edu/faculty/index.html
+p: Jack Singal | GS | https://physics.richmond.edu/faculty/index.html
+p: Akshatha Vydula | PD | https://physics.richmond.edu/faculty/index.html
+
+@inst Virginia Commonwealth University (VCU) — Department of Physics
+city: richmond_va
+type: university
+url: https://physics.vcu.edu/people/faculty/
+research: Lỗ đen siêu khối lượng, tiến hóa thiên hà, thuyết tương đối rộng và vũ trụ học.
+coverage: full
+structure: Khoa Vật lý, Đại học Virginia Commonwealth.
+structureUrl: https://physics.vcu.edu/people/faculty/
+scope: Đã rà soát toàn bộ danh bạ faculty (30/12/2026); chỉ giữ giảng viên mảng lỗ đen siêu khối lượng, tiến hóa thiên hà, thuyết tương đối rộng và vũ trụ học.
+
+#unit Astrophysics, Relativity & Cosmology Faculty
+kind: Nhóm giảng viên
+parent: Virginia Commonwealth University
+topics: Lỗ đen siêu khối lượng, tiến hóa thiên hà, thuyết tương đối rộng và vũ trụ học.
+url: https://physics.vcu.edu/people/faculty/
+src: https://physics.vcu.edu/people/faculty/
+tags: cosmology; galaxies; high_energy_gw
+p: Robert H. Gowdy | PGS | https://physics.vcu.edu/people/faculty/
+p: Jonathan Cohn | GV | https://physics.vcu.edu/people/faculty/
+
+@inst Marshall University — Department of Physics (Gravitational Waves Astrophysics)
+city: huntington_wv
+type: university
+url: https://www.marshall.edu/physics/faculty-staff/
+research: Lỗ đen, sao neutron và vật lý thiên văn sóng hấp dẫn.
+coverage: full
+structure: Khoa Vật lý, Đại học Marshall.
+structureUrl: https://www.marshall.edu/physics/faculty-staff/
+scope: Đã rà soát toàn bộ danh bạ faculty-staff (30/12/2026); chỉ giữ giảng viên mảng lỗ đen, sao neutron và sóng hấp dẫn (loại pin mặt trời màng mỏng và vật lý chất rắn).
+
+#unit Gravitational Waves & Compact Objects
+kind: Nhóm giảng viên
+parent: Marshall University
+topics: Lỗ đen, sao neutron và vật lý thiên văn sóng hấp dẫn.
+url: https://www.marshall.edu/physics/faculty-staff/
+src: https://www.marshall.edu/physics/faculty-staff/
+tags: high_energy_gw
+p: Maria C. Babiuc Hamilton | GS | https://www.marshall.edu/physics/faculty-staff/

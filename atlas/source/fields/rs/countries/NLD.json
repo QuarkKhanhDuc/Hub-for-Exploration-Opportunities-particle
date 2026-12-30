@@ -2432,6 +2432,247 @@
         "note": "",
         "checked": "2026-12-06"
        }
+      },
+      {
+       "name": "RDSW Satellite Observations Researchers",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Thành phần khí quyển từ vệ tinh, Doppler wind lidar và thời tiết không gian.",
+       "url": "https://www.knmi.nl/research/satellite-observations/persons",
+       "tags": [
+        "atmos_climate_eo",
+        "optical_hyperspectral"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Nikos Benas",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/nikos-benas"
+         },
+         {
+          "name": "Rianne Giesen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/rianne-giesen"
+         },
+         {
+          "name": "Mirna van Hoek",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/mirna-van-hoek"
+         },
+         {
+          "name": "Jos de Laat",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/jos-de-laat"
+         },
+         {
+          "name": "Zhen Li",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/zhen-li"
+         },
+         {
+          "name": "Bas Mijling",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/bas-mijling"
+         },
+         {
+          "name": "Deborah C Stein Zweers",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/deborah-c-stein-zweers"
+         },
+         {
+          "name": "Ad Stoffelen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/ad-stoffelen"
+         },
+         {
+          "name": "Pepijn Veefkind",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/pepijn-veefkind"
+         },
+         {
+          "name": "Anton Verhoef",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/satellite-observations/persons/anton-verhoef"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.knmi.nl/research/satellite-observations/persons"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leiden",
+   "city": "Leiden",
+   "coordinates": [
+    4.49,
+    52.16
+   ],
+   "institutions": [
+    {
+     "name": "SRON — Earth Science Group (TROPOMI / SPEXone / CO2M)",
+     "type": "institute",
+     "research": "Viễn thám vệ tinh khí nhà kính (methane/CO2 qua TROPOMI/TANGO), sol khí & mây (SPEXone/PACE) và thuật toán RemoTeC.",
+     "url": "https://www.sron.nl/",
+     "coverage": "full",
+     "structure": "Chương trình Quan sát Trái Đất, Viện Nghiên cứu Vũ trụ Hà Lan (SRON), Leiden.",
+     "structureUrl": "https://www.sron.nl/",
+     "scopeNote": "Các nhà khoa học chủ chốt xác thực trên sron.nl (TROPOMI, SPEXone, TANGO).",
+     "units": [
+      {
+       "name": "Earth Science & Instrument Science Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Khí nhà kính TROPOMI/CO2M, sol khí SPEXone và hiệu chuẩn cảm biến vệ tinh.",
+       "url": "https://www.sron.nl/",
+       "tags": [
+        "atmos_climate_eo",
+        "optical_hyperspectral"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Aaldert van Amerongen",
+          "role": "Giám đốc",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Ilse Aben",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Otto Hasekamp",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Jochen Landgraf",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Bastiaan van Diedenhoven",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Ana Isabel Lopez Noreña",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Andrew Barr",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Richard van Hees",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/"
+         },
+         {
+          "name": "Jeroen Rietjens",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sron.nl/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Earth Science Group Scientists",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám vệ tinh khí nhà kính (CH4/CO2), sol khí và mô hình khí quyển.",
+       "url": "https://www.sron.nl/pijlers/onze-mensen/",
+       "tags": [
+        "atmos_climate_eo",
+        "optical_hyperspectral"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Babak Jahani",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Bram Maasakkers",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Fiona Lippert",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/fiona-lippert/"
+         },
+         {
+          "name": "Hailing Jia",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Hélène Peiro",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Piyushkumar Patel",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Pratik Rao",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Soumyajit Mandal",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Theo Huegens",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Tobias Borsdorff",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Xin Zhang",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/"
+         },
+         {
+          "name": "Yusuf Bhatti",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sron.nl/pijlers/onze-mensen/yusuf-bhatti/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sron.nl/pijlers/onze-mensen/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
       }
      ],
      "networks": []

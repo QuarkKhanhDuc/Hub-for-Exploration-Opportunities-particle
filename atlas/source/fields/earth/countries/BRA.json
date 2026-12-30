@@ -1,6 +1,524 @@
 {
  "cities": [
   {
+   "id": "saojosedoscampos",
+   "city": "São José dos Campos",
+   "coordinates": [
+    -45.89,
+    -23.22
+   ],
+   "institutions": [
+    {
+     "name": "Instituto Nacional de Pesquisas Espaciais (INPE)",
+     "type": "institute",
+     "research": "Động lực khí quyển, dự báo thời tiết, mô hình khí hậu và tương tác khí quyển–đại dương. Khí hậu, chu trình carbon, sử dụng đất và mô hình hệ Trái Đất. Địa từ, tầng điện ly, tương tác Mặt Trời–Trái Đất và thời tiết không gian.",
+     "url": "https://www.gov.br/inpe/pt-br",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/met/docentes",
+     "scopeNote": "Đã rà toàn bộ danh bạ giảng viên Meteorologia, Ciência do Sistema Terrestre và Geofísica Espacial. Các hồ sơ xuất hiện ở hai chương trình được gộp và ghi cả hai vai trò. Còn rà các nhóm và xác minh tình trạng hiện tại của học viên.",
+     "units": [
+      {
+       "name": "Meteorologia",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Động lực khí quyển, dự báo thời tiết, mô hình khí hậu và tương tác khí quyển–đại dương.",
+       "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/met/docentes",
+       "researchers": {
+        "people": [
+         {
+          "name": "Caio Augusto dos Santos Coelho",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/4978912302419377"
+         },
+         {
+          "name": "Chou Sin Chan",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/4336175279058172"
+         },
+         {
+          "name": "Dirceu Luis Herdies",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/3752951275341381"
+         },
+         {
+          "name": "Eder Paulo Vendrasco",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1368307471620569"
+         },
+         {
+          "name": "Enver Manuel Amador Ramirez Gutierrez",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1421714746609156"
+         },
+         {
+          "name": "Gilberto Fernando Fisch",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/0331228247415761"
+         },
+         {
+          "name": "José Antonio Marengo Orsini",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/5719239270509869"
+         },
+         {
+          "name": "Luciano Ponzi Pezzi",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/9168878830863753"
+         },
+         {
+          "name": "Luiz Fernando Sapucci",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/8285827971934692"
+         },
+         {
+          "name": "Manoel Alonso Gan",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/3214369697732376"
+         },
+         {
+          "name": "Marcos Longo",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/5414021123677904"
+         },
+         {
+          "name": "Natalia Rudorff Oliveira",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1897184045031108"
+         },
+         {
+          "name": "Paulo Nobre",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/6041333024387123"
+         },
+         {
+          "name": "Paulo Yoshio Kubota",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1078442022852928"
+         },
+         {
+          "name": "Renato Galante Negri",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1938964222771319"
+         },
+         {
+          "name": "Ronald Buss de Souza",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/0537824080913130"
+         },
+         {
+          "name": "Saulo Ribeiro de Freitas",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/9873289111461387"
+         },
+         {
+          "name": "Silvio Nilo Figueroa Rivero",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/2594483134828388"
+         },
+         {
+          "name": "Simone Marilene Sievert da Costa Coelho",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/2921337850760630"
+         },
+         {
+          "name": "Thiago Souza Biscaro",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/4731526564386622"
+         },
+         {
+          "name": "Jose Paulo Bonatti",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "http://lattes.cnpq.br/3313228698942279"
+         },
+         {
+          "name": "Karla Maria Longo de Freitas",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "http://lattes.cnpq.br/9945965136609657"
+         },
+         {
+          "name": "Luis Gustavo Goncalves de Goncalves",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "http://lattes.cnpq.br/6072354470541631"
+         },
+         {
+          "name": "Nelson Jesuz Ferreira",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "http://lattes.cnpq.br/4115926760183892"
+         },
+         {
+          "name": "Juan Carlos Ceballos",
+          "role": "Danh dự (emeritus)",
+          "url": "http://lattes.cnpq.br/4659632019021363"
+         }
+        ],
+        "external": [
+         {
+          "name": "Marcelo Enrique Seluchi",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài CEMADEN",
+          "url": "http://lattes.cnpq.br/4809059416256700"
+         }
+        ],
+        "sources": [
+         "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/met/docentes"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Ciência do Sistema Terrestre",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Khí hậu, chu trình carbon, sử dụng đất và mô hình hệ Trái Đất.",
+       "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes",
+       "note": "Carlos Afonso Nobre là nhà nghiên cứu danh dự và Gilvan Sampaio de Oliveira là giảng viên cộng tác theo danh bạ Meteorologia.",
+       "researchers": {
+        "people": [
+         {
+          "name": "André Rodrigues Gonçalves",
+          "role": "Giảng viên phụ trách chương trình (Coordenador)",
+          "url": "http://lattes.cnpq.br/0304036440634904"
+         },
+         {
+          "name": "Ana Paula Dutra de Aguiar",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Angélica Giarolla",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Carlos Afonso Nobre",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/1608252203113404"
+         },
+         {
+          "name": "Celso von Randow",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Daniel Andrés Rodriguez",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Ênio Bueno Pereira",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Gilberto Câmara",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "http://lattes.cnpq.br/0333390666972274"
+         },
+         {
+          "name": "Gilvan Sampaio de Oliveira",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Gustavo Felipe Balué Arcoverde",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Javier Tomasella",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Jean Pierre Henry Balbaud Ometto",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Laura de Simone Borma",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Lincoln Muniz Alves",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Luciana Vanni Gatti",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Manoel Ferreira Cardoso",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Myanna Hvid Lahsen",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Pedro Ribeiro de Andrade Neto",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Plínio Carlos Alvalá",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Regina Célia dos Santos Alvalá",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Victor Marchezini",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Antonio Donato Nobre",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         },
+         {
+          "name": "Evandro Albiach Branco",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "http://lattes.cnpq.br/7492853195439690"
+         },
+         {
+          "name": "Luz Adriana Cuartas Pineda",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/cst/docentes"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Geofísica Espacial",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Địa từ, tầng điện ly, tương tác Mặt Trời–Trái Đất và thời tiết không gian.",
+       "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente",
+       "note": "Kleber Pinheiro Naccarato cũng là giảng viên cộng tác của Ciência do Sistema Terrestre.",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Alvares Pimenta",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Alisson Dal Lago",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Ângela Machado dos Santos",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Antonio Lopes Padilha",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Clezio Marcos de Nardin",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Cristiano Max Wrasse",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Delano Gobbi",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Diego Barros Silva",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Eliah Fernanda de Maria de São Sabbas Tavares",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Esfhan Alam Kherani",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Eurico Rodrigues de Paula",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Ezequiel Echer",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Fabio Becker Guedes",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Hisao Takahashi",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Inez Staciarini Batista",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Jonas Rodrigues de Souza",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Juliano Moro",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Kleber Pinheiro Naccarato",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Laysa Cristina Araujo Resende Chagas",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Lígia Alves da Silva",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Livia Ribeiro Alves",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Luis Eduardo Antunes Vieira",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Marcelo Magalhaes Fares Saba",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Marlos Rockenbach da Silva",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Odim Mendes Júnior",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Paulo Prado Batista",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Paulo Ricardo Jauer",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Prosper Kwamla Nyassor",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Sony Su Chen",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Vânia Fátima Andrioli",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Andrea Cristina Lima dos Santos Matos",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Ivan Jelinek Kantor",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Jean Carlo Santos",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "José Paulo Marchezi",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Hadassa Raquel Peixoto Jácome",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Severino Luiz Guimaraes Dutra",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         },
+         {
+          "name": "Walter Demetrio Gonzalez Alarcon",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         }
+        ],
+        "external": [
+         {
+          "name": "Erico Luiz Rempel",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài ITA",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+         }
+        ],
+        "sources": [
+         "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/corpo-docente"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "saopaulo",
    "city": "São Paulo",
    "coordinates": [
@@ -227,6 +745,161 @@
         "external": [],
         "sources": [
          "https://www.iag.usp.br/institucional/equipe/corpo-docente/ciencias-atmosfericas"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rio",
+   "city": "Rio de Janeiro",
+   "coordinates": [
+    -43.22,
+    -22.9
+   ],
+   "institutions": [
+    {
+     "name": "Observatório Nacional (ON) — Geophysics",
+     "type": "institute",
+     "research": "Địa chấn, địa từ, cổ từ, thạch vật lý, địa nhiệt và phương pháp địa vật lý tính toán.",
+     "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-geofisica/corpo-docente",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-geofisica/corpo-docente",
+     "scopeNote": "Đủ 22 giảng viên thường trực và 1 giảng viên cộng tác theo danh bạ tháng 12/2026. Còn rà nghiên cứu viên, sau tiến sĩ và nghiên cứu sinh ngoài danh bạ giảng dạy.",
+     "units": [
+      {
+       "name": "Programa de Pós-Graduação em Geofísica",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chấn, địa từ, cổ từ, thạch vật lý, địa nhiệt và phương pháp địa vật lý tính toán.",
+       "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-geofisica/corpo-docente",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andre Alves de Souza",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=59"
+         },
+         {
+          "name": "André Luis Albuquerque dos Reis",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=57"
+         },
+         {
+          "name": "Andrés Reinaldo Rodriguez Papa",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=2"
+         },
+         {
+          "name": "Artur Santos Benevides",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=56"
+         },
+         {
+          "name": "Bruno dos Santos Silva",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=53"
+         },
+         {
+          "name": "Daniel Ribeiro Franco",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=4"
+         },
+         {
+          "name": "Douglas Santos Rodrigues Ferreira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=44"
+         },
+         {
+          "name": "Edwin Leonardo Camacho Linares",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=69"
+         },
+         {
+          "name": "Emanuele Francesco La Terra",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=5"
+         },
+         {
+          "name": "Fábio Pinto Vieira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=7"
+         },
+         {
+          "name": "Gabriel Brando Soares",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=65"
+         },
+         {
+          "name": "Gilberto da Silva Leite Neto",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=58"
+         },
+         {
+          "name": "Giovanni Chaves Stael",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=15"
+         },
+         {
+          "name": "José Alejandro Moreno Alfonzo",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=60"
+         },
+         {
+          "name": "Juarez Lourenço",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=16"
+         },
+         {
+          "name": "Leandro Di Bartolo",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=9"
+         },
+         {
+          "name": "Luiz Carlos de Carvalho Benyosef",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=10"
+         },
+         {
+          "name": "Plínio Francisco Jaqueto",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=54"
+         },
+         {
+          "name": "Sergio Luiz Fontes",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=11"
+         },
+         {
+          "name": "Silvia Lorena Bejarano Bermudez",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=66"
+         },
+         {
+          "name": "Valéria Cristina Ferreira Barbosa",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=12"
+         },
+         {
+          "name": "Vanderlei Coelho de Oliveira Jr.",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=14"
+         },
+         {
+          "name": "André Wiermann",
+          "role": "Giảng viên cộng tác (Collaborating Faculty)",
+          "url": "https://sipos.on.br/geofisica/frontend/docentes/index.php?idd=1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-geofisica/corpo-docente"
         ],
         "note": "",
         "checked": "2026-12-28"

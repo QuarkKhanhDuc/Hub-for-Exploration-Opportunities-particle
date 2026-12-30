@@ -1,0 +1,73 @@
+@city belgrade | Belgrade | 20.4489, 44.7866
+@city novisad | Novi Sad | 19.85, 45.25
+
+@inst Astronomical Observatory of Belgrade (AOB)
+city: belgrade
+type: institute
+url: https://www.aob.rs/
+research: Vật lý thiên văn sao và Mặt Trời, quang phổ thiên văn, thiên hà, vũ trụ học, sinh học vũ trụ, động lực học.
+coverage: partial
+structure: Viện nghiên cứu thiên văn quốc gia hàng đầu của Serbia (vận hành trạm quan sát Vidojevica)
+structureUrl: https://www.aob.rs/
+scope: 
+
+#unit Astronomical Observatory of Belgrade (Nhân sự chủ chốt)
+kind: Viện nghiên cứu quốc gia
+parent: Ministry of Science, Technological Development and Innovation of Serbia
+topics: Vật lý thiên văn sao và Mặt Trời, quang phổ thiên văn, thiên hà, vũ trụ học, sinh học vũ trụ, động lực học
+url: https://www.aob.rs/
+note: Trang danh bạ chi tiết trả 404 khi truy cập tự động; ghi nhận ban lãnh đạo và các nghiên cứu viên chủ chốt đã xác minh.
+tags: cosmology; galaxies; stars_ism; solar_space_physics; instrumentation_methods
+src: https://www.aob.rs/
+p: Luka Č. Popović | Giám đốc viện; Giáo sư | https://www.aob.rs/
+p: Milan S. Dimitrijević | Nghiên cứu viên cao cấp | https://www.aob.rs/
+p: Darko Jevremović | Nghiên cứu viên cao cấp | https://www.aob.rs/
+p: Predrag Jovanović | Nghiên cứu viên cao cấp | https://www.aob.rs/
+p: Milan Ćirković | Nghiên cứu viên cao cấp (Vũ trụ học, Sinh học vũ trụ) | https://www.aob.rs/
+p: Monika Jurković Malagurski | Nghiên cứu viên | https://www.aob.rs/
+p: Ana Lalović | Nghiên cứu viên | https://www.aob.rs/
+p: Ivana Milić Žitnik | Nghiên cứu viên | https://www.aob.rs/
+
+@inst University of Belgrade — Faculty of Mathematics (Department of Astronomy)
+city: belgrade
+type: institute
+url: https://astro.matf.bg.ac.rs/
+research: Thiên văn học, vật lý thiên văn, nhân thiên hà hoạt động (AGN), tàn tích siêu tân tinh, cơ học thiên thể.
+coverage: leaders
+structure: Khoa Thiên văn học thuộc Khoa Toán (ĐH Belgrade), đồng xuất bản Serbian Astronomical Journal
+structureUrl: https://astro.matf.bg.ac.rs/
+scope: 
+
+#unit Department of Astronomy
+kind: Khoa đào tạo & nghiên cứu
+parent: Faculty of Mathematics, University of Belgrade
+topics: Thiên văn học, vật lý thiên văn, nhân thiên hà hoạt động (AGN), tàn tích siêu tân tinh, cơ học thiên thể
+url: https://astro.matf.bg.ac.rs/
+note: Danh sách các giáo sư và giảng viên chủ chốt của Khoa Thiên văn MATF Belgrade.
+tags: galaxies; stars_ism; exoplanets_planetary; instrumentation_methods
+src: https://astro.matf.bg.ac.rs/
+p: Dragana Ilić | Giáo sư (AGN; Chủ tịch nhóm IAU OAE Serbia) | https://astro.matf.bg.ac.rs/
+p: Bojan Arbutina | Giáo sư (Tàn tích siêu tân tinh) | https://astro.matf.bg.ac.rs/
+p: Andjelka Kovačević | Giáo sư (Chủ tịch Ủy ban Thiên văn Quốc gia Serbia) | https://astro.matf.bg.ac.rs/
+p: Olga Atanacković | Giáo sư (Truyền bức xạ sao) | https://astro.matf.bg.ac.rs/
+p: Dušan Marčeta | Giáo sư (Cơ học thiên thể) | https://astro.matf.bg.ac.rs/
+p: Dušan Onić | Phó giáo sư / Tiến sĩ | https://astro.matf.bg.ac.rs/
+
+@inst University of Novi Sad — Department of Physics (Astronomy)
+city: novisad
+type: university
+url: https://www.df.uns.ac.rs
+research: Vật lý thiên văn, vũ trụ học.
+coverage: limited
+structure: 
+structureUrl: https://www.df.uns.ac.rs
+scope: Không tìm thấy nhóm thiên văn riêng; chỉ ghi người có vai trò liên quan trong nguồn.
+
+#unit Người được nêu tên
+kind: Nhóm nghiên cứu
+parent: University of Novi Sad
+topics: Khoa Vật lý (Khoa Khoa học tự nhiên) có chương trình Vật lý – Thiên văn và Vật lý thiên văn ở bậc cử nhân và thạc sĩ.
+url: https://www.df.uns.ac.rs
+tags: cosmology
+src: https://www.pmf.uns.ac.rs/en/about-us/management/vice-dean-science/
+p: Dušan Mrđa | Phó trưởng khoa phụ trách khoa học (vật lý hạt nhân); chủ tịch Hội Thiên văn ADNOS | https://www.pmf.uns.ac.rs/en/about-us/management/vice-dean-science/

@@ -1329,6 +1329,282 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "TU Delft — Space Engineering Sections (ASM, SI, SSE, Planetary Exploration)",
+     "type": "university",
+     "research": "Động lực học quỹ đạo, thiết bị không gian, hệ thống vệ tinh nhỏ, động cơ đẩy và thám hiểm hành tinh.",
+     "url": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering",
+     "coverage": "full",
+     "structure": "Khoa Kỹ thuật Vũ trụ (Space Engineering), Đại học Công nghệ Delft (TU Delft).",
+     "structureUrl": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering",
+     "scopeNote": "Trích xuất toàn bộ 4 ban (ASM, SI, SSE, PE) từ tudelft.nl (loại PhD, thư ký, kỹ thuật viên và trùng lặp với 14 người có sẵn).",
+     "units": [
+      {
+       "name": "Astrodynamics and Space Missions",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Astrodynamics and Space Missions",
+       "url": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/astrodynamics-and-space-missions/people",
+       "tags": [
+        "gnc_astrodynamics",
+        "smallsat_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Pieter Visser",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/p.n.a.m.visser/"
+         },
+         {
+          "name": "Onur Çelik",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/o.celik.1/"
+         },
+         {
+          "name": "Dominic Dirkx",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.dirkx/"
+         },
+         {
+          "name": "Steve Gehly",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/S.Gehly"
+         },
+         {
+          "name": "Jeannette Heiligers",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/m.j.heiligers/"
+         },
+         {
+          "name": "Lars Hinüber",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/l.hinuber/"
+         },
+         {
+          "name": "Jose van den IJssel",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/j.a.a.vandenijssel/"
+         },
+         {
+          "name": "Marco Manelli",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/m.manelli/"
+         },
+         {
+          "name": "Erwin Mooij",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/e.mooij/"
+         },
+         {
+          "name": "Marc Naeije",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/m.c.naeije/"
+         },
+         {
+          "name": "Ernst Schrama",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/e.j.o.schrama/"
+         },
+         {
+          "name": "Christian Siemes",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/c.siemes/"
+         },
+         {
+          "name": "Wim Simons",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/w.j.f.simons/"
+         },
+         {
+          "name": "João de Teixeira da Encarnacao",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/j.g.deteixeiradaencarnacao/"
+         },
+         {
+          "name": "Livio Carzana",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/l.carzana/"
+         },
+         {
+          "name": "Omar Diab",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/o.diab/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/astrodynamics-and-space-missions/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Space Instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Space Instrumentation",
+       "url": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/space-instrumentation/people",
+       "tags": [
+        "payloads_avionics",
+        "smallsat_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jérôme Loicq",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/j.j.d.loicq/"
+         },
+         {
+          "name": "Imran Khan",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/i.khan.1/"
+         },
+         {
+          "name": "Pierre Piron",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/p.piron/"
+         },
+         {
+          "name": "Rudolf Saathof",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/r.saathof/"
+         },
+         {
+          "name": "Bogdan Vasilescu",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/B.V.MR.vasilescu/"
+         },
+         {
+          "name": "Maximilian Pierzyna",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/m.pierzyna"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/space-instrumentation/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Planetary Exploration",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Planetary Exploration",
+       "url": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/planetary-exploration/people",
+       "tags": [
+        "space_env_ops",
+        "smallsat_systems"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Bert Vermeersen",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/l.l.a.vermeersen/"
+         },
+         {
+          "name": "Bernhard Brandl",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/B.r.brandl/"
+         },
+         {
+          "name": "Stéphanie Cazaux",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/s.m.cazaux"
+         },
+         {
+          "name": "Niels Ligterink",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/niels.ligterink/"
+         },
+         {
+          "name": "Sijme-Jan Paardekooper",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/s.paardekooper/"
+         },
+         {
+          "name": "Vidhya Pallichadath",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/v.pallichadath/"
+         },
+         {
+          "name": "Bart Root",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/b.c.root/"
+         },
+         {
+          "name": "Marc Rovira Navarro",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/m.roviranavarro/"
+         },
+         {
+          "name": "Edgar Steenstra",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/e.s.steenstra/"
+         },
+         {
+          "name": "Sebastiaan de Vet",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/s.j.devet/"
+         },
+         {
+          "name": "Bavo Vlyminckx",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/b.s.l.vlyminckx/"
+         },
+         {
+          "name": "Wouter van der Wal",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/w.vanderwal/"
+         },
+         {
+          "name": "Hossam Aly",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/h.a.aly/"
+         },
+         {
+          "name": "Valerio Filice",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/v.filice/"
+         },
+         {
+          "name": "Iaroslav Iakubivskyi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/i.iakubivskyi"
+         },
+         {
+          "name": "Franciele Kruczkiewicz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/f.kruczkiewicz"
+         },
+         {
+          "name": "Mojtaba Raouf",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/m.raouf/"
+         },
+         {
+          "name": "Zhen Yang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/z.yang.11/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/planetary-exploration/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },

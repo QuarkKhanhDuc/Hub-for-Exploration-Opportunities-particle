@@ -1,11 +1,12 @@
 'use strict';
 
 /**
- * Canonical 29-tag bilingual Topic Taxonomy aligned with community standards:
- * - astro (7): arXiv astro-ph + IAU divisions
- * - earth (7): EGU / AGU scientific sections
- * - rs    (8): IEEE GRSS / ISPRS / ESA EO
- * - sat   (7): NASA TX / ECSS engineering domains
+ * Canonical 35-tag bilingual Topic Taxonomy aligned with community standards:
+ * - astro    (7): arXiv astro-ph + IAU divisions
+ * - earth    (7): EGU / AGU scientific sections
+ * - rs       (8): IEEE GRSS / ISPRS / ESA EO
+ * - sat      (7): NASA TX / ECSS engineering domains
+ * - particle (6): arXiv HEP + PDG
  *
  * Matching notes:
  * - Raw text is checked with case-sensitive `rawRe` (e.g. /\bAI\b/) BEFORE
@@ -214,10 +215,95 @@ const TOPIC_TAXONOMY = {
       re: /\b(space environment|moi truong vu tru|radiation|buc xa|space weather|thoi tiet khong gian|plasma|ionospher\w*|magnetospher\w*|charging|surface charging|micro[- ]?meteoroid|micrometeoroid|atomic oxygen|contamination|outgassing|dosimetr\w*|shielding|che chan|operations|van hanh|ops|mission control|dieu khien nhiem vu|ground segment|phan doan mat dat|flight ops|sustainability|ben vung|policy|chinh sach|law|luat|governance|quan tri|economics|kinh te|safety|an toan|security|an ninh|cyber|an ninh mang|standards|tieu chuan|reliability|do tin cay|quality|chat luong|risk|rui ro|verification|validation|cleanroom|phong sach|test facility|space science|khoa hoc vu tru|earth observation|quan sat trai dat|remote sensing|vien tham|astrophys\w*|planetary|hanh tinh|spacecraft operations|raumfahrtbetrieb|weltraumrecht|droit spatial|politique spatiale)\b/,
     },
   ],
+  particle: [
+    {
+      id: 'collider_ew_higgs',
+      vi: 'Máy va chạm, Higgs & điện yếu',
+      en: 'Colliders, Higgs & Electroweak',
+      re: /\b(collider\w*|va cham|lhc\b|hl[- ]?lhc|atlas\b|cms\b|higgs|electroweak|dien yeu|top quark|w boson|z boson|fcc\b|ilc\b|clic\b|cepc\b|lep\b|tevatron|cdf\b|d0\b|dzero|faser|snd@lhc|totem|milliqan|moedal|energy frontier|mat tran nang luong|bsm\b|beyond the standard model|ngoai mo hinh chuan|supersymmetr\w*|susy\b|long[- ]lived particle|llp\b|exotic search|new physics|vat ly moi|hep[- ]?ex|experimental (high[- ]energy|particle) physics|thuc nghiem vat ly hat|vat ly hat thuc nghiem|high[- ]energy physics|vat ly nang luong cao)\b/,
+    },
+    {
+      id: 'flavour_precision',
+      vi: 'Vật lý vị (flavour), CP & đo chính xác',
+      en: 'Flavour, CP Violation & Precision',
+      re: /\b(flavour|flavor|lhcb|belle\b|belle ?ii|babar|bes ?iii|bes3|na62|koto|cp violation|vi pham cp|b[- ]physics|charm|kaon|muon g[- ]?2|g[- ]2\b|mu2e|mu3e|meg\b|meg ?ii|comet\b|edm\b|electric dipole|precision (measurement|physics|frontier)|do chinh xac|fundamental neutron|ultracold neutron|ucn\b|antimatter|phan vat chat|antihydrogen|alpha\b.*antimatter|aegis|base\b.*antiproton|asacusa|gbar|rare decay|phan ra hiem|lepton flavour|lfv\b|ckm\b|parity violation|qweak|moller|p2\b|muse\b|psi\b.*muon|trapped ion.*precision)\b/,
+    },
+    {
+      id: 'neutrino_astroparticle_dm',
+      vi: 'Neutrino, vật chất tối & hạt thiên văn',
+      en: 'Neutrinos, Dark Matter & Astroparticle',
+      re: /\b(neutrino\w*|dune\b|t2k\b|hyper[- ]?k\w*|super[- ]?k\w*|nova\b|sbnd|microboone|icarus|minerva|minos|juno\b|daya bay|kamland|borexino|sno\+|snolab|katrin|gerda|legend\b|cuore|nexo|exo[- ]?200|kamland[- ]?zen|double[- ]?beta|0nubb|coherent|prospect|stereo\b|sox\b|icecube|km3net|antares|baikal|dark matter|vat chat toi|xenon\w*|lz\b|lux[- ]?zeplin|pandax|darkside|deap|pico\b|cdms|supercdms|cresst|dama|edelweiss|admx|axion|madmax|iaxo|cast\b|alps\b|wimp|astroparticle|hat thien van|cosmic ray|tia vu tru|auger|cta\b|hess\b|magic\b|veritas|hawc|lhaaso|ams[- ]?02|dampe|fermi[- ]?lat|herd\b|gravitational wave|song hap dan|particle cosmology|vu tru hoc hat|early universe|baryogenesis|leptogenesis|dark sector|ldmx|ship\b|na64)\b/,
+    },
+    {
+      id: 'qcd_heavy_ion_nuclear',
+      vi: 'QCD, ion nặng & vật lý hạt nhân',
+      en: 'QCD, Heavy Ions & Nuclear Physics',
+      re: /\b(qcd\b|chromodynamics|sac dong hoc|hadron\w*|alice\b|heavy[- ]?ion|ion nang|quark[- ]?gluon|qgp\b|rhic\b|star\b|phenix|sphenix|fair\b|cbm\b|panda\b|gsi\b|nica\b|mpd\b|jlab|jefferson lab|clas12|hall [abcd]|eic\b|electron[- ]ion|compass\b|amber\b|na61|na60|hera\b|h1\b|zeus\b|lattice\b|mang luoi|frib\b|ganil|isolde|riken.*nuclear|nuclear physics|vat ly hat nhan|subatomic|ha nguyen tu|parton|pdf\b|nucleon|proton spin|meson|baryon|tetraquark|pentaquark|quarkonium|glueball|chiral|strong interaction|tuong tac manh|nucl[- ]?(ex|th))\b/,
+    },
+    {
+      id: 'theory_pheno_strings',
+      vi: 'Lý thuyết, hiện tượng luận & dây',
+      en: 'Theory, Phenomenology & Strings',
+      aiTag: true,
+      rawRe: /\b(TH|QFT|EFT|SMEFT|BSM|SUSY|CQUeST)\b/,
+      re: /\b(theor\w*|ly thuyet|phenomenolog\w*|hien tuong luan|qft\b|quantum field|truong luong tu|string\w*|ly thuyet day|holograph\w*|ads\/cft|quantum gravity|hap dan luong tu|amplitude\w*|bien do|effective field|eft\b|smeft|standard model|mo hinh chuan|hep[- ]?th|hep[- ]?ph|hep[- ]?lat|formal theory|mathematical physics|vat ly toan|conformal|bootstrap|gauge theory|ly thuyet chuan|feynman|perturbative|non[- ]?perturbative|soliton|instanton|black hole.*quantum|swampland|supergravity|sugra|brane|loop quantum|renormalization|chuan hoa|baryogenesis|inflation|axion.*theory|model building)\b/,
+    },
+    {
+      id: 'detectors_accelerators_comp',
+      vi: 'Detector, máy gia tốc & tính toán HEP',
+      en: 'Detectors, Accelerators & HEP Computing',
+      aiTag: true,
+      rawRe: /\b(AI|ML|FPGA|ASIC|TPC|SiPM|DAQ|HLT|LArTPC|SRF|RF|ITk|R&D)\b/,
+      re: /\b(detector\w*|dau do|may do|instrument\w*|thiet bi|accelerator\w*|may gia toc|beam physics|vat ly chum|beam dynamics|magnet\w*|nam cham|superconduct\w*|sieu dan|cryogen\w*|srf\b|wakefield|plasma accelerat\w*|cyclotron|synchrotron|linac|storage ring|muon collider|silicon|pixel|strip|calorimet\w*|nhiet luong ke|scintillat\w*|cherenkov|rich\b|tpc\b|time projection|liquid argon|gem\b|micromegas|rpc\b|mpgd|sipm|pmt\b|photodetector|readout|microelectronics|electronics|dien tu|trigger|kich hoat|daq\b|data acquisition|radiation[- ]hard|comput\w*|tinh toan|simulation|mo phong|monte carlo|geant4|pythia|madgraph|root\b|grid\b|wlcg|machine learning|hoc may|deep learning|artificial intelligence|quantum comput\w*|software|phan mem|reconstruction|tai tao|calibration|medical physics|hadron therapy|medical application)\b/,
+    },
+  ],
+};
+
+const TOPIC_KEYWORDS = {
+  // astro
+  cosmology: 'cosmology dark matter dark energy cmb inflation lensing euclid desi lsst early universe vu tru hoc vat chat toi nang luong toi',
+  galaxies: 'galaxy galaxies agn quasar blazar seyfert milky way extragalactic cluster starburst cgm igm thien ha chuan tinh cum thien ha',
+  stars_ism: 'star stars stellar ism interstellar nebula supernova astrochemistry dust star formation protoplanet sao moi truong lien sao hoa hoc thien van tinh van',
+  exoplanets_planetary: 'exoplanet exoplanets planet planetary solar system mars moon lunar asteroid comet meteorite astrobiology ngoai hanh tinh hanh tinh he mat troi',
+  high_energy_gw: 'black hole gravitational wave gw pulsar neutron star magnetar xray gamma cosmic ray ligo virgo lisa ho den song hap dan nang luong cao sao neutron',
+  solar_space_physics: 'solar sun heliosphere corona cme flare space weather magnetosphere ionosphere plasma mat troi thoi tiet khong gian tu quyen',
+  instrumentation_methods: 'telescope instrument instrumentation radio alma lofar ska jwst adaptive optics detector astroinformatics machine learning data thiet bi kinh thien van vo tuyen',
+  // earth
+  climate_atmosphere: 'climate atmosphere meteorology weather aerosol greenhouse carbon monsoon enso ozone air quality khi hau khi quyen khi tuong thoi tiet',
+  ocean: 'ocean oceanography marine sea coastal coral tide current wave sea level hai duong dai duong bien ven bien',
+  cryosphere: 'cryosphere glacier glaciology ice sheet sea ice permafrost snow polar arctic antarctic bang quyen song bang vung cuc bac cuc nam cuc',
+  hydrology: 'hydrology water groundwater aquifer river watershed lake flood drought soil moisture thuy van nuoc song lu lut han han',
+  geology_tectonics: 'geology tectonics volcano volcanology magma sediment stratigraphy paleontology fossil mineral petrology dia chat kien tao nui lua tram tich co sinh',
+  geophysics_seismology: 'geophysics seismology earthquake tsunami geodesy gravity geomagnetism insar gnss solid earth dia vat ly dia chan dong dat trac dia',
+  geochem_biogeochem: 'geochemistry biogeochemistry isotope soil hazard landslide erosion pollution ecology environment dia hoa sinh dia hoa tai bien thien tai moi truong',
+  // rs
+  sar_microwave: 'sar insar dinsar polsar radar microwave radiometer scatterometer altimeter sentinel1 nisar vi song',
+  optical_hyperspectral: 'optical hyperspectral multispectral thermal infrared spectroscopy landsat sentinel2 modis albedo quang hoc sieu pho da pho nhiet',
+  lidar_photogrammetry: 'lidar laser photogrammetry uav drone point cloud 3d dem dsm orthophoto digital twin do anh',
+  gnss_geodesy_gis: 'gnss gps galileo geodesy gis geoinformatics geomatics cartography mapping cadastre trac dia ban do',
+  geoai_data_hazards: 'geoai ai ml deep learning data cube big data gee hazard disaster wildfire flood monitoring thien tai',
+  land_forest_urban: 'forest forestry canopy biomass agriculture crop soil land cover lulc urban heat island ecology rung nong nghiep do thi',
+  water_ocean_cryo_eo: 'water hydrology ocean color marine coastal flood drought cryosphere glacier snow ice grace swot nuoc bien bang',
+  atmos_climate_eo: 'atmosphere climate aerosol cloud greenhouse co2 methane ghg ozone tropomi gosat earthcare khi quyen khi hau',
+  // sat
+  smallsat_systems: 'smallsat cubesat nanosat microsat satellite spacecraft systems engineering constellation mission design ve tinh nho ky thuat he thong',
+  gnc_astrodynamics: 'gnc adcs aocs guidance navigation control attitude orbit astrodynamics trajectory debris ssa sst quy dao rac vu tru',
+  propulsion_structures: 'propulsion thruster engine rocket electric propulsion structures materials composite thermal aerodynamics dong co day ket cau nhiet',
+  comms_rf_gnss: 'comms communication telecom rf antenna microwave optical laser qkd gnss gps satcom truyen thong vien thong',
+  payloads_avionics: 'payload sensor detector optics avionics obc fpga asic electronics power solar array battery tai trong cam bien dien tu',
+  robotics_autonomy: 'robotics robot autonomy ai rover lander servicing isru lunar mars habitat microgravity tu hanh tham hiem',
+  space_env_ops: 'space environment radiation space weather plasma operations mission control sustainability policy law governance moi truong vu tru van hanh chinh sach',
+  // particle
+  collider_ew_higgs: 'collider lhc hllhc atlas cms higgs electroweak top quark fcc ilc bsm susy may va cham dien yeu',
+  flavour_precision: 'flavour flavor lhcb belle belle2 cp violation charm kaon muon g2 edm antimatter precision vat ly vi phan ra',
+  neutrino_astroparticle_dm: 'neutrino dune t2k hyperk superk nova juno icecube dark matter xenon lz axion astroparticle cosmic ray vat chat toi hat thien van',
+  qcd_heavy_ion_nuclear: 'qcd hadron alice heavy ion qgp rhic star eic jlab lattice nuclear physics ion nang vat ly hat nhan',
+  theory_pheno_strings: 'theory phenomenology qft string holography quantum gravity amplitude eft smeft standard model ly thuyet hien tuong luan day',
+  detectors_accelerators_comp: 'detector accelerator beam magnet superconducting cryogenics tpc sipm daq trigger computing simulation machine learning may gia toc dau do tinh toan',
 };
 
 function getFieldTopics(field) {
-  return (TOPIC_TAXONOMY[field] || []).map(({ id, vi, en }) => ({ id, vi, en }));
+  return (TOPIC_TAXONOMY[field] || []).map(({ id, vi, en }) => ({ id, vi, en, kw: TOPIC_KEYWORDS[id] || '' }));
 }
 
 function matchTopicsInText(field, rawText) {

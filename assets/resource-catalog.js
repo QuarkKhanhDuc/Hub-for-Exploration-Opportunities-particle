@@ -23,6 +23,7 @@
   ];
 
   const softwareCatalog = [
+    { slug: "software-general", href: "resources/software-general.html", title: "Phần mềm chung", level: "software", tags: ["phan-mem", "cong-cu-chung"], summary: "Google Colab, Jupyter, VS Code, Zotero, Overleaf, Git/GitHub và các công cụ nghiên cứu dùng chung." },
     { slug: "software-astrophysics", href: "resources/software-astrophysics.html", title: "Vật lý thiên văn & Vũ trụ học", level: "software", tags: ["phan-mem", "thien-van"], summary: "DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA và công cụ mô phỏng thiên văn." },
     { slug: "software-remote-sensing", href: "resources/software-remote-sensing.html", title: "Viễn thám", level: "software", tags: ["phan-mem", "vien-tham", "gis"], summary: "QGIS, ArcGIS Pro, ESA SNAP, Google Earth Engine, CloudCompare và công cụ ảnh vệ tinh." },
     { slug: "software-earth-sciences", href: "resources/software-earth-sciences.html", title: "Khoa học Trái Đất", level: "software", tags: ["phan-mem", "trai-dat"], summary: "WRF, CESM, ObsPy, GMT, Panoply và cổng dữ liệu khí hậu." },
@@ -95,7 +96,7 @@
           <summary class="resource-sidebar__heading">
             <h2>Guide to Software</h2>
             <span class="resource-sidebar__mobile-label">
-              <span class="resource-sidebar__prompt">Chọn lĩnh vực</span>
+              <span class="resource-sidebar__prompt">Chọn danh mục</span>
               <span class="resource-sidebar__current">${currentItem ? currentItem.title : "Tất cả lĩnh vực"}</span>
             </span>
           </summary>

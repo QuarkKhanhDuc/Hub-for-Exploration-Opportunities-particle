@@ -1,0 +1,138 @@
+@inst CERN — Information Technology Department (IT) & Quantum Technology Initiative (QTI)
+city: geneve
+type: institute
+url: https://information-technology.web.cern.ch/deparment-roles/
+research: Distributed HEP computing, WLCG grid, data storage & management, cloud & parallel computing, AI/ML, quantum computing algorithms, quantum sensing & quantum communication networks (White Rabbit).
+coverage: partial
+structure: Khoa Công nghệ Thông tin (IT) và Sáng kiến Công nghệ Lượng tử CERN (QTI) phụ trách hạ tầng tính toán WLCG, quản lý dữ liệu khoa học quy mô lớn và nghiên cứu công nghệ lượng tử cho HEP.
+structureUrl: https://information-technology.web.cern.ch/deparment-roles/
+scope: Lãnh đạo khoa IT và đội ngũ điều phối CERN QTI lấy trực tiếp từ trang công khai information-technology.web.cern.ch/deparment-roles/ và quantum.cern/our-people (2026-12-30); đã loại Clara Murgui do đã có trong CERN TH. Danh sách rộng hơn dựng từ OpenAlex 2023–2026 (article, conference-paper, preprint, review, report), chỉ giữ tác giả thuần CERN đang hoạt động (sole_2326 >= 2, sole_2426 >= 1, sole > dual) thuộc mảng tính toán khoa học/dữ liệu/lượng tử; đã khử trùng với CERN TH, EP và ATS. Đã lọc bỏ các tác giả có last_known_institutions trên OpenAlex chỉ trỏ tới cơ quan ngoài CERN (vd. đã chuyển công tác hoặc chấm dứt hợp tác CERN–Nga 2024).
+
+#unit IT — HEP Computing, WLCG, Storage & Data Systems
+parent: CERN
+topics: Distributed HEP computing, WLCG grid, parallel computing, high-throughput data storage, cloud systems & scientific data management.
+url: https://information-technology.web.cern.ch/deparment-roles/
+src: https://information-technology.web.cern.ch/deparment-roles/ ; https://openalex.org/I67311998
+p: Xavier Espinal | Giám đốc công nghệ khoa IT (Chief Technology Officer) | https://information-technology.web.cern.ch/deparment-roles/
+p: Simone Campana | Giám đốc khoa IT (Department Head) | https://orcid.org/0000-0002-8437-7336
+p: Maite Barroso Lopez | Phó giám đốc khoa IT (Deputy Department Head) | https://information-technology.web.cern.ch/deparment-roles/
+p: A. Pfeiffer | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5328-448X
+p: Abhishek Lekshmanan | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5096550623
+p: Alba Vendrell Moya | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5055351396
+p: Albert Sund Aillet | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-1437-2667
+p: Alexander Kohls | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3836-8885
+p: Andrea Apollonio | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8400-8004
+p: Anna Elisa Lappe | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0009-4804-4188
+p: Anne Gentil‐Beccot | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9199-655X
+p: Antonio Nappi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5105206012
+p: Aroosha Pervaiz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5052603713
+p: Asier Aguado Corman | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5085564448
+p: Ben Segal | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5108546972
+p: Carina Antunes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5002105359
+p: Carmen Misa Moreira | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7910-2354
+p: Cédric Caffy | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5070303128
+p: Colin C. Venters | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8664-9107
+p: David L. Southwick | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4229-7191
+p: David Smith | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1859-8007
+p: Dimitrios Danopoulos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9327-5983
+p: Diogo Castro | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5038915214
+p: Dirk Duellmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1790-3612
+p: E. C. Cortés García | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7346-9318
+p: Elena Gazzarrini | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5772-5166
+p: Enrica Maria Porcari | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129503498
+p: Enrico Bocchi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5028032411
+p: Enrico Bothmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6786-6843
+p: Enrico Guiraud | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8931-3289
+p: Enrico Lupi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0007-0329-8075
+p: Fons Rademakers | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3571-9635
+p: Gabriele Cosmo | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5053210927
+p: Gaponcic Diana | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119872747
+p: Georgios Flengas | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5147985834
+p: Giovanni Lamanna | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2307-0023
+p: Giuseppe Lo Presti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-1308-6619
+p: Han Hubert Dols | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129433679
+p: Hannah Short | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2187-0980
+p: Hugo González Labrador | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5670-1437
+p: Idriss Larbi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119872764
+p: Jack Henschel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5092963338
+p: Jarl Sondre Sæther | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0002-7971-2213
+p: Jaroslav Guenther | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-3189-3959
+p: Jashandeep Dhaliwal | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2077-210X
+p: João Afonso | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0300-4544
+p: Joao Pedro Lopes | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5101349094
+p: Joel Closier | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0228-9130
+p: Jorge Camarero Vera | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5081731727
+p: Jose Benito Gonzalez Lopez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-0816-7126
+p: Juan Pablo García Amboage | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5090115703
+p: Julia V. Andreeva | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0003-0689-7760
+p: Kalliopi Tsolaki | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3192-4260
+p: Kamran Naim | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6344-7833
+p: Killian Verder | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-4819-3229
+p: Konstantina Skovola | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119872762
+p: Lars Holm Nielsen | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8135-3489
+p: Lasse Wardenær | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5096580640
+p: Laura Eve Sarah Llinares | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5153311910
+p: Laura Promberger | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0127-6255
+p: Luca Atzori | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5084678877
+p: Lucy Lockwood | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5151676648
+p: M-S. Barisits | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0253-106X
+p: Maksymilian Graczyk | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5046419152
+p: Manuel Reis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129517797
+p: Marco Donadoni | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2922-5505
+p: Maria Arsuaga Rios | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5007087190
+p: Marian Babik | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4141-5635
+p: Matilde Costa | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-6516-7691
+p: Matteo Bunino | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-5100-9300
+p: Micha Moskovic | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7638-5686
+p: Michael C. Davis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1523-2870
+p: Mihai Patrascoiu | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5061668472
+p: Miroslav Potocký | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5021730888
+p: Nicola Tarocco | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-2227-1229
+p: Nicolò Ghielmetti | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4660-9757
+p: Niels Bügel | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5119872763
+p: Noor Afshan Fathima | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0008-9707-6453
+p: Oliver Keeble | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5075614287
+p: Pablo Oliver Cortés | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5008424056
+p: Pablo Saiz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5111543863
+p: Pablo Tamarit | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5114433485
+p: Pratik Jawahar | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-2501-249X
+p: Rasmus Welander | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5124355054
+p: Ricardo R. Rocha | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5111632232
+p: Riccardo Taiello | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-9890-9639
+p: Richard Bachmann | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5129626002
+p: Roope Oskari Niemi | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0009-0006-1753-1248
+p: Salomé Rohr | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-4646-3559
+p: Sebastian Lopienski | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5000029289
+p: Sergio Alfageme Perez | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5160793374
+p: Shubhangi Misra | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5102660550
+p: Spyridon Trigazis | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5084121560
+p: Stefan Lüders | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8676-2353
+p: T. J. Smith | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-1567-7116
+p: Tibor Šimko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7202-5803
+p: Tony Cass | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5008551793
+p: Ulrich Schwickerath | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-8320-9835
+p: Vladímir Bahyl | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5008537626
+p: Volodymyr Yurchenko | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5107823958
+p: Wesley Middelbos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5125943759
+p: Xavier Espinal Curull | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-7542-6098
+p: Zachary Goggin | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://openalex.org/A5096681110
+
+#unit CERN QTI — Quantum Technology Initiative (Computing, Sensing & Comms)
+parent: CERN
+topics: Quantum computing algorithms for HEP, hybrid quantum-classical computing, quantum sensing & quantum communication networks (White Rabbit).
+url: https://quantum.cern/our-people
+src: https://quantum.cern/our-people ; https://openalex.org/I67311998
+p: Sofia Vallecorsa | Trưởng bộ phận Computing & Data Science (IT); Điều phối CERN QTI | https://orcid.org/0000-0002-7003-5765
+p: Michele Grossi | Trưởng mảng Hybrid Computing (CERN QTI / IT) | https://orcid.org/0000-0003-1718-1314
+p: Edoardo Martelli | Trưởng điều phối CoC3 (Quantum Communications, CERN QTI / IT) | https://orcid.org/0000-0002-3694-376X
+p: Annick Teepe | Nghiên cứu viên Quantum Communications (CERN QTI / IT) | https://quantum.cern/our-people
+p: Alick Macpherson | Nhà khoa học biên chế (CERN QTI) | https://orcid.org/0009-0004-0958-6367
+p: Alberto Di Meglio | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-6466-5413
+p: Carlota P. A. Carlos | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3813-5811
+p: Cenk Tüysüz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-0257-9784
+p: Christopher Edward Brown | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-7766-6615
+p: Guillaume Jonathan Rosaz | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-5987-128X
+p: João Barata | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0003-4286-4555
+p: Michael Doser | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-3618-0889
+p: Michael Schenk | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0001-9438-812X
+p: Stewart Leith | Chưa rõ chức danh (từ OpenAlex, nguồn không phân loại) | https://orcid.org/0000-0002-8832-3634

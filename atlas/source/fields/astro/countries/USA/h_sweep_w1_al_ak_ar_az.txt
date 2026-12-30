@@ -1,0 +1,109 @@
+// Wave 1 sequential US state-by-state astro sweep (2026-12-30): AL, AK, AR, AZ
+
+@city birmingham_al | Birmingham (AL) | -86.81, 33.50
+@city little_rock_ar | Little Rock (AR) | -92.34, 34.72
+@city conway_ar | Conway (AR) | -92.46, 35.08
+
+@inst University of Alabama in Huntsville — Department of Physics and Astronomy
+city: huntsville
+type: university
+url: https://www.uah.edu/science/departments/physics/faculty-staff
+research: Vật lý thiên văn tia X, cụm thiên hà, động lực học Ngân Hà, vật chất tối, lỗ đen, vũ trụ học và vật lý Mặt Trời.
+coverage: full
+structure: Khoa Vật lý & Thiên văn (Department of Physics and Astronomy), tách biệt với CSPAR và Khoa Khoa học Vũ trụ.
+structureUrl: https://www.uah.edu/science/departments/physics/faculty-staff
+scope: Liệt kê đầy đủ giảng viên mảng thiên văn học, vật lý thiên văn, vũ trụ học và vật lý Mặt Trời trên danh bạ chính thức (đã loại giảng viên vật lý quang học/vật liệu thuần túy).
+
+#unit Astrophysics & Cosmology Faculty
+kind: Khoa
+parent: College of Science, University of Alabama in Huntsville
+topics: Cụm thiên hà, thiên văn tia X, động lực học Ngân Hà, vật chất tối, lỗ đen, vũ trụ học và bùng nổ Mặt Trời.
+url: https://www.uah.edu/science/departments/physics/faculty-staff
+src: https://www.uah.edu/science/departments/physics/faculty-staff
+tags: galaxies; high_energy_gw; cosmology; solar_space_physics
+p: Massimiliano Bonamente | GS | https://www.uah.edu/science/departments/physics/faculty-staff/dr-max-bonamente
+p: Sukanya Chakrabarti | GS | https://www.uah.edu/science/departments/physics/faculty-staff/sukanya-chakrabarti
+p: Richard Lieu | GS | https://www.uah.edu/science/departments/physics/faculty-staff/dr-richard-lieu
+p: Ming Sun | GS | https://www.uah.edu/science/departments/physics/faculty-staff/dr-ming-sun
+p: Stephen Walker | PGS | https://www.uah.edu/science/departments/physics/faculty-staff/stephen-walker
+p: James Miller | GS | https://www.uah.edu/science/departments/physics/faculty-staff/dr-james-a-miller
+
+@inst University of Alabama at Birmingham — Department of Physics
+city: birmingham_al
+type: university
+url: https://www.uab.edu/cas/physics/people/faculty
+research: Giáo dục thiên văn học và nghiên cứu bầu trời tối tại Khoa Vật lý, UAB.
+coverage: full
+structure: Khoa Vật lý, College of Arts and Sciences, UAB.
+structureUrl: https://www.uab.edu/cas/physics/people/faculty
+scope: Đã rà soát toàn bộ danh bạ faculty và postdoc của khoa; chỉ giữ giảng viên có hoạt động nghiên cứu thiên văn học (các nhóm vật liệu/quang học/vật lý sinh học thuần túy bị loại).
+
+#unit Astronomy Education & Dark Skies
+kind: Nhóm nghiên cứu
+parent: Department of Physics, University of Alabama at Birmingham
+topics: Giáo dục thiên văn học và bảo tồn bầu trời tối.
+url: https://www.uab.edu/cas/physics/people/faculty
+src: https://www.uab.edu/cas/physics/people/faculty
+tags: instrumentation_methods
+p: Michelle Wooten | TrGS | https://www.uab.edu/cas/physics/people/faculty/michelle-wooten
+
+@inst University of Arkansas at Little Rock — School of Physical Sciences (Physics Program)
+city: little_rock_ar
+type: university
+url: https://ualr.edu/physicalsciences/faculty-and-staff/
+research: Thiên văn học và tiến hóa thiên hà (Arkansas Galaxy Evolution Survey).
+coverage: full
+structure: Chương trình Vật lý thuộc School of Physical Sciences, UA Little Rock.
+structureUrl: https://ualr.edu/physicalsciences/faculty-and-staff/
+scope: Đã rà soát danh bạ chính thức của chương trình Vật lý; chỉ giữ giảng viên mảng thiên văn học / vật lý thiên văn.
+
+#unit Astronomy & Astrophysics Faculty
+kind: Khoa
+parent: School of Physical Sciences, University of Arkansas at Little Rock
+topics: Tiến hóa thiên hà và vật lý thiên văn quan sát.
+url: https://ualr.edu/physicalsciences/faculty-and-staff/
+src: https://ualr.edu/physicalsciences/faculty-and-staff/
+tags: galaxies
+p: Tony A. Hall | PGS | https://ualr.edu/physicalsciences/faculty-and-staff/
+
+@inst University of Central Arkansas — Department of Physics, Astronomy, and Engineering
+city: conway_ar
+type: university
+url: https://uca.edu/physics/facultystaff/
+research: Thiên văn học, vật lý thiên văn sao và vận hành Griffin Planetarium & Observatory.
+coverage: full
+structure: Khoa Vật lý, Thiên văn và Kỹ thuật, University of Central Arkansas.
+structureUrl: https://uca.edu/physics/facultystaff/
+scope: Đã rà soát danh bạ chính thức của khoa; chỉ giữ giảng viên mảng thiên văn học và giám đốc đài thiên văn/nhà chiếu hình.
+
+#unit Astronomy & Observatory Faculty
+kind: Khoa
+parent: Department of Physics, Astronomy, and Engineering, University of Central Arkansas
+topics: Thiên văn học, vật lý thiên văn sao và đài thiên văn đào tạo.
+url: https://uca.edu/physics/facultystaff/
+src: https://uca.edu/physics/facultystaff/
+tags: stars_ism; instrumentation_methods
+p: Debra Burris | GS | https://uca.edu/physics/facultystaff/debra-burris/
+p: John-Michael Eberhard | GV | https://uca.edu/physics/facultystaff/3872/
+
+@inst Vatican Observatory Research Group (Tucson)
+city: tucson
+type: observatory
+url: https://www.vaticanobservatory.org/about/team/
+research: Quang phổ sao, cụm sao Ngân Hà, tiến hóa sao và vận hành kính thiên văn VATT tại Mt. Graham (Arizona).
+coverage: full
+structure: Nhóm nghiên cứu của Đài thiên văn Vatican tại Tucson (Steward Observatory, University of Arizona), vận hành Vatican Advanced Technology Telescope (VATT).
+structureUrl: https://www.vaticanobservatory.org/about/team/
+scope: Chỉ liệt kê các nhà thiên văn đang hoạt động tại Tucson/VATT theo danh bạ chính thức vaticanobservatory.org/about/team/ (đã loại nhân sự Castel Gandolfo/Ý, danh dự, kỹ thuật và hành chính).
+
+#unit Vatican Observatory Research Group (Tucson & VATT)
+kind: Đài thiên văn nghiên cứu
+parent: Vatican Observatory
+topics: Quang phổ sao, cụm sao Ngân Hà, tiến hóa sao và thiết bị kính thiên văn VATT.
+url: https://www.vaticanobservatory.org/about/team/
+src: https://www.vaticanobservatory.org/about/team/
+tags: stars_ism; exoplanets_planetary; instrumentation_methods
+p: Pavel Gabor | GD | https://www.vaticanobservatory.org/about/team/
+p: Richard P. Boyle | NCV | https://www.vaticanobservatory.org/about/team/
+p: Christopher J. Corbally | NCV | https://www.vaticanobservatory.org/about/team/
+p: David A. Brown | NCV | https://www.vaticanobservatory.org/about/team/

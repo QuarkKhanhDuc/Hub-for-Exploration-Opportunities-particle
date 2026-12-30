@@ -55,7 +55,7 @@ function roleClass(role, iso = '') {
 
   // Definite academic / PI / permanent supervisor ranks -> `staff`.
   const hasProfOrPI = t(
-    /giáo sư|^gs\b|^pgs\b|gstn|^jp |^gd |^tn |privatdozent|^pd \(privat|^pdz|^pd\b.*trưởng|habil\.|trưởng (nhóm|khoa|bộ môn|bộ phận|phòng|lab|ban|đài|trung tâm|dự án|bộ)|^trưởng$|giám đốc|viện trưởng|chủ nhiệm|phụ trách|ban (giám đốc|điều hành)|lehrstuhl|docent|dosentti|førsteamanuensis|universitetslektor|\buhd\b|\bud\b|\breader\b|catedr|titular|professeur|professor|professore|directeur de recherche|directrice de recherche|dirigente|primo ricercatore|astronom[eo]?(?!.*trợ lý)|physicien.*cnap|staff scientist|senior (research )?scientist|principal (research )?(scientist|fellow|investigator)|lead scientist|chief scientist|nghiên cứu viên cao cấp|nghiên cứu viên chính|nhà nghiên cứu cao cấp|nhà khoa học cao cấp|academy research fellow|max planck fellow|finca fellow|eso.*faculty|science faculty|người hướng dẫn.*luận án|vedoucí.*luận án|directeur de thèse|orientador|chủ nhiệm dự án|\bpi\b|tenure|rtd-?b\b|\brtt\b|博导|硕导|研究员|교수|教授|准教授/,
+    /giáo sư|^gs\b|^pgs\b|gstn|^jp |^gd |^tn |privatdozent|^pd \(privat|^pdz|^pd\b.*trưởng|habil\.|trưởng (nhóm|khoa|bộ môn|bộ phận|phòng|lab|ban|đài|trung tâm|dự án|bộ)|^trưởng$|giám đốc|viện trưởng|chủ nhiệm|phụ trách|ban (giám đốc|điều hành)|lehrstuhl|docent|dosentti|førsteamanuensis|universitetslektor|\buhd\b|\bud\b|\breader\b|catedr|titular|professeur|professor|professore|directeur de recherche|directrice de recherche|dirigente|primo ricercatore|astronom[eo]?(?!.*trợ lý)|physicien.*cnap|staff scientist|senior (research )?scientist|senior staff|principal (research )?(scientist|fellow|investigator)|lead scientist|chief scientist|nghiên cứu viên cao cấp|nghiên cứu viên chính|nhà nghiên cứu cao cấp|nhà khoa học cao cấp|academy research fellow|max planck fellow|finca fellow|eso.*faculty|science faculty|người hướng dẫn.*luận án|vedoucí.*luận án|directeur de thèse|orientador|chủ nhiệm dự án|\bpi\b|tenure|rtd-?b\b|\brtt\b|博导|硕导|研究员|교수|教授|准教授/,
     s
   );
 
@@ -100,4 +100,42 @@ function roleClass(role, iso = '') {
   return 'unknown';
 }
 
-module.exports = { roleClass };
+// Deterministic exact-match synonym/casing canonicalizer for display tooltips.
+// Preserves all institutional, fellowship, and country-specific qualifiers.
+const ROLE_CANON_ENTRIES = [
+  ['Giáo sư', ['giáo sư', 'giáo sư (professor)', 'giáo sư (full professor)', 'giáo sư đầy đủ', 'professor', 'full professor']],
+  ['Phó giáo sư', ['phó giáo sư', 'phó giáo sư (associate professor)', 'associate professor']],
+  ['Trợ lý giáo sư', ['trợ lý giáo sư', 'trợ lý giáo sư (assistant professor)', 'giáo sư trợ lý', 'assistant professor']],
+  ['Giảng viên', ['giảng viên', 'giảng viên (lecturer)', 'giảng viên (faculty)', 'lecturer']],
+  ['Giảng viên cao cấp', ['giảng viên cao cấp', 'giảng viên cao cấp (senior lecturer)', 'senior lecturer']],
+  ['Nghiên cứu viên', ['nghiên cứu viên', 'nghiên cứu viên (research scientist)', 'nghiên cứu viên (researcher)', 'nghiên cứu viên (researcher; dr.)', 'nhà khoa học', 'nhà nghiên cứu', 'nhà nghiên cứu (researcher)', 'nhà nghiên cứu (chercheur)', 'nhà khoa học nghiên cứu', 'nhân sự nghiên cứu', 'research scientist', 'researcher', 'scientist']],
+  ['Nghiên cứu viên cao cấp', ['nghiên cứu viên cao cấp', 'nghiên cứu viên cao cấp (senior researcher)', 'nghiên cứu viên cao cấp (senior research scientist)', 'nhà khoa học cấp cao', 'nhà khoa học cấp cao (senior scientist)', 'nhà nghiên cứu cao cấp', 'senior researcher', 'senior scientist']],
+  ['Nghiên cứu sau tiến sĩ', ['nghiên cứu sau tiến sĩ', 'nghiên cứu sau tiến sĩ (postdoc)', 'nghiên cứu sau tiến sĩ (postdoctoral researcher)', 'nghiên cứu sau tiến sĩ (postdoctoral fellow)', 'nghiên cứu viên sau tiến sĩ', 'nghiên cứu viên sau tiến sĩ (postdoctoral researcher)', 'sau tiến sĩ (pd)', 'sau tiến sĩ', 'postdoc', 'postdoctoral researcher', 'postdoctoral fellow']],
+  ['Nghiên cứu sinh', ['nghiên cứu sinh', 'nghiên cứu sinh (ncs)', 'nghiên cứu sinh (phd student)', 'nghiên cứu sinh (phd candidate)', 'nghiên cứu sinh (graduate student)', 'nghiên cứu sinh (doctorant)', 'phd student', 'phd candidate']],
+  ['Trưởng nhóm nghiên cứu', ['trưởng nhóm nghiên cứu', 'trưởng nhóm nghiên cứu (group leader)', 'trưởng nhóm', 'group leader', 'research group leader']],
+  ['Giám đốc', ['giám đốc', 'giám đốc (director)', 'director']],
+  ['Phó giám đốc', ['phó giám đốc', 'phó giám đốc (deputy director)', 'deputy director']],
+  ['Danh dự', ['danh dự', 'danh dự (emeritus)', 'emeritus']],
+  ['Giáo sư danh dự', ['giáo sư danh dự', 'giáo sư danh dự (professor emeritus)', 'giáo sư danh dự (emeritus professor)', 'professor emeritus', 'emeritus professor']],
+  ['Kỹ sư', ['kỹ sư', 'kỹ sư (engineer)', 'engineer']],
+  ['Kỹ thuật viên', ['kỹ thuật viên', 'kỹ thuật viên (technician)', 'technician']],
+  ['Directeur de thèse', ['directeur de thèse', 'directeur de thèse (theses.fr)']],
+  ['Chưa rõ chức danh', ['chưa rõ chức danh', 'chưa rõ chức danh (nguồn không phân loại)', 'chưa rõ chức danh (từ openalex, nguồn không phân loại)', 'chưa rõ chức danh (theo inspire, nguồn không phân loại)', 'thành viên (nguồn không phân loại)', 'chưa rõ vai trò']],
+];
+const ROLE_CANON_MAP = new Map();
+for (const [canon, variants] of ROLE_CANON_ENTRIES) {
+  for (const v of variants) ROLE_CANON_MAP.set(v, canon);
+}
+
+/**
+ * Canonicalize pure synonym/casing/redundant-parenthetical variants of a role string.
+ * @param {string} role
+ * @returns {string}
+ */
+function normalizeRole(role) {
+  if (!role || typeof role !== 'string') return role || '';
+  const trimmed = role.trim().replace(/\s+/g, ' ');
+  return ROLE_CANON_MAP.get(trimmed.toLowerCase()) || trimmed;
+}
+
+module.exports = { roleClass, normalizeRole };

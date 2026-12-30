@@ -1,0 +1,85 @@
+@city zagreb | Zagreb | 15.9819, 45.815
+@city hvar | Hvar | 16.4411, 43.1725
+@city rijeka | Rijeka | 14.4422, 45.3271
+
+@inst Ruđer Bošković Institute (IRB) — Laboratory for Astroparticle Physics and Astrophysics
+city: zagreb
+type: institute
+url: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+research: Thiên văn vô tuyến tần số thấp (LOFAR, SKA), môi trường liên sao, khảo sát biến thiên (Gaia, LSST), tia gamma (MAGIC).
+coverage: full
+structure: Phòng thí nghiệm Vật lý hạt thiên văn và Vật lý thiên văn (Ban Vật lý Thực nghiệm, IRB)
+structureUrl: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+scope: 
+
+#unit Laboratory for Astroparticle Physics and Astrophysics (LAPA)
+kind: Phòng thí nghiệm nghiên cứu
+parent: Division of Experimental Physics, Ruđer Bošković Institute
+topics: Thiên văn vô tuyến tần số thấp (LOFAR, SKA), môi trường liên sao, khảo sát biến thiên (Gaia, LSST), tia gamma (MAGIC)
+url: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+note: Đội ngũ nghiên cứu chính thức của LAPA (IRB).
+tags: cosmology; stars_ism; high_energy_gw; instrumentation_methods
+src: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+p: Vibor Jelić | Trưởng phòng thí nghiệm; Nghiên cứu viên cao cấp | https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+p: Lovro Palaversa | Nghiên cứu viên cao cấp (Gaia, LSST) | https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+p: Lovorka Gajović | Trợ lý nghiên cứu cao cấp | https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+p: Carolin Janet Höfer | Cộng tác viên dự án | https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-Astroparticle-Physics-and-Astrophysics
+
+@inst Hvar Observatory — Faculty of Geodesy, University of Zagreb
+city: hvar
+type: institute
+url: https://oh.geof.unizg.hr/index.php/en/staff
+research: Vật lý Mặt Trời, bùng phát Mặt Trời, CME, thời tiết vũ trụ, trắc quang sao.
+coverage: full
+structure: Đài thiên văn quốc gia chuyên về vật lý Mặt Trời, thời tiết vũ trụ và sao biến quang
+structureUrl: https://oh.geof.unizg.hr/index.php/en/staff
+scope: 
+
+#unit Hvar Observatory (toàn đài)
+kind: Đài thiên văn nghiên cứu
+parent: Faculty of Geodesy, University of Zagreb
+topics: Vật lý Mặt Trời, bùng phát Mặt Trời, CME, thời tiết vũ trụ, trắc quang sao
+url: https://oh.geof.unizg.hr/index.php/en/staff
+note: Danh sách nhân sự chính thức trên trang Staff của Đài thiên văn Hvar.
+tags: stars_ism; solar_space_physics; instrumentation_methods
+src: https://oh.geof.unizg.hr/index.php/en/staff
+p: Roman Brajša | Cố vấn khoa học thường trực | https://oh.geof.unizg.hr/index.php/en/staff
+p: Domagoj Ruždjak | Trưởng đài thiên văn; Nghiên cứu viên | https://oh.geof.unizg.hr/index.php/en/staff
+p: Bojan Vršnak | Cố vấn khoa học thường trực | https://oh.geof.unizg.hr/index.php/en/staff
+p: Davor Sudar | Cố vấn khoa học | https://oh.geof.unizg.hr/index.php/en/staff
+p: Jaša Čalogović | Nghiên cứu viên | https://oh.geof.unizg.hr/index.php/en/staff
+p: Mateja Dumbović | Phó trưởng đài; Nghiên cứu viên cao cấp | https://oh.geof.unizg.hr/index.php/en/staff
+p: Toni Visković | Nghiên cứu viên / Kỹ sư | https://oh.geof.unizg.hr/index.php/en/staff
+p: Filip Matković | Nghiên cứu viên / Kỹ sư | https://oh.geof.unizg.hr/index.php/en/staff
+p: Akshay Kumar Remeshan | Nghiên cứu viên / Kỹ sư | https://oh.geof.unizg.hr/index.php/en/staff
+p: Melike Tirnakci | Nghiên cứu viên / Kỹ sư | https://oh.geof.unizg.hr/index.php/en/staff
+p: Hrvoje Božić | Nghiên cứu viên / Kỹ sư | https://oh.geof.unizg.hr/index.php/en/staff
+
+@inst University of Rijeka — Faculty of Physics (Division of Theoretical Physics and Astrophysics)
+city: rijeka
+type: institute
+url: https://www.phy.uniri.hr/en/
+research: Thiên văn tia gamma (MAGIC, CTAO, SWGO), vật lý sao, vật lý Mặt Trời, LSST.
+coverage: full
+structure: Ban Vật lý lý thuyết & Vật lý thiên văn và Phòng thí nghiệm Vật lý hạt thiên văn
+structureUrl: https://www.phy.uniri.hr/en/
+scope: 
+
+#unit Division of Theoretical Physics and Astrophysics
+kind: Khoa / Nhóm nghiên cứu
+parent: Faculty of Physics, University of Rijeka
+topics: Thiên văn tia gamma (MAGIC, CTAO, SWGO), vật lý sao, vật lý Mặt Trời, LSST
+url: https://www.phy.uniri.hr/en/
+note: Danh sách đầy đủ giảng viên, postdoc và nghiên cứu sinh nhóm Vật lý thiên văn tại ĐH Rijeka.
+tags: cosmology; stars_ism; high_energy_gw; solar_space_physics; instrumentation_methods
+src: https://www.phy.uniri.hr/en/
+p: Tomislav Terzić | Phó giáo sư; Trưởng ban | https://www.phy.uniri.hr/en/
+p: Marina Manganaro | Phó giáo sư; Trưởng phòng thí nghiệm Hạt thiên văn | https://www.phy.uniri.hr/en/
+p: Dijana Dominis Prester | Giáo sư | https://www.phy.uniri.hr/en/
+p: Rajka Jurdana-Šepić | Giáo sư | https://www.phy.uniri.hr/en/
+p: Tomislav Jurkić | Trợ lý giáo sư | https://www.phy.uniri.hr/en/
+p: Saša Mićanović | Trợ lý giáo sư | https://www.phy.uniri.hr/en/
+p: Ivana Poljančić Beljan | Trợ lý giáo sư | https://www.phy.uniri.hr/en/
+p: Mateo Paulišić | Nghiên cứu sau tiến sĩ | https://www.phy.uniri.hr/en/
+p: Karlo Mrakovčić | Nghiên cứu sinh | https://www.phy.uniri.hr/en/
+p: Filip Reščić | Nghiên cứu sinh | https://www.phy.uniri.hr/en/

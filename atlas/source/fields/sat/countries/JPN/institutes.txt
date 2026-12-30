@@ -18,7 +18,7 @@ kind: Khoa đại học
 topics: Khí động lực học, kết cấu vật liệu composite, điều khiển bay, dẫn đường vệ tinh, động cơ đẩy không gian.
 url: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
 src: https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/
-tags: gnc_attitude_control; spacecraft_systems; propulsion_launch
+tags: gnc_astrodynamics; smallsat_systems; propulsion_structures
 p: Taro Imamura | GS | https://aircraftdesign.t.u-tokyo.ac.jp/en_US/
 p: Akira Iwasaki | GS | https://www.sal.t.u-tokyo.ac.jp/sal/
 p: Hiroyuki Koizumi | GS | http://www.al.t.u-tokyo.ac.jp/
@@ -69,7 +69,7 @@ kind: Khoa đại học
 topics: Động lực học bay, cơ học chất lưu, động cơ đẩy, điều khiển hệ thống và kết cấu vũ trụ.
 url: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
 src: https://www.aa.t.kyoto-u.ac.jp/en/information/labo
-tags: spacecraft_systems; gnc_attitude_control; propulsion_launch
+tags: smallsat_systems; gnc_astrodynamics; propulsion_structures
 p: Kei SENDA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/dynamics
 p: Taku OHWADA | GS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid
 p: Hiroshi SUGIMOTO | PGS | https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/fluid
@@ -96,7 +96,7 @@ kind: Nhóm nghiên cứu
 topics: Tên lửa đẩy, hệ thống vũ trụ, khí động lực học tái nhập khí quyển và kiểm soát nhiệt vệ tinh.
 url: https://www.eng.hokudai.ac.jp/english/staff/
 src: https://www.eng.hokudai.ac.jp/english/staff/
-tags: spacecraft_systems; propulsion_launch; thermal_power_structures
+tags: smallsat_systems; propulsion_structures
 p: Harunori Nagata | GS | https://lss.eng.hokudai.ac.jp/
 p: Keita Nishii | PGS | https://lss.eng.hokudai.ac.jp/
 p: Masashi Wakita | TrGS | https://lss.eng.hokudai.ac.jp/
@@ -125,7 +125,7 @@ kind: Bộ phận nghiên cứu
 topics: Tên lửa đẩy, động cơ đẩy điện/ion, quỹ đạo tàu vũ trụ và khí động lực học siêu thanh.
 url: https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en
 src: https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en
-tags: propulsion_launch; orbital_mechanics; spacecraft_systems
+tags: propulsion_structures; gnc_astrodynamics; smallsat_systems
 p: Ikkoh Funaki | GS | https://researchmap.jp/i_funaki
 p: Yuichi Tsuda | GS | https://researchmap.jp/read0115767
 p: Kazutaka Nishiyama | GS | https://researchmap.jp/KazutakaNishiyama
@@ -167,7 +167,7 @@ kind: Bộ phận nghiên cứu
 topics: Thiết kế vệ tinh, robot thám hiểm hành tinh, điều khiển thái độ, điện tử và năng lượng không gian.
 url: https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en
 src: https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en
-tags: spacecraft_systems; gnc_attitude_control; thermal_power_structures
+tags: smallsat_systems; gnc_astrodynamics; propulsion_structures
 p: Tatsuaki Hashimoto | GS | https://researchmap.jp/read0179404
 p: Tetsuo YOSHIMITSU | GS | https://researchmap.jp/tetsuo_yoshimitsu
 p: Hiroshi TAKEUCHI | GS | https://researchmap.jp/h-t
@@ -198,7 +198,7 @@ kind: Bộ phận nghiên cứu
 topics: Kỹ thuật liên ngành vũ trụ, thiết bị đo đạc và ứng dụng thám hiểm không gian.
 url: https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en
 src: https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en
-tags: spacecraft_systems; space_instrumentation
+tags: smallsat_systems; payloads_avionics
 p: Osamu Mori | GS | https://researchmap.jp/OsamuMori
 p: Yuko Inatomi | GS | https://researchmap.jp/read0179397
 p: Hideyuki Fuke | GS | https://researchmap.jp/fuke_hideyuki
@@ -226,7 +226,7 @@ kind: Nhóm nghiên cứu
 topics: Tên lửa thăm dò và khí cầu khoa học tầm cao phục vụ thí nghiệm vũ trụ.
 url: https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en
 src: https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en
-tags: propulsion_launch; spacecraft_systems
+tags: propulsion_structures; smallsat_systems
 p: Takumi ABE | GS | https://researchmap.jp/read0056461
 p: Noboru Itoyama (Itouyama) | PGS | https://researchmap.jp/itouyama.noboru
 p: Takahiro Ito | TrGS | https://researchmap.jp/ito-takahiro

@@ -1,0 +1,758 @@
+@city helsinki | Helsinki | 24.9384, 60.1699 | 26, 8
+@city espoo | Espoo | 24.6559, 60.2055 | -26, -8
+@city turku | Turku | 22.2666, 60.4518
+@city tampere | Tampere | 23.761, 61.4981
+@city jyvaskyla | Jyväskylä | 25.7473, 62.2426
+@city oulu | Oulu | 25.4651, 65.0121
+
+@net hip
+name: Helsinki Institute of Physics (HIP)
+kind: Viện chung của nhiều đại học
+topics: Theory Programme có nghiên cứu vũ trụ học; không phải đơn vị riêng của một trường.
+url: https://www.hip.fi/research/theory-programme/theoretical-cosmology/
+note: Helsinki, Jyväskylä, Aalto, LUT và Tampere cùng vận hành. Tư cách thành viên không đồng nghĩa mọi nhóm HIP đặt tại từng trường.
+additionalSources: https://www.hip.fi/wp-content/uploads/2025/09/HIP_Long_Term_Strategy_2025_2028.pdf
+tags: cosmology
+
+@net finca
+name: Finnish Centre for Astronomy with ESO (FINCA)
+kind: Trung tâm liên đại học, đặt tại Turku
+topics: Liên kết Aalto, Helsinki, Oulu và Turku; hồ sơ đơn vị chính nằm dưới University of Turku.
+url: https://sites.utu.fi/finca/en/about/
+
+@net neutronstars
+name: Centre of Excellence in Neutron-Star Physics (2026–2033)
+kind: Trung tâm hợp tác liên đại học
+topics: Năm nhóm tại Helsinki, Jyväskylä và Turku nghiên cứu lõi, bề mặt, từ quyển, hợp nhất và phản ứng hạt nhân liên quan sao neutron.
+url: https://neutronstars.fi/
+note: Các nhóm thành viên đã được liệt kê tại trường tương ứng; trung tâm không được đếm như một cơ quan độc lập bổ sung.
+tags: stars_ism; high_energy_gw; solar_space_physics
+
+@inst University of Helsinki
+city: helsinki
+type: university
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+research: Thiên văn học, vật lý thiên văn sao và thiên hà, vũ trụ học lý thuyết và quan sát.
+coverage: full
+structure: Faculty of Science → Department of Physics
+structureUrl: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+scope: 
+networks: hip; finca; neutronstars
+
+#unit Computational Field Theory and Cosmology
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Chuyển pha vũ trụ sơ khai, sóng hấp dẫn nguyên thủy và LISA.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: cosmology; high_energy_gw
+src: https://blogs.helsinki.fi/computational-field-theory/people/ ; https://researchportal.helsinki.fi/en/organisations/computational-field-theory-and-cosmology/ ; https://www.hip.fi/people/ ; https://researchportal.helsinki.fi/fi/organisations/computational-field-theory-and-cosmology/persons/ ; https://www.mn.uio.no/astro/english/people/aca/joserco/index.html ; https://blogs.helsinki.fi/hakkijen/cv/
+p: Kari Rummukainen | Giáo sư | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Mark Hindmarsh | Giáo sư | https://blogs.helsinki.fi/computational-field-theory/people/
+p: David Weir | Giáo sư | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Keijo Kajantie | Giáo sư danh dự | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Deanna Hooper | Nghiên cứu viên | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Jaakko Annala | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Jani Dahl | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Lorenzo Giombi | Nghiên cứu viên được tài trợ | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Jaakko Hällfors | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Anna Kormu | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Tiina Minkkinen | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Ahmed Salami | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Riikka Seppä Kalliokoski | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Satumaaria Sukuvaara | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Mika Mäki | Nghiên cứu sinh | https://blogs.helsinki.fi/computational-field-theory/people/
+p: Selda Koivula | Nghiên cứu sinh | https://researchportal.helsinki.fi/fi/organisations/computational-field-theory-and-cosmology/persons/
+p: Aaron Haarti | Thành viên nghiên cứu; điện toán cho lý thuyết trường | https://www.sc-asia.org/2026/data/poster/post217.pdf
+
+#unit Extreme Quantum Field Theory
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Vật chất đậm đặc trong sao neutron; chuyển pha vũ trụ sơ khai.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: cosmology; stars_ism; high_energy_gw
+src: https://www.mv.helsinki.fi/home/arjvuori/group.html ; https://neutronstars.fi/people/
+p: Aleksi Vuorinen | Giáo sư | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Niko Jokela | Giảng viên đại học | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Risto Paatelainen | Giáo sư; đồng liên kết Turku | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Greg Jackson | Nghiên cứu viên | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Javier Subils | Nghiên cứu sau tiến sĩ | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Juuso Österman | Nghiên cứu sau tiến sĩ | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Sofia Blomqvist | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Olavi Kiuru | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Aapeli Kärkkäinen | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Hanna Lempiäinen | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Pablo Navarrete | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Mika Nurmela | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Tomi Ruosteoja | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Verneri Sarjomaa | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Leon Sandbote | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+p: Mikko Seppälä | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/arjvuori/group.html
+
+#unit Observational Cosmology
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Vũ trụ học quan sát, năng lượng tối và sứ mệnh Euclid.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: cosmology
+src: https://www.hip.fi/people/ ; https://www.helsinki.fi/en/faculty-science/faculty/department-physics/contact-information-research-and-teaching-staff-physics ; https://blog.hip.fi/author/esihvola/
+p: Elina Keihänen | Trưởng dự án Euclid; tên trong HIP: Elina Sihvola | https://blog.hip.fi/author/esihvola/
+p: Hannu Kurki-Suonio | Nghiên cứu viên cao cấp | https://www.hip.fi/people/
+p: Jussi Väliviita | Nghiên cứu viên cao cấp | https://www.hip.fi/people/
+p: Valtteri Lindholm | Nghiên cứu viên | https://www.hip.fi/people/
+p: Akke Viitanen | Nghiên cứu sau tiến sĩ | https://www.hip.fi/people/
+p: Kimmo Kiiveri | Nghiên cứu sinh | https://www.hip.fi/people/
+p: Susan Rissanen | Nghiên cứu sinh | https://www.helsinki.fi/en/faculty-science/faculty/department-physics/contact-information-research-and-teaching-staff-physics
+p: Jani Haapala | Sinh viên tham gia nghiên cứu | https://www.hip.fi/people/
+
+#unit Groups and Clusters of Galaxies (GCG)
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Nhóm và cụm thiên hà, khí nóng tia X, phản hồi AGN, phân bố vật chất và cấu trúc lớn của vũ trụ.
+url: https://gcg-helsinki.github.io/
+additionalSources: https://gcg-helsinki.github.io/team/
+tags: galaxies; high_energy_gw
+src: https://gcg-helsinki.github.io/team/ ; https://sites.utu.fi/finca/en/tutkimus/finca-fellowship/
+p: Alexis Finoguenov | Giáo sư; trưởng nhóm | https://gcg-helsinki.github.io/team/
+p: Hossam Khalil | Nghiên cứu sinh | https://gcg-helsinki.github.io/team/
+p: Sanna Damsted | Nghiên cứu sinh | https://gcg-helsinki.github.io/team/
+p: Jacob Kosowski | Nghiên cứu sinh | https://gcg-helsinki.github.io/team/
+p: Tia Bäcker | Nghiên cứu sinh | https://gcg-helsinki.github.io/team/
+p: Krishna Varanasi | Nghiên cứu sinh | https://gcg-helsinki.github.io/team/
+p: Stefan Schuldt | FINCA fellow; đặt tại Helsinki | https://gcg-helsinki.github.io/team/
+p: Junyao Li | FINCA fellow; đặt tại Helsinki | https://gcg-helsinki.github.io/team/
+x: Elmo Tempel | Cộng tác viên bên ngoài | https://gcg-helsinki.github.io/team/
+x: Dominique Eckert | Cộng tác viên bên ngoài | https://gcg-helsinki.github.io/team/
+x: Johan Comparat | Cộng tác viên bên ngoài | https://gcg-helsinki.github.io/team/
+x: Chris Haines | Cộng tác viên bên ngoài | https://gcg-helsinki.github.io/team/
+x: Lia Doubrawa | Cộng tác viên bên ngoài | https://gcg-helsinki.github.io/team/
+
+#unit Particle Cosmology
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Vật chất tối, động lực học vũ trụ sơ khai và chuyển pha.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: cosmology
+src: https://www.helsinki.fi/en/researchgroups/particle-cosmology/people ; https://www.hip.fi/people/ ; https://www.mv.helsinki.fi/home/kajantie/gradstud.html ; https://www2.yukawa.kyoto-u.ac.jp/~mm2026/posters_4th.php
+p: Kimmo Tuominen | Giáo sư; trưởng nhóm | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Matti Heikinheimo | Nghiên cứu viên | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Sebastian Sassi | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Alex Stendahl | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Tushar Gupta | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Topi Sirkiä | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Aula Al-Adulrazzaq | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Hanna Lempiäinen | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Niklas Zimmermann | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/particle-cosmology/people
+p: Sarah Farzand | Nghiên cứu sinh | https://www.hip.fi/people/
+
+#unit Plasma Astrophysics
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Plasma quanh sao neutron và lỗ đen; bồi tụ và bùng phát vô tuyến nhanh.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: stars_ism; high_energy_gw
+src: https://neutronstars.fi/people/ ; https://natj.github.io/group/ ; https://researchportal.helsinki.fi/en/projects/illuminator-erc-stg-n%C3%A4ttil%C3%A4-52024-429/ ; https://thjsal.github.io/ ; https://vakrau.com/ ; https://yuanhongqu.github.io/
+p: Joonas Nättilä | Phó giáo sư; trưởng nhóm | https://neutronstars.fi/people/
+p: Tuomo Salmi | Academy Research Fellow | https://neutronstars.fi/people/
+p: Anna Bobrikova | Nghiên cứu sau tiến sĩ | https://neutronstars.fi/people/
+p: Anna Chashkina | Nghiên cứu sau tiến sĩ | https://neutronstars.fi/people/
+p: Vadzim Krautsou | Nghiên cứu sau tiến sĩ | https://neutronstars.fi/people/
+p: Yuanhong Qu | Nghiên cứu sau tiến sĩ | https://neutronstars.fi/people/
+p: Tua Iho | Nghiên cứu sinh | https://neutronstars.fi/people/
+p: Emil Issakainen | Nghiên cứu sinh | https://neutronstars.fi/people/
+p: Ville-Vertti Linho | Nghiên cứu sinh | https://researchportal.helsinki.fi/en/projects/illuminator-erc-stg-n%C3%A4ttil%C3%A4-52024-429/
+p: Miro Palmu | Nghiên cứu sinh | https://neutronstars.fi/people/
+p: Ethan van Woerkom | Nghiên cứu sinh | https://neutronstars.fi/people/
+p: Sofia Blomqvist | Nghiên cứu sinh; đồng hướng dẫn với nhóm QFT | https://neutronstars.fi/people/
+p: Olavi Kiuru | Nghiên cứu sinh; đồng hướng dẫn với nhóm QFT | https://neutronstars.fi/people/
+p: Verneri Sarjomaa | Nghiên cứu sinh; đồng hướng dẫn với nhóm QFT | https://neutronstars.fi/people/
+p: Julia Junttila | Sinh viên thạc sĩ tham gia nghiên cứu | https://neutronstars.fi/people/
+p: Heidi-Maria Lehtonen | Sinh viên thạc sĩ tham gia nghiên cứu | https://neutronstars.fi/people/
+p: Anssi Laine | Sinh viên cử nhân tham gia nghiên cứu | https://neutronstars.fi/people/
+
+#unit Space Plasma Physics
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Gió Mặt Trời, phun trào nhật hoa, nhiễu loạn và tái kết nối từ.
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: solar_space_physics
+src: https://blogs.helsinki.fi/spacephysics/personnel/ ; https://blogs.helsinki.fi/spacephysics/research/
+p: Minna Palmroth | Giáo sư | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Emilia Kilpua | Giáo sư | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Adnane Osmane | Phó giáo sư | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Lucile Turc | Phó giáo sư | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Hannu Koskinen | Giáo sư danh dự | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Matti Ala-Lahti | Academy Research Fellow | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Eleanna Asvestari | Academy Research Fellow | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Stephan Heinemann | Academy Research Fellow | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Ranadeep Sarkar | Academy Research Fellow | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Urs Ganse | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Simon Good | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Sanni Hoilijoki | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Patrick Kilian | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Jens Pomoell | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Daniel Price | Nghiên cứu viên | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Markku Alho | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Farhad Daei | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Souhail Dahani | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Liam Edwards | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: George Greenyer | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Milla Kalliokoski | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Jonah Klowss | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Luke Majury | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Joshua Pettit | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Dovile Rasinskaite | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Mattia Sangalli | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Jonas Suni | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Andreas Wagner | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Abiyot Workayehu | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Ivan Zaitsev | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Dani Adham | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Ezgi Gulay | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Veeti Haaja | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Anjana Ramiya Jegadeeshbabu | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Venla Koikkalainen | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Leo Kotipalo | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Veera Lipsanen | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Mirja Ojuva | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Lauri Pänkäläinen | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Julia Ruohotie | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Kasper Siilin | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Juska Soljento | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Saara Takala | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+p: Tao Shi | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/personnel/
+
+#unit Interstellar Matter and Star Formation
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Mây phân tử, bụi liên sao và hình thành sao; quan sát phổ, truyền bức xạ và mô phỏng MHD.
+url: https://www.helsinki.fi/fi/matemaattis-luonnontieteellinen-tiedekunta/tiedekunta/fysiikan-osasto/fysiikan-tutkimus/astrofysiikka
+tags: stars_ism; instrumentation_methods
+src: https://www.interstellarmedium.org/ ; https://www.helsinki.fi/en/faculty-science/faculty/department-physics/contact-information-research-and-teaching-staff-physics ; https://researchportal.helsinki.fi/en/projects/t%C3%A4htien-synnyn-monimittakaavaiset-havainnot-ja-mallinnus/
+p: Mika Juvela | Giảng viên đại học; trưởng nhóm | https://www.interstellarmedium.org/
+p: Job Vorster | Nghiên cứu sinh | https://www.helsinki.fi/en/faculty-science/faculty/department-physics/contact-information-research-and-teaching-staff-physics
+
+#unit Stellar Astrophysics
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Hoạt động từ của sao, chu kỳ sao, ảnh Doppler và mô hình dynamo.
+url: https://www.helsinki.fi/fi/matemaattis-luonnontieteellinen-tiedekunta/tiedekunta/fysiikan-osasto/fysiikan-tutkimus/astrofysiikka
+additionalSources: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics
+tags: stars_ism
+src: https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Thomas Hackman | Nghiên cứu viên | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Mikko Tuomi | Nghiên cứu viên | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: András Haris-Kiss | Nghiên cứu sinh | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Emilia Rintamäki | Nghiên cứu sinh | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Nora Routamo | Thành viên nhóm, bằng MSc | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Jenna Salminen | Thành viên nhóm, bằng MSc | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Astrid Korkeamäki | Sinh viên tham gia nghiên cứu | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+p: Joonas Uusitalo | Nghiên cứu sau tiến sĩ; Laboratory of Chronology | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+x: Jyri Lehtinen | Thành viên bên ngoài | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+x: Teemu Willamo | Thành viên bên ngoài | https://wiki.helsinki.fi/xwiki/bin/view/SOL/Stellar%20astrophysics%20group%20at%20University%20of%20Helsinki/
+
+#unit Theoretical Extragalactic Research
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Sự hình thành thiên hà, vật chất tối, lỗ đen siêu khối lượng; mô phỏng N-body và SPH.
+url: https://www.helsinki.fi/fi/matemaattis-luonnontieteellinen-tiedekunta/tiedekunta/fysiikan-osasto/fysiikan-tutkimus/astrofysiikka
+tags: cosmology; galaxies; instrumentation_methods
+src: https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Peter H. Johansson | Giáo sư; trưởng nhóm | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Till Sawala | Nghiên cứu viên | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Bastián Reinoso | Nghiên cứu sau tiến sĩ | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Gábor Rácz | Nghiên cứu sau tiến sĩ | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Atte Keitaanranta | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Max Mattero | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Jenni Häkkinen | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Roosa Heiskanen | Nghiên cứu sinh | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Meri Teeriaho | Sinh viên thạc sĩ tham gia nghiên cứu | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Leevi Mänttäri | Sinh viên thạc sĩ tham gia nghiên cứu | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Viola Varga | Sinh viên thạc sĩ tham gia nghiên cứu | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Laura Savikoski | Sinh viên thạc sĩ tham gia nghiên cứu | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+p: Laura Laine | Sinh viên thạc sĩ tham gia nghiên cứu | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+x: Alexander Rawlings | Nghiên cứu viên thỉnh giảng; hiện tại MPA | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+x: Toni Tuominen | Nghiên cứu viên thỉnh giảng | https://www.mv.helsinki.fi/home/phjohans/group-website/people/
+
+#unit Planetary-system Research
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Quỹ đạo và tính chất tiểu hành tinh, sao chổi; tán xạ ánh sáng và vật chất bề mặt hành tinh.
+url: https://www.helsinki.fi/fi/matemaattis-luonnontieteellinen-tiedekunta/tiedekunta/fysiikan-osasto/fysiikan-tutkimus/astrofysiikka
+tags: stars_ism; exoplanets_planetary
+src: https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Karri Muinonen | Giáo sư; trưởng nhóm | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Mikael Granvik | Giáo sư | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Antti Penttilä | Nghiên cứu viên cao cấp | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Anne Virkki | Academy Research Fellow | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Eric MacLennan | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Yehor Surkov | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Zuri Gray | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Rosemary Dorsey | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Joe DeMartini | Nghiên cứu sau tiến sĩ | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Grigori Fedorets | FINCA postdoctoral fellow; liên kết PSR | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Hanna Pentikäinen | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Lakshika Palamakumbure | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Mikko Vuori | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Ari Leppälä | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Vesa Björn | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Elo Tuominen | Nghiên cứu sinh | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Otto Solin | Học viên sau đại học liên kết, bằng MSc | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+p: Mikko Pöntinen | Học viên sau đại học liên kết, bằng MSc | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Hannakaisa Lindqvist | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Dagmara Oszkiewicz | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Guanglang Xu | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Maria Gritsevich | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Jouni Peltoniemi | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Joonas Herranen | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Tomas Kohout | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Johannes Markkanen | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Julia Martikainen | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Lauri Siltala | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Jani Tyynelä | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Timo Väisänen | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Olli Wilkman | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+x: Evgenij Zubko | Thành viên bên ngoài | https://www.helsinki.fi/en/researchgroups/planetary-system-research/people
+
+@inst Finnish Meteorological Institute (FMI)
+city: helsinki
+type: institute
+url: https://planets.fmi.fi/
+research: Vật lý plasma Hệ Mặt Trời; mô hình gió Mặt Trời tương tác với môi trường các hành tinh.
+coverage: partial
+structure: Space and Earth Observation Centre → Space Research and Observation Technologies
+structureUrl: https://space.fmi.fi/organization/
+scope: 
+
+#unit Space Weather Research
+kind: Nhóm nghiên cứu
+parent: Space Research and Observation Technologies
+topics: Vật lý Mặt Trời–Trái Đất, sóng xung kích, gia tốc hạt và môi trường plasma không gian.
+url: https://space.fmi.fi/main/space-weather/
+tags: solar_space_physics
+src: https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies ; https://angeo.copernicus.org/articles/44/855/2026/ ; https://sharp.fmi.fi/participants/ ; https://cicr.isee.nagoya-u.ac.jp/site1/info/colloquium.html ; https://research.fi/en/results/publication/0707639026 ; https://www.egu26.eu/session/58150 ; https://www.ursi.org/proceedings/procAP25/AP-RASC2025.pdf
+p: Tiera Laitinen | Trưởng nhóm | https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies
+p: Liisa Juusola | Nhà nghiên cứu; plasma Mặt Trời–từ quyển–điện ly | https://en.ilmatieteenlaitos.fi/cv-liisa-juusola
+p: Kirsti Kauristie | Nhà nghiên cứu; cực quang và điện động lực học | https://en.ilmatieteenlaitos.fi/cv-kirsti-kauristie
+p: Maxime Grandin | Research Council of Finland Fellow; PI LOUARN/ANAON | https://angeo.copernicus.org/articles/44/855/2026/
+p: Jia Jia | Nhà nghiên cứu LOUARN; tương tác thời tiết không gian–khí quyển | https://chamos.fmi.fi/chamos_news.html
+p: Max van de Kamp | Nhà nghiên cứu; plasma và cực quang | https://angeo.copernicus.org/articles/44/855/2026/
+p: Theresa Hoppe | Đồng nghiên cứu cực quang; điều phối dự án | https://angeo.copernicus.org/articles/44/855/2026/
+p: Natalia Ganushkina | Nhà nghiên cứu; vật lý plasma và sóng xung kích; đồng liên kết Michigan | https://link.springer.com/article/10.1007/s11214-026-01332-4
+p: Ari Viljanen | Nhà nghiên cứu; biến thiên từ trường do thời tiết không gian | https://space.fmi.fi/~viljanea/publications.pdf
+p: Mirjam Kellinsalmi | Nhà nghiên cứu; đáp ứng địa điện do thời tiết không gian | https://research.fi/en/results/publication/0707639026
+p: Elena Marshalko | Nhà nghiên cứu; mô hình trường điện do bão địa từ | https://research.fi/en/results/publication/0707639026
+p: Sebastian Käki | Nhà nghiên cứu; dòng điện trong tầng điện ly | https://www.egu26.eu/session/58150
+p: Johannes Norberg | Nhà nghiên cứu; dựng ảnh tầng điện ly | https://en.ilmatieteenlaitos.fi/cv-johannes-norberg
+p: Elias Hirvonen | Nghiên cứu ionosonde; đồng liên kết Aalto | https://www.ursi.org/proceedings/procAP25/AP-RASC2025.pdf
+
+#unit Space Research and Technology
+kind: Nhóm nghiên cứu
+parent: Space Research and Observation Technologies
+topics: Các thiên thể Hệ Mặt Trời và khí quyển hành tinh; kết hợp nghiên cứu với thiết bị cho các sứ mệnh không gian.
+url: https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies
+note: Trang cơ cấu còn dùng tên Planetary Research and Space Technology cho nhóm này.
+additionalSources: https://space.fmi.fi/organization/ ; https://space.fmi.fi/main/planetary-research-and-space-technology/
+tags: exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://space.fmi.fi/main/planetary-research-and-space-technology/ ; https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies ; https://link.springer.com/article/10.1007/s11214-025-01187-1 ; https://orcid.org/0000-0002-3669-9875 ; https://orcid.org/0000-0001-7343-5556 ; https://en.ilmatieteenlaitos.fi/news/5VAw0kt7A5pURbkRukSZZw ; https://aaltodoc.aalto.fi/server/api/core/bitstreams/55645931-4d8f-41eb-9493-17abb18c0e3a/content
+p: Maria Genzer | Trưởng nhóm; khí quyển Sao Hỏa | https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies
+p: Ari-Matti Harri | Giáo sư nghiên cứu; trưởng đơn vị cấp trên; thành viên nghiên cứu Sao Hỏa | https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies
+p: Mark Paton | Nhà khoa học cấp cao; động lực học khí quyển Sao Hỏa | https://en.ilmatieteenlaitos.fi/news/5VAw0kt7A5pURbkRukSZZw
+p: Joonas Leino | Nhà nghiên cứu; triều và bức xạ khí quyển Sao Hỏa | https://orcid.org/0000-0002-3669-9875
+p: Iina Jaakonaho | Nhà nghiên cứu; khí quyển và quan trắc Sao Hỏa | https://orcid.org/0000-0001-7343-5556
+p: Maria Hieta | Nhà nghiên cứu; độ ẩm khí quyển Sao Hỏa | https://link.springer.com/article/10.1007/s11214-025-01187-1
+p: Pekka Janhunen | Research Manager; vật lý plasma không gian | https://space.fmi.fi/~pjanhune/
+x: Hannu Savijärvi | Đồng liên kết UH/FMI; nghiên cứu khí quyển Sao Hỏa | https://link.springer.com/article/10.1007/s11214-025-01187-1
+x: Terhi Mäkinen | Cộng tác nghiên cứu Sao Hỏa tại FMI; nguồn chưa xác định nhóm hành chính hiện tại | https://meetingorganizer.copernicus.org/EPSC-DPS2025/EPSC-DPS2025-147.html
+
+#unit Planetary Space Weather
+kind: Đội nghiên cứu chuyên đề
+parent: Space Research and Observation Technologies → Space Weather Research
+topics: Mô phỏng hạt và dữ liệu tàu thăm dò để nghiên cứu gió Mặt Trời tương tác với hành tinh; dự án MEOW/BepiColombo.
+url: https://planets.fmi.fi/
+note: Đội trực thuộc Space Weather Research; danh sách thành viên được trình bày ở cấp đội này.
+additionalSources: https://planets.fmi.fi/team.html
+tags: exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://planets.fmi.fi/team.html
+p: Riku Järvinen | Trưởng nhóm; PI ERC/MEOW | https://planets.fmi.fi/team.html
+p: Ilja Honkonen | Nhà nghiên cứu cấp cao | https://planets.fmi.fi/team.html
+p: Stepan Dubyagin | Nhà nghiên cứu cấp cao | https://planets.fmi.fi/team.html
+p: David Phillips | Sau tiến sĩ | https://planets.fmi.fi/team.html
+p: Samuel Grant | Sau tiến sĩ | https://planets.fmi.fi/team.html
+p: Mikko Borg | Nghiên cứu sinh | https://planets.fmi.fi/team.html
+x: Esa Kallio | Cố vấn khoa học; Aalto University | https://planets.fmi.fi/team.html
+x: Pekka Janhunen | Cố vấn khoa học; FMI | https://planets.fmi.fi/team.html
+
+@inst Aalto University
+city: espoo
+type: university
+url: https://www.aalto.fi/en/department-of-computer-science/high-performance-computing-lab-hpclab
+research: Mô phỏng từ trường Mặt Trời, nhiễu loạn và môi trường liên sao; thiên văn vô tuyến qua Metsähovi.
+coverage: full
+structure: School of Science và School of Electrical Engineering
+structureUrl: https://www.aalto.fi/en/department-of-computer-science/high-performance-computing-lab-hpclab
+scope: 
+networks: hip; finca
+
+#unit High-performance Computing Lab — Astroinformatics
+kind: Nhóm nghiên cứu
+parent: School of Science → Department of Computer Science
+topics: Mô phỏng nhiễu loạn, từ trường Mặt Trời và môi trường liên sao; tính toán GPU và phân tích dữ liệu.
+url: https://www.aalto.fi/en/department-of-computer-science/high-performance-computing-lab-hpclab
+note: HPCLab mô tả astroinformatics là hướng chủ lực; không đếm thành hai nhóm riêng.
+location: Espoo
+tags: stars_ism; solar_space_physics; instrumentation_methods
+src: https://www.aalto.fi/en/department-of-computer-science/high-performance-computing-lab-hpclab ; https://research.aalto.fi/fi/projects/momentkorpi-laggt31336/
+p: Maarit Korpi-Lagg | Giáo sư; trưởng nhóm | https://www.aalto.fi/en/people/maarit-korpi-lagg
+p: Ghassem Gozaliasl | Nhà nghiên cứu; thiên hà và vũ trụ học | https://www.aalto.fi/en/people/ghassem-gozaliasl
+p: Dale Michael Weigt | Sau tiến sĩ | https://www.aalto.fi/en/people/dale-michael-weigt
+p: Shreyas Giridhar | Thành viên dự án MomEnt; mô phỏng đối lưu Mặt Trời | https://research.aalto.fi/fi/projects/momentkorpi-laggt31336/
+p: Touko Olavi Puro | Nhà nghiên cứu; mô phỏng vật lý thiên văn | https://www.aalto.fi/en/department-of-computer-science/high-performance-computing-lab-hpclab
+x: Matthias Rheinhardt | Khách nghiên cứu | https://www.aalto.fi/en/people/matthias-rheinhardt
+
+#unit Radio Astronomy — Anne Lähteenmäki Group
+kind: Nhóm nghiên cứu
+parent: School of Electrical Engineering → Department of Electronics and Nanoengineering
+topics: Thiên văn vô tuyến; nhóm làm việc tại Metsähovi và gắn với các chương trình quan sát của đài.
+url: https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/radio-astronomy
+location: Metsähovi, Kirkkonummi
+tags: instrumentation_methods
+src: https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/radio-astronomy ; https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people ; https://olemiss.edu/news/2024/12/epscor-rii-awards-24/index.html
+p: Anne Lähteenmäki | Giáo sư; trưởng nhóm | https://www.aalto.fi/en/people/anne-lahteenmaki
+p: Talvikki Hovatta | Nhà khoa học cấp cao; đồng liên kết FINCA | https://www.aalto.fi/en/people/talvikki-hovatta
+p: Kaj Wiik | Research Fellow; khoa học VLBI/EHT | https://www.aalto.fi/en/people/kaj-johannes-wiik
+p: Joonas Suortti | Nghiên cứu sinh; AGN và VLBI | https://www.aalto.fi/en/people/joonas-antero-suortti
+p: Kaitlyn Thurmond | Nghiên cứu sinh; blazar | https://www.aalto.fi/en/people/kaitlyn-thurmond
+x: Britton Jeter | Khách nghiên cứu; FINCA | https://www.aalto.fi/en/people/britton-harold-jeter
+x: Georgios Paraschos | Khách nghiên cứu | https://www.aalto.fi/en/people/georgios-filippos-paraschos
+
+#unit Metsähovi Radio Observatory
+kind: Đài quan sát thuộc đại học
+parent: School of Electrical Engineering
+topics: Bức xạ vô tuyến Mặt Trời, quasar và thiên hà hoạt động; theo dõi biến thiên và giao thoa VLBI.
+url: https://www.aalto.fi/en/metsahovi-radio-observatory
+note: Đài ở Kirkkonummi; điểm Espoo trên bản đồ đại diện cho Aalto, không phải vị trí của đài.
+location: Kirkkonummi
+additionalSources: https://www.aalto.fi/en/locations/metsahovi-radio-observatory ; https://www.aalto.fi/en/news/hey-space
+tags: galaxies; solar_space_physics; instrumentation_methods
+src: https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+p: Tuomas Savolainen | Giám đốc; nhà khoa học cấp cao; AGN/VLBI | https://www.aalto.fi/en/people/tuomas-savolainen
+p: Merja Tornikoski | Nhà khoa học cấp cao; AGN và Mặt Trời | https://www.aalto.fi/en/people/merja-tornikoski
+p: Joni Tammi | Nhà khoa học cấp cao; AGN | https://www.aalto.fi/en/people/joni-tammi
+p: Shashikant Gupta | Nghiên cứu sinh; AGN | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+p: Sofia Kankkunen | Nghiên cứu sinh; AGN | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+p: Irene Varglund | Nghiên cứu sinh; AGN | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+x: Jenni Jormanainen | FINCA; sau tiến sĩ; làm việc tại Metsähovi | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+x: Pouya Kouch | FINCA; nghiên cứu sinh; làm việc tại Metsähovi | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+x: Mikael Turkki | FINCA; nghiên cứu sinh; làm việc tại Metsähovi | https://www.aalto.fi/en/metsahovi-radio-observatory/metsahovi-people
+x: Venkatessh Ramakrishnan | University of Tampere; khách nghiên cứu tại Aalto | https://www.aalto.fi/en/people/venkatessh-ramakrishnan
+
+@inst University of Turku
+city: turku
+type: university
+url: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+research: Vật lý thiên văn năng lượng cao, sao neutron, lỗ đen, hiện tượng quá độ, thiên hà và vũ trụ học; bao gồm FINCA.
+coverage: full
+structure: Faculty of Science → Department of Physics and Astronomy; FINCA được trường chủ trì riêng
+structureUrl: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+scope: 
+networks: neutronstars
+
+#unit Tuorla Observatory
+kind: Đơn vị thiên văn của trường
+parent: Department of Physics and Astronomy
+topics: Thiên văn quan sát và lý thuyết, thiên hà hoạt động, Hệ Mặt Trời và cấu trúc lớn; gồm hai nhóm dưới đây.
+url: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+tags: galaxies; exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+
+#unit High Energy Astrophysics
+kind: Nhóm nghiên cứu
+parent: Department of Physics and Astronomy → Tuorla Observatory
+topics: Bồi tụ lên sao neutron và lỗ đen; phát xạ tia X, phân cực, khí quyển sao neutron và vật chất đậm đặc.
+url: https://sites.utu.fi/hea/research/
+additionalSources: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+tags: stars_ism; high_energy_gw; instrumentation_methods
+src: https://sites.utu.fi/hea/group/ ; https://neutronstars.fi/people/
+p: Juri Poutanen | Giáo sư | https://users.utu.fi/jurpou/
+p: Andrei Berdyugin | Nghiên cứu viên | https://www.utu.fi/en/people/andrei-berdyugin
+p: Sergey Tsygankov | Nghiên cứu viên | https://users.utu.fi/sertsy
+p: Alexandra Veledina | Nghiên cứu viên | https://www.utu.fi/en/people/alexandra-veledina
+p: Fabio La Monaca | Sau tiến sĩ | https://sites.utu.fi/hea/group/
+p: Gregoire Marcel | Sau tiến sĩ | https://www.utu.fi/en/people/gregoire-marcel
+p: Yongfeng Hu | Sau tiến sĩ | https://www.utu.fi/en/people/yongfeng-hu
+p: Vilppu Piirola | Emeritus | https://www.utu.fi/en/people/vilppu-piirola
+p: Varpu Ahlberg | Nghiên cứu sinh | https://www.utu.fi/en/people/varpu-ahlberg
+p: Anastasiia Bocharova | Nghiên cứu sinh | https://www.utu.fi/en/people/anastasiia-bocharova
+p: María Alejandra Díaz Teodori | Nghiên cứu sinh | https://www.utu.fi/en/people/alejandra-diaz-teodori
+p: Sofia V. Forsblom | Nghiên cứu sinh | https://www.utu.fi/en/people/sofia-forsblom
+p: Anagha Pradeep Nitindala | Nghiên cứu sinh | https://www.utu.fi/en/people/anagha-pradeep-nitindala
+p: Alexander Salganik | Nghiên cứu sinh | https://www.utu.fi/en/people/alexander-salganik
+p: Hua Xiao | Nghiên cứu sinh | https://www.utu.fi/en/people/hua-xiao
+x: Pavel Abolmasov | Thành viên ngoài trường | https://sites.google.com/site/pavelabolmasov/home
+x: Anna Bobrikova | Thành viên ngoài trường | https://www.utu.fi/en/people/anna-bobrikova
+x: Anna Chashkina | Thành viên ngoài trường | https://www.linkedin.com/in/anna-chashkina-5a6361138/
+x: Jari Kajava | Thành viên ngoài trường | https://www.linkedin.com/in/jari-kajava-b51b0557/
+x: Vladislav Loktev | Thành viên ngoài trường | https://belliavesha.github.io/
+x: Tuomo Salmi | Thành viên ngoài trường | https://thjsal.github.io
+x: Vadzim Krautsou | Sau tiến sĩ; CoE ghi trực thuộc Helsinki | https://www.vakrau.com
+
+#unit Astrophysical Transients
+kind: Nhóm nghiên cứu
+parent: Department of Physics and Astronomy → Tuorla Observatory
+topics: Siêu tân tinh, sao tiền thân và các vụ sao bị phá hủy bởi lực thủy triều; quan sát đa bước sóng.
+url: https://sites.utu.fi/sne/research/
+tags: stars_ism; instrumentation_methods
+src: https://sites.utu.fi/sne/group/ ; https://sites.utu.fi/finca/en/contact/
+p: Seppo Mattila | Giáo sư | https://www.utu.fi/en/people/seppo-mattila
+p: Rubina Kotak | Nghiên cứu viên | https://www.utu.fi/en/people/rubina-kotak
+p: Erkki Kankare | Nghiên cứu viên | https://users.utu.fi/eskank/
+p: Hanindyo Kuncarayakti | Nghiên cứu viên | https://www.utu.fi/en/people/hanindyo-kuncarayakti
+p: Tuomas Kangas | Nghiên cứu viên | https://www.utu.fi/en/people/tuomas-kangas
+p: Mattias Ergon | Sau tiến sĩ | https://www.utu.fi/en/people/mattias-ergon
+p: Thomas Reynolds | Sau tiến sĩ | https://www.utu.fi/en/people/thomas-reynolds
+p: Stefan Schuldt | Sau tiến sĩ | https://www.utu.fi/en/people/stefan-schuldt
+p: Barteld van Baal | Sau tiến sĩ | https://sites.utu.fi/sne/group/
+p: Circe Carr | Nghiên cứu sinh | https://www.utu.fi/en/people/circe-carr
+p: Teppo Heikkilä | Nghiên cứu sinh | https://www.utu.fi/en/people/teppo-heikkila
+p: Christina Humina | Nghiên cứu sinh | https://www.utu.fi/en/people/christina-humina
+p: Niilo Koivisto | Nghiên cứu sinh | https://www.utu.fi/en/people/niilo-koivisto
+p: Timo Kravtsov | Nghiên cứu sinh | https://www.utu.fi/en/people/timo-kravtsov
+p: Katja Matilainen | Nghiên cứu sinh | https://www.utu.fi/en/people/katja-matilainen
+p: Iikka Mäntynen | Nghiên cứu sinh | https://www.utu.fi/en/people/iikka-mantynen
+p: Uliana Pylypenko | Nghiên cứu sinh | https://www.utu.fi/en/people/uliana-pylypenko
+p: Niko Pyykkinen | Nghiên cứu sinh | https://www.utu.fi/en/people/niko-pyykkinen
+p: Suman Sahu | Nghiên cứu sinh | https://www.utu.fi/en/people/suman-sahu
+p: Auni Somero | Nghiên cứu sinh | https://www.utu.fi/en/people/auni-somero
+p: Christian Vassallo | Nghiên cứu sinh | https://www.utu.fi/en/people/christian-vassallo
+p: Venla Kangas | Học viên cao học | https://sites.utu.fi/sne/group/
+p: Tuomas Ollila | Học viên cao học | https://sites.utu.fi/sne/group/
+p: Stina Peteri | Học viên cao học | https://sites.utu.fi/sne/group/
+x: Panagiotis Charalampopoulos | Khách nghiên cứu dài hạn | https://www.utu.fi/fi/ihmiset/panagiotis-charalampopoulos
+x: Takashi Nagao | Khách nghiên cứu dài hạn | https://users.utu.fi/tanaga/
+
+#unit Space Research Laboratory (SRL)
+kind: Phòng nghiên cứu
+parent: Department of Physics and Astronomy
+topics: Vật lý Mặt Trời và nhật quyển: gia tốc, vận chuyển hạt năng lượng cao; mô phỏng và thiết bị quan sát.
+url: https://srl.utu.fi/
+tags: high_energy_gw; solar_space_physics; instrumentation_methods
+src: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/contact
+p: Rami Vainio | Giáo sư | https://www.utu.fi/en/people/rami-vainio
+p: Alexandr Afanasiev | Nghiên cứu viên | https://www.utu.fi/en/people/alexandr-afanasiev
+p: Nina Gieseler (Nina Dresing) | Nghiên cứu viên | https://www.utu.fi/en/people/nina-gieseler
+p: Jan Gieseler | Nghiên cứu viên | https://www.utu.fi/en/people/jan-gieseler
+p: Immanuel Jeba Raj | Nghiên cứu viên | https://www.utu.fi/en/people/immanuel-jeba-raj
+p: Diana Morosan | Nghiên cứu viên | https://www.utu.fi/en/people/diana-morosan
+p: Philipp Oleynik | Kỹ sư nghiên cứu; vật lý thiên văn năng lượng cao | https://www.utu.fi/en/people/philipp-oleynik
+p: Christian Palmroos | Nghiên cứu sinh | https://www.utu.fi/en/people/christian-palmroos
+p: Esa Riihonen | Nghiên cứu sinh | https://www.utu.fi/en/people/esa-riihonen
+p: Lidiya Annie John | Nghiên cứu sinh | https://www.utu.fi/en/people/lidiya-annie-john
+p: Annamaria Fedeli | Nghiên cứu sinh | https://www.utu.fi/en/people/annamaria-fedeli
+p: Jaclyn Tayla Lang | Nghiên cứu sinh | https://www.utu.fi/en/people/jaclyn-tayla-lang
+p: Sanna Normo | Nghiên cứu sinh | https://www.utu.fi/en/people/sanna-normo
+p: Seve Nyberg | Nghiên cứu sinh | https://www.utu.fi/en/people/seve-nyberg
+p: Karthik Satish Bhandari | Nghiên cứu sinh | https://www.utu.fi/en/people/karthik-satish-bhandari
+
+#unit Turku Field Theory and Cosmology
+kind: Nhóm nghiên cứu
+parent: Department of Physics and Astronomy → Laboratory of Theoretical Physics
+topics: Vũ trụ sơ khai, lý thuyết trường lượng tử trên không-thời gian cong và hệ lượng tử mở tương đối tính.
+url: https://quantum.utu.fi/?page_id=144
+additionalSources: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/research
+tags: cosmology; high_energy_gw
+src: https://quantum.utu.fi/?page_id=144
+p: Iiro Vilja | Trưởng nhóm | https://users.utu.fi/vilja/
+p: Jesse Huhtala | Nghiên cứu sinh | https://www.utu.fi/en/people/jesse-huhtala
+
+#unit Finnish Centre for Astronomy with ESO (FINCA)
+kind: Trung tâm liên đại học do Turku chủ trì
+parent: University of Turku; hợp tác với Aalto, Helsinki và Oulu
+topics: Nhóm AGN nghiên cứu lỗ đen và tia phản lực; các hướng khác gồm thiên hà, vũ trụ học, sao đôi, siêu tân tinh và vật thể nhỏ Hệ Mặt Trời.
+url: https://sites.utu.fi/finca/en/tutkimus/
+note: Các hướng nghiên cứu không được mặc định là những phòng ban độc lập. FINCA không phải viện ngoài đại học.
+location: Turku; một phần nhóm AGN làm việc tại Metsähovi
+additionalSources: https://sites.utu.fi/finca/en/about/ ; https://sites.utu.fi/finca/en/
+tags: cosmology; galaxies; stars_ism; exoplanets_planetary; solar_space_physics
+src: https://sites.utu.fi/finca/en/contact/ ; https://www.utu.fi/en/people/mattias-ergon
+p: Petri Väisänen | Giám đốc | https://www.utu.fi/en/people/petri-vaisanen
+p: Kari Nilsson | Phó giám đốc | https://www.utu.fi/en/people/kari-nilsson
+p: Roberto De Propris | Nghiên cứu viên | https://www.utu.fi/en/people/roberto-de-propris
+p: Pasi Hakala | Nghiên cứu viên | https://www.utu.fi/en/people/pasi-hakala
+p: Johanna Hartke | Nghiên cứu viên | https://www.utu.fi/en/people/johanna-hartke
+p: Talvikki Hovatta | Nghiên cứu viên | https://www.utu.fi/en/people/talvikki-hovatta
+p: Tuomas Kangas | Nghiên cứu viên | https://www.utu.fi/en/people/tuomas-kangas
+p: Hanindyo Kuncarayakti | Nghiên cứu viên | https://www.utu.fi/en/people/hanindyo-kuncarayakti
+p: Barteld van Baal | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Avinash Chaturvedi | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Grigori Fedorets | Sau tiến sĩ | https://www.utu.fi/en/people/grigori-fedorets
+p: Britton Jeter | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Junyao Li | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Georgios Paraschos | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Stefan Schuldt | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Xianqi Wang | Sau tiến sĩ | https://sites.utu.fi/finca/en/contact/
+p: Timo Kravtsov | Nghiên cứu sinh | https://sites.utu.fi/finca/en/contact/
+p: Uliana Pylypenko | Nghiên cứu sinh | https://sites.utu.fi/finca/en/contact/
+p: Mikael Turkki | Nghiên cứu sinh | https://sites.utu.fi/finca/en/contact/
+p: Mattias Ergon | Sau tiến sĩ | https://www.utu.fi/en/people/mattias-ergon
+x: Emma Johtela | Học viên cao học liên kết | https://sites.utu.fi/finca/en/contact/
+x: Jenni Jormanainen | Khách nghiên cứu | https://www.utu.fi/en/people/jenni-jormanainen
+x: Karri Koljonen | Khách nghiên cứu | https://www.utu.fi/en/people/karri-koljonen
+x: Quentin Salomé | Khách nghiên cứu | https://www.utu.fi/en/people/quentin-salome
+x: Maria Babakhanyan Stone | Khách nghiên cứu | https://www.utu.fi/en/people/maria-stone
+x: Elina Lindfors | Nhà nghiên cứu liên kết | https://www.utu.fi/en/people/elina-lindfors
+x: Venkatessh Ramakrishnan | Nhà nghiên cứu liên kết | https://www.utu.fi/en/people/venkatessh-ramakrishnan
+x: Kelly Kelder | Nghiên cứu sinh liên kết | https://sites.utu.fi/finca/en/contact/
+x: Pouya Kouch | Nghiên cứu sinh liên kết | https://www.utu.fi/en/people/pouya-kouch
+x: Suman Sahu | Nghiên cứu sinh liên kết | https://sites.utu.fi/finca/en/contact/
+x: Mauri Valtonen | Giáo sư emeritus liên kết | https://www.utu.fi/en/people/mauri-valtonen
+
+@inst Tampere University
+city: tampere
+type: university
+url: https://research.tuni.fi/inverse/geoscience/
+research: Thiên văn học Hệ Mặt Trời: suy ra hình dạng, chuyển động quay và cấu trúc bên trong tiểu hành tinh từ dữ liệu quan sát.
+coverage: partial
+structure: Faculty of Information Technology and Communication Sciences → Computing Sciences
+structureUrl: https://www.tuni.fi/en/tau/research/inverse-tampere
+scope: 
+networks: hip
+
+#unit Inverse Tampere / Inverse Problems Group
+kind: Nhóm nghiên cứu
+parent: Computing Sciences
+topics: Mô hình hình dạng và chuyển động quay tiểu hành tinh; chụp cắt lớp radar để suy ra cấu trúc bên trong vật thể nhỏ Hệ Mặt Trời.
+url: https://research.tuni.fi/inverse/geoscience/
+note: Geoscience/Asteroid Tomography là hướng nghiên cứu trong nhóm, không được tính thành một viện riêng.
+additionalSources: https://www.tuni.fi/en/tau/research/inverse-tampere ; https://webpages.tuni.fi/inverse/topics
+tags: exoplanets_planetary; solar_space_physics
+src: https://www.tuni.fi/en/tau/research/inverse-tampere ; https://research.tuni.fi/inverse/people/ ; https://www.tuni.fi/en/people/joonas-j-lahtinen ; https://www.tuni.fi/en/people/fernando-galazprieto ; https://www.tuni.fi/en/tau/research/mathematics-research-centre-math
+p: Sampsa Pursiainen | Giáo sư; phụ trách nghiên cứu chụp cắt lớp tiểu hành tinh | https://research.tuni.fi/inverse/geoscience/
+x: Oluwatoki Yusuf | Khách nghiên cứu; cấu trúc bên trong vật thể nhỏ Hệ Mặt Trời | https://www.tuni.fi/en/people/yusuf-yusuf
+
+@inst University of Jyväskylä
+city: jyvaskyla
+type: university
+url: https://www.jyu.fi/en/research-groups/cosmology-research-group
+research: Vũ trụ sơ khai, lạm phát, vật chất tối và cấu trúc lớn của vũ trụ.
+coverage: full
+structure: Faculty of Mathematics and Science → Department of Physics
+structureUrl: https://www.jyu.fi/en/research-groups/cosmology-research-group
+scope: 
+networks: hip; neutronstars
+
+#unit Cosmology Research Group
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Lạm phát, vật chất tối, chuyển pha, cấu trúc lớn và vận chuyển lượng tử trong vũ trụ sơ khai.
+url: https://www.jyu.fi/en/research-groups/cosmology-research-group
+tags: cosmology
+src: https://www.jyu.fi/en/research-groups/cosmology-research-group
+p: Kimmo Kainulainen | Giáo sư | https://www.jyu.fi/en/people/kimmo-kainulainen
+p: Sami Nurmi | Giảng viên cao cấp | https://www.jyu.fi/en/people/sami-nurmi
+p: Olli Väisänen | Nghiên cứu sinh | https://www.jyu.fi/en/people/olli-vaisanen
+p: Michele Benaco | Nghiên cứu sinh | https://www.jyu.fi/en/people/michele-benaco
+x: Dimitrios Karamitros | Thành viên bên ngoài; sau tiến sĩ | https://www.jyu.fi/en/research-groups/cosmology-research-group
+
+#unit Exotic Nuclei and Beams (IGISOL)
+kind: Nhóm nghiên cứu thực nghiệm
+parent: Department of Physics → Accelerator Laboratory
+topics: Đo khối lượng và phân rã hạt nhân; dữ liệu cho tổng hợp nguyên tố, cháy hạt nhân và hiện tượng liên quan sao neutron.
+url: https://www.jyu.fi/en/research-groups/exotic-nuclei-and-beams-igisol
+additionalSources: https://www.jyu.fi/en/projects/heavy-exotic-nuclei-for-nuclear-astrophysics ; https://neutronstars.fi/
+tags: stars_ism; high_energy_gw
+src: https://www.jyu.fi/en/research-groups/exotic-nuclei-and-beams-igisol ; https://neutronstars.fi/people/ ; https://www.jyu.fi/en/projects/heavy-exotic-nuclei-for-nuclear-astrophysics ; https://gezhuang0717.github.io/group/ ; https://arxiv.org/abs/2405.08511 ; https://arxiv.org/abs/1801.08940 ; https://www.jyu.fi/en/file-download/download/public/60698
+p: Anu Kankainen | Giáo sư | https://www.jyu.fi/en/people/anu-kankainen
+p: Zhuang Ge | Academy Research Fellow | https://www.jyu.fi/en/people/zhuang-ge
+p: Simon Rausch | Sau tiến sĩ | https://www.jyu.fi/en/people/simon-rausch
+p: Vimal Vijayan | Sau tiến sĩ | https://www.jyu.fi/en/people/vimal-vijayan
+p: Viki Rantamäki | Nghiên cứu sinh | https://www.jyu.fi/en/people/viki-rantamaki
+p: Alexandre Roger | Nghiên cứu sinh | https://www.jyu.fi/en/people/alexandre-roger
+p: Miikka Winter | Nghiên cứu sinh | https://www.jyu.fi/en/people/miikka-winter
+p: Tommi Eronen | Giảng viên cao cấp | https://www.jyu.fi/en/people/tommi-eronen
+p: Mikael Reponen | Staff scientist | https://arxiv.org/abs/2405.08511
+p: Prince Parvez | Nghiên cứu sinh; nền neutrino vũ trụ | https://www.jyu.fi/en/file-download/download/public/60698
+p: Ari Jokinen | Giáo sư | https://arxiv.org/abs/1801.08940
+p: Iain Moore | Giáo sư | https://arxiv.org/abs/1801.08940
+x: Ville Virtanen | Thành viên bên ngoài; sau tiến sĩ tại GANIL | https://www.jyu.fi/en/research-groups/exotic-nuclei-and-beams-igisol
+
+#unit Global Properties of Nuclei
+kind: Nhóm nghiên cứu lý thuyết
+parent: Department of Physics
+topics: Cấu trúc và động lực học hạt nhân bằng DFT/EDF; vật chất trong sao compact và dữ liệu cho vật lý thiên văn hạt nhân.
+url: https://www.jyu.fi/en/research-groups/global-properties-of-nuclei-group
+tags: stars_ism
+src: https://www.jyu.fi/en/research-groups/global-properties-of-nuclei-group ; https://neutronstars.fi/people/ ; https://www.jyu.fi/en/news/studying-nuclear-weak-processes-for-neutrino-and-dark-matter-physics ; https://gpalkano.github.io/assets/doc/CV.pdf
+p: Markus Kortelainen | Giáo sư | https://www.jyu.fi/en/people/markus-kortelainen
+p: Cong Pan | Sau tiến sĩ | https://www.jyu.fi/en/people/cong-pan
+p: Georgios Palkanoglou | Sau tiến sĩ | https://www.jyu.fi/en/people/georgios-palkanoglou
+p: Aagrah Agnihotri | Sau tiến sĩ | https://www.jyu.fi/en/people/aagrah-agnihotri
+p: Manu Kanerva | Nghiên cứu sinh | https://www.jyu.fi/en/people/manu-kanerva
+p: Gauthier Danneaux | Nghiên cứu sinh | https://www.jyu.fi/en/research-groups/global-properties-of-nuclei-group
+p: Samuli Tähtelä | Học viên cao học | https://www.jyu.fi/en/research-groups/global-properties-of-nuclei-group
+
+@inst University of Oulu
+city: oulu
+type: university
+url: https://www.oulu.fi/astronomy/
+research: Thiên hà, hệ sao đôi, đĩa bồi tụ, thiên văn tia gamma và Hệ Mặt Trời.
+coverage: full
+structure: Faculty of Science → Space Physics and Astronomy Research Unit
+structureUrl: https://www.oulu.fi/en/university/faculties-and-units/faculty-science/space-physics-and-astronomy
+scope: 
+networks: finca
+
+#unit Astronomy Group
+kind: Nhóm nghiên cứu
+parent: Space Physics and Astronomy
+topics: Cấu trúc thiên hà, sao đôi tương tác, đĩa bồi tụ, vành hành tinh và thiên văn tia gamma.
+url: https://www.oulu.fi/astronomy/
+additionalSources: https://www.oulu.fi/en/research-groups/astronomy
+tags: galaxies; stars_ism; exoplanets_planetary; high_energy_gw; solar_space_physics
+src: https://www.oulu.fi/astronomy/people.html
+p: Heikki Salo | Giáo sư emeritus | https://www.oulu.fi/astronomy/people.html
+p: Vitaly Neustroev | Giảng viên đại học | https://www.oulu.fi/astronomy/people.html
+p: Aku Venhola | Giảng viên đại học | https://www.oulu.fi/astronomy/people.html
+p: Mélina Poulain | Sau tiến sĩ | https://www.oulu.fi/astronomy/people.html
+p: Paula Kvist | Nghiên cứu sinh | https://www.oulu.fi/astronomy/people.html
+p: Sicheng (Tom) Yu | Nghiên cứu sinh | https://www.oulu.fi/astronomy/people.html
+p: Veera Vuolteenaho | Nghiên cứu sinh | https://www.oulu.fi/astronomy/people.html
+
+#unit Space Climate
+kind: Nhóm nghiên cứu
+parent: Space Physics and Astronomy
+topics: Biến thiên dài hạn hoạt động Mặt Trời và ảnh hưởng trong nhật quyển; dữ liệu lịch sử và quan sát vệ tinh.
+url: https://www.oulu.fi/en/research-groups/space-climate
+tags: solar_space_physics
+src: https://www.oulu.fi/en/research-groups/space-climate
+p: Timo Asikainen | Giáo sư | https://www.oulu.fi/en/researchers/timo-asikainen
+p: Ilya Usoskin | Giáo sư | https://www.oulu.fi/university/researcher/ilya-usoskin
+p: Kalevi Mursula | Giáo sư emeritus | https://www.oulu.fi/en/research-groups/space-climate
+p: Kseniia Golubenko | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/kseniia-golubenko
+p: Timo Qvick | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/timo-qvick
+p: Antti Salminen | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/antti-salminen
+p: Pauli Väisänen | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/pauli-vaisanen
+p: Sergey Koldobskiy | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/research-groups/space-climate
+p: Alexandar Mishev | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/research-groups/space-climate
+p: Stepan Poluianov | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/stepan-poluianov
+p: Ismo Tähtinen | Sau tiến sĩ / nghiên cứu viên | https://www.oulu.fi/en/researchers/ismo-tahtinen
+p: Veera Juntunen | Nghiên cứu sinh | https://www.oulu.fi/en/researchers/veera-juntunen-0
+p: Mikhail Vokhmyanin | Nghiên cứu sinh | https://www.oulu.fi/en/research-groups/space-climate
+p: Jani Mantere | Nghiên cứu sinh | https://www.oulu.fi/en/research-groups/space-climate
+
+#unit Cosmic Rays Group
+kind: Nhóm nghiên cứu liên kết hai đơn vị
+parent: Space Physics and Astronomy + Sodankylä Geophysical Observatory (University of Oulu)
+topics: Tia vũ trụ thiên hà và hạt Mặt Trời; lan truyền và tương tác trong nhật quyển, từ quyển và khí quyển.
+url: https://www.oulu.fi/en/research-groups/cosmic-rays-group
+note: Nhóm liên kết với đài Sodankylä; trạm đo tia vũ trụ của nhóm đặt ở Oulu.
+tags: galaxies; high_energy_gw; solar_space_physics; instrumentation_methods
+src: https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Ilya Usoskin | Giáo sư; trưởng nhóm | https://www.oulu.fi/en/researchers/ilya-usoskin
+p: Alexandar Mishev | Nghiên cứu viên cao cấp | https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Stepan Poluianov | Nghiên cứu viên cao cấp | https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Shipra Sinha | Sau tiến sĩ | https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Pauli Väisänen | Sau tiến sĩ | https://www.oulu.fi/en/researchers/pauli-vaisanen
+p: Kseniia Golubenko | Sau tiến sĩ | https://www.oulu.fi/en/researchers/kseniia-golubenko
+p: Sergey Koldobskiy | Nghiên cứu viên | https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Bertalan Csapó | Nghiên cứu sinh | https://www.oulu.fi/en/research-groups/cosmic-rays-group
+p: Markus Similä | Nghiên cứu sinh | https://www.oulu.fi/en/research-groups/cosmic-rays-group

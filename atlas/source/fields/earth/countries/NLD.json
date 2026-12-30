@@ -1,6 +1,639 @@
 {
  "cities": [
   {
+   "id": "delft",
+   "city": "Delft",
+   "coordinates": [
+    4.37,
+    52.01
+   ],
+   "institutions": [
+    {
+     "name": "TU Delft — Department of Geoscience and Engineering (GSE)",
+     "type": "university",
+     "research": "Địa vật lý ứng dụng, địa chất, địa kỹ thuật, địa năng lượng, tài nguyên và mô hình hóa tầng chứa.",
+     "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+     "coverage": "full",
+     "structure": "Khoa Địa khoa học & Kỹ thuật (GSE), TU Delft.",
+     "structureUrl": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+     "scopeNote": "Trích xuất đầy đủ từ Academic Staff và Research Staff trên tudelft.nl (loại PhD Students, Emeritus, Technical & Support Staff).",
+     "units": [
+      {
+       "name": "Applied Geology",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Applied Geology",
+       "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Hemmo Abels",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/h.a.abels/"
+         },
+         {
+          "name": "Giovanni Bertotti",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/g.bertotti/"
+         },
+         {
+          "name": "Jan Kees Blom",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/j.c.blom/"
+         },
+         {
+          "name": "Rémi Charton",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/r.j.g.charton/"
+         },
+         {
+          "name": "Sebastian Geiger",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/s.geiger/"
+         },
+         {
+          "name": "Allard Martinius",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/a.w.martinius/"
+         },
+         {
+          "name": "Guillaume Rongier",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/g.rongier/"
+         },
+         {
+          "name": "Joep Storms",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/j.e.a.storms/"
+         },
+         {
+          "name": "Stephan Toby",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/s.c.toby/"
+         },
+         {
+          "name": "Guofeng Song",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/g.song.1/"
+         },
+         {
+          "name": "Taka Shinohara",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/t.shinohara/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Applied Geophysics and Petrophysics",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Applied Geophysics and Petrophysics",
+       "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Matthew Comeau",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/m.j.comeau/"
+         },
+         {
+          "name": "Auke Barnhoorn",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/auke.barnhoorn/"
+         },
+         {
+          "name": "Deyan Draganov",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.s.draganov/"
+         },
+         {
+          "name": "Guy Drijkoningen",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/g.g.drijkoningen/"
+         },
+         {
+          "name": "Ranajit Ghose",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/r.ghose/"
+         },
+         {
+          "name": "Katrin Loër",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/k.loer/"
+         },
+         {
+          "name": "Wim Mulder",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/w.a.mulder/"
+         },
+         {
+          "name": "Anne Pluymakers",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/anne.pluymakers/"
+         },
+         {
+          "name": "Paula Rulff",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/p.rulff/"
+         },
+         {
+          "name": "Evert Slob",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/e.c.slob/"
+         },
+         {
+          "name": "Jan Willem Thorbecke",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/j.w.thorbecke/"
+         },
+         {
+          "name": "Eric Verschuur",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.j.verschuur/"
+         },
+         {
+          "name": "Joeri Brackenhoff",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/j.a.brackenhoff.1/"
+         },
+         {
+          "name": "Evgeniia Martuganova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/sections/applied-geophysics-petrophysics/staff/research-staff/dr-e-evgeniia-martuganova"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geo-Engineering",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Geo-Engineering",
+       "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "hydrology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Ronald Brinkgreve",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/r.b.j.brinkgreve/"
+         },
+         {
+          "name": "Wout Broere",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/w.broere/"
+         },
+         {
+          "name": "Miguel Cabrera",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/m.a.cabrera/"
+         },
+         {
+          "name": "Anne-Catherine Dieudonné",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/a.a.m.dieudonne/"
+         },
+         {
+          "name": "Zheng Guan",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/z.guan/"
+         },
+         {
+          "name": "Luca Flessati",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/sections/geo-engineering/staff/academic-staff/dr-luca-flessati"
+         },
+         {
+          "name": "Kenneth Gavin",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/k.g.gavin/"
+         },
+         {
+          "name": "Julia Gebert",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/j.gebert/"
+         },
+         {
+          "name": "Giorgia Giardina",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/g.giardina/"
+         },
+         {
+          "name": "Michael Hicks",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/m.a.hicks/"
+         },
+         {
+          "name": "Cristina Jommi",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/c.jommi/"
+         },
+         {
+          "name": "Mandy Korff",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/m.korff/"
+         },
+         {
+          "name": "Hans Meeussen",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/j.c.l.meeussen/"
+         },
+         {
+          "name": "Stefano Muraro",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/s.muraro/"
+         },
+         {
+          "name": "Dominique Ngan-Tillard",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.j.m.ngan-tillard/"
+         },
+         {
+          "name": "Richard De Nijs",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/r.e.p.denijs/"
+         },
+         {
+          "name": "Phil Vardon",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/p.j.vardon/"
+         },
+         {
+          "name": "Pablo Eizaguirre García",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/p.eizaguirre/"
+         },
+         {
+          "name": "Chiara Ferrero",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/"
+         },
+         {
+          "name": "Nasim Janatian Ghadikolaei",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/n.janatianghadikolaei/"
+         },
+         {
+          "name": "Ergin Kükrer",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/e.kukrer/"
+         },
+         {
+          "name": "Roberto Márquez Estrada",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/r.c.marquezestrada/"
+         },
+         {
+          "name": "Rafael Ramírez Eudave",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/r.ramirezeudave/"
+         },
+         {
+          "name": "Tristan Quinten",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/t.o.quinten/"
+         },
+         {
+          "name": "Kai Wen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/"
+         },
+         {
+          "name": "Jinzhang Zhang",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Reservoir Engineering",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Reservoir Engineering",
+       "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "hydrology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "David Bruhn",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.f.bruhn/"
+         },
+         {
+          "name": "Alexandros Daniilidis",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/a.daniilidis/"
+         },
+         {
+          "name": "Rouhi Farajzadeh",
+          "role": "Phó giáo sư",
+          "url": "https://www.tudelft.nl/staff/r.farajzadeh/"
+         },
+         {
+          "name": "Hadi Hajibeygi",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/h.hajibeygi/"
+         },
+         {
+          "name": "Jan Dirk Jansen",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/j.d.jansen/"
+         },
+         {
+          "name": "Max Ramgraber",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/m.ramgraber/"
+         },
+         {
+          "name": "Denis Voskov",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/d.v.voskov/"
+         },
+         {
+          "name": "Femke Vossepoel",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/f.c.vossepoel/"
+         },
+         {
+          "name": "Mahnaz Aghajanloo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/m.aghajanloo/"
+         },
+         {
+          "name": "Sian Jones, Dr",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/staff/s.a.jones/"
+         },
+         {
+          "name": "Lifei Yan",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/l.yan/"
+         },
+         {
+          "name": "Davi Damasceno",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/d.damasceno/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Resource Engineering",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Resource Engineering",
+       "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "hydrology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Timo Heimovaara",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/en/staff/t.j.heimovaara/"
+         },
+         {
+          "name": "Mike Buxton",
+          "role": "Giáo sư",
+          "url": "https://www.tudelft.nl/staff/m.w.n.buxton/"
+         },
+         {
+          "name": "Feven Desta",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/staff/f.s.desta/"
+         },
+         {
+          "name": "Tobias Schmiedel",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.tudelft.nl/en/staff/t.schmiedel/"
+         },
+         {
+          "name": "Paola Meza Ramos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/p.n.mezaramos/"
+         },
+         {
+          "name": "Sina Khoshsima",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/staff/s.khoshsima/"
+         },
+         {
+          "name": "Kiarash Pashna, M.Sc",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.tudelft.nl/en/staff/k.pashna/"
+         },
+         {
+          "name": "Kathrin Ward",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/research-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-engineering/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "debilt",
+   "city": "De Bilt",
+   "coordinates": [
+    5.18,
+    52.11
+   ],
+   "institutions": [
+    {
+     "name": "KNMI — R&D Weather & Climate Models and Seismology & Acoustics",
+     "type": "institute",
+     "research": "Mô hình hóa thời tiết/khí hậu toàn cầu, đồng hóa dữ liệu, biến đổi khí hậu, địa chấn học và sóng hạ âm.",
+     "url": "https://www.knmi.nl/research",
+     "coverage": "partial",
+     "structure": "Viện Khí tượng Hoàng gia Hà Lan (KNMI), De Bilt.",
+     "structureUrl": "https://www.knmi.nl/research",
+     "scopeNote": "Danh sách các nhà nghiên cứu công khai trên knmi.nl/research/weather-climate-models/persons và seismology-acoustics/persons.",
+     "units": [
+      {
+       "name": "R&D Weather & Climate Models",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Mô hình hóa khí hậu, cực đoan thời tiết, đồng hóa dữ liệu và AI khí tượng.",
+       "url": "https://www.knmi.nl/research/weather-climate-models/persons",
+       "tags": [
+        "climate_atmosphere",
+        "ocean"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Dewi le Bars",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/dewi-le-bars"
+         },
+         {
+          "name": "Richard Bintanja",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/richard-bintanja"
+         },
+         {
+          "name": "Sybren Drijfhout",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/sybren-drijfhout"
+         },
+         {
+          "name": "Geert Lenderink",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/geert-lenderink"
+         },
+         {
+          "name": "Twan van Noije",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/twan-van-noije"
+         },
+         {
+          "name": "Maurice Schmeits",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/maurice-schmeits"
+         },
+         {
+          "name": "Frank Selten",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/frank-selten"
+         },
+         {
+          "name": "Hans de Vries",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/hans-j-w-de-vries"
+         },
+         {
+          "name": "Michiel van Weele",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/michiel-van-weele"
+         },
+         {
+          "name": "Kirien Whan",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/weather-climate-models/persons/kirien-whan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.knmi.nl/research/weather-climate-models/persons"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "R&D Seismology & Acoustics",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "",
+       "topics": "Địa chấn, núi lửa, giám sát Einstein Telescope và âm học khí quyển.",
+       "url": "https://www.knmi.nl/research/seismology-acoustics/persons",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jelle Assink",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/jelle-assink"
+         },
+         {
+          "name": "Falco Bentvelsen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/falco-bentvelsen"
+         },
+         {
+          "name": "Elske van Dalfsen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/elske-van-dalfsen"
+         },
+         {
+          "name": "Läslo Evers",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/laslo-evers"
+         },
+         {
+          "name": "Pauline Kruiver",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/pauline-kruiver"
+         },
+         {
+          "name": "Elmer Ruigrok",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.knmi.nl/research/seismology-acoustics/persons/elmer-ruigrok"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.knmi.nl/research/seismology-acoustics/persons"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "wageningen",
    "city": "Wageningen",
    "coordinates": [
@@ -813,6 +1446,236 @@
     52.09
    ],
    "institutions": [
+    {
+     "name": "Utrecht University — Institute for Marine and Atmospheric Research Utrecht (IMAU)",
+     "type": "institute",
+     "research": "Khí hậu học, động lực học đại dương, vật lý băng/sông băng, khí quyển và cổ khí hậu.",
+     "url": "https://www.uu.nl/en/research/imau/people",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Biển và Khí quyển Utrecht (IMAU), Đại học Utrecht.",
+     "structureUrl": "https://www.uu.nl/en/research/imau/people",
+     "scopeNote": "Trích xuất từ danh bạ chính thức Faculty members và Researchers của IMAU (loại PhD Candidates, support staff và trùng lặp với Dept. of Earth Sciences).",
+     "units": [
+      {
+       "name": "IMAU Faculty & Postdoctoral Researchers",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Khí hậu, đại dương, băng quyển, hóa học và động lực học khí quyển.",
+       "url": "https://www.uu.nl/en/research/imau/people",
+       "tags": [
+        "climate_atmosphere",
+        "ocean",
+        "cryosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Michiel Baatsen",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/MLJBaatsen"
+         },
+         {
+          "name": "Robbin Bastiaansen",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/RBastiaansen"
+         },
+         {
+          "name": "Willem Jan van de Berg",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/staff/WJvandeBerg"
+         },
+         {
+          "name": "Michiel van den Broeke",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/MRvandenBroeke"
+         },
+         {
+          "name": "Aarnout van Delden",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/staff/AJvanDelden"
+         },
+         {
+          "name": "Henk Dijkstra",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/HADijkstra"
+         },
+         {
+          "name": "Alexis Gilbert",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/ARGilbert"
+         },
+         {
+          "name": "Anna von der Heydt",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/ASvonderHeydt"
+         },
+         {
+          "name": "Rupert Holzinger",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/staff/RHolzinger"
+         },
+         {
+          "name": "Peter Kuipers Munneke",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/PKuipersMunneke"
+         },
+         {
+          "name": "Leo Maas",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/staff/LRMMaas"
+         },
+         {
+          "name": "Thomas Röckmann",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/TRockmann"
+         },
+         {
+          "name": "Carleen Tijm-Reijmer",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/staff/CHTijmReijmer"
+         },
+         {
+          "name": "Erik van Sebille",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/EvanSebille"
+         },
+         {
+          "name": "Guus Velders",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/GJMVelders"
+         },
+         {
+          "name": "Roderik van de Wal",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/staff/RSWvandeWal"
+         },
+         {
+          "name": "Claudia Wieners",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/CEWieners"
+         },
+         {
+          "name": "Lu Zhou",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/staff/LZhou"
+         },
+         {
+          "name": "Isma Abdelkader Di Carlo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/IRDAbdelkaderDiCarlo"
+         },
+         {
+          "name": "Tijn Berends",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/CJBerends"
+         },
+         {
+          "name": "Bas Blank",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/BBlank"
+         },
+         {
+          "name": "Reyk Börner",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/RBorner"
+         },
+         {
+          "name": "Meike Bos",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/MFBos"
+         },
+         {
+          "name": "Bibhasvata Dasgupta",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/BDasgupta"
+         },
+         {
+          "name": "Swinda Falkena",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/SKJFalkena"
+         },
+         {
+          "name": "Henrik Eckhardt",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/HPEckhardt"
+         },
+         {
+          "name": "Dylan Geissbühler",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/DCGeissbuhler"
+         },
+         {
+          "name": "Katharina Heimerl",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/KEHeimerl"
+         },
+         {
+          "name": "Marte Hofsteenge",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/MGHofsteenge"
+         },
+         {
+          "name": "Roberto Paglini",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/RPaglini"
+         },
+         {
+          "name": "René van Westen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/RMvanWesten"
+         },
+         {
+          "name": "Franka Jesse",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/TFJesse"
+         },
+         {
+          "name": "Oliver Mehling",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/OMMehling"
+         },
+         {
+          "name": "Casey Patrizio",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/CRPatrizio"
+         },
+         {
+          "name": "Paul Smeets",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/CJPPSmeets"
+         },
+         {
+          "name": "Sacha Sinet",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/SAMSinet"
+         },
+         {
+          "name": "Maurice van Tiggelen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/MvanTiggelen"
+         },
+         {
+          "name": "Ceres Woolley Maisch",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/CAWoolleyMaisch"
+         },
+         {
+          "name": "Nemat Omidikia",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.nl/staff/NOmidikia"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uu.nl/en/research/imau/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
     {
      "name": "Universiteit Utrecht — Department of Earth Sciences",
      "type": "university",

@@ -18,7 +18,7 @@ kind: Nhóm nghiên cứu
 topics: Động cơ đẩy vũ trụ, cháy siêu thanh và động cơ detonation quay.
 url: https://www.prop.nuae.nagoya-u.ac.jp/member.html
 src: https://www.prop.nuae.nagoya-u.ac.jp/member.html
-tags: propulsion_launch
+tags: propulsion_structures
 p: Jiro Kasahara | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
 p: Masaaki Yasui | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
 p: Tatsuo Namikawa | GS | https://www.prop.nuae.nagoya-u.ac.jp/member.html
@@ -34,7 +34,7 @@ kind: Nhóm nghiên cứu
 topics: CubeSat, vệ tinh nano và động lực học phương tiện bay.
 url: http://nanosat.nuae.nagoya-u.ac.jp/member.html
 src: http://nanosat.nuae.nagoya-u.ac.jp/member.html
-tags: spacecraft_systems; gnc_attitude_control
+tags: smallsat_systems; gnc_astrodynamics
 p: Shigeru Sunada | GS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
 p: Takaya Inamori | PGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
 p: Yukihisa Otani | TrGS | http://nanosat.nuae.nagoya-u.ac.jp/member.html
@@ -46,7 +46,7 @@ kind: Nhóm nghiên cứu
 topics: Hệ thống điều khiển bay và cơ học kết cấu vật liệu vũ trụ.
 url: https://jupiter.nuae.nagoya-u.ac.jp/people.html
 src: https://jupiter.nuae.nagoya-u.ac.jp/people.html
-tags: gnc_attitude_control; thermal_power_structures
+tags: gnc_astrodynamics; propulsion_structures
 p: Susumu Hara | GS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
 p: Daisuke Tsubakino | PGS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
 p: Yasuo Sasaki | TrGS | https://jupiter.nuae.nagoya-u.ac.jp/people.html
@@ -69,7 +69,7 @@ kind: Trung tâm nghiên cứu
 topics: Thiết kế, tích hợp, thử nghiệm vệ tinh nhỏ và tương tác điện/plasma tàu vũ trụ.
 url: https://kyutech-laseine.net/member/
 src: https://kyutech-laseine.net/member/
-tags: spacecraft_systems; thermal_power_structures
+tags: smallsat_systems; propulsion_structures
 p: Kentaro Kitamura | GS | https://kyutech-laseine.net/member/
 p: Mengu Cho | GS | https://kyutech-laseine.net/member/
 p: Kazuhiro Toyoda | GS | https://kyutech-laseine.net/member/
@@ -97,7 +97,7 @@ kind: Khoa đại học
 topics: Động cơ đẩy điện/hóa học, kết cấu vũ trụ, GNC và thiết kế hệ thống vệ tinh.
 url: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
 src: https://aeroastro.sd.tmu.ac.jp/en/researcher.html
-tags: propulsion_launch; gnc_attitude_control; spacecraft_systems
+tags: propulsion_structures; gnc_astrodynamics; smallsat_systems
 p: Akira Kakami | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
 p: Kohei Shimamura | PGS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
 p: Koichi Kitazono | GS | https://aeroastro.sd.tmu.ac.jp/en/researcher.html
@@ -126,7 +126,7 @@ kind: Nhóm nghiên cứu
 topics: Robot không gian, khí động lực học nén được, kết cấu tensegrity và tối ưu thiết kế.
 url: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
 src: https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
-tags: spacecraft_systems; gnc_attitude_control; thermal_power_structures
+tags: smallsat_systems; gnc_astrodynamics; propulsion_structures
 p: Shigeru Obayashi | GS | https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
 p: Kazuya Yoshida | GS | https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/
 p: Soshi Kawai | GS | https://www.klab.mech.tohoku.ac.jp/

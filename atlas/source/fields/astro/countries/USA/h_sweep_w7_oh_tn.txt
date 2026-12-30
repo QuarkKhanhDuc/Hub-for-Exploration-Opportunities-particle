@@ -1,0 +1,85 @@
+// Wave 7 sequential US state-by-state astro sweep (2026-12-30): OH, OK, OR, PA, RI, SC, SD, TN
+
+@city vermillion_sd | Vermillion (SD) | -96.93, 42.78
+@city greenville_sc | Greenville (SC) | -82.39, 34.85
+
+@inst University of South Dakota (USD) — Department of Physics (SURF Dark Matter & Neutrino)
+city: vermillion_sd
+type: university
+url: https://www.usd.edu/academics/colleges-and-schools/college-of-arts-sciences/physics
+research: Vật chất tối, vật lý neutrino, phân rã beta kép không neutrino, phát hiện bức xạ nền thấp và vật lý hạt thiên văn tại Cơ sở Nghiên cứu Ngầm Sanford (SURF).
+coverage: full
+structure: Khoa Vật lý thuộc College of Arts & Sciences, Đại học South Dakota, thành viên chủ chốt của nhóm thực nghiệm ngầm tại SURF (CUBED).
+structureUrl: https://www.usd.edu/academics/colleges-and-schools/college-of-arts-sciences/physics
+scope: Đã rà soát từng hồ sơ giảng viên và nghiên cứu viên chính thức của Khoa Vật lý USD (30/12/2026); loại trừ nhân sự hành chính (Christian Buresh), giảng viên giảng dạy thuần túy (James Tracy Jr.) và lý thuyết hạt nhân QCD (Varun Vaidya).
+
+#unit Dark Matter, Neutrino & Astroparticle Physics Group
+kind: Khoa / nhóm nghiên cứu
+parent: University of South Dakota
+topics: Tìm kiếm vật chất tối trực tiếp, neutrino, phân rã beta kép không neutrino, máy dò tinh thể nền thấp (SURF/CUBED).
+url: https://www.usd.edu/academics/colleges-and-schools/college-of-arts-sciences/physics
+src: https://www.usd.edu/academics/colleges-and-schools/college-of-arts-sciences/physics
+tags: high_energy_gw; instrumentation_methods
+p: Dongming Mei | GS | https://www.usd.edu/research-and-faculty/faculty-and-staff/dongming-mei
+p: Jing Liu | GS | https://www.usd.edu/research-and-faculty/faculty-and-staff/jing-liu
+p: Joel Sander | GS | https://www.usd.edu/research-and-faculty/faculty-and-staff/joel-sander
+p: Doojin Kim | TrGS | https://www.usd.edu/research-and-faculty/faculty-and-staff/doojin-kim
+p: Shubham Pandey | TrGS | https://www.usd.edu/research-and-faculty/faculty-and-staff/shubham-pandey
+p: Sanjay Bhattarai | NCV | https://www.usd.edu/research-and-faculty/faculty-and-staff/sanjay-bhattarai
+
+@inst Portland State University — Department of Physics (Astrophysics)
+city: portland_or
+type: university
+url: https://www.pdx.edu/physics/our-faculty
+research: Vật lý thiên văn và giảng dạy/nghiên cứu khoa học thiên văn.
+coverage: full
+structure: Khoa Vật lý, Đại học Bang Portland.
+structureUrl: https://www.pdx.edu/physics/our-faculty
+scope: Đã rà soát danh bạ our-faculty (30/12/2026); chỉ giữ giảng viên mảng vật lý thiên văn (loại giảng viên thỉnh giảng, giáo sư danh dự và vật lý ứng dụng/quang học).
+
+#unit Astrophysics Faculty
+kind: Nhóm giảng viên
+parent: Portland State University
+topics: Vật lý thiên văn và giáo dục thiên văn.
+url: https://www.pdx.edu/physics/our-faculty
+src: https://www.pdx.edu/physics/our-faculty
+tags: stars_ism
+p: Priya Jamkhedkar | TrGS | https://www.pdx.edu/physics/our-faculty
+
+@inst Rhodes College — Department of Physics (Astronomy)
+city: memphis_tn
+type: university
+url: https://catalog.rhodes.edu/programs-study/physics/physics-faculty-and-staff
+research: Thiên văn học quan sát và ngoài thiên hà, tiến hóa thiên hà, gió thiên hà và lỗ đen siêu khối lượng (Keck, JWST, HST).
+coverage: full
+structure: Khoa Vật lý, Rhodes College.
+structureUrl: https://catalog.rhodes.edu/programs-study/physics/physics-faculty-and-staff
+scope: Đã rà soát danh mục giảng viên Khoa Vật lý Rhodes College (30/12/2026); chỉ giữ giảng viên thiên văn học quan sát/ngoài thiên hà (loại siêu âm/y sinh/vật liệu từ).
+
+#unit Astronomy Faculty
+kind: Nhóm giảng viên
+parent: Rhodes College
+topics: Thiên văn ngoài thiên hà, tiến hóa thiên hà, môi trường quanh thiên hà, gió thiên hà và lỗ đen siêu khối lượng.
+url: https://catalog.rhodes.edu/programs-study/physics/physics-faculty-and-staff
+src: https://catalog.rhodes.edu/programs-study/physics/physics-faculty-and-staff
+tags: galaxies
+p: David S. N. Rupke | GS | https://catalog.rhodes.edu/programs-study/physics/physics-faculty-and-staff
+
+@inst Furman University — Department of Physics (Astrophysics)
+city: greenville_sc
+type: university
+url: https://www.furman.edu/academics/physics/faculty/
+research: Vật lý thiên văn pulsar và thiên văn vô tuyến (VLA).
+coverage: full
+structure: Khoa Vật lý, Đại học Furman.
+structureUrl: https://www.furman.edu/academics/physics/faculty/
+scope: Đã rà soát danh bạ faculty (30/12/2026); chỉ giữ giảng viên mảng vật lý thiên văn pulsar (loại vật liệu/quang học/hành chính).
+
+#unit Pulsar Astrophysics Faculty
+kind: Nhóm giảng viên
+parent: Furman University
+topics: Pulsar và thiên văn vô tuyến.
+url: https://www.furman.edu/academics/physics/faculty/
+src: https://www.furman.edu/academics/physics/faculty/
+tags: high_energy_gw; stars_ism
+p: David A. Moffett | GS | https://www.furman.edu/people/david-a-moffett

@@ -5,11 +5,28 @@ const isUrl = u => /^https?:\/\//.test(u || '');
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const TEXT_FIELDS = ['name', 'degree', 'summary', 'duration', 'language', 'tuition', 'deadline'];
 
-/** Validate programmes.json and index its sites by country → city. `countryData` gives the Atlas cities to reuse. */
-function loadProgrammes(countryData, file = 'programmes.json') {
+/** Validate programmes.json and index its sites by country → city. `fieldsOrCountries` can be the FIELDS map or a flat country map. */
+function loadProgrammes(fieldsOrCountries, file = 'programmes.json') {
  const src = JSON.parse(fs.readFileSync(file, 'utf8'));
  const atlasCities = new Map();
- for (const [iso, c] of Object.entries(countryData)) for (const city of c.cities) atlasCities.set(iso + '/' + city.id, city);
+ const isFieldsMap = fieldsOrCountries && typeof fieldsOrCountries === 'object' && fieldsOrCountries.astro && fieldsOrCountries.astro.cities === undefined;
+ if (isFieldsMap) {
+  const order = ['astro', 'particle', ...Object.keys(fieldsOrCountries).filter(k => k !== 'astro' && k !== 'particle')];
+  for (const fld of order) {
+   const cmap = fieldsOrCountries[fld];
+   if (!cmap) continue;
+   for (const [iso, c] of Object.entries(cmap)) {
+    for (const city of c.cities || []) {
+     const k = iso + '/' + city.id;
+     if (!atlasCities.has(k)) atlasCities.set(k, city);
+    }
+   }
+  }
+ } else {
+  for (const [iso, c] of Object.entries(fieldsOrCountries || {})) {
+   for (const city of c.cities || []) atlasCities.set(iso + '/' + city.id, city);
+  }
+ }
  const ids = new Set(), countries = {};
  for (const p of src.programmes) {
   const fail = msg => { throw new Error(`Programme ${p.id}: ${msg}`); };
@@ -17,7 +34,7 @@ function loadProgrammes(countryData, file = 'programmes.json') {
   ids.add(p.id);
   for (const k of TEXT_FIELDS) if (!p[k]?.trim()) fail('missing ' + k);
   if (!['sheet', 'added'].includes(p.origin)) fail('origin must be sheet|added');
-  if (!['programme', 'track', 'physics'].includes(p.scope)) fail('scope must be programme|track|physics');
+  if (!['programme', 'track', 'physics', 'phd'].includes(p.scope)) fail('scope must be programme|track|physics|phd');
   if (p.scope === 'track' && !p.track?.trim()) fail('track name missing');
   if (!p.fields?.length) fail('missing fields');
   if (p.status && (!['open', 'paused'].includes(p.status) || !p.statusNote?.trim())) fail('status must be open|paused with statusNote');
@@ -29,7 +46,10 @@ function loadProgrammes(countryData, file = 'programmes.json') {
    if (!/^[A-Z]{3}$/.test(site.country || '')) fail('bad country ' + site.country);
    if (!site.institution?.trim() || !site.city?.trim()) fail('site needs institution and city');
    const atlas = site.cityId && atlasCities.get(site.country + '/' + site.cityId);
-   if (site.cityId && !atlas) fail(`unknown Atlas city ${site.country}/${site.cityId}`);
+   if (site.cityId && !atlas) {
+    if (!(site.coordinates?.length === 2 && site.coordinates.every(Number.isFinite))) fail(`unknown Atlas city ${site.country}/${site.cityId}`);
+    delete site.cityId;
+   }
    const coordinates = atlas ? atlas.coordinates : site.coordinates;
    if (!(coordinates?.length === 2 && coordinates.every(Number.isFinite))) fail('bad coordinates for ' + site.city);
    const id = site.cityId || slug(site.city);
@@ -52,10 +72,12 @@ function writeReport(src) {
  const section = (title, list) => {
   out.push(`## ${title} (${list.length})\n`);
   for (const p of list) {
-   out.push(`### [${p.name}](${p.url})${p.scope === 'track' ? ' — chuyên ngành ' + p.track : p.scope === 'physics' ? ' — chương trình vật lý tổng quát' : ''}\n`);
+   out.push(`### [${p.name}](${p.url})${p.scope === 'track' ? ' — chuyên ngành ' + p.track : p.scope === 'physics' ? ' — chương trình vật lý tổng quát' : p.scope === 'phd' ? ' — PhD vào thẳng' : ''}\n`);
    out.push(`${p.sites.map(s => `${s.institution} (${s.city}, ${s.country}${s.role && s.role !== 'host' ? ', ' + s.role : ''})`).join('; ')}.\n`);
    if (p.status === 'paused') out.push(`> Tạm ngừng tuyển sinh: ${p.statusNote}\n`);
    out.push(`- Bằng: ${p.degree} · ${p.duration} · ${p.language}\n- Học phí: ${p.tuition}\n- Hạn nộp: ${p.deadline}`);
+   if (p.gre) out.push(`- GRE: ${p.gre}`);
+   if (p.english) out.push(`- Tiếng Anh: ${p.english}`);
    for (const s of p.scholarships || []) out.push(`- Học bổng: [${s.name}](${s.url}) — ${s.amount || 'chưa rõ'}`);
    out.push(`- Nguồn: ${p.sources.map((u, i) => `[${i + 1}](${u})`).join(', ')}`);
    if (p.evidence) out.push(`- Ghi chú kiểm tra: ${p.evidence}`);

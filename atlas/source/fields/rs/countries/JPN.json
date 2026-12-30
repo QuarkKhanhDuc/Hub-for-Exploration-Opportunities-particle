@@ -397,9 +397,9 @@
        "topics": "Radar khí quyển MU/EAR, quan trắc viễn thám khí quyển, tầng điện ly và truyền năng lượng vi ba không gian.",
        "url": "https://www.rish.kyoto-u.ac.jp/members/members_field/?lang=en",
        "tags": [
-        "radar_sar",
-        "atmosphere_weather",
-        "gnss_geodesy"
+        "sar_microwave",
+        "atmos_climate_eo",
+        "gnss_geodesy_gis"
        ],
        "researchers": {
         "people": [
@@ -537,9 +537,9 @@
        "topics": "SAR thiên tai, viễn thám quang học/vi ba môi trường và giám sát hạ tầng.",
        "url": "https://wtlab.iis.u-tokyo.ac.jp/en/member_e.html",
        "tags": [
-        "radar_sar",
-        "land_ecosystem",
-        "hazards_disaster"
+        "sar_microwave",
+        "land_forest_urban",
+        "geoai_data_hazards"
        ],
        "researchers": {
         "people": [
@@ -622,8 +622,8 @@
        "topics": "SAR Pi-SAR, radar thời tiết mảng pha và dự báo thiên tai khí tượng.",
        "url": "https://rri.nict.go.jp/labo/res.html",
        "tags": [
-        "radar_sar",
-        "atmosphere_weather"
+        "sar_microwave",
+        "atmos_climate_eo"
        ],
        "researchers": {
         "people": [
@@ -658,8 +658,8 @@
        "topics": "Quan trắc tầng điện ly, thời tiết không gian và cực quang.",
        "url": "https://rri.nict.go.jp/labo/spe.html",
        "tags": [
-        "atmosphere_weather",
-        "gnss_geodesy"
+        "atmos_climate_eo",
+        "gnss_geodesy_gis"
        ],
        "researchers": {
         "people": [
@@ -714,8 +714,8 @@
        "topics": "Viễn thám khí quyển Trái Đất và hành tinh bằng sóng terahertz/hạ milimet từ vệ tinh.",
        "url": "https://www.nict.go.jp/en/about/organization.html",
        "tags": [
-        "atmosphere_weather",
-        "optical_multispectral"
+        "atmos_climate_eo",
+        "optical_hyperspectral"
        ],
        "researchers": {
         "people": [
@@ -783,9 +783,8 @@
        "topics": "Viễn thám khí nhà kính GOSAT, hiệu chuẩn/kiểm định dữ liệu vệ tinh và chu trình cacbon.",
        "url": "https://www.nies.go.jp/soc/en/about/",
        "tags": [
-        "atmosphere_weather",
-        "optical_multispectral",
-        "climate_atmosphere"
+        "atmos_climate_eo",
+        "optical_hyperspectral"
        ],
        "researchers": {
         "people": [

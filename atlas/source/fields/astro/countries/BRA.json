@@ -1,0 +1,819 @@
+{
+ "cities": [
+  {
+   "id": "saojosedoscampos",
+   "city": "São José dos Campos",
+   "coordinates": [
+    -45.89,
+    -23.22
+   ],
+   "institutions": [
+    {
+     "name": "Instituto Nacional de Pesquisas Espaciais (INPE)",
+     "type": "institute",
+     "research": "Thiên văn học quan sát, vật lý thiên văn, vũ trụ học và sóng hấp dẫn. Nghiên cứu sau đại học về vật lý thiên văn.",
+     "url": "https://www.gov.br/inpe/pt-br",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes",
+     "scopeNote": "Đủ 22 giảng viên trong danh bạ tháng 7/2026 và 33 học viên trong danh bạ tháng 11/2026. Chức danh giảng viên chỉ quan hệ với chương trình. Còn rà nhà nghiên cứu, sau tiến sĩ và kỹ thuật viên theo nhóm.",
+     "units": [
+      {
+       "name": "Astrofísica — Giảng viên",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Thiên văn học quan sát, vật lý thiên văn, vũ trụ học và sóng hấp dẫn.",
+       "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes",
+       "researchers": {
+        "people": [
+         {
+          "name": "André de Castro Milone",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Camila Paiva Novaes",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Carlos Alexandre Wuensche de Souza",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Cláudia Vilega Rodrigues",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Felipe de Almeida Fernandes",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Flávio D'Amico",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Francisco José Jablonski",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Joaquim Eduardo Rezende Costa",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "José Carlos Neves de Araujo",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Márcio Eduardo da Silva Alves",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Marcio Guilherme Bronzato de Avellar",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Odylio Denys de Aguiar",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Paulo Eduardo Freire Stecchini",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Ted Leandro de Almeida",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Massimo Tinto",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Tábata Aira Ferreira",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         }
+        ],
+        "external": [
+         {
+          "name": "Diego Antônio Falceta Gonçalves",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài USP",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Eder Martioli",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài Laboratório Nacional de Astrofísica (LNA)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Grzegorz Kowal",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài USP",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Isabel Regina Guerra Aleman",
+          "role": "Giảng viên thường trực của chương trình (Docente Permanente); liên kết ngoài Laboratório Nacional de Astrofísica (LNA)",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Jaziel Goulart Coelho",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador); liên kết ngoài UFES",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         },
+         {
+          "name": "Rafael da Costa Nunes",
+          "role": "Giảng viên cộng tác của chương trình (Docente Colaborador); liên kết ngoài UFRGS",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+         }
+        ],
+        "sources": [
+         "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/docentes"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Astrofísica — Mestrado e Doutorado",
+       "kind": "Chương trình sau đại học",
+       "parent": "",
+       "topics": "Nghiên cứu sau đại học về vật lý thiên văn.",
+       "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno Ramos Galindo",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Daniel Ntiamoah",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Eliel Correa Tavares",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "José Carlos Martins Alves",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Lívia Maria Bezerra da Silva",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Maria Julia das Neves Rodrigues Barreto",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Matheus Agenor Gomes da Costa",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Murilo Antônio Menegati",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Tainá Bueno de Andrade",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Thiago Soares Garcia",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Ana Clara Moreira João",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Bruno Benedito Bizarria",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Camilla Mylena de Sousa da Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Djalma Humberto Silva Guterres",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Fernando Falkenberg Marques",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Gabriel Luiz Ferreira Santos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Gabriel Marcos Rodrigues Barbosa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Gabriel Silva Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Gislaine Banchetti Cordeiro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Gustavo Henrique da Silva Santos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Helissa Helen da Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "João Vitor Nogueira dos Santos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Julio César Martins",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Matheus Vieira da Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Mayara Hilgert Pacheco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Murilo Macedo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Paloma Dias Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Patricia Maria dos Santos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Patrícia Victoria Cavalcante Farias",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Pedro Antônio Pereira Vilela",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Rafael Mancini Santos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Rodrigo Reinert da Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         },
+         {
+          "name": "Victor Esmite Barroso de Carvalho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ast/corpo-discente"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "saopaulo",
+   "city": "São Paulo",
+   "coordinates": [
+    -46.73,
+    -23.56
+   ],
+   "institutions": [
+    {
+     "name": "Universidade de São Paulo (USP) — IAG, Departamento de Astronomia",
+     "type": "university",
+     "research": "Thiên văn học sao, thiên hà, vũ trụ học, ngoại hành tinh, vật lý năng lượng cao và thiết bị thiên văn.",
+     "url": "https://www.iag.usp.br/astronomia",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn thuộc Viện Thiên văn, Địa vật lý và Khoa học Khí quyển (IAG), Đại học São Paulo.",
+     "structureUrl": "https://www.iag.usp.br/institucional/equipe/corpo-docente/astronomia",
+     "scopeNote": "Toàn bộ giảng viên cơ hữu (corpo docente) trên trang chính thức; bỏ giảng viên nghỉ hưu/thỉnh giảng; hồ sơ trỏ trực tiếp tới CNPq Lattes.",
+     "units": [
+      {
+       "name": "IAG-USP — Departamento de Astronomia",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiên văn học và vật lý thiên văn.",
+       "url": "https://www.iag.usp.br/institucional/equipe/corpo-docente/astronomia",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alex Cavalieri Carciofi",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/0263742679377591"
+         },
+         {
+          "name": "Amancio Cesar Santos Friaca",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/7323286834062132"
+         },
+         {
+          "name": "Ângela Cristina Krabbe",
+          "role": "Giáo sư (Professora Titular)",
+          "url": "http://lattes.cnpq.br/3991335284097878"
+         },
+         {
+          "name": "Antonio Mario Magalhaes",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/9331436776102509"
+         },
+         {
+          "name": "Augusto Damineli Neto",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/6785547194105600"
+         },
+         {
+          "name": "Beatriz Leonor Silveira Barbuy",
+          "role": "Giáo sư (Professora Titular)",
+          "url": "http://lattes.cnpq.br/0985484253315463"
+         },
+         {
+          "name": "Ciriaco Goddi",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/1829705588502963"
+         },
+         {
+          "name": "Claudia Lucia Mendes de Oliveira",
+          "role": "Giáo sư (Professora Titular)",
+          "url": "http://lattes.cnpq.br/1170240266075175"
+         },
+         {
+          "name": "Eduardo Janot Pacheco",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/0350534280247463"
+         },
+         {
+          "name": "Eduardo Serra Cypriano",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/5012323059073352"
+         },
+         {
+          "name": "Elisabete Maria de Gouveia Dal Pino",
+          "role": "Giáo sư (Professora Titular)",
+          "url": "http://lattes.cnpq.br/5464365539060185"
+         },
+         {
+          "name": "Elysandra Figueredo Cypriano",
+          "role": "Trợ lý giáo sư (Professora Doutora)",
+          "url": "http://lattes.cnpq.br/0864781408040330"
+         },
+         {
+          "name": "Gastao Cesar Bierrenbach Lima Neto",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/0919212622992901"
+         },
+         {
+          "name": "Jacques Raymond Daniel Lepine",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/9833768521859653"
+         },
+         {
+          "name": "Jane Cristina Gregorio Hetem",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/7978340396220660"
+         },
+         {
+          "name": "Jorge Ernesto Horvath",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/2961250776014138"
+         },
+         {
+          "name": "Jorge Luis Melendez Moreno",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/1479508192871529"
+         },
+         {
+          "name": "José Ademir Sales de Lima",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/6300661358038320"
+         },
+         {
+          "name": "Juliana Paula Coelho",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/4204411370971869"
+         },
+         {
+          "name": "Laerte Sodre Junior",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/9226217407880831"
+         },
+         {
+          "name": "Marcos Perez Diaz",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/7592193546800397"
+         },
+         {
+          "name": "María Victoria Del Valle",
+          "role": "Trợ lý giáo sư (Professora Doutora)",
+          "url": "http://lattes.cnpq.br/1309127897230411"
+         },
+         {
+          "name": "Pedro Henrique Bernardinelli",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/2191790769808072"
+         },
+         {
+          "name": "Phillip Andreas Brenner Galli",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/9279456449536890"
+         },
+         {
+          "name": "Rafael Alves de Souza Ribeiro",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/8368220726457583"
+         },
+         {
+          "name": "Ramachrisna Teixeira",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/6019754377229990"
+         },
+         {
+          "name": "Reinaldo Santos de Lima",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/7355039510385563"
+         },
+         {
+          "name": "Roberto Dell'Aglio Dias da Costa",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/8031266925341697"
+         },
+         {
+          "name": "Ronaldo Eustaquio de Souza",
+          "role": "Phó giáo sư (Professor Associado)",
+          "url": "http://lattes.cnpq.br/2274341912322987"
+         },
+         {
+          "name": "Rubens Eduardo Garcia Machado",
+          "role": "Trợ lý giáo sư (Professor Doutor)",
+          "url": "http://lattes.cnpq.br/4539413496131441"
+         },
+         {
+          "name": "Sandra dos Anjos",
+          "role": "Trợ lý giáo sư (Professora Doutora)",
+          "url": "http://lattes.cnpq.br/7099528081859018"
+         },
+         {
+          "name": "Silvia Cristina Fernandes Rossi",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/5104380991908142"
+         },
+         {
+          "name": "Sylvio Ferraz de Mello",
+          "role": "Giáo sư (Professor Titular)",
+          "url": "http://lattes.cnpq.br/1930184047990209"
+         },
+         {
+          "name": "Tatiana Alexandrovna Michtchenko",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/6913071910637751"
+         },
+         {
+          "name": "Thais Eunice Pires Idiart",
+          "role": "Trợ lý giáo sư (Professora Doutora)",
+          "url": "http://lattes.cnpq.br/7190393283533749"
+         },
+         {
+          "name": "Vera Jatenco Silva Pereira",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/6233343865930357"
+         },
+         {
+          "name": "Zulema Abraham",
+          "role": "Phó giáo sư (Professora Associada)",
+          "url": "http://lattes.cnpq.br/8085880003164254"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iag.usp.br/institucional/equipe/corpo-docente/astronomia"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rio",
+   "city": "Rio de Janeiro",
+   "coordinates": [
+    -43.22,
+    -22.9
+   ],
+   "institutions": [
+    {
+     "name": "Observatório Nacional (ON) — Astronomy and Astrophysics",
+     "type": "institute",
+     "research": "Vật lý sao, thiên hà, vũ trụ học, động lực học Hệ Mặt Trời, trắc lượng thiên văn và khảo sát bầu trời.",
+     "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente",
+     "scopeNote": "Đủ danh sách 26 giảng viên thường trực và 8 giảng viên cộng tác của chương trình. Một hồ sơ sau tiến sĩ xác nhận tháng 10/2026. Còn rà các nhóm và danh sách nghiên cứu sinh hiện hành.",
+     "units": [
+      {
+       "name": "Docentes Permanentes",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý sao, thiên hà, vũ trụ học, động lực học Hệ Mặt Trời, trắc lượng thiên văn và khảo sát bầu trời.",
+       "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente",
+       "researchers": {
+        "people": [
+         {
+          "name": "Armando Bartolome Bernui Leo",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/6926651124954505"
+         },
+         {
+          "name": "Carlos André Paes Bengaly Junior",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/6562331419311591"
+         },
+         {
+          "name": "Clarissa Martins Siqueira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/5884354719693336"
+         },
+         {
+          "name": "Claudio Bastos Pereira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/3870300970951275"
+         },
+         {
+          "name": "Daniela Lazzaro",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/4187009675924440"
+         },
+         {
+          "name": "Filipe Vieira de Melo Monteiro",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/2712939147694112"
+         },
+         {
+          "name": "Fernando Virgilio Roig",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/5822763057370791"
+         },
+         {
+          "name": "Gustavo Oliveira Madeira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/2751228869487751"
+         },
+         {
+          "name": "Hélio Dotto Perottoni",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/0172111131878171"
+         },
+         {
+          "name": "Jailson Souza de Alcaniz",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/4351190607357917"
+         },
+         {
+          "name": "João Victor Sales Silva",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/6243436338196361"
+         },
+         {
+          "name": "Jorge Márcio Ferreira Carvano",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/8201603380267945"
+         },
+         {
+          "name": "José Eduardo Telles",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/1883927036650646"
+         },
+         {
+          "name": "Julio Ignacio Bueno de Camargo",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/2331088061589222"
+         },
+         {
+          "name": "Leandro José Beraldo e Silva",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/7014346817403033"
+         },
+         {
+          "name": "Lilianne Mariko Izuti Nakazono",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/8135231533828484"
+         },
+         {
+          "name": "Mario Nascimento de Prá",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/5424555462666826"
+         },
+         {
+          "name": "Marília Gabriela Cardoso Corrêa Carlos",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/9715597485861755"
+         },
+         {
+          "name": "Marcelo Borges Fernandes",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/9579012777524342"
+         },
+         {
+          "name": "Renato de Alencar Dupke",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/7043184517823865"
+         },
+         {
+          "name": "Ricardo Lourenço Correia Ogando",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty); Centro de Tecnologia da Informação",
+          "url": "http://lattes.cnpq.br/1794801345183675"
+         },
+         {
+          "name": "Roberto Vieira Martins",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/4940933921005830"
+         },
+         {
+          "name": "Rogério Monteiro Oliveira",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/5929898996471277"
+         },
+         {
+          "name": "Simone Daflon dos Santos",
+          "role": "Giảng viên chương trình sau đại học (Permanent Graduate Faculty)",
+          "url": "http://lattes.cnpq.br/3395056316088979"
+         }
+        ],
+        "external": [
+         {
+          "name": "Alberto Rodriguez Ardila",
+          "role": "Giảng viên chương trình; đồng liên kết LNA và ON",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente"
+         },
+         {
+          "name": "Katia Maria Leite da Cunha",
+          "role": "Giảng viên chương trình; cơ quan ghi trong danh bạ: Univ. of Arizona, EUA",
+          "url": "http://lattes.cnpq.br/1920908658312297"
+         }
+        ],
+        "sources": [
+         "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Docentes Colaboradores",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý sao, thiên hà, vũ trụ học, động lực học Hệ Mặt Trời, trắc lượng thiên văn và khảo sát bầu trời.",
+       "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eduardo de Jesus Rondon Briceño",
+          "role": "Giảng viên cộng tác (Collaborating Faculty)",
+          "url": "http://lattes.cnpq.br/2249057006943436"
+         },
+         {
+          "name": "José Nacizo Holanda Luciano Junior",
+          "role": "Giảng viên cộng tác (Collaborating Faculty)",
+          "url": "http://lattes.cnpq.br/2253567287675375"
+         }
+        ],
+        "external": [
+         {
+          "name": "Luan Ghezzi Ferreira Pinho",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Federal do Rio de Janeiro",
+          "url": "http://lattes.cnpq.br/9958993486854605"
+         },
+         {
+          "name": "Rodrigo de Sousa Gonçalves",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Federal Rural do Rio de Janeiro",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente"
+         },
+         {
+          "name": "Raimundo Lopes de Oliveira Filho",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Federal do Sergipe",
+          "url": "http://lattes.cnpq.br/2892762571167069"
+         },
+         {
+          "name": "Marcelo Emilio",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Estadual de Ponta Grossa",
+          "url": "http://lattes.cnpq.br/2697220528113479"
+         },
+         {
+          "name": "Francisco Ferreira de Souza Maia",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Federal do Rio de Janeiro",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente"
+         },
+         {
+          "name": "Felipe Braga Ribas",
+          "role": "Giảng viên cộng tác (Collaborating Faculty); Univ. Tecnológica Federal do Paraná",
+          "url": "http://lattes.cnpq.br/4507592951614239"
+         }
+        ],
+        "sources": [
+         "https://www.gov.br/observatorio/pt-br/assuntos/programas-academicos/pos-graduacao-em-astronomia/corpo-docente"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Nghiên cứu sau tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhân thiên hà hoạt động và suy luận thống kê phổ tia X.",
+       "url": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/palestra-no-observatorio-nacional-aborda-uso-de-redes-neurais-na-inferencia-de-parametros-em-nucleos-ativos-de-galaxias/",
+       "researchers": {
+        "people": [
+         {
+          "name": "I. Vanessa Daza-Perilla",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/palestra-no-observatorio-nacional-aborda-uso-de-redes-neurais-na-inferencia-de-parametros-em-nucleos-ativos-de-galaxias/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.br/observatorio/pt-br/assuntos/noticias/palestra-no-observatorio-nacional-aborda-uso-de-redes-neurais-na-inferencia-de-parametros-em-nucleos-ativos-de-galaxias/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BRA",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

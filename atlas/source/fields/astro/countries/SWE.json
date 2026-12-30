@@ -1,0 +1,1078 @@
+{
+ "cities": [
+  {
+   "id": "stockholm",
+   "city": "Stockholm",
+   "coordinates": [
+    18.07,
+    59.33
+   ],
+   "institutions": [
+    {
+     "name": "Stockholm University — Department of Astronomy & Institute for Solar Physics (ISP)",
+     "type": "university",
+     "research": "Siêu tân tinh và hiện tượng quá độ, vũ trụ học và tái ion hoá, tiến hoá thiên hà, hành tinh ngoài Hệ Mặt Trời, khí quyển sao và vật lý Mặt Trời (kính thiên văn Mặt Trời Thụy Điển SST).",
+     "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation",
+     "coverage": "partial",
+     "structure": "Faculty of Science → Department of Astronomy (gồm Institute for Solar Physics — cơ sở hạ tầng quốc gia)",
+     "structureUrl": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation",
+     "scopeNote": "Trang su.se không công khai danh bạ tĩnh toàn bộ 80 nhân sự nên hiện ghi ban lãnh đạo khoa, hội đồng khoa và các giảng viên/nhà nghiên cứu/nghiên cứu sinh đã xác minh từ trang Organisation.",
+     "units": [
+      {
+       "name": "Department of Astronomy & Institute for Solar Physics (ISP)",
+       "kind": "Khoa nghiên cứu đại học",
+       "parent": "Stockholm University",
+       "topics": "Siêu tân tinh, vũ trụ học và tái ion hoá, tiến hoá thiên hà, hành tinh ngoài Hệ Mặt Trời và vật lý Mặt Trời (SST).",
+       "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation",
+       "tags": [
+        "cosmology",
+        "galaxies",
+        "stars_ism",
+        "exoplanets_planetary",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Garrelt Mellema",
+          "role": "Trưởng khoa; Giáo sư",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Jesper Sollerman",
+          "role": "Phó trưởng khoa; Giáo sư",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Jorrit Leenaarts",
+          "role": "Giám đốc Viện Vật lý Mặt Trời (ISP); Giáo sư",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Angela Adamo",
+          "role": "Giảng viên / Nghiên cứu viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Göran Östlin",
+          "role": "Giáo sư",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Dan Kiselman",
+          "role": "Giảng viên / Nghiên cứu viên (ISP)",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Karin Lind",
+          "role": "Giảng viên / Nghiên cứu viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Ragnhild Lunnan",
+          "role": "Giảng viên / Nghiên cứu viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Jaime de la Cruz Rodriguez",
+          "role": "Giảng viên / Nghiên cứu viên (ISP)",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Markus Janson",
+          "role": "Giáo sư",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Anders Jerkstrand",
+          "role": "Nghiên cứu viên / Giảng viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Adélaïde Claeyssens",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Beatriz Villarroel",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Mingli Jian",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Anamaria Gkini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Gloria Canocchi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Oliver Eggenberger Andersen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Giacomo Bortolini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         },
+         {
+          "name": "Cis Lagae",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": [
+      "okc"
+     ]
+    },
+    {
+     "name": "KTH Royal Institute of Technology — Particle Physics, Astrophysics and Medical Imaging",
+     "type": "university",
+     "research": "Vật lý hạt thiên văn (tia gamma, thiết bị trên vệ tinh/khinh khí cầu), vật lý neutrino, vật chất tối, vũ trụ học và tiến hoá sao khối lượng lớn.",
+     "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics",
+     "coverage": "partial",
+     "structure": "School of Engineering Sciences → Department of Physics → Division of Particle Physics, Astrophysics and Medical Imaging",
+     "structureUrl": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics",
+     "scopeNote": "Trang kth.se trả lỗi máy chủ khi tải trực tiếp nên danh sách lấy từ các kết quả chỉ mục công khai của trang bộ môn trên kth.se; một số nhóm vật lý y sinh/máy gia tốc có thể giao thoa.",
+     "units": [
+      {
+       "name": "Particle Physics, Astrophysics and Medical Imaging",
+       "kind": "Bộ môn đại học",
+       "parent": "Department of Physics, KTH",
+       "topics": "Thiên văn tia gamma năng lượng cao, vật lý neutrino, vật chất tối, vũ trụ học và tiến hoá sao.",
+       "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics",
+       "tags": [
+        "cosmology",
+        "stars_ism",
+        "high_energy_gw"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Mark Pearce",
+          "role": "Trưởng bộ môn; Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Mattias Blennow",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Sandhya Choubey",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Mats Danielsson",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Josefin Larsson",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Tommy Ohlsson",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Christian Ohm",
+          "role": "Phó giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Felix Ryde",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Filip Alamaa",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Mózsi Kiss",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Alexander Leopold",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Christina Dimitriadi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Filip af Malmborg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Julia Ahlvind",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Alexandra Alain-Beaudoin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Rickard Brunskog",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Ruihan Huang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Karin Larsson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Andreas Lund",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         }
+        ],
+        "external": [
+         {
+          "name": "Per Johan Fritz Carlson",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Thomas Lindblad",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Erik Fredenberg",
+          "role": "Giáo sư liên kết",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         },
+         {
+          "name": "Rolf Karl Otto Behling",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+         }
+        ],
+        "sources": [
+         "https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": [
+      "okc"
+     ]
+    },
+    {
+     "name": "Nordita — Nordic Institute for Theoretical Physics",
+     "type": "institute",
+     "research": "Vật lý thiên văn lý thuyết, vũ trụ học, động lực học plasma.",
+     "url": "https://www.nordita.org",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.nordita.org",
+     "scopeNote": "Theo tin Nordita (05/2026), trang ban giám đốc (09/2025) và báo cáo Uppsala (2024).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nordita",
+       "topics": "Viện Vật lý lý thuyết Bắc Âu (lập 1957, ở Stockholm từ 2007): vật lý thiên văn, vật chất ngưng tụ, hấp dẫn và vũ trụ học, vật lý sinh học.",
+       "url": "https://www.nordita.org",
+       "tags": [
+        "cosmology"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Mikael Fogelström",
+          "role": "Giám đốc",
+          "url": "https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita"
+         },
+         {
+          "name": "Axel Brandenburg",
+          "role": "Phó giám đốc; giáo sư vật lý thiên văn",
+          "url": "https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita"
+         },
+         {
+          "name": "Konstantin Zarembo",
+          "role": "Giáo sư (vật lý toán, lý thuyết dây)",
+          "url": "https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita"
+         },
+         {
+          "name": "Mason Porter",
+          "role": "Giáo sư (tuyển dụng 2026, mạng và thông tin lượng tử)",
+          "url": "https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    10.0,
+    6.0
+   ]
+  },
+  {
+   "id": "uppsala",
+   "city": "Uppsala",
+   "coordinates": [
+    17.64,
+    59.86
+   ],
+   "institutions": [
+    {
+     "name": "Uppsala University — Department of Physics and Astronomy (Astronomy and Space Physics)",
+     "type": "university",
+     "research": "Vật lý sao và quang phổ chính xác cao, từ trường sao, thiên hà và vũ trụ học, hành tinh ngoài Hệ Mặt Trời và vật lý plasma không gian.",
+     "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1",
+     "coverage": "full",
+     "structure": "Department of Physics and Astronomy → Division of Astronomy and Space Physics",
+     "structureUrl": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1",
+     "scopeNote": "Lấy toàn bộ danh bạ chính thức của Division of Astronomy and Space Physics (X208:1); loại trừ nhân sự hành chính, kỹ thuật thuần tuý và tách khách mời/danh dự.",
+     "units": [
+      {
+       "name": "Division of Astronomy and Space Physics",
+       "kind": "Bộ môn đại học",
+       "parent": "Department of Physics and Astronomy, Uppsala University",
+       "topics": "Vật lý sao và quang phổ sao, từ trường sao, thiên hà và vũ trụ học, hành tinh ngoài Hệ Mặt Trời và vật lý plasma không gian.",
+       "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1",
+       "tags": [
+        "cosmology",
+        "galaxies",
+        "stars_ism",
+        "exoplanets_planetary",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Anish Amarsi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N17-517"
+         },
+         {
+          "name": "Irene Amateis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-1935"
+         },
+         {
+          "name": "Paul Barklem",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N99-425"
+         },
+         {
+          "name": "Simon Barton",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N22-2945"
+         },
+         {
+          "name": "Bengt Edvardsson",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=XX3069"
+         },
+         {
+          "name": "Kjell Eriksson",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=XX2133"
+         },
+         {
+          "name": "Diane Feuillet",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-1450"
+         },
+         {
+          "name": "Bernd Freytag",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N0-755"
+         },
+         {
+          "name": "Ulrike Heiter",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N3-1488"
+         },
+         {
+          "name": "Susanne Höfner",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N99-874"
+         },
+         {
+          "name": "Yuri Khotyaintsev",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N99-918"
+         },
+         {
+          "name": "Konstantin Kim",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N22-72"
+         },
+         {
+          "name": "Oleg Kochukhov",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-6309"
+         },
+         {
+          "name": "Apostolos Kolokotronis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N23-1843"
+         },
+         {
+          "name": "Andreas Korn",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N3-1080"
+         },
+         {
+          "name": "Ishaan Kothiyal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N26-708"
+         },
+         {
+          "name": "Katherine Lee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N25-2846"
+         },
+         {
+          "name": "Thomas Marquart",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N3-1490"
+         },
+         {
+          "name": "Nicola Jane Miller",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-1299"
+         },
+         {
+          "name": "Oskar Mlakar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N26-661"
+         },
+         {
+          "name": "Thomas Nordlander",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N11-1758"
+         },
+         {
+          "name": "Nikolai Piskunov",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-773"
+         },
+         {
+          "name": "Deboki Reja",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N25-390"
+         },
+         {
+          "name": "Martin Sahlén",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N16-1139"
+         },
+         {
+          "name": "Emelie Sandved",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N25-2030"
+         },
+         {
+          "name": "Emelie Siderud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N19-2802"
+         },
+         {
+          "name": "Atlas Silverhult",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N22-2874"
+         },
+         {
+          "name": "Eric Stempels",
+          "role": "Trưởng bộ môn; Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-2835"
+         },
+         {
+          "name": "Iñaki Vigo Vidal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-2554"
+         },
+         {
+          "name": "Alice Wallner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-2199"
+         },
+         {
+          "name": "Fábio Wanderley",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N26-1928"
+         },
+         {
+          "name": "Michael Way",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N10-875"
+         },
+         {
+          "name": "Kaitlin Webber",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N26-2138"
+         },
+         {
+          "name": "Jack White",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N23-2569"
+         },
+         {
+          "name": "Joachim Wiegert",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N22-314"
+         },
+         {
+          "name": "Ka Tat Wong",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N22-1015"
+         },
+         {
+          "name": "Erik Zackrisson",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N0-351"
+         },
+         {
+          "name": "Danielle de Brito Silva",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N24-2208"
+         }
+        ],
+        "external": [
+         {
+          "name": "Linn Boldt-Christmas",
+          "role": "Nhà nghiên cứu khách mời / liên kết",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N20-1800"
+         },
+         {
+          "name": "Francesco Gabrielli",
+          "role": "Nhà nghiên cứu khách mời / liên kết",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N25-2284"
+         },
+         {
+          "name": "Bengt Gustafsson",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=XX1303"
+         },
+         {
+          "name": "Vladimir P. Pavlenko",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-3305"
+         },
+         {
+          "name": "Hans Rickman",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=XX2277"
+         },
+         {
+          "name": "Christer Wahlberg",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-3307"
+         }
+        ],
+        "sources": [
+         "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -10.0,
+    -8.0
+   ]
+  },
+  {
+   "id": "lund",
+   "city": "Lund",
+   "coordinates": [
+    13.19,
+    55.7
+   ],
+   "institutions": [
+    {
+     "name": "Lund University — Division of Astrophysics (Lund Observatory)",
+     "type": "university",
+     "research": "Động lực học và tiến hoá Ngân Hà (Gaia), quần thể sao, hình thành hành tinh và phát triển thiết bị quang học/giao thoa kế thiên văn.",
+     "url": "https://www.astro.lu.se/peoplelist",
+     "coverage": "partial",
+     "structure": "Faculty of Science → Department of Physics → Division of Astrophysics (Lund Observatory)",
+     "structureUrl": "https://www.astro.lu.se/peoplelist",
+     "scopeNote": "Trang peoplelist dùng nút 'Load More' (?page=1) để tải thêm sau 20 mục đầu nên danh sách tĩnh hiện gồm 20 thành viên đầu tiên (đã loại trừ nhân sự hành chính và tách giáo sư danh dự).",
+     "units": [
+      {
+       "name": "Division of Astrophysics (Lund Observatory)",
+       "kind": "Bộ môn đại học",
+       "parent": "Department of Physics, Lund University",
+       "topics": "Động lực học và tiến hoá Ngân Hà (Gaia), quần thể sao, hình thành hành tinh và thiết bị thiên văn.",
+       "url": "https://www.astro.lu.se/peoplelist",
+       "tags": [
+        "galaxies",
+        "stars_ism",
+        "exoplanets_planetary",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Oscar Agertz",
+          "role": "Phó giáo sư",
+          "url": "https://sites.google.com/view/oscaragertz/oscar-agertz"
+         },
+         {
+          "name": "Anna Arnadottir",
+          "role": "Viện trưởng / Giám đốc",
+          "url": "https://www.astro.lu.se/~anna"
+         },
+         {
+          "name": "Raghav Arora",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.lu.se/raghav-arora"
+         },
+         {
+          "name": "Thomas Bensby",
+          "role": "Phó giáo sư",
+          "url": "https://www.astro.lu.se/~tbensby"
+         },
+         {
+          "name": "Madeleine Burheim",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.lu.se/madeleine-burheim"
+         },
+         {
+          "name": "Valeria Cerqui",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.lu.se/valeria-cerqui"
+         },
+         {
+          "name": "Ross Church",
+          "role": "Phó giáo sư",
+          "url": "https://www.astro.lu.se/~ross"
+         },
+         {
+          "name": "Natsuki Funakoshi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.lu.se/natsuki-funakoshi"
+         },
+         {
+          "name": "Henrik Hartman",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astro.lu.se/~henrikh"
+         },
+         {
+          "name": "Dylan Hebrail",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.astro.lu.se/dylan-hebrail"
+         },
+         {
+          "name": "Kai Hendriks",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.lu.se/kai-hendriks"
+         },
+         {
+          "name": "Isabella Henum",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.lu.se/isabella-henum"
+         },
+         {
+          "name": "David Hobbs",
+          "role": "Giáo sư",
+          "url": "https://www.astro.lu.se/~david"
+         },
+         {
+          "name": "Jens Hoeijmakers",
+          "role": "Phó giáo sư",
+          "url": "https://www.astro.lu.se/jens-hoeijmakers"
+         },
+         {
+          "name": "Klaudia Jaworska",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.lu.se/klaudia-jaworska"
+         },
+         {
+          "name": "Óscar Jiménez Arranz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.lu.se/oscar-jimenez-arranz"
+         }
+        ],
+        "external": [
+         {
+          "name": "Torben Andersen",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.astro.lu.se/torben-andersen"
+         },
+         {
+          "name": "Arne Ardeberg",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.astro.lu.se/arne-ardeberg"
+         },
+         {
+          "name": "Colin Carlile",
+          "role": "Nhà nghiên cứu khách mời / liên kết",
+          "url": "https://www.astro.lu.se/colin-carlile-0"
+         },
+         {
+          "name": "Dainis Dravins",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.astro.lu.se/~dainis"
+         }
+        ],
+        "sources": [
+         "https://www.astro.lu.se/peoplelist"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "goteborg",
+   "city": "Göteborg",
+   "coordinates": [
+    11.97,
+    57.71
+   ],
+   "institutions": [
+    {
+     "name": "Chalmers University of Technology & Onsala Space Observatory (OSO)",
+     "type": "university",
+     "research": "Thiên văn vô tuyến milimet và dưới milimet (ALMA, APEX, SKA, VLBI), hoá học thiên văn, hình thành sao, nhân thiên hà hoạt động và vật lý plasma.",
+     "url": "https://www.chalmers.se/en/departments/see/research/app/",
+     "coverage": "leaders",
+     "structure": "Department of Space, Earth and Environment (SEE) → Astronomy and Plasma Physics (APP) & Onsala Space Observatory (OSO)",
+     "structureUrl": "https://www.chalmers.se/en/departments/see/research/app/",
+     "scopeNote": "Trang danh bạ chi tiết của Chalmers đổi đường dẫn/không tải tĩnh đầy đủ nên hiện ghi ban lãnh đạo và các giáo sư/nhà khoa học cao cấp đã xác minh từ chỉ mục chalmers.se.",
+     "units": [
+      {
+       "name": "Division of Astronomy and Plasma Physics (APP)",
+       "kind": "Bộ môn đại học",
+       "parent": "Department of Space, Earth and Environment, Chalmers",
+       "topics": "Hình thành sao, hoá học thiên văn, sao tiến hoá, hành tinh ngoài Hệ Mặt Trời, thiên hà dịch chuyển đỏ cao và lý thuyết plasma.",
+       "url": "https://www.chalmers.se/en/departments/see/research/app/",
+       "tags": [
+        "galaxies",
+        "stars_ism",
+        "exoplanets_planetary",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Jouni Kainulainen",
+          "role": "Trưởng bộ môn; Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Kirsten Knudsen",
+          "role": "Trưởng đơn vị; Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Elvire De Beck",
+          "role": "Phó trưởng khoa; Phó giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Susanne Aalto",
+          "role": "Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Pär Strand",
+          "role": "Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Eva Wirström",
+          "role": "Phó giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Tünde-Maria Fülöp",
+          "role": "Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Johan Anderson",
+          "role": "Phó giáo sư liên kết",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         },
+         {
+          "name": "Miora Andriantsaralaza",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.chalmers.se/en/departments/see/research/app/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.chalmers.se/en/departments/see/research/app/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      },
+      {
+       "name": "Onsala Space Observatory (OSO)",
+       "kind": "Đài quan sát quốc gia & bộ môn nghiên cứu",
+       "parent": "Chalmers University of Technology",
+       "topics": "Thiên văn vô tuyến quốc gia Thụy Điển (ALMA, APEX, LOFAR, SKA, EVN/VLBI) và phát triển bộ thu sóng dưới milimet.",
+       "url": "https://www.chalmers.se/en/departments/see/research/oso/",
+       "tags": [
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "John Conway",
+          "role": "Giám đốc đài quan sát; Giáo sư",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Vincent Desmaris",
+          "role": "Trưởng bộ phận Onsala Space Observatory",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Michael Lindqvist",
+          "role": "Trưởng nhóm Hỗ trợ Quan sát",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Kelley Michelle Hess",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Per Bergman",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Tobia Carozzi",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Franz Kirsten",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Sabine König",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         },
+         {
+          "name": "Jan Johansson",
+          "role": "Giáo sư liên kết",
+          "url": "https://www.chalmers.se/en/departments/see/research/oso/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.chalmers.se/en/departments/see/research/oso/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kiruna",
+   "city": "Kiruna",
+   "coordinates": [
+    20.23,
+    67.86
+   ],
+   "institutions": [
+    {
+     "name": "Swedish Institute of Space Physics (IRF)",
+     "type": "institute",
+     "research": "Vật lý Hệ Mặt Trời và thiết bị cho sứ mệnh vũ trụ (Juice, Solar Orbiter, BepiColombo), plasma không gian, cực quang, tầng điện ly và từ quyển hành tinh.",
+     "url": "https://www.irf.se/en/om-irf/organisation/",
+     "coverage": "leaders",
+     "structure": "Viện nghiên cứu quốc gia Thụy Điển → Ban lãnh đạo và 4 chương trình nghiên cứu (SSPT, STAR, Space Plasma Physics, Observatory Activities)",
+     "structureUrl": "https://www.irf.se/en/om-irf/organisation/",
+     "scopeNote": "Trang web của IRF chỉ công khai danh sách ban điều hành và trưởng các chương trình nghiên cứu, chưa công bố danh bạ toàn bộ nhân sự.",
+     "units": [
+      {
+       "name": "IRF Executive & Research Programme Leadership",
+       "kind": "Viện nghiên cứu quốc gia",
+       "parent": "Swedish Institute of Space Physics (Kiruna)",
+       "topics": "Vật lý Hệ Mặt Trời, thiết bị vũ trụ (Juice, Solar Orbiter, BepiColombo), plasma không gian và nghiên cứu cực quang/tầng điện ly.",
+       "url": "https://www.irf.se/en/om-irf/organisation/",
+       "tags": [
+        "exoplanets_planetary",
+        "solar_space_physics",
+        "instrumentation_methods"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Olle Norberg",
+          "role": "Tổng giám đốc IRF",
+          "url": "https://www.irf.se/en/person/olle-norberg/"
+         },
+         {
+          "name": "Stas Barabash",
+          "role": "Phó tổng giám đốc; Trưởng chương trình Hệ Mặt Trời",
+          "url": "https://www.irf.se/en/person/stas-barabash/"
+         },
+         {
+          "name": "Johan Kero",
+          "role": "Trưởng chương trình Mặt Trời–Trái Đất & Khí quyển",
+          "url": "https://www.irf.se/en/person/johan-kero/"
+         },
+         {
+          "name": "Yuri Khotyaintsev",
+          "role": "Trưởng chương trình Vật lý Plasma Không gian",
+          "url": "https://www.irf.se/en/person/yuri-khotyaintsev/"
+         },
+         {
+          "name": "Urban Brändström",
+          "role": "Trưởng nhóm Vận hành Đài quan sát",
+          "url": "https://www.irf.se/en/person/urban-brandstrom/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irf.se/en/om-irf/organisation/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": [],
+     "note": "Trụ sở chính tại Kiruna; có nhóm nghiên cứu tại Uppsala, Umeå và Lund."
+    },
+    {
+     "name": "Luleå University of Technology — Space Campus Kiruna",
+     "type": "university",
+     "research": "Khoa học và kỹ thuật vũ trụ, vật lý khí quyển.",
+     "url": "https://www.ltu.se",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ltu.se",
+     "scopeNote": "Theo thông báo tuyển dụng (03/2026) và trang nhân sự LTU.",
+     "units": [
+      {
+       "name": "Trưởng ban và trưởng mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Luleå University of Technology",
+       "topics": "Ban Công nghệ vũ trụ ở Kiruna (trên vòng Bắc Cực): khoa học khí quyển và hành tinh, hệ thống vũ trụ; chung khuôn viên với Viện Vật lý Không gian Thụy Điển (IRF) và EISCAT; gần bãi phóng Esrange.",
+       "url": "https://www.ltu.se",
+       "tags": [
+        "exoplanets_planetary",
+        "solar_space_physics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Victoria Barabash",
+          "role": "Trưởng ban Công nghệ vũ trụ",
+          "url": "https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems"
+         },
+         {
+          "name": "René Laufer",
+          "role": "Giáo sư, trưởng mảng Hệ thống vũ trụ",
+          "url": "https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems"
+         },
+         {
+          "name": "Axel Hagermann",
+          "role": "Giáo sư, trưởng mảng Khoa học khí quyển",
+          "url": "https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems"
+         },
+         {
+          "name": "Mathias Milz",
+          "role": "Phó giáo sư (khoa học khí quyển)",
+          "url": "https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {
+  "okc": {
+   "name": "Oskar Klein Centre (OKC)",
+   "kind": "Trung tâm nghiên cứu liên trường về Vật lý Hạt thiên văn và Vũ trụ học",
+   "topics": "Năng lượng tối, vật chất tối, sóng hấp dẫn, tia vũ trụ, siêu tân tinh và nguồn gốc vũ trụ.",
+   "url": "https://www.okc.albanova.se/",
+   "note": "Trung tâm hợp tác giữa Stockholm University và KTH Royal Institute of Technology.",
+   "tags": [
+    "cosmology",
+    "stars_ism",
+    "high_energy_gw"
+   ]
+  }
+ },
+ "country": "SWE",
+ "checked": "2026-11-22",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ). Stockholm và Uppsala được dịch nhẹ ghim kèm đường nối để không che nhau; Onsala Space Observatory đặt gần Göteborg; IRF đặt trụ sở chính tại Kiruna (có phân ban tại Uppsala, Umeå, Lund).",
+ "listSource": "https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation",
+ "viewBox": "140 0 480 460"
+}

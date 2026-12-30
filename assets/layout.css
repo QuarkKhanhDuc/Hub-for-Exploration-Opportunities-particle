@@ -356,6 +356,21 @@ body[data-page^="fields/"] .menu-toggle {
   text-align: center;
 }
 
+.field-hero__credit {
+  margin: 0.85rem 0 0;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.35rem;
+  background: rgba(5, 25, 54, 0.85);
+  color: #fff;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.field-hero__credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .field-hero h1 {
   max-width: 14ch;
   margin: 0;

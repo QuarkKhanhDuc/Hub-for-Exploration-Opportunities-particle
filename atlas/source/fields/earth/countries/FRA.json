@@ -2852,6 +2852,3468 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "paris",
+   "city": "Paris",
+   "coordinates": [
+    2.3522,
+    48.8566
+   ],
+   "institutions": [
+    {
+     "name": "LMD — Laboratoire de Météorologie Dynamique (IPSL / Sorbonne Université / ENS-PSL / École polytechnique / CNRS)",
+     "type": "institute",
+     "research": "Atmospheric physics, dynamical meteorology, molecular spectroscopy, radiative transfer, and climate modeling.",
+     "url": "https://www.lmd.ipsl.fr/",
+     "coverage": "partial",
+     "structure": "UMR 8539 — IPSL (Sorbonne Université, ENS-PSL, École polytechnique, CNRS).",
+     "structureUrl": "https://www.lmd.ipsl.fr/",
+     "scopeNote": "Active HDR doctoral supervisors (2016–present).",
+     "units": [
+      {
+       "name": "Atmospheric Dynamics, Climate & Radiative Transfer",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Atmospheric dynamics, climate modeling, molecular spectroscopy, and radiative transfer.",
+       "url": "https://www.lmd.ipsl.fr/",
+       "tags": [
+        "climate_atmosphere",
+        "geology_tectonics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Abdelghani Chehbouni",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Alain Dupuy",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Albert Hertzog",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Alexandre Stegner",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Alexis Berne",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Alexis le Pichon",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Alexis Tantet",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Amadou Thierno Gaye",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Anna Sörensson",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Anouk Barberousse",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Audrey Chatain",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Aurélien Podglajen",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Aymeric Spiga",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Benjamin Fildier",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Bernard Legras",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Bjorn Stevens",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Boutheina Oueslati",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Camille Risi",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Caroline Jane Muller",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Chantal Claud",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Cassou",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Genthon",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Millet",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Claire Monteleoni",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Claude Marchand",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Claudia Pasquero",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Claudia Stubenrauch",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Cyril Crevoisier",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "David Ho",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Emmanuel Lellouch",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Etienne Vignon",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Fabien Gibert",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Fabio d'Andrea",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Fabrizio Piergentili",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Farhat Rekhiss",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Florence Habets",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Florent Brient",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Francis Codron",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "François Forget",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "François Gay-Balmaz",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "François Lott",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Freddy Bouchet",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Chevallier",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Hourdin",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Frédérique Cheruy",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Gabriel Hmimina",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Geneviève Sèze",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Gianluca Meneghello",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Guillaume Lapeyre",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Gwendal Rivière",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Ha Tran",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Hélène Chepfer",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Hervé le Treut",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Hiba Omrani",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Hugo Bellenger",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Ismaël Moya",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jan Polcher",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Baptiste Madeleine",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Louis Dufresne",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Luc Redelsperger",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Michel Hartmann",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Philippe Duvel",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Jéremy Leconte",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Johan Rothman",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Kamel Soudani",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Karina von Schuckmann",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Laurence Picon",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Bopp",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Li",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Menut",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Lester Kwiatkowski",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Lide Tian",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Liu Zhonfang",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Marc Bocquet",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Marcelo Barreiro",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Marine Bonazzola",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Martial Haeffelin",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Michael Ghil",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Myriam Khodri-Chouchou",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Najda Villefranque",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Nicolas Bellouin",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Nicolas Cézard",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Nicolas Rochetin",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Olivier Aumont",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Olivier Boucher",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Pasquale Sellitto",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Patrice Dumas",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Peter Tankov",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Philippe Ciais",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Philippe Drobinski",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Philippe Quirion",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Pierre Gentine",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Raymond Armante",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Remi Tailleux",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Riwal Plougonven",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Robert Vautard",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sabrina Speich",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sandrine Bony",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sandrine Guerlet",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sebastiaan Swart",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sébastien Fromang",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sébastien Lebonnois",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sébastien Payan",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Simone Kotthaus",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Solène Turquety",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Steven Sherwood",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Sylvain Mailler",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Thomas Dubos",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Thomas Lauvaux",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Ulrich Platt",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Valari Myrto",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Vincent Noël",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Vincent Viguié",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Vladimir Tseitline",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Wei Gao",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Yelva Roustan",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         },
+         {
+          "name": "Yves Goulas",
+          "role": "Directeur de thèse — LMD",
+          "url": "https://www.lmd.ipsl.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lmd.ipsl.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "LOCEAN — Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques (IPSL / Sorbonne Université / CNRS / IRD / MNHN)",
+     "type": "institute",
+     "research": "Ocean dynamics, ocean–atmosphere–ice interactions, marine biogeochemistry, and climate change.",
+     "url": "https://www.locean.ipsl.fr/",
+     "coverage": "partial",
+     "structure": "UMR 7159 — IPSL / OSU Ecce Terra (Sorbonne Université, CNRS, IRD, MNHN).",
+     "structureUrl": "https://www.locean.ipsl.fr/",
+     "scopeNote": "Active HDR doctoral supervisors (2016–present).",
+     "units": [
+      {
+       "name": "Oceanography & Climate Dynamics",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Physical oceanography, marine biogeochemistry, and climate dynamics.",
+       "url": "https://www.locean.ipsl.fr/",
+       "tags": [
+        "ocean",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Abdelfettah Sifeddine",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Adolfo Chamorro Gómez Otro",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Alban Lazar",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Alexey Fedorov",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Alice Pietri",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Aline Tribollet",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Amadou Thierno Gaye",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Ana Carolina Ruiz-Fernandez",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Anne-Marie Lézine",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Aurélien Quiquet",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Awa Niang",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Bamol Sow",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Benjamin Quesada",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Benjamin Sultan",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Bruno Turcq",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Camila Artana",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Casimir de Lavergne",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Cédric Cotté",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Céline Ridame",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Christine Provost",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Herbaut",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Menkes",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Claire Lo Monaco",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Claire Waelbroeck",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Claude Frankignoul",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Clémentine Junquas",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Cristiano Prestrelo de Oliveira",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Damien Cardinal",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "David Amouroux",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "David Monkam",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "David Williamson",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Delphine Dissard",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Didier Swingedouw",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Dimitri Gutiérrez",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Elsa Mohino",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Eric Guilyardi",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Ferial Louanchi",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Florian Lemarie",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Francesco d'Ovidio",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Francis Codron",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Franck Bassinot",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "François Colas",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Bailleul",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Maps",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Vivier",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Ghaleb Faour",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Gianluca Meneghello",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Gilles Garric",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Gilles Reverdin",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Giovanni Aloisi",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Guillaume Gastineau",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Guillaume Massé",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Gurvan Madec",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Harmel Tristan",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Hervé Demarcq",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Hervé Jourde",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Ilana Wainer",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Isabelle Domart-Coulon",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Issa Sakho",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jacqueline Boutin",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "James Apaestegui",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jan Kaiser",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Baptiste Sallée",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Benoît Charrassin",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jean Riotte",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jérôme Fort",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jérôme Sirven",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Jérôme Vialard",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Joan Albert Sanchez-Cabeza",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Julie Deshayes",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Julien Brajard",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Julien Salomon",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Juliette Mignot",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Kyung-Il Chang",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Laurence Eymard",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Bopp",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Debreu",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Li",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Mortier",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Lester Kwiatkowski",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Marcel Babin",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Marie Abboud-Abi Saab",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Marie-Noëlle Houssais",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Marina Lévy",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Mark Hindell",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Martin Vancoppenolle",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Matthieu CarrÉ",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Matthieu Lengaigne",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Milad Fakhri",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Myriam Khodri",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Nathalie Lefevre",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Nathalie Sennéchael",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Olivier Aumont",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Pascal Terray",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Pascale Bouruet-Aubertot",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Patrice Klein",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Patricia Moreira-Turcq",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Patrick Gallinari",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Pedro Monteiro",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Pierre Brasseur",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Pierre Testor",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Ramananda Chakrabarti",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Saïdou Moustapha Sall",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Sakina-Dorothée Ayata",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Sara Labrousse",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Sébastien Masson",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Serge Janicot",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Siny Ndoye",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Sylvie Thiria",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Vedula V. S. S. Sarma",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Véronique le Berre",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Vincent Echevin",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Xavier Capet",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Yannis Cuypers",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Yoann Demoli",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         },
+         {
+          "name": "Young-Hyang Park",
+          "role": "Directeur de thèse — LOCEAN",
+          "url": "https://www.locean.ipsl.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.locean.ipsl.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ISTeP — Institut des Sciences de la Terre de Paris (Sorbonne Université / CNRS)",
+     "type": "institute",
+     "research": "Tectonics, petrology, sedimentology, seismology, geophysics, and lithosphere dynamics.",
+     "url": "https://www.istep.sorbonne-universite.fr/",
+     "coverage": "partial",
+     "structure": "UMR 7193 — OSU Ecce Terra (Sorbonne Université, CNRS).",
+     "structureUrl": "https://www.istep.sorbonne-universite.fr/",
+     "scopeNote": "Active HDR doctoral supervisors (2016–present).",
+     "units": [
+      {
+       "name": "Earth Sciences & Geodynamics",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Geology, tectonics, seismology, and solid-Earth geophysics.",
+       "url": "https://www.istep.sorbonne-universite.fr/",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Schubnel",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Alexis Plunder",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Anne Battani",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Anne-Marie Lejeune",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Anne Verlaguet",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Antonio Tadeu Reis",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Béatrice Ledesert",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Beatriz Menendez Villar",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Benoît Dubacq",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Bertrand Maillot",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Bertrand Meyer",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Brigitte Senut",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Caroline Martel",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Catherine Annen",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Catherine Homberg",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Cecile Allanic",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Cécile Prigent",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Charles Gumiaux",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Christian Chopin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Christian Gorini",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Chrystèle Sanloup",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Claudio Rosenberg",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Damien do Couto",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Damien Huyghe",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Daniel Sauter",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Dany Azar",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "David Aubin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Delphine Desmares",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Elia d' Acremont",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Éric Barrier",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Eric Fouache",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Éric Lasseur",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Erwan Martin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Etienne Medard",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Evgenii Burov",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Fabrice Minoletti",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Fadi Henri Nader",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Francis Lucazeau",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Franck Bourdelle",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "François Baudin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "François Michaud",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "François Roure",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Frédéric Mouthereau",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Frédérique Rolandone",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Geoffroy Mohn",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Georges Boudon",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Harsha S. Bhat",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Hélène Balcone-Boissard",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Hubert Whitechurch",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Isabelle Moretti",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Isabelle Thinon",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jean-Baptiste Regnet",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jean-Loup Rubino",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jean-Mathieu Nocquet",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jérôme Bascou",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jérôme Fortin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Johann Schnyder",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jorge Cubo",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Julie Tugend",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Julien de Rosny",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Jun Gao",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Justine Briais",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Laetitia le Pourhiet",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Lapo Boschi",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Laura Federico",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Laurent Emmanuel",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Laurent Jolivet",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Laurent Riquier",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Lauric Cécillon",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Loïc Labrousse",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Loïc Segalen",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marc Blanchard",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marc Fournier",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Maria-Fernanda Romero-Sarmiento",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marie-Lola Pascal",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marina Rabineau",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marion Y. Thomas",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Marta Gasparrini",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Michaël Hermoso",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Mohammad Mahdi Khatib",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Muriel Gasc-Barbier",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nadaya Cubas",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nadine Ellouz-Zimmermann",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Néstor Herran",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nicolas Beaudoin",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nicolas Bellahsen",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nicolas Chamot-Rooke",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Nicolas Loget",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Olivier Lacombe",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Paolo Censi",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Philippe Agard",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Philippe Claeys",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Philippe d'Arco",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Philippe Robion",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Philippe Roux",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Pierpaolo Zuddas",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Pierre Barré",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Ralf Littke",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Raphaël Pik",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Romain Darnault",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Sara Lafuerza",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Sébastien Migeon",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Slimane Bekki",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Stéphane Jouve",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Sylvie Leroy",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Sylvie Wolf",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "Vivian de Buffrénil",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         },
+         {
+          "name": "William Sassi",
+          "role": "Directeur de thèse — ISTeP",
+          "url": "https://www.istep.sorbonne-universite.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.istep.sorbonne-universite.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "METIS — Milieux Environnementaux, Transferts et Interactions dans les Hydrosystèmes et les Sols (Sorbonne Université / CNRS / EPHE-PSL)",
+     "type": "institute",
+     "research": "Hydrology, near-surface geophysics, soil and watershed biogeochemical transfers.",
+     "url": "https://www.metis.upmc.fr/",
+     "coverage": "partial",
+     "structure": "UMR 7619 — OSU Ecce Terra (Sorbonne Université, CNRS, EPHE-PSL).",
+     "structureUrl": "https://www.metis.upmc.fr/",
+     "scopeNote": "Active HDR doctoral supervisors (2016–present).",
+     "units": [
+      {
+       "name": "Hydrology, Soils & Environmental Transfer",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Hydrology, soils, and environmental geochemistry.",
+       "url": "https://www.metis.upmc.fr/",
+       "tags": [
+        "hydrology",
+        "geochem_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Agnès Ducharne",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Agnès Rivière",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Alexa Dufraisse",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Alexandrine Gesret",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Alexis Maineult",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Aline Govin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Amélie Hallier",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Amine Dhemaied",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Ana Luiza Albuquerque",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Angelbert Biaou",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Anne Jost",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Anne Poszwa",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Arnaud Huguet",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Aurélie Goutte",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Bruno Tassin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Christian Camerlynck",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Christian Valentin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Christine Franke",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Cyril Schamper",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Damien Jougnot",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Danièle Valdes",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Edith Parlanti",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Edvina Lamy",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Elodie Guigon",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Elodie Guigon-Moreau",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Fayçal Rejiba",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Federico Garavaglia",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Filippo Saiano",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Florence Habets",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "François Bouillé",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "François Robert",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Frédéric Delarue",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Frédérique Cheruy",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Gilles Billen",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Guillaume Thirel",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Hamma Yacouba",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Harouna Karambiri",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Jacques Deparis",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Jean-Marie Mouchel",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Jean-Michel Lemieux",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Jérôme Wassermann",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Josette Garnier",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Julie Leloup",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Katell Quénéa",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Laure Turcati",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Laurence Lestel",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Luc Abbadie",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Ludovic Bodet",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Ludovic Oudin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Mahamadou Koita",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Marc Chevreuil",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Marc Pessel",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Maria Héléna Domingues Ramos",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Marie Alexis",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Maryse Rouelle",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Michaël Descostes",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Moussa Isseini",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Naoise Nunan",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Nicolas Florsch",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Nicolas le Moine",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Nicolas Martin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Nicolas Rabet",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Olivier Lourdais",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Pauline Kessouri",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Pierpaolo Zuddas",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Pierre Bérest",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Pierre Ribstein",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Ricardo Passos",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Roger Guérin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Sabine Barles",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Saïd Khabba",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Sergio Contreras",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Simon D. Carrière",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Sophie Bastin",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Sylvie Derenne",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Thanh Thuy Nguyen Tu",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Thomas Thiebault",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Valérie Plagnes",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Vazken Andréassian",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Vincent Thieu",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Wolfram Kloppmann",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         },
+         {
+          "name": "Xavier Raynaud",
+          "role": "Directeur de thèse — METIS",
+          "url": "https://www.metis.upmc.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.metis.upmc.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "IMPMC — Institut de Minéralogie, de Physique des Matériaux et de Cosmochimie (Sorbonne Université / CNRS / MNHN)",
+     "type": "institute",
+     "research": "Mineralogy, petrology, high-pressure planetary physics, geochemistry, and biomineralization.",
+     "url": "https://impmc.sorbonne-universite.fr/",
+     "coverage": "partial",
+     "structure": "UMR 7590 — OSU Ecce Terra (Sorbonne Université, CNRS, MNHN).",
+     "structureUrl": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+     "scopeNote": "Permanent members and postdocs from the MP3, Environmental Mineralogy, PALM, ROCKS, and BIOMIN teams (PhD students and technicians excluded).",
+     "units": [
+      {
+       "name": "Minéralogie, pétrologie et physique planétaire (MP3)",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Minéralogie, pétrologie et physique planétaire (MP3).",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniele Antonangeli",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/daniele-antonangeli-2.html"
+         },
+         {
+          "name": "Frederic Decremps",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/frederic-decremps.html"
+         },
+         {
+          "name": "Guillaume Fiquet",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/guillaume-fiquet.html"
+         },
+         {
+          "name": "Guillaume Morard",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/guillaume-morard-responsable.html"
+         },
+         {
+          "name": "Hélène Bureau",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/helene-bureau.html"
+         },
+         {
+          "name": "Ingrid Blanchard",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/ingrid-blanchard.html"
+         },
+         {
+          "name": "Olivier Beyssac",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/olivier-beyssac.html"
+         },
+         {
+          "name": "Simon Ayrinhac",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/mineralogie-petrologie-et-physique-planetaire-mp3/liste-des-membres/membres-permanents/simon_ayrinhac.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Minéralogie environnementale",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Minéralogie environnementale.",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+       "tags": [
+        "geochem_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Cristiano Ferraris",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/cristiano-ferraris.html"
+         },
+         {
+          "name": "Etienne Balan",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/etienne_balan.html"
+         },
+         {
+          "name": "Farid Juillot",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/farid_juillot.html"
+         },
+         {
+          "name": "Georges Ona-Nguema",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/georges_ona_nguema.html"
+         },
+         {
+          "name": "Guillaume Morin",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/guillaume_morin_responsable.html"
+         },
+         {
+          "name": "Jessica Brest",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/jessica_brest.html"
+         },
+         {
+          "name": "Julie Aufort",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/julie-aufort.html"
+         },
+         {
+          "name": "Mathieu Chassé",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/mathieu-chasse.html"
+         },
+         {
+          "name": "Maxime Guillaumet",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/maxime_guillaumet.html"
+         },
+         {
+          "name": "Pierre Le Pape",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/pierre-le-pape-2.html"
+         },
+         {
+          "name": "Thierry Allard",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/mineralogie_environnementale/liste_des_membres/membres_permanents/thierry_allard.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Propriétés des amorphes, liquides et minéraux (PALM)",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Propriétés des amorphes, liquides et minéraux (PALM).",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+       "tags": [
+        "geophysics_seismology",
+        "geology_tectonics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Chrystèle Sanloup",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/chrystele-sanloup-responsable.html"
+         },
+         {
+          "name": "Eglantine Boulard",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/eglantine-boulard.html"
+         },
+         {
+          "name": "François Farges",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/francois_farge.html"
+         },
+         {
+          "name": "Georges Calas",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/georges_calas_responsable.html"
+         },
+         {
+          "name": "Gérald Lelong",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/gerald-lelong.html"
+         },
+         {
+          "name": "Guillaume Ferlat",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/guillaume_ferlat.html"
+         },
+         {
+          "name": "Jean-Claude Boulliard",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/jean_claude_boulliard.html"
+         },
+         {
+          "name": "Laurence Galoisy",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/laurence_galoisy.html"
+         },
+         {
+          "name": "Laurent Cormier",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/laurent_cormier.html"
+         },
+         {
+          "name": "Marie-Louise Saboungi",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/marie_louise_saboungi.html"
+         },
+         {
+          "name": "Martine Gérard",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/martine_gerard.html"
+         },
+         {
+          "name": "Nicolas Menguy",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/permanent/nicolas_menguy.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Research on Carbon-rich Key Samples (ROCKS)",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Research on Carbon-rich Key Samples (ROCKS).",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+       "tags": [
+        "geochem_biogeochem",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Brigitte Zanda",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/brigitte-zanda.html"
+         },
+         {
+          "name": "Fériel Skouri-Panet",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/feriel-skouri-panet.html"
+         },
+         {
+          "name": "Laurent Remusat",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/laurent-remusat.html"
+         },
+         {
+          "name": "Nadia Khodorova",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/nadezda-khodorova.html"
+         },
+         {
+          "name": "Oyku Ataytur",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/oyku-ataytur.html"
+         },
+         {
+          "name": "Pierre Sans-Jofre",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/pierre-sans-jofre.html"
+         },
+         {
+          "name": "Roger Hewins",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/roger-hewins.html"
+         },
+         {
+          "name": "Sylvain Bernard",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/sylvain-bernard.html"
+         },
+         {
+          "name": "Valentine Megevand",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/valentine-megevand.html"
+         },
+         {
+          "name": "Vanessa Leyva Zegarra",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/vanessa-leyva-zegarra.html"
+         },
+         {
+          "name": "Violaine Sautter",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/violaine-sautter.html"
+         },
+         {
+          "name": "Yuanyuan He",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/research-on-carbon-rich-key-samples-rocks/list-of-members/yuanyuan-he.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Biominéralogie (BIOMIN)",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Biominéralogie (BIOMIN).",
+       "url": "https://impmc.sorbonne-universite.fr/fr/equipes.html",
+       "tags": [
+        "geochem_biogeochem",
+        "climate_atmosphere"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Cynthia Travert",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/cynthia-travert.html"
+         },
+         {
+          "name": "François Guyot",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/francois-guyot.html"
+         },
+         {
+          "name": "Hélène Merceron",
+          "role": "Nghiên cứu viên",
+          "url": "https://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/helene-merceron.html"
+         },
+         {
+          "name": "Juliette Gaëtan",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/juliette-gaetan.html"
+         },
+         {
+          "name": "Karim Benzerara",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/karim-benzerara.html"
+         },
+         {
+          "name": "Laura Fablet",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/laura-fablet.html"
+         },
+         {
+          "name": "Laura Galezowski",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/laura-galezowski.html"
+         },
+         {
+          "name": "Malo Bezard",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/proprietes_des_amorphes_liquides_et_mineraux_palm/miste-des-membres/post-doctorant-e-s/malo-bezard.html"
+         },
+         {
+          "name": "Neha Mehta",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/neha-mehta.html"
+         },
+         {
+          "name": "Romain Bolzoni",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/romain-bolzoni.html"
+         },
+         {
+          "name": "Yoann Cortier",
+          "role": "Nghiên cứu viên",
+          "url": "http://impmc.sorbonne-universite.fr/fr/equipes/biomineralogie-histoire-mecanismes-et-applications-biomin/liste-des-membres/yoann-cortier.html"
+         },
+         {
+          "name": "Chloé Truong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/chloe-truong.html"
+         },
+         {
+          "name": "Electra Kotopoulou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/electra-kotopoulou.html"
+         },
+         {
+          "name": "Geoffroy Gaschignard",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/geoffroy-gaschignard.html"
+         },
+         {
+          "name": "Jeanne Caumartin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/jeanne-caumartin.html"
+         },
+         {
+          "name": "Luca Stigliano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "http://impmc.sorbonne-universite.fr/en/research_teams/biomin-biomineralogy/list-of-members/luca-stigliano.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impmc.sorbonne-universite.fr/fr/equipes.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guyancourt",
+   "city": "Guyancourt",
+   "coordinates": [
+    2.0736,
+    48.7714
+   ],
+   "institutions": [
+    {
+     "name": "LATMOS — Laboratoire Atmosphères, Observations Spatiales (IPSL / Sorbonne Université / UVSQ / CNRS)",
+     "type": "institute",
+     "research": "Earth and planetary atmospheres, space observations, and plasma environments.",
+     "url": "https://latmos.ipsl.fr/",
+     "coverage": "partial",
+     "structure": "UMR 8190 — IPSL (Sorbonne Université, UVSQ, CNRS).",
+     "structureUrl": "https://latmos.ipsl.fr/",
+     "scopeNote": "Active HDR doctoral supervisors (2016–present).",
+     "units": [
+      {
+       "name": "Atmospheres & Space Observations",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Earth and planetary atmospheres and space observations.",
+       "url": "https://latmos.ipsl.fr/",
+       "tags": [
+        "climate_atmosphere",
+        "geology_tectonics"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Abdou Karim Farota",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Adrien Cheminet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Alain Hauchecorne",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Alain Sarkissian",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Albert Hertzog",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Alice le Gall",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Andrea Pazmiño",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Anne Boynard",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Anni Maattanen",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Antoine Mangin",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Arnaud Buch",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Audrey Martini",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Aurélien Podglajen",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Aymeric Chazottes",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Aymeric Spiga",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Baptiste Cecconi",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Benjamin Charnay",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Benjamin Lustrement",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Benoît Agnus",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Bouya Diop",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Camille Viatte",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Carlos Afonso",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Caroline Freissinet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Cathy Clerbaux",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Cécile Mallet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Christophe Lavaysse",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Cyril Szopa",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Cyrille Flamant",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Danièle Hauser",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Denis Belyaev",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Diana Francis",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Dimitra Koutroumpa",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Emmanuel Marcq",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Eric Quémerais",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Erwan Martin",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Florian Ewald",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Franck Lefèvre",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Franck Montmessin",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "François Forget",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "François Leblanc",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "François Ravetta",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Frédéric Schmidt",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Gaëlle de Coëtlogon",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Gérard Ancellet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Guido Risaliti",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Hélène Brogniez",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Hélène Chepfer",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jacques Parent du Châtelet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jacques Pelon",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Christophe Raut",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Jacques Berthelier",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Philippe Beaulieu",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jean-Yves Chaufray",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Jennie L. Thomas",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Joël Savarino",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "John Brucato",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Julien Delanoë",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Julien Jumelet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Katharine Law",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Kevin Heng",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Laura Hermozo",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Laurence Eymard",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Barthès",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Dumas",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Laurent Nahon",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Louis Marelle",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Ludivine Oruba",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Ludovic Vettier",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Maëva Millan",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Malak Rizk-Bigourd",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Marjolaine Chiriaco",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Mathieu Vincendon",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Mustapha Meftah",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Naoki Terada",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Nathalie Carrasco",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Nicolas Viltard",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Olivier Guaitella",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Olivier Witasse",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Patrice Coll",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Philippe Keckhut",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Quentin Nenon",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Richard Wilson",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Ronan Modolo",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Rosine Lallement",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sandrine Guerlet",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sarah Safieddine",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sebastien Payan",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sergey Khaykin",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Silke Groß",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Slimane Bekki",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Solène Turquety",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sophie Bastin",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Sophie Godin-Beekmann",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Stephen Arnold",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Stephen R. Arnold",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Thomas Gautier",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Tjarda Roberts",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Valari Myrto",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Valérie Ciarletti",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Yassin Jaziri",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         },
+         {
+          "name": "Zoubeïda Kebaili-Bargaoui",
+          "role": "Directeur de thèse — LATMOS",
+          "url": "https://latmos.ipsl.fr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://latmos.ipsl.fr/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "villefranche",
+   "city": "Villefranche-sur-Mer",
+   "coordinates": [
+    7.3117,
+    43.704
+   ],
+   "institutions": [
+    {
+     "name": "LOV — Laboratoire d'Océanographie de Villefranche (Sorbonne Université / CNRS)",
+     "type": "institute",
+     "research": "Marine biogeochemistry, plankton ecology, ocean optics, and the marine carbon cycle.",
+     "url": "https://lov.imev-mer.fr/",
+     "coverage": "full",
+     "structure": "UMR 7093 — IMEV (Sorbonne Université, CNRS).",
+     "structureUrl": "https://lov.imev-mer.fr/web/members/",
+     "scopeNote": "Professors, permanent researchers, and postdocs from lov.imev-mer.fr/web/members/ (PhD students, engineers/technicians, and emeritus excluded).",
+     "units": [
+      {
+       "name": "Researchers & Postdocs",
+       "kind": "Research group",
+       "parent": "",
+       "topics": "Oceanography, marine biogeochemistry, and ocean optics.",
+       "url": "https://lov.imev-mer.fr/web/members/",
+       "tags": [
+        "ocean",
+        "geochem_biogeochem"
+       ],
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea Corral Lou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/andrea-corral-lou/"
+         },
+         {
+          "name": "Bruno Cremella",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/bruno-cremella/"
+         },
+         {
+          "name": "Cécile Fauvelot",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/cecile-fauvelot/"
+         },
+         {
+          "name": "Cécile Guieu",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/cecile-guieu/"
+         },
+         {
+          "name": "Changmin Kim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/changmin-kim/"
+         },
+         {
+          "name": "Christophe Migon",
+          "role": "Phó giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/christophe-migon/"
+         },
+         {
+          "name": "David Doxaran",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/david-doxaran/"
+         },
+         {
+          "name": "Eva Ternon",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/eva-ternon/"
+         },
+         {
+          "name": "Fabien Lombard",
+          "role": "Phó giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/fabien-lombard/"
+         },
+         {
+          "name": "Fabrizio D’Ortenzio",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/fabrizio-dortenzio/"
+         },
+         {
+          "name": "Frédéric Gazeau",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/frederic-gazeau/"
+         },
+         {
+          "name": "Hervé Claustre",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/herve-claustre/"
+         },
+         {
+          "name": "Hyeryeong Jeong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/hyeryeong-jeong/"
+         },
+         {
+          "name": "Jean-Olivier Irisson",
+          "role": "Giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/jean-olivier-irisson/"
+         },
+         {
+          "name": "Joelle Habib",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/joelle-habib/"
+         },
+         {
+          "name": "Julia Uitz",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/julia-uitz/"
+         },
+         {
+          "name": "Lars Stemmann",
+          "role": "Giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/lars-stemmann/"
+         },
+         {
+          "name": "Laure Mousseau",
+          "role": "Phó giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/laure-mousseau/"
+         },
+         {
+          "name": "Laurent Coppola",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/laurent-coppola/"
+         },
+         {
+          "name": "Léo Lacour",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/leo-lacour/"
+         },
+         {
+          "name": "Lionel Guidi",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/lionel-guidi/"
+         },
+         {
+          "name": "Louise Delaigue",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/louise-delaigue/"
+         },
+         {
+          "name": "Marcel Babin",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/marcel-babin/"
+         },
+         {
+          "name": "Margaux Perhirin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/margaux-perhirin/"
+         },
+         {
+          "name": "Maria Luiza Pedrotti",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/maria-luiza-pedrotti/"
+         },
+         {
+          "name": "Marie Heydon",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/marie-heydon/"
+         },
+         {
+          "name": "Marin Cornec",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/marin-cornec/"
+         },
+         {
+          "name": "Marion Vilain",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/marion-vilain/"
+         },
+         {
+          "name": "Matthieu Bressac",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/matthieu-bressac/"
+         },
+         {
+          "name": "Nathalie Vigier",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/nathalie-vigier/"
+         },
+         {
+          "name": "Olivier Bernard",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/olivier-bernard/"
+         },
+         {
+          "name": "Paul Braylé",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/paul-brahe/"
+         },
+         {
+          "name": "Rocío Rodríguez Torres",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/rocio-rodriguez-torres/"
+         },
+         {
+          "name": "Rodolphe Lemée",
+          "role": "Giáo sư",
+          "url": "https://lov.imev-mer.fr/web/member/rodolphe-lemee/"
+         },
+         {
+          "name": "Sarah Reynaud",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/sarah-reynaud/"
+         },
+         {
+          "name": "Simon Ramondenc",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/simon-ramondenc/"
+         },
+         {
+          "name": "Solène Jahan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/alice-guillet-2-2/"
+         },
+         {
+          "name": "Steeve Comeau",
+          "role": "Nghiên cứu viên",
+          "url": "https://lov.imev-mer.fr/web/member/steeve-comeau/"
+         },
+         {
+          "name": "Theodor Kindeberg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://lov.imev-mer.fr/web/member/theodor-kindeberg/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lov.imev-mer.fr/web/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

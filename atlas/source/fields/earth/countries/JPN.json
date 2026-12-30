@@ -26,7 +26,7 @@
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
         "climate_atmosphere",
-        "oceanography_marine"
+        "ocean"
        ],
        "researchers": {
         "people": [
@@ -101,8 +101,7 @@
        "topics": "Department of Climate Variability Research",
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
-        "climate_atmosphere",
-        "paleoclimate"
+        "climate_atmosphere"
        ],
        "researchers": {
         "people": [
@@ -197,7 +196,7 @@
        "topics": "Department of Physical Oceanography",
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
-        "oceanography_marine",
+        "ocean",
         "climate_atmosphere"
        ],
        "researchers": {
@@ -268,8 +267,8 @@
        "topics": "Department of Chemical Oceanography",
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
-        "oceanography_marine",
-        "geochemistry_biogeochem"
+        "ocean",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -359,8 +358,9 @@
        "topics": "Department of Ocean Frontier Geoscience",
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
-        "solid_earth_geophysics",
-        "oceanography_marine"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "ocean"
        ],
        "researchers": {
         "people": [
@@ -431,8 +431,9 @@
        "url": "https://www.aori.u-tokyo.ac.jp/english/staff/index.html",
        "tags": [
         "climate_atmosphere",
-        "oceanography_marine",
-        "solid_earth_geophysics"
+        "ocean",
+        "geophysics_seismology",
+        "geology_tectonics"
        ],
        "researchers": {
         "people": [
@@ -565,9 +566,9 @@
        "topics": "Băng quyển, tương tác khí quyển–đại dương, viễn thám vi ba mặt biển, hóa học khí quyển và cổ khí hậu.",
        "url": "https://www2.lowtem.hokudai.ac.jp/en/org.html",
        "tags": [
-        "cryosphere_glaciology",
+        "cryosphere",
         "climate_atmosphere",
-        "oceanography_marine"
+        "ocean"
        ],
        "researchers": {
         "people": [
@@ -810,9 +811,9 @@
        "topics": "Vật lý khoáng vật, nội địa hành tinh, tiến hóa hệ Trái Đất–sự sống và khoa học hành tinh.",
        "url": "https://www.ess.sci.osaka-u.ac.jp/en/about/intro.html",
        "tags": [
-        "planetary_science",
-        "solid_earth_geophysics",
-        "geochemistry_biogeochem"
+        "geology_tectonics",
+        "geophysics_seismology",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -955,9 +956,9 @@
        "topics": "Địa vật lý rắn, địa chấn, khí quyển hành tinh và địa chất học.",
        "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
        "tags": [
-        "solid_earth_geophysics",
-        "climate_atmosphere",
-        "planetary_science"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "climate_atmosphere"
        ],
        "researchers": {
         "people": [
@@ -1047,8 +1048,8 @@
        "topics": "Thiên thể nguyên thủy, va chạm hành tinh, địa vật lý đại dương và hành tinh học tính toán.",
        "url": "http://www.sci.kobe-u.ac.jp/english/staff/planetology.htm",
        "tags": [
-        "planetary_science",
-        "solid_earth_geophysics"
+        "geology_tectonics",
+        "geophysics_seismology"
        ],
        "researchers": {
         "people": [
@@ -1131,7 +1132,6 @@
        "topics": "Polar Space and Upper Atmospheric Sciences",
        "url": "https://www.nipr.ac.jp/soken-e/teacher/",
        "tags": [
-        "solar_space_physics",
         "climate_atmosphere"
        ],
        "researchers": {
@@ -1172,9 +1172,8 @@
        "topics": "Polar Meteorology and Glaciology",
        "url": "https://www.nipr.ac.jp/soken-e/teacher/",
        "tags": [
-        "cryosphere_glaciology",
-        "climate_atmosphere",
-        "paleoclimate"
+        "cryosphere",
+        "climate_atmosphere"
        ],
        "researchers": {
         "people": [
@@ -1239,9 +1238,9 @@
        "topics": "Polar Geoscience",
        "url": "https://www.nipr.ac.jp/soken-e/teacher/",
        "tags": [
-        "solid_earth_geophysics",
-        "geochemistry_biogeochem",
-        "planetary_science"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -1314,8 +1313,9 @@
        "topics": "Earthquake, Tsunami and Multi-disasters Division",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "solid_earth_geophysics",
-        "hazards_disaster"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -1505,8 +1505,9 @@
        "topics": "Earthquake and Tsunami Generation Mechanisms Division",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "solid_earth_geophysics",
-        "hazards_disaster"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -1586,8 +1587,9 @@
        "topics": "Volcanic Disasters Research Division",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "solid_earth_geophysics",
-        "hazards_disaster"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -1672,7 +1674,8 @@
        "topics": "Earthquake, Tsunami and Volcano Observation Center",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "solid_earth_geophysics"
+        "geophysics_seismology",
+        "geology_tectonics"
        ],
        "researchers": {
         "people": [
@@ -1827,8 +1830,8 @@
        "topics": "Snow and Ice Research Center",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "cryosphere_glaciology",
-        "hazards_disaster"
+        "cryosphere",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -1928,9 +1931,9 @@
        "topics": "Storm, Flood and Landslide Disasters Division",
        "url": "https://www.bosai.go.jp/e/research/researchers/index.html",
        "tags": [
-        "hydrology_water",
+        "hydrology",
         "climate_atmosphere",
-        "hazards_disaster"
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -2069,7 +2072,7 @@
        "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
        "tags": [
         "climate_atmosphere",
-        "oceanography_marine"
+        "ocean"
        ],
        "researchers": {
         "people": [
@@ -2304,8 +2307,7 @@
        "topics": "Observation and Data Assimilation Research",
        "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
        "tags": [
-        "climate_atmosphere",
-        "atmosphere_weather"
+        "climate_atmosphere"
        ],
        "researchers": {
         "people": [
@@ -2441,7 +2443,7 @@
        "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
        "tags": [
         "climate_atmosphere",
-        "hazards_disaster"
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [
@@ -2541,8 +2543,9 @@
        "topics": "Volcanology Research",
        "url": "https://www.mri-jma.go.jp/Member/researcher_en.html",
        "tags": [
-        "solid_earth_geophysics",
-        "hazards_disaster"
+        "geophysics_seismology",
+        "geology_tectonics",
+        "geochem_biogeochem"
        ],
        "researchers": {
         "people": [

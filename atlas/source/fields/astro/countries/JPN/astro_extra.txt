@@ -1,0 +1,94 @@
+@city wako | Wako | 139.61, 35.78
+
+@inst RIKEN — iTHEMS & Astrophysical Big Bang Laboratory (ABBL)
+city: wako
+type: institute
+url: https://ithems.riken.jp/en/members
+research: Vật lý thiên văn lý thuyết, vũ trụ học tính toán, siêu tân tinh, lỗ đen, sao neutron và vật lý thiên văn hạt nhân.
+coverage: partial
+structure: Trung tâm Khoa học Lý thuyết & Toán học Liên ngành (iTHEMS) và Phòng thí nghiệm Big Bang Vật lý thiên văn (ABBL), RIKEN Wako.
+structureUrl: https://ithems.riken.jp/en/members
+scope: Trích lọc thành viên nghiên cứu thiên văn/vũ trụ học (từ postdoc trở lên) từ ithems.riken.jp/en/members và riken.jp/en/research/labs/chief/astro_big_bang/.
+
+#unit iTHEMS Astrophysics & Cosmology Researchers
+kind: Nhóm nghiên cứu
+topics: Vũ trụ học tính toán, hình thành thiên hà, vật lý thiên văn năng lượng cao, sao neutron và hấp dẫn.
+url: https://ithems.riken.jp/en/members
+src: https://ithems.riken.jp/en/members
+tags: cosmology; instrumentation_methods; high_energy_gw
+p: Derek Beattie Inman | NCV | https://ithems.riken.jp/en/members/derek-beattie-inman
+p: Camilia Demidem | NCV | https://ithems.riken.jp/en/members/camilia-demidem
+p: Shuntaro Aoki | NCV | https://ithems.riken.jp/en/members/shuntaro-aoki
+p: Keiya Hirashima | PD | https://ithems.riken.jp/en/members/keiya-hirashima
+p: Ryo Sawada | PD | https://ithems.riken.jp/en/members/ryo-sawada
+p: Akira Dohi | PD | https://ithems.riken.jp/en/members/akira-dohi
+p: Yasunori Nomura | NCV | https://ithems.riken.jp/en/members/yasunori-nomura
+p: Wick C. Haxton | NCV | https://ithems.riken.jp/en/members/wick-c-haxton
+
+#unit Astrophysical Big Bang Laboratory (ABBL)
+kind: Phòng thí nghiệm
+topics: Vật lý thiên văn năng lượng cao, siêu tân tinh, chớp gamma và vật lý thiên văn hạt nhân.
+url: https://www.riken.jp/en/research/labs/chief/astro_big_bang/
+src: https://www.riken.jp/en/research/labs/chief/astro_big_bang/
+tags: high_energy_gw; stars_ism; instrumentation_methods
+p: Shigehiro Nagataki | GSTN | https://www.riken.jp/en/research/labs/chief/astro_big_bang/
+
+@inst ISAS / JAXA — Dept. of Solar System Sciences & Astromaterials Group
+city: sagamihara
+type: institute
+url: https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en
+research: Khoa học Hệ Mặt Trời, tiểu hành tinh (Hayabusa2), từ quyển hành tinh, vật lý Mặt Trời và phân tích mẫu thiên thạch.
+coverage: full
+structure: Viện Khoa học Vũ trụ và Du hành vũ trụ (ISAS/JAXA), Sagamihara.
+structureUrl: https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en
+scope: Trích xuất từ danh bạ chính thức ISASmap (researchmap.jp) cho Dept. of Solar System Sciences và Astromaterials Science Research Group (bổ sung cho khoa Space Astronomy & Astrophysics đã có).
+
+#unit Department of Solar System Sciences
+kind: Bộ phận nghiên cứu
+topics: Hành tinh học, từ quyển, gió Mặt Trời, thám hiểm Mặt Trăng và tiểu hành tinh.
+url: https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en
+src: https://www-cv01.ufinity.jp/isas/Dept.-of-Solar-System-Sciences?lang=en
+tags: exoplanets_planetary; solar_space_physics
+p: Yoshifumi Saito | GS | https://researchmap.jp/read0182646
+p: Iku Shinohara | GS | https://researchmap.jp/read0198261
+p: Toshifumi Shimizu | GS | https://researchmap.jp/read0166223
+p: Takehiko Satoh | GS | https://researchmap.jp/tsatoh_isas
+p: Usui Tomohiro | GS | https://researchmap.jp/tomohirousui
+p: Satoshi Tanaka | GS | https://researchmap.jp/stanaka-isas
+p: Tatsuaki Okada | PGS | https://researchmap.jp/okada91
+p: Kazushi Asamura | PGS | https://researchmap.jp/read0060961
+p: Masanao Abe | PGS | https://researchmap.jp/read0106429
+p: Taro Sakao | PGS | https://researchmap.jp/sakao.taro
+p: Shin Toriumi | PGS | https://researchmap.jp/shin_toriumi
+p: Takumi Abe | GS | https://researchmap.jp/read0056461
+p: Takahiro Iwata | PGS | https://researchmap.jp/Iwata-Takahiro
+p: Keigo Enya | PGS | https://researchmap.jp/20191126
+p: Atsushi Yamazaki | PGS | https://researchmap.jp/yamazakiatsushi
+p: Yukio Yamamoto | PGS | https://researchmap.jp/yamamo-to
+p: Haruna Sugahara | PGS | https://researchmap.jp/haruna-sugahara
+p: Elizabeth Tasker | PGS | https://researchmap.jp/eltk
+p: Hiroshi Hasegawa | TrGS | https://researchmap.jp/hiroshihasegawa
+p: Go Murakami | PGS | https://researchmap.jp/go_murakami
+p: Takefumi Mitani | TrGS | https://researchmap.jp/mitani.takefumi
+p: Naoya Sakatani | TrGS | https://researchmap.jp/sakatani_naoya
+p: Daiki Yamasaki | TrGS | https://researchmap.jp/daikiyamasaki
+p: Takuya Ishizaki | TrGS | https://researchmap.jp/takuya_ishizaki
+p: Hiroaki Shiraishi | TrGS | https://researchmap.jp/read0087615
+p: Yudai Suzuki | PD | https://researchmap.jp/yudai_suzuki_planets
+p: Antonin Wargnier | NCV | https://researchmap.jp/antonin.wargnier
+p: Umi Enokidani | NCV | https://researchmap.jp/umi
+p: Junichi Haruyama | NCV | https://researchmap.jp/jharuyama
+
+#unit Astromaterials Science Research Group
+kind: Nhóm nghiên cứu
+topics: Bảo quản và phân tích mẫu vật vũ trụ từ Hayabusa/Hayabusa2 và thiên thạch.
+url: https://www-cv01.ufinity.jp/isas/Groups/Astromaterials-Science-Research-Grp-?lang=en
+src: https://www-cv01.ufinity.jp/isas/Groups/Astromaterials-Science-Research-Grp-?lang=en
+tags: exoplanets_planetary
+p: Usui Tomohiro | GS | https://researchmap.jp/tomohirousui
+p: Tatsuaki Okada | PGS | https://researchmap.jp/okada91
+p: Masanao Abe | PGS | https://researchmap.jp/read0106429
+p: Haruna Sugahara | PGS | https://researchmap.jp/haruna-sugahara
+p: Sohei Wada | NCV | https://researchmap.jp/soheiwada
+p: Shunpei Abe | NCV | https://researchmap.jp/shunpeiabe
+p: Karina López García | NCV | https://researchmap.jp/lopezgarcia_karina

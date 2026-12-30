@@ -1,0 +1,112 @@
+@city sofia | Sofia | 23.32, 42.7
+@city smolyan | Smolyan (NAO Rozhen) | 24.74, 41.69
+@city shumen | Shumen | 26.92, 43.27
+
+@inst Institute of Astronomy and NAO — Bulgarian Academy of Sciences (IA-NAO BAS)
+city: sofia
+type: institute
+url: https://www.bas.bg/
+research: Vật lý Mặt Trời và Hệ Mặt Trời (LOFAR-BG), vật lý sao và từ trường sao, thiên hà hoạt động (AGN) và vũ trụ học.
+coverage: leaders
+structure: Bulgarian Academy of Sciences → IA-NAO (3 khoa: Sun & Solar System, Stars & Stellar Systems, Galaxies & Cosmology)
+structureUrl: https://www.bas.bg/
+scope: Máy chủ astro.bas.bg hết thời gian chờ khi tải trực tiếp nên hiện ghi ban giám đốc, trưởng 3 khoa và các giáo sư chủ chốt đã xác minh từ bas.bg.
+note: Vận hành Đài thiên văn Quốc gia Rozhen (kính 2 m) và Đài Belogradchik.
+
+#unit IA-NAO BAS (Ban lãnh đạo & Giáo sư chủ chốt)
+kind: Viện nghiên cứu viện hàn lâm
+parent: Bulgarian Academy of Sciences
+topics: Vật lý Mặt Trời, sao, thiên hà, vũ trụ học và vận hành NAO Rozhen.
+url: https://www.bas.bg/
+tags: cosmology; galaxies; stars_ism; solar_space_physics
+src: https://www.bas.bg/
+p: Kamen Kozarev | Viện trưởng; Giáo sư (Mặt Trời & Hệ Mặt Trời) | https://www.bas.bg/
+p: Rositsa Miteva | Phó viện trưởng; Giáo sư | https://www.bas.bg/
+p: Yanko Nikolov | Phó viện trưởng; Phó giáo sư | https://www.bas.bg/
+p: Nikola Petrov | Phó giám đốc tại NAO Rozhen; Phó giáo sư | https://www.bas.bg/
+p: Momchil Dechev | Thư ký khoa học; Phó giáo sư | https://www.bas.bg/
+p: Galin Borisov | Trưởng khoa Mặt Trời & Hệ Mặt Trời | https://www.bas.bg/
+p: Ivanka Stateva | Trưởng khoa Sao & Hệ sao | https://www.bas.bg/
+p: Boyko Mihov | Trưởng khoa Thiên hà & Vũ trụ học; Giáo sư | https://www.bas.bg/
+p: Daniela Kirilova | Giáo sư (Vũ trụ học) | https://www.bas.bg/
+p: Rumen Bachev | Giáo sư (Thiên hà & AGN) | https://www.bas.bg/
+p: Renada Konstantinova-Antova | Giáo sư (Từ trường sao) | https://www.bas.bg/
+p: Radoslav Zamanov | Giáo sư (Hệ sao đôi tia X) | https://www.bas.bg/
+p: Rosita Kokotanekova | Phó giáo sư (Vật thể nhỏ Hệ Mặt Trời) | https://www.bas.bg/
+p: Anton Strigachev | Giám đốc Đài thiên văn Belogradchik | https://www.bas.bg/
+
+@inst Sofia University — Department of Astronomy
+city: sofia
+type: university
+url: https://astro.phys.uni-sofia.bg/staff/
+research: Vật lý sao và thiên hà, sao đôi, thiên văn quan sát (Đài Plana) và đào tạo đại học/sau đại học về vật lý thiên văn.
+coverage: full
+structure: Faculty of Physics → Department of Astronomy
+structureUrl: https://astro.phys.uni-sofia.bg/staff/
+scope: Lấy toàn bộ giảng viên và nghiên cứu sinh trên trang Състав của khoa; loại trừ nhân sự kỹ thuật.
+
+#unit Department of Astronomy (Sofia University)
+kind: Khoa nghiên cứu đại học
+parent: Sofia University 'St. Kliment Ohridski'
+topics: Vật lý sao, thiên hà, vũ trụ học và quan sát tại Đài Plana.
+url: https://astro.phys.uni-sofia.bg/staff/
+tags: cosmology; galaxies; stars_ism
+src: https://astro.phys.uni-sofia.bg/staff/
+p: Евгени Овчаров | Trưởng khoa; Phó giáo sư | https://astro.phys.uni-sofia.bg/evgeni-ovcharov
+p: Тодор Велчев | Phó giáo sư | https://astro.phys.uni-sofia.bg/todor-veltchev
+p: Петко Недялков | Phó giáo sư | https://astro.phys.uni-sofia.bg/petko-nedialkov
+p: Антония Вълчева | Phó giáo sư | https://astro.phys.uni-sofia.bg/antoniya-valcheva
+p: Владимир Божилов | Phó giáo sư | https://astro.phys.uni-sofia.bg/vladimir-bozhilov
+p: Георги Петров | Trợ lý giáo sư / Nghiên cứu viên | https://astro.phys.uni-sofia.bg/georgi-petrov
+p: Орлин Станчев | Trợ lý giáo sư / Nghiên cứu viên | https://astro.phys.uni-sofia.bg/orlin-stanchev
+p: Александър Тодоров | Nhà vật lý / Nghiên cứu viên | https://astro.phys.uni-sofia.bg/staff/
+p: Деница Стоева | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/denitsa-stoeva
+p: Евелина Захариева | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+p: Христо Георгиев | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+p: Християн Михайлов | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+p: Стефан Стефанов | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+p: Мария Петкова | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+p: Джемма Русева | Nghiên cứu sinh | https://astro.phys.uni-sofia.bg/staff/
+
+@inst National Astronomical Observatory Rozhen (NAO Rozhen)
+city: smolyan
+type: institute
+url: https://www.bas.bg/
+research: Đài quan sát quang học lớn nhất Đông Nam Âu (kính phản xạ 2 m RCC, trạm LOFAR-BG), trực thuộc IA-NAO BAS.
+coverage: leaders
+structure: IA-NAO BAS → National Astronomical Observatory Rozhen
+structureUrl: https://www.bas.bg/
+scope: Cơ sở quan sát chính của IA-NAO BAS tại dãy Rhodope; ghi đại diện ban giám đốc phụ trách NAO Rozhen.
+
+#unit NAO Rozhen
+kind: Đài quan sát quốc gia
+parent: IA-NAO BAS
+topics: Quan sát quang học (kính 2 m), phổ học và thiên văn vô tuyến (LOFAR-BG).
+url: https://www.bas.bg/
+tags: instrumentation_methods
+src: https://www.bas.bg/
+p: Nikola Petrov | Phó giám đốc tại NAO Rozhen; Phó giáo sư | https://www.bas.bg/
+
+@inst Shumen University — Astronomical Center 'Prof. Vladimir Shkodrov'
+city: shumen
+type: university
+url: https://astro.shu.bg/staff.php
+research: Quan sát sao biến quang, vật thể nhỏ Hệ Mặt Trời và đào tạo thiên văn học.
+coverage: full
+structure: Faculty of Natural Sciences → Astronomical Center
+structureUrl: https://astro.shu.bg/staff.php
+scope: Lấy toàn bộ danh sách giảng viên và nghiên cứu viên trên astro.shu.bg/staff.php.
+
+#unit Astronomical Center (Shumen University)
+kind: Trung tâm nghiên cứu đại học
+parent: Shumen University
+topics: Sao biến quang, vật thể nhỏ Hệ Mặt Trời và thiên văn quan sát.
+url: https://astro.shu.bg/staff.php
+tags: stars_ism; exoplanets_planetary; solar_space_physics
+src: https://astro.shu.bg/staff.php
+p: Драгомир Марчев | Giáo sư | https://astro.shu.bg/staff.php
+p: Борислав Борисов | Phó giáo sư | https://astro.shu.bg/staff.php
+p: Доротея Василева | Phó giáo sư | https://astro.shu.bg/staff.php
+p: Сунай Ибрямов | Phó giáo sư | https://astro.shu.bg/staff.php
+p: Теодора Атанасова | Trợ lý giáo sư / Nghiên cứu viên | https://astro.shu.bg/staff.php
+p: Алекс Георгиев | Trợ lý giáo sư / Nghiên cứu viên | https://astro.shu.bg/staff.php

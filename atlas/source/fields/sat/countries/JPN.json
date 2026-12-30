@@ -25,9 +25,9 @@
        "topics": "Khí động lực học, kết cấu vật liệu composite, điều khiển bay, dẫn đường vệ tinh, động cơ đẩy không gian.",
        "url": "https://www.aerospace.t.u-tokyo.ac.jp/en/faculty/",
        "tags": [
-        "gnc_attitude_control",
-        "spacecraft_systems",
-        "propulsion_launch"
+        "gnc_astrodynamics",
+        "smallsat_systems",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -240,9 +240,9 @@
        "topics": "Động lực học bay, cơ học chất lưu, động cơ đẩy, điều khiển hệ thống và kết cấu vũ trụ.",
        "url": "https://www.aa.t.kyoto-u.ac.jp/en/information/labo",
        "tags": [
-        "spacecraft_systems",
-        "gnc_attitude_control",
-        "propulsion_launch"
+        "smallsat_systems",
+        "gnc_astrodynamics",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -335,9 +335,8 @@
        "topics": "Tên lửa đẩy, hệ thống vũ trụ, khí động lực học tái nhập khí quyển và kiểm soát nhiệt vệ tinh.",
        "url": "https://www.eng.hokudai.ac.jp/english/staff/",
        "tags": [
-        "spacecraft_systems",
-        "propulsion_launch",
-        "thermal_power_structures"
+        "smallsat_systems",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -440,9 +439,9 @@
        "topics": "Tên lửa đẩy, động cơ đẩy điện/ion, quỹ đạo tàu vũ trụ và khí động lực học siêu thanh.",
        "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Space-Flight-Systems?lang=en",
        "tags": [
-        "propulsion_launch",
-        "orbital_mechanics",
-        "spacecraft_systems"
+        "propulsion_structures",
+        "gnc_astrodynamics",
+        "smallsat_systems"
        ],
        "researchers": {
         "people": [
@@ -637,9 +636,9 @@
        "topics": "Thiết kế vệ tinh, robot thám hiểm hành tinh, điều khiển thái độ, điện tử và năng lượng không gian.",
        "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Spacecraft-Engineering?lang=en",
        "tags": [
-        "spacecraft_systems",
-        "gnc_attitude_control",
-        "thermal_power_structures"
+        "smallsat_systems",
+        "gnc_astrodynamics",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -779,8 +778,8 @@
        "topics": "Kỹ thuật liên ngành vũ trụ, thiết bị đo đạc và ứng dụng thám hiểm không gian.",
        "url": "https://www-cv01.ufinity.jp/isas/Dept.-of-Interdisciplinary-Space-Science?lang=en",
        "tags": [
-        "spacecraft_systems",
-        "space_instrumentation"
+        "smallsat_systems",
+        "payloads_avionics"
        ],
        "researchers": {
         "people": [
@@ -905,8 +904,8 @@
        "topics": "Tên lửa thăm dò và khí cầu khoa học tầm cao phục vụ thí nghiệm vũ trụ.",
        "url": "https://www-cv01.ufinity.jp/isas/Groups/Sounding-Rocket-Research-and-Operation-Grp-?lang=en",
        "tags": [
-        "propulsion_launch",
-        "spacecraft_systems"
+        "propulsion_structures",
+        "smallsat_systems"
        ],
        "researchers": {
         "people": [
@@ -999,7 +998,7 @@
        "topics": "Động cơ đẩy vũ trụ, cháy siêu thanh và động cơ detonation quay.",
        "url": "https://www.prop.nuae.nagoya-u.ac.jp/member.html",
        "tags": [
-        "propulsion_launch"
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -1064,8 +1063,8 @@
        "topics": "CubeSat, vệ tinh nano và động lực học phương tiện bay.",
        "url": "http://nanosat.nuae.nagoya-u.ac.jp/member.html",
        "tags": [
-        "spacecraft_systems",
-        "gnc_attitude_control"
+        "smallsat_systems",
+        "gnc_astrodynamics"
        ],
        "researchers": {
         "people": [
@@ -1110,8 +1109,8 @@
        "topics": "Hệ thống điều khiển bay và cơ học kết cấu vật liệu vũ trụ.",
        "url": "https://jupiter.nuae.nagoya-u.ac.jp/people.html",
        "tags": [
-        "gnc_attitude_control",
-        "thermal_power_structures"
+        "gnc_astrodynamics",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -1184,8 +1183,8 @@
        "topics": "Thiết kế, tích hợp, thử nghiệm vệ tinh nhỏ và tương tác điện/plasma tàu vũ trụ.",
        "url": "https://kyutech-laseine.net/member/",
        "tags": [
-        "spacecraft_systems",
-        "thermal_power_structures"
+        "smallsat_systems",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [
@@ -1283,9 +1282,9 @@
        "topics": "Động cơ đẩy điện/hóa học, kết cấu vũ trụ, GNC và thiết kế hệ thống vệ tinh.",
        "url": "https://aeroastro.sd.tmu.ac.jp/en/researcher.html",
        "tags": [
-        "propulsion_launch",
-        "gnc_attitude_control",
-        "spacecraft_systems"
+        "propulsion_structures",
+        "gnc_astrodynamics",
+        "smallsat_systems"
        ],
        "researchers": {
         "people": [
@@ -1388,9 +1387,9 @@
        "topics": "Robot không gian, khí động lực học nén được, kết cấu tensegrity và tối ưu thiết kế.",
        "url": "https://www.mech.tohoku.ac.jp/en/search/laboratory/lab-ase/",
        "tags": [
-        "spacecraft_systems",
-        "gnc_attitude_control",
-        "thermal_power_structures"
+        "smallsat_systems",
+        "gnc_astrodynamics",
+        "propulsion_structures"
        ],
        "researchers": {
         "people": [

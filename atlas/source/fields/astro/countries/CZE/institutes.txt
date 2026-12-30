@@ -1,0 +1,454 @@
+@city ondrejov | Ondřejov | 14.78, 49.91
+@city praha | Praha | 14.44, 50.08
+@city brno | Brno | 16.61, 49.2
+@city opava | Opava | 17.9, 49.94
+@city olomouc | Olomouc | 17.25, 49.59
+
+@net czech-arc
+name: Czech ALMA Regional Centre (ARC) Node
+kind: Nút hạ tầng thiên văn vô tuyến cấp quốc gia
+topics: Hỗ trợ quan sát, hiệu chuẩn và phân tích dữ liệu giao thoa kế ALMA (đặc biệt về Mặt Trời và thiên hà) cho cộng đồng thiên văn Séc và Trung Âu.
+url: https://www.asu.cas.cz/en/departments/solar-department/staff
+note: Đặt tại Viện Thiên văn Viện Hàn lâm Khoa học Séc (ASU CAS).
+tags: galaxies; solar_space_physics; instrumentation_methods
+
+@net slo-upol-fzu
+name: Joint Laboratory of Optics (UPOL & FZU CAS)
+kind: Phòng thí nghiệm liên kết giữa đại học và viện hàn lâm
+topics: Hợp tác nghiên cứu chung giữa Đại học Palacký Olomouc và Viện Vật lý (FZU CAS) về vật lý hạt thiên văn (Pierre Auger, CTA, Rubin/LSST) và quang học hiện đại.
+url: https://jointlab.upol.cz/jlo/en
+note: Kết nối trực tiếp đội ngũ nghiên cứu tại Olomouc và Praha.
+tags: cosmology; high_energy_gw; instrumentation_methods
+
+@inst Astronomical Institute of the Czech Academy of Sciences (ASU CAS)
+city: ondrejov
+type: institute
+url: https://www.asu.cas.cz/en/about/about-the-institute
+research: Vật lý Mặt Trời, vật lý sao nóng và hành tinh ngoài Hệ Mặt Trời (kính thiên văn Perek 2 m), sao băng và tiểu hành tinh (mạng lưới quả cầu lửa châu Âu), thiên hà và hệ hành tinh, cùng nút ALMA khu vực Séc.
+coverage: partial
+structure: Viện Hàn lâm Khoa học Séc (CAS) → 4 khoa nghiên cứu (Solar Physics, Stellar Physics, Interplanetary Matter, Galaxies and Planetary Systems) và nút Czech ALMA Regional Centre
+structureUrl: https://www.asu.cas.cz/en/departments
+scope: Đã có danh sách đầy đủ cho 4 đơn vị có trang thành viên công khai (Physics of Hot Stars, Extrasolar Planet Research, Meteor Physics Group, Czech ARC Node). Khoa Solar Physics (ngoài nhóm ARC) và Galaxies Department chưa có trang danh bạ nhân sự công khai riêng.
+note: Trụ sở chính tại đài thiên văn Ondřejov và có chi nhánh tại Praha (Spořilov).
+networks: czech-arc
+
+#unit Physics of Hot Stars
+kind: Nhóm nghiên cứu
+parent: Department of Stellar Physics (ASU CAS)
+topics: Khí quyển và gió sao nóng, sao khối lượng lớn ở giai đoạn chuyển tiếp ngắn, sao B[e] và vật lý thiên văn năng lượng cao.
+url: https://stel.asu.cas.cz/en/hotstars/
+tags: stars_ism; high_energy_gw
+src: https://stel.asu.cas.cz/en/hotstars/
+p: Michaela Kraus | Trưởng nhóm nghiên cứu | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#kraus
+p: Jiří Kubát | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#kubat
+p: Brankica Kubátová | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#kubatova
+p: Olga Maryeva | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#maryeva
+p: Michalis Kourniotis | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#michalis
+p: Martin Jelínek | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#jelinek
+p: Vojtěch Šimon | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#simon
+p: Péter Németh | Nghiên cứu viên | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#nemeth
+p: Julieta Sánchez Arias | Nghiên cứu sau tiến sĩ | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#julieta
+p: Alex Camilo Gormaz Matamala | Nghiên cứu sau tiến sĩ | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members/#matamala
+p: Shilpa Sarkar | Nghiên cứu sau tiến sĩ | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members/#sarkar
+p: Suryani Guha | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#suryani
+p: Kateřina Pivoňková | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#pivonkova
+p: Radoslava Bodnarová | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/
+p: Nilesh Pandey | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#pandey
+p: Filip Novotný | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#fnovotny
+p: Shubh Mittal | Nghiên cứu sinh | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#mittal
+x: Pavel Koubský | Nghiên cứu viên danh dự (emeritus) | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#koubsky
+x: René Hudec | Nghiên cứu viên danh dự (emeritus) | https://stel.asu.cas.cz/en/hotstars/physics-of-hot-stars-members#hudec
+
+#unit Extrasolar Planet Research
+kind: Nhóm nghiên cứu
+parent: Department of Stellar Physics (ASU CAS)
+topics: Phát hiện và đặc trưng hoá hành tinh ngoài Hệ Mặt Trời (kính thiên văn Perek 2 m, PLATOSpec, sứ mệnh PLATO).
+url: https://stel.asu.cas.cz/en/extrasolar-planet-research/
+tags: stars_ism; exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://stel.asu.cas.cz/en/extrasolar-planet-research/
+p: Petr Kabáth | Trưởng nhóm nghiên cứu | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#kabath
+p: Marek Skarka | Nghiên cứu viên | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#skarka
+p: Marie Karjalainen | Nghiên cứu viên | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#karjalainen_m
+p: Petr Škoda | Nghiên cứu viên | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members/#skoda
+p: Ján Šubjak | Nghiên cứu sau tiến sĩ | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#subjak
+p: Jiří Žák | Nghiên cứu sau tiến sĩ | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#zak
+p: Michaela Vítková | Nghiên cứu sinh | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#vitkova
+p: Zuzana Balkóová | Nghiên cứu sinh | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#balkoova
+p: Josef Lipták | Nghiên cứu sinh | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#liptak
+p: Mathis Ludwig | Nghiên cứu sinh | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#ludwig
+p: Alessandro Matteo Rossi | Nghiên cứu sinh | https://stel.asu.cas.cz/en/extrasolar-planet-research/extrasolar-members#rossi
+
+#unit Meteor Physics Group
+kind: Nhóm nghiên cứu
+parent: Department of Interplanetary Matter (ASU CAS)
+topics: Vật lý sao băng, thiên thạch, dòng thiên thạch và vận hành trung tâm điều phối Mạng lưới Quả cầu lửa châu Âu (European Fireball Network).
+url: https://meteor.asu.cas.cz/en/about/
+tags: stars_ism; exoplanets_planetary
+src: https://meteor.asu.cas.cz/en/about/
+p: Jiří Borovička | Trưởng khoa Vật chất liên hành tinh | https://meteor.asu.cas.cz/en/about/
+p: Pavel Koten | Trưởng nhóm Vật lý sao băng | https://meteor.asu.cas.cz/en/about/
+p: Pavel Spurný | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: Lukáš Shrbený | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: David Čapek | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: Tomáš Henych | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: Vlastimil Vojáček | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: Rostislav Štork | Nghiên cứu viên | https://meteor.asu.cas.cz/en/about/
+p: Adriana Pisarčíková | Nghiên cứu sau tiến sĩ | https://meteor.asu.cas.cz/en/about/
+p: Gabriel Borderes Motta | Nghiên cứu sau tiến sĩ | https://meteor.asu.cas.cz/en/about/
+p: Ariane Courtot | Nghiên cứu sau tiến sĩ | https://meteor.asu.cas.cz/en/about/
+
+#unit Czech ALMA Regional Centre (ARC) Node
+kind: Nhóm nghiên cứu & hỗ trợ khoa học
+parent: ASU CAS (Solar & Galaxies Departments)
+topics: Thiên văn vô tuyến milimet/dưới milimet (ALMA), thiên hà, vùng trung tâm Ngân Hà và vật lý bùng phát Mặt Trời.
+url: https://www.asu.cas.cz/en/departments/solar-department/staff
+tags: galaxies; solar_space_physics; instrumentation_methods
+src: https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Pavel Jáchym | Trưởng trung tâm ARC Séc | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Miroslav Bárta | Phó trưởng trung tâm ARC Séc | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Abhijeet Borkar | Thành viên khoa học ARC | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Rhys Taylor | Thành viên khoa học ARC | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Wenjuan Liu | Thành viên khoa học ARC | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Aashiya Anitha Shaji | Thành viên khoa học ARC | https://www.asu.cas.cz/en/departments/solar-department/staff
+p: Yi Chai | Thành viên khoa học ARC | https://www.asu.cas.cz/en/departments/solar-department/staff
+
+@inst Charles University — Faculty of Mathematics and Physics (MFF UK)
+city: praha
+type: university
+url: https://astro.troja.mff.cuni.cz/
+research: Động lực học tiểu hành tinh và Hệ Mặt Trời, cụm sao và Ngân Hà, sao đôi và đĩa bồi tụ (AÚ UK); thuyết tương đối rộng, lỗ đen, sóng hấp dẫn và vật lý thiên văn tương đối tính (ÚTF).
+coverage: full
+structure: Faculty of Mathematics and Physics (Matfyz) → Astronomical Institute of Charles University (AÚ UK) & Institute of Theoretical Physics (ÚTF)
+structureUrl: https://astro.troja.mff.cuni.cz/pracovnici.html
+scope: Gồm toàn bộ giảng viên, nghiên cứu sinh và giảng viên thỉnh giảng của AÚ UK, cùng nhóm thuyết tương đối rộng, lỗ đen và vật lý thiên văn thuộc ÚTF (không đưa vào các nhóm vật lý phân tử và vật chất ngưng tụ của ÚTF).
+
+#unit Astronomical Institute of Charles University (AÚ UK)
+kind: Viện nghiên cứu thuộc khoa
+parent: Faculty of Mathematics and Physics, Charles University
+topics: Động lực học tiểu hành tinh (Asteroids@home), hình thành hành tinh và đĩa tiền hành tinh, động lực học cụm sao và Ngân Hà, sao đôi và vật lý Mặt Trời.
+url: https://astro.troja.mff.cuni.cz/pracovnici.html
+tags: galaxies; stars_ism; exoplanets_planetary; solar_space_physics
+src: https://astro.troja.mff.cuni.cz/pracovnici.html ; https://astro.troja.mff.cuni.cz/doktorandi.html ; https://astro.troja.mff.cuni.cz/externiste.html
+p: Alicia Moranchel Basurto | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Miroslav Brož | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Pavel Doležal | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Josef Ďurech | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Jaroslav Haas | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Josef Hanuš | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Petr Harmanec | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Raúl Ortega Chametla | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Ondřej Chrenko | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Daniela Korčáková | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Pavel Kroupa | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Jaroslav Merc | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Ladislav Šubr | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Michal Švanda | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: David Vokrouhlický | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Marek Wolf | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Petr Zasche | Giảng viên / Nghiên cứu viên | https://astro.troja.mff.cuni.cz/pracovnici.html
+p: Iris Bermejo Lozano | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Dominik Černý | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Robin Eappen | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Daniela Ernestová | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Elena Gol | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Dan McLachlan | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Myank Singhal | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+p: Jana Švrčková | Nghiên cứu sinh | https://astro.troja.mff.cuni.cz/doktorandi.html
+x: Miroslav Bárta | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Soňa Ehlerová | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Petr Heinzel | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Bruno Jungwiert | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Petr Kabáth | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Vladimír Karas | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Jan Palouš | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Jiří Svoboda | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+x: Richard Wünsch | Giảng viên thỉnh giảng (ASU CAS / ngoài viện) | https://astro.troja.mff.cuni.cz/externiste.html
+
+#unit Institute of Theoretical Physics (ÚTF) — Relativity, Gravitation & Astrophysics
+kind: Nhóm nghiên cứu
+parent: Institute of Theoretical Physics, Charles University
+topics: Thuyết tương đối rộng, nghiệm chính xác không-thời gian, lỗ đen, sóng hấp dẫn, thấu kính hấp dẫn và vật lý thiên văn tương đối tính.
+url: https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci
+tags: cosmology; high_energy_gw
+src: https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci
+p: Pavel Krtouš | Giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Krtous-Pavel
+p: David Kubizňák | Giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Kubiznak-David
+p: Jiří Podolský | Giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Podolsky-Jiri
+p: David Heyrovský | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Heyrovsky-David
+p: Tomáš Ledvinka | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Ledvinka-Tomas
+p: Ondřej Pejcha | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Pejcha-Ondrej
+p: Oldřich Semerák | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Semerak-Oldrich
+p: Robert Švarc | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Svarc-Robert
+p: Martin Žofka | Phó giáo sư | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Zofka-Martin
+p: David Kofroň | Nghiên cứu viên | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Kofron-David
+p: Ivan Kolář | Nghiên cứu viên | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Kolar-Ivan
+p: Vojtěch Witzany , Dr. rer. nat. | Nghiên cứu viên | https://www.mff.cuni.cz/cs/utf/lide-na-utf/zamestnanci/Witzany-Vojtech
+
+@inst Institute of Physics of the Czech Academy of Sciences (FZU CAS)
+city: praha
+type: institute
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16
+research: Vật lý hạt thiên văn thực nghiệm và lý thuyết (Pierre Auger, CTA, Vera C. Rubin/LSST, plasma phi nhiệt) cùng vũ trụ học và vật lý hấp dẫn.
+coverage: full
+structure: Division of Elementary Particle Physics → Department of Astroparticle Physics (Dept. 16) & Department of Cosmology and Gravitational Physics (Dept. 39)
+structureUrl: https://www.fzu.cz/en/research/divisions-and-departments
+scope: Lấy toàn bộ danh bạ nhân sự khoa học của hai khoa thuộc Ban Vật lý Hạt cơ bản (loại trừ nhân sự hành chính, thư ký); không đưa vào các khoa vật lý máy gia tốc LHC hay vật lý chất rắn.
+networks: slo-upol-fzu
+
+#unit Department of Astroparticle Physics
+kind: Khoa nghiên cứu viện hàn lâm
+parent: Division of Elementary Particle Physics, FZU CAS
+topics: Tia vũ trụ năng lượng cực cao (Pierre Auger), tia gamma năng lượng cao (CTA, SWGO), hiệu chuẩn khí quyển, cảm biến quang học cho Vera C. Rubin/LSST và plasma vật lý thiên văn phi nhiệt.
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid
+tags: cosmology; high_energy_gw; instrumentation_methods
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid
+p: Anabella Teresa Araudo | Nghiên cứu viên | https://www.fzu.cz/en/people/dr-anabella-teresa-araudo
+p: Alena Bakalová | Nghiên cứu viên | https://www.fzu.cz/en/people/ing-alena-bakalova-phd
+p: Kunal Bhardwaj | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/kunal-bhardwaj-msc
+p: Jiří Blažek | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-jiri-blazek-phd
+p: Martina Boháčová | Nghiên cứu viên | https://www.fzu.cz/en/people/rndr-martina-bohacova-phd
+p: Patrik Čechvala | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-patrik-cechvala-phd
+p: Asen Christov | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-asen-christov-phd
+p: Ronan Cunniffe | Nghiên cứu viên | https://www.fzu.cz/en/people/ronan-cunniffe-bsc
+p: Nikolas Denner | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/ing-nikolas-denner
+p: Jan Ebr | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-jan-ebr-phd
+p: Ivana Ebrová | Nghiên cứu viên | https://www.fzu.cz/en/people/ivana-ebrova-phd
+p: Jiří Eliášek | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-jiri-eliasek-phd
+p: Jakub Gazdoš | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/mgr-jakub-gazdos
+p: Jiří Grygar | Nghiên cứu viên | https://www.fzu.cz/en/people/rndr-jiri-grygar-csc
+p: Matěj Havelka | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/mgr-matej-havelka
+p: David Hlaváček | Nghiên cứu viên | https://www.fzu.cz/en/people/ing-david-hlavacek-phd
+p: Petr Janeček | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-petr-janecek-phd
+p: Miguel Alexandre Jesus da Silva Martins | Nghiên cứu sau tiến sĩ | https://www.fzu.cz/en/people/dr-miguel-alexandre-jesus-da-silva-martins
+p: Jakub Juryšek | Nghiên cứu viên | https://www.fzu.cz/en/people/ing-mgr-jakub-jurysek-phd
+p: Sergey Karpov | Nghiên cứu viên | https://www.fzu.cz/en/people/sergey-karpov-phd
+p: Margita Kubátová | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/ing-margita-kubatova
+p: Eva Maria Martins dos Santos | Nghiên cứu viên | https://www.fzu.cz/en/people/dr-eva-maria-martins-dos-santos
+p: Martin Mašek | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/mgr-martin-masek
+p: Kamila Matušů | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/ing-kamila-matusu
+p: Ana Laura Müller | Nghiên cứu viên | https://www.fzu.cz/en/people/ana-laura-muller-phd
+p: Srija Reddy Muthyala | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/srija-reddy-muthyala-msc
+p: Shefali Negi | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/shefali-negi-msc
+p: Vladimír Novotný | Nghiên cứu viên | https://www.fzu.cz/en/people/mgr-vladimir-novotny-phd
+p: Leo Östman | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/leo-ostman-msc
+p: Jan Řídký | Giáo sư | https://www.fzu.cz/en/people/prof-jan-ridky-drsc
+p: Tobias Schulz, Dr.rer.nat | Nghiên cứu viên | https://www.fzu.cz/en/people/tobias-schulz-drrernat
+p: Thomas Tavernier | Nghiên cứu viên | https://www.fzu.cz/en/people/thomas-tavernier-phd
+p: Olena Tkachenko | Nghiên cứu viên | https://www.fzu.cz/en/people/olena-tkachenko-phd
+p: Petr Tobiška | Nghiên cứu viên | https://www.fzu.cz/en/people/rndr-petr-tobiska-phd
+p: Petr Trávníček | Trưởng khoa / Nghiên cứu viên | https://www.fzu.cz/en/people/rndr-petr-travnicek-phd
+p: Michelle Tsirou | Nghiên cứu viên | https://www.fzu.cz/en/people/michelle-tsirou-phd
+p: Jordi Tuneu Serra | Nghiên cứu viên | https://www.fzu.cz/en/people/jordi-tuneu-serra-phd
+p: Arman Tursunov | Nghiên cứu viên | https://www.fzu.cz/en/people/rndr-arman-tursunov-phd-dsc
+p: Jakub Vícha | Nghiên cứu viên | https://www.fzu.cz/en/people/ing-jakub-vicha-phd
+p: Jhansi Bhavani Vuta | Nghiên cứu viên | https://www.fzu.cz/en/people/jhansi-bhavani-vuta-dr
+p: Alexey Yushkov | Phó trưởng khoa / Nghiên cứu viên | https://www.fzu.cz/en/people/dr-alexey-yushkov
+
+#unit Department of Cosmology and Gravitational Physics
+kind: Khoa nghiên cứu viện hàn lâm
+parent: Division of Elementary Particle Physics, FZU CAS
+topics: Vũ trụ học lý thuyết và quan sát, năng lượng tối, vật chất tối, thuyết hấp dẫn mở rộng và lực hấp dẫn lượng tử.
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid
+tags: cosmology; high_energy_gw
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid
+p: Rodrigo Calderón Bruni | Nghiên cứu viên | https://www.fzu.cz/en/people/rodrigo-calderon-bruni-phd
+p: Oyvind Christiansen | Nghiên cứu viên | https://www.fzu.cz/en/people/oyvind-christiansen-phd
+p: Valentina Danieli | Nghiên cứu viên | https://www.fzu.cz/en/people/valentina-danieli-phd
+p: Josef Dvořáček | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/ing-josef-dvoracek
+p: Atabak Fathe Jalali | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/atabak-fathe-jalali-msc
+p: Justin Christopher Feng | Nghiên cứu viên | https://www.fzu.cz/en/people/justin-christopher-feng-phd
+p: Alberto Gálvez Urena | Nghiên cứu viên | https://www.fzu.cz/en/people/alberto-galvez-urena-phd
+p: Petr Hořava | Giáo sư | https://www.fzu.cz/en/people/prof-rndr-petr-horava-csc
+p: Ankit Kumar | Nghiên cứu viên | https://www.fzu.cz/en/people/ankit-kumar-phd
+p: Nicolas Agenor Loayza Romero | Nghiên cứu viên | https://www.fzu.cz/en/people/nicolas-agenor-loayza-romero-phd
+p: Jessica Nayely Lopez Sanchez | Nghiên cứu viên | https://www.fzu.cz/en/people/jessica-nayely-lopez-sanchez-phd
+p: Paola Carolina Moreira Delgado | Nghiên cứu viên | https://www.fzu.cz/en/people/paola-carolina-moreira-delgado-phd
+p: Erick Munive Villa | Nghiên cứu viên | https://www.fzu.cz/en/people/erick-munive-villa-phd
+p: Shayoni Panja | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/shayoni-panja-msc
+p: Orestis Sarras, M.Sc. | Nghiên cứu viên | https://www.fzu.cz/en/people/orestis-sarras-msc
+p: Constantinos Skordis | Trưởng khoa / Nghiên cứu viên | https://www.fzu.cz/en/people/dr-constantinos-skordis
+p: Federico Urban | Nghiên cứu viên | https://www.fzu.cz/en/people/federico-urban-phd
+p: Alexander Vikman | Nghiên cứu viên | https://www.fzu.cz/en/people/dr-alexander-vikman
+p: David Vokrouhlický | Nghiên cứu viên / Nghiên cứu sinh | https://www.fzu.cz/en/people/mgr-david-vokrouhlicky
+p: Ignacy Wolak-Sawicki | Phó trưởng khoa / Nghiên cứu viên | https://www.fzu.cz/en/people/dr-ignacy-wolak-sawicki
+p: Hongyi Zhang | Nghiên cứu viên | https://www.fzu.cz/en/people/hongyi-zhang-phd
+
+@inst Institute of Atmospheric Physics of the Czech Academy of Sciences (UFA CAS)
+city: praha
+type: institute
+url: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/
+research: Vật lý không gian: plasma gió Mặt Trời, từ quyển hành tinh, sóng plasma không gian và mô phỏng số plasma nhật quyển.
+coverage: full
+structure: Institute of Atmospheric Physics CAS → Department of Space Physics (đã sáp nhập Group of Numerical Simulations of Heliospheric Plasmas từ đầu 2026)
+structureUrl: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/
+scope: Chỉ đưa vào Department of Space Physics (bỏ qua các khoa khí tượng, khí hậu học và tầng điện ly thuần khí quyển Trái Đất).
+
+#unit Department of Space Physics
+kind: Khoa nghiên cứu viện hàn lâm
+parent: Institute of Atmospheric Physics CAS
+topics: Plasma không gian, gió Mặt Trời, từ quyển Trái Đất và các hành tinh, sóng điện từ trong plasma và mô phỏng số plasma nhật quyển.
+url: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+tags: exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Radka Balková | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Kateřina Barotová | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Praveen Kumar Basuvaraj | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Adam Boudouma | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Tomáš Formánek | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Niklas Grimmich | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Benjamin Grison | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Mychajlo Hajoš | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Miroslav Hanzelka | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Petr Hellinger | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: David Herčík | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Pavel Houfek | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Samia Ijaz | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Masafumi Imai | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Jiří Jánský | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Michaela Jírová | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Petr Kašpar | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Vavřinec Kavan | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Andrea Kolínská | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Ivana Kolmašová | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Radek Lán | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Ján Mičko | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Shunsuke Miyashita | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: David Píša | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Martin Popek | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Kateřina Rosická | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Ondřej Santolík | Giáo sư | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Jan Souček | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Štěpán Štverák | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Koki Tachi | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Ulrich Taubenschuss | Nghiên cứu viên | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Luděk Uhlíř | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Jaroslav Vojta | Nghiên cứu viên / Nghiên cứu sinh | https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+
+@inst Masaryk University — Department of Theoretical Physics and Astrophysics (ÚTFA)
+city: brno
+type: university
+url: https://www.physics.muni.cz/ustavy/utfa-new
+research: Vật lý thiên văn năng lượng cao (cụm thiên hà tia X, lỗ đen siêu khối lượng), vật lý sao nóng và môi trường liên sao, cụm sao và quang trắc thiên văn.
+coverage: leaders
+structure: Faculty of Science → Department of Theoretical Physics and Astrophysics (ÚTFA)
+structureUrl: https://www.physics.muni.cz/ustavy/utfa-new
+scope: Danh bạ nhân sự đầy đủ của ÚTFA không hiển thị tĩnh trên trang khoa nên hiện ghi các giáo sư và giảng viên chủ chốt mảng vật lý thiên văn đã xác minh từ physics.muni.cz.
+
+#unit Astrophysics & High-Energy Astrophysics (ÚTFA)
+kind: Khoa nghiên cứu đại học
+parent: Faculty of Science, Masaryk University
+topics: Vật lý thiên văn năng lượng cao (cụm thiên hà tia X, AGN), khí quyển và gió sao nóng, môi trường liên sao, cụm sao và quang trắc.
+url: https://www.physics.muni.cz/ustavy/utfa-new
+tags: galaxies; stars_ism; high_energy_gw
+src: https://www.physics.muni.cz/ustavy/utfa-new
+p: Jiří Krtička | Giáo sư | https://www.physics.muni.cz/ustavy/utfa-new
+p: Zdeněk Mikulášek | Giáo sư | https://www.physics.muni.cz/ustavy/utfa-new
+p: Norbert Werner | Giáo sư | https://www.physics.muni.cz/ustavy/utfa-new
+p: Filip Hroch | Nghiên cứu viên / Giảng viên | https://www.physics.muni.cz/ustavy/utfa-new
+p: Jan Janík | Nghiên cứu viên / Giảng viên | https://www.physics.muni.cz/ustavy/utfa-new
+p: Tereza Jeřábková | Nghiên cứu viên / Giảng viên | https://www.physics.muni.cz/ustavy/utfa-new
+p: Michal Zajaček | Nghiên cứu viên / Giảng viên | https://www.physics.muni.cz/ustavy/utfa-new
+
+@inst Silesian University in Opava — Institute of Physics
+city: opava
+type: university
+url: https://www.slu.cz/phys/en/
+research: Vật lý thiên văn tương đối tính: lỗ đen, sao neutron, đĩa bồi tụ trong trường hấp dẫn mạnh, dao động chuẩn tuần hoàn tia X, lý thuyết hấp dẫn mở rộng và vũ trụ học.
+coverage: leaders
+structure: Institute of Physics in Opava → Research Centre for Theoretical Physics and Astrophysics
+structureUrl: https://www.slu.cz/phys/en/
+scope: Trang web slu.cz chặn truy cập tự động bằng bước kiểm tra trình duyệt nên hiện ghi ban lãnh đạo và các thành viên hội đồng khoa học/đào tạo tiến sĩ ngành Vật lý lý thuyết và Vật lý thiên văn đã xác minh.
+
+#unit Research Centre for Theoretical Physics and Astrophysics
+kind: Trung tâm nghiên cứu đại học
+parent: Institute of Physics in Opava, Silesian University
+topics: Vật lý thiên văn tương đối tính, lỗ đen, sao neutron, đĩa bồi tụ, dao động chuẩn tuần hoàn tia X, lý thuyết hấp dẫn mở rộng và vũ trụ học.
+url: https://www.slu.cz/phys/en/
+tags: cosmology; stars_ism; high_energy_gw
+src: https://www.slu.cz/phys/en/
+p: Gabriel Török | Phó giáo sư; Viện trưởng | https://www.slu.cz/phys/en/
+p: Zdeněk Stuchlík | Giáo sư; Chủ tịch Hội đồng khoa học | https://www.slu.cz/phys/en/
+p: Ivan Hubač | Giáo sư; Trưởng bộ môn | https://www.slu.cz/phys/en/
+p: Peter Lichard | Giáo sư | https://www.slu.cz/phys/en/
+p: Stanislav Hledík | Phó giáo sư | https://www.slu.cz/phys/en/
+p: Jiří Kovář | Phó giáo sư | https://www.slu.cz/phys/en/
+p: Jan Schee | Phó giáo sư | https://www.slu.cz/phys/en/
+p: Petr Slaný | Phó giáo sư | https://www.slu.cz/phys/en/
+
+@inst Palacký University Olomouc — Joint Laboratory of Optics (SLO)
+city: olomouc
+type: university
+url: https://jointlab.upol.cz/jlo/en
+research: Vật lý hạt thiên văn (Pierre Auger, CTA, SWGO, Vera C. Rubin/LSST), hiệu chuẩn khí quyển và quang học lượng tử ứng dụng cho thiên văn học.
+coverage: full
+structure: Faculty of Science (Palacký University) & FZU CAS → Joint Laboratory of Optics (SLO)
+structureUrl: https://jointlab.upol.cz/jlo/en
+scope: Danh bạ công khai của SLO liệt kê chung các nhóm nghiên cứu (gồm Particle & Astroparticle Physics tham gia Pierre Auger/CTA/Rubin và các nhóm quang học lượng tử/phi tuyến); đã lọc giữ nhân sự có học vị/chức danh học thuật.
+networks: slo-upol-fzu
+
+#unit Joint Laboratory of Optics (SLO)
+kind: Phòng thí nghiệm liên kết đại học – viện hàn lâm
+parent: Palacký University Olomouc & FZU CAS
+topics: Vật lý hạt thiên văn (Pierre Auger, CTA, SWGO, Vera C. Rubin/LSST), quang học thiên văn, hiệu chuẩn khí quyển và quang học lượng tử.
+url: https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+tags: cosmology; high_energy_gw; instrumentation_methods
+src: https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Ievgen Arkhipov | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Anna Aronová | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Bořil | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Fraser Bradfield | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Otakar Bucek | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Buchníček | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Martin Čada | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Antonín Černoch | Phó giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Karel Černý | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Hana Chmelíčková | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Ladislav Chytka | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Ondřej Haderka | Trưởng phòng thí nghiệm (SLO); Giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Hamal | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Martina Havelková | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Pavel Horváth | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Miroslav Hrabovský | Giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: František Hrubý | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Zdeněk Hubička | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Vlastimil Jílek | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Josef Kadlec | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Martin Kittler | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jakub Kmec | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jaromír Křepelka | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jiří Kvita | Phó giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Karel Lemr | Phó giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Antonín Lukš | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Radek Machulka | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Dušan Mandát | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Milan Marek | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Stanislav Michal | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Václav Michálek | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Robert Mosoči | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Robert Myška | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Javid Ahmad Naikoo | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Libor Nožka | Phó giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Kamil Odstrčil | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Miroslav Palatka | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Pavel Pavlíček | Phó giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Miroslav Pech | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jan Peřina | Giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Písařík | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Aneta Písaříková | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Miroslava Plaštiaková | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Marie Princová | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Radek Přívara | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jan Řídký | Giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Schovánek | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Šmíd | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jan Soubusta | Giáo sư | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jan Straka | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Zuzana Svozilíková | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Kishore Thapliyal | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jan Tomáštík | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Petr Trávníček | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Lukáš Václavek | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Martin Vacula | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Jiří Záhora | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Martin Zeman | Nghiên cứu viên / Nghiên cứu sinh | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky
+p: Artem Zirka | Nghiên cứu viên | https://jointlab.upol.cz/jlo/cs/content/zamestnanci-spolecne-laboratore-optiky

@@ -1,0 +1,62 @@
+@city maastricht | Maastricht | 5.69, 50.85
+
+@inst University of Amsterdam — GRAPPA (Gravitation and Astroparticle Physics)
+city: amsterdam
+type: institute
+url: https://www.grappa.amsterdam/members
+research: Vật lý hạt thiên văn, sóng hấp dẫn, lỗ đen, vật chất tối, vũ trụ học và neutrino năng lượng cao.
+coverage: full
+structure: Trung tâm Xuất sắc GRAPPA, Đại học Amsterdam (UvA).
+structureUrl: https://www.grappa.amsterdam/members
+scope: Trích xuất Faculty, Associated Faculty và Postdoctoral Researchers từ grappa.amsterdam/members (đã loại trùng với API/Nikhef có sẵn và loại PhD/Secretary/Alumni).
+
+#unit GRAPPA Faculty & Postdocs
+kind: Trung tâm nghiên cứu
+topics: Hấp dẫn, sóng hấp dẫn, vật chất tối, vũ trụ học và vật lý hạt thiên văn.
+url: https://www.grappa.amsterdam/members
+src: https://www.grappa.amsterdam/members
+tags: high_energy_gw; cosmology
+p: Auke-Pieter Colijn | GS | https://www.grappa.amsterdam/members/auke-pieter-colijn
+p: Ben Freivogel | GS | https://www.grappa.amsterdam/members/ben-freivogel
+p: Christoph Weniger | GS | https://www.grappa.amsterdam/members/christoph-weniger
+p: Daniel Baumann | GS | https://www.grappa.amsterdam/members/daniel-baumann
+p: Gianfranco Bertone | GS | https://www.grappa.amsterdam/members/gianfranco-bertone
+p: Patrick Decowski | GS | https://www.grappa.amsterdam/members/patrick-decowski
+p: Samaya Nissanke | GS | https://www.grappa.amsterdam/members/samaya-nissanke
+p: Shin’ichiro Ando | GS | https://www.grappa.amsterdam/members/shinichiro-ando
+p: Dorothea Samtleben | GS | https://www.grappa.amsterdam/members/dorothea-samtleben
+p: Erik Verlinde | GS | https://www.grappa.amsterdam/members/erik-verlinde
+p: Jan de Boer | GS | https://www.grappa.amsterdam/members/jan-de-boer
+p: Jan-Pieter van der Schaar | GS | https://www.grappa.amsterdam/members/jan-pieter-van-der-schaar
+p: Jordy de Vries | GS | https://www.grappa.amsterdam/members/jordy-de-vries
+p: Jory Sonneveld | GS | https://www.grappa.amsterdam/members/jory-sonneveld
+p: Juan Rojo | GS | https://www.grappa.amsterdam/members/juan-rojo
+p: Maria Haney | GS | https://www.grappa.amsterdam/members/maria-haney
+p: Paul de Jong | GS | https://www.grappa.amsterdam/members/paul-de-jong
+p: Ronald Bruijn | GS | https://www.grappa.amsterdam/members/ronald-bruijn
+p: Stan Bentvelsen | GS | https://www.grappa.amsterdam/members/stan-bentvelsen
+p: Tina Pollmann | GS | https://www.grappa.amsterdam/members/tina-pollmann
+p: Angelo Caravano | PD | https://www.grappa.amsterdam/members/angelo-caravano
+p: Katya Govorkova | PD | https://www.grappa.amsterdam/members/katya-govorkova
+p: Michael Florian Wondrak | PD | https://www.grappa.amsterdam/members/michael-florian-wondrak
+p: Rodrigo Vicente | PD | https://www.grappa.amsterdam/members/rodrigo-vicente
+
+@inst Maastricht University & Nikhef — Gravitational Waves & ETpathfinder
+city: maastricht
+type: institute
+url: https://www.etpathfinder.eu/
+research: Sóng hấp dẫn, giao thoa kế siêu lạnh ETpathfinder (Einstein Telescope) và kính thiên văn neutrino KM3NeT.
+coverage: leaders
+structure: Khoa Khoa học & Kỹ thuật, Đại học Maastricht và Nikhef.
+structureUrl: https://www.etpathfinder.eu/
+scope: Các giáo sư chủ chốt xác thực từ nikhef.nl, etpathfinder.eu và km3net.org (loại trùng với mục có sẵn).
+
+#unit ETpathfinder & Gravitational Waves Leadership
+kind: Trung tâm nghiên cứu
+topics: Sóng hấp dẫn, quang học siêu lạnh cho Einstein Telescope và thiên văn neutrino.
+url: https://www.etpathfinder.eu/
+src: https://www.etpathfinder.eu/
+tags: high_energy_gw
+p: Stefan Hild | GS | https://www.nikhef.nl/en/
+p: Chris Van Den Broek | GS | https://www.nikhef.nl/en/
+p: Paul de Jong | GS | https://www.km3net.org/

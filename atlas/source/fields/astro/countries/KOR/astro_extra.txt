@@ -1,0 +1,78 @@
+@city cheongju | Cheongju | 127.46, 36.63
+
+@inst Korea Institute for Advanced Study (KIAS) — Astrophysics & Cosmology
+city: seoul
+type: institute
+url: https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+research: Vũ trụ học lý thuyết, cấu trúc lớn của vũ trụ, hình thành thiên hà, lỗ đen và vật lý thiên văn.
+coverage: full
+structure: Viện Nghiên cứu Cao cấp Hàn Quốc (KIAS), Trường Vật lý, Seoul.
+structureUrl: https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+scope: Trích xuất nhóm thiên văn & vũ trụ học từ danh bạ chính thức Faculty và Research Fellows của KIAS.
+
+#unit Astrophysics & Cosmology Faculty
+kind: Nhóm nghiên cứu
+topics: Vũ trụ học, thiên văn học và vật lý thiên văn lý thuyết.
+url: https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+src: https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+tags: cosmology; instrumentation_methods
+p: Donghui Jeong | GS | https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+p: Atsushi Taruya | GSTN | https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+p: Jeong-Gyu Kim | PD | https://www.kias.re.kr/kias/people/faculty/listFaculty.do?menuNo=408002
+
+#unit Astrophysics & Cosmology Research Fellows
+kind: Nghiên cứu sau tiến sĩ
+topics: Vũ trụ học, tiến hóa thiên hà, mô phỏng số và hố đen.
+url: https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+src: https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+tags: cosmology; galaxies; instrumentation_methods
+p: Da Bi | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Jie Li | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Martha Lopez | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Preetish Mishra | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Suvedha Suresh Naik | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Trupti Patil | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+p: Michael Christopher Shamma | PD | https://www.kias.re.kr/kias/people/rsrchFellows/list.do?menuNo=408004
+
+@inst Chungbuk National University (CBNU) — Department of Astronomy and Space Science
+city: cheongju
+type: university
+url: https://ast.chungbuk.ac.kr/?pg_idx=126
+research: Vật lý thiên văn năng lượng cao, lỗ đen, từ quyển không gian, thiên văn vô tuyến và động lực học plasma.
+coverage: full
+structure: Khoa Thiên văn & Khoa học Vũ trụ, Đại học Quốc gia Chungbuk (Cheongju).
+structureUrl: https://ast.chungbuk.ac.kr/?pg_idx=126
+scope: Danh sách giảng viên chính thức trên ast.chungbuk.ac.kr/?pg_idx=126.
+
+#unit Department of Astronomy and Space Science Faculty
+kind: Khoa đại học
+topics: Thiên văn năng lượng cao, lỗ đen, vật lý plasma không gian và thiên văn vô tuyến.
+url: https://ast.chungbuk.ac.kr/?pg_idx=126
+src: https://ast.chungbuk.ac.kr/?pg_idx=126
+tags: high_energy_gw; solar_space_physics; galaxies
+p: Dae Young Lee | GS | https://ast.chungbuk.ac.kr/?pg_idx=126
+p: Kimitake Hayasaki | GS | https://ast.chungbuk.ac.kr/?pg_idx=126
+p: Hong Jun An | GS | https://ast.chungbuk.ac.kr/?pg_idx=126
+p: Kyung Chan Kim | GS | https://ast.chungbuk.ac.kr/?pg_idx=126
+p: Intae Jung | GS | https://ast.chungbuk.ac.kr/?pg_idx=126
+
+@inst Chungnam National University (CNU) — Department of Astronomy and Space Science
+city: daejeon
+type: university
+url: https://astro1.cnu.ac.kr/astro/people/faculty01.do
+research: Vật lý thiên văn, động lực học chất lưu/plasma vũ trụ, thiên văn Mặt Trời và khí quyển hành tinh.
+coverage: partial
+structure: Khoa Thiên văn & Khoa học Vũ trụ, Đại học Quốc gia Chungnam (Daejeon).
+structureUrl: https://astro1.cnu.ac.kr/astro/people/faculty01.do
+scope: Giảng viên đã xác thực trên astro1.cnu.ac.kr/astro/people/faculty01.do và cnu.elsevierpure.com cùng postdoc trên pd.do.
+
+#unit Department Faculty & Postdocs
+kind: Khoa đại học
+topics: Vật lý thiên văn, từ trường Mặt Trời và khoa học không gian.
+url: https://astro1.cnu.ac.kr/astro/people/faculty01.do
+src: https://astro1.cnu.ac.kr/astro/people/faculty01.do
+tags: solar_space_physics; instrumentation_methods
+p: Yu Yi | GS | https://astro1.cnu.ac.kr/astro/people/faculty01.do
+p: Yun Gon Lee | PGS | https://astro1.cnu.ac.kr/astro/people/faculty01.do
+p: Jungyeon Cho | GS | https://astro1.cnu.ac.kr/astro/people/faculty01.do
+p: Krushna Barik | PD | https://astro1.cnu.ac.kr/astro/people/pd.do

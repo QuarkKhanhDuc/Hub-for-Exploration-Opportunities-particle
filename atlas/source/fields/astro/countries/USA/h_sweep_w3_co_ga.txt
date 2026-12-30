@@ -1,0 +1,75 @@
+// Wave 3 sequential US state-by-state astro sweep (2026-12-30): CO, CT, DC, DE, FL, GA
+
+@city jacksonville_fl | Jacksonville (FL) | -81.51, 30.27
+
+@inst NSF NCAR — High Altitude Observatory (HAO)
+city: boulder
+type: institute
+url: https://www2.hao.ucar.edu/people
+research: Vật lý Mặt Trời, từ trường nhật hoa, gió Mặt Trời, nhật quyển, tương tác Mặt Trời–Trái Đất và tầng khí quyển trên / tầng điện ly.
+coverage: full
+structure: Đài Thiên văn Độ cao (HAO) thuộc NSF National Center for Atmospheric Research (UCAR) tại Boulder, Colorado.
+structureUrl: https://www2.hao.ucar.edu/people
+scope: Liệt kê toàn bộ ban lãnh đạo, nhà khoa học (Scientist II–VI, Senior Scientist, Engineering Scientist) và học giả hậu tiến sĩ (ASP/HAO/MacQueen Fellow) xác thực trên www2.hao.ucar.edu/people (30/12/2026; đã loại emeritus, casual, affiliate, hành chính, lập trình viên và kỹ sư I–III).
+
+#unit Solar, Heliospheric & Upper Atmosphere Scientific Staff
+kind: Viện nghiên cứu
+parent: NSF National Center for Atmospheric Research (NCAR)
+topics: Vật lý Mặt Trời, dynamo Mặt Trời, nhật hoa, bùng nổ Mặt Trời, thời tiết không gian, tầng nhiệt–điện ly và phân cực quang học.
+url: https://www2.hao.ucar.edu/people
+src: https://www2.hao.ucar.edu/people
+tags: solar_space_physics; instrumentation_methods
+p: Alfred de Wijn | NCV | https://www2.hao.ucar.edu/directory/alfred-de-wijn
+p: Anna Malanushenko | NCV | https://www2.hao.ucar.edu/directory/anna-malanushenko
+p: Ben Berkey | NCV | https://www2.hao.ucar.edu/directory/ben-berkey
+p: Binzheng Zhang | PD | https://www2.hao.ucar.edu/directory/binzheng-zhang
+p: Daniela Lacatus | NCV | https://www2.hao.ucar.edu/directory/daniela-lacatus
+p: Delaney Farrell | NCV | https://www2.hao.ucar.edu/index%2ephp/directory/delaney-farrell
+p: Giuliana de Toma | NCV | https://www2.hao.ucar.edu/directory/giuliana-de-toma
+p: Hanli Liu | NCV | https://www2.hao.ucar.edu/directory/hanli-liu
+p: Haonan Wu | NCV | https://www2.hao.ucar.edu/directory/haonan-wu
+p: Hongyang Luo | PD | https://www2.hao.ucar.edu/directory/hongyang-luo
+p: Joe McInerney | NCV | https://www2.hao.ucar.edu/directory/joe-mcinerney
+p: Jonas Yu Hong | PD | https://www2.hao.ucar.edu/directory/jonas-yu-hong
+p: Jordi Vila-Pérez | NCV | https://www2.hao.ucar.edu/directory/jordi-vila-perez
+p: Kevin Pham | NCV | https://www2.hao.ucar.edu/directory/kevin-pham
+p: Kinfe Teweldebirhan | PD | https://www2.hao.ucar.edu/directory/kinfe-teweldebirhan
+p: Lisa Perez-Gonzalez | NCV | https://www2.hao.ucar.edu/directory/lisa-perez-gonzalez-0
+p: Liying Qian | NCV | https://www2.hao.ucar.edu/directory/liying-qian
+p: Marc Cotter | NCV | https://www2.hao.ucar.edu/directory/marc-cotter
+p: Matthias Rempel | NCV | https://www2.hao.ucar.edu/directory/matthias-rempel
+p: Maurice Wilson | NCV | https://www2.hao.ucar.edu/directory/maurice-wilson-0
+p: Mausumi Dikpati | NCV | https://www2.hao.ucar.edu/directory/mausumi-dikpati
+p: Mike Wiltberger | GD | https://www2.hao.ucar.edu/directory/mike-wiltberger
+p: Nicholas Pedatella | NCV | https://www2.hao.ucar.edu/directory/nicholas-pedatella
+p: Paul Bryans | NCV | https://www2.hao.ucar.edu/directory/paul-bryans
+p: Prateek Mayank | PD | https://www2.hao.ucar.edu/directory/prateek-mayank
+p: Qian Wu | NCV | https://www2.hao.ucar.edu/directory/qian-wu
+p: Rebeca Centeno | GD | https://www2.hao.ucar.edu/directory/rebeca-centeno
+p: Roberto Casini | NCV | https://www2.hao.ucar.edu/directory/roberto-casini
+p: Sarah Gibson | NCV | https://www2.hao.ucar.edu/directory/sarah-gibson
+p: Soudeh Kamali | NCV | https://www2.hao.ucar.edu/directory/soudeh-kamali
+p: Thomas Berger | NCV | https://www2.hao.ucar.edu/directory/thomas-berger
+p: Wenbin Wang | NCV | https://www2.hao.ucar.edu/directory/wenbin-wang
+p: Yuhong Fan | NCV | https://www2.hao.ucar.edu/directory/yuhong-fan
+
+@inst University of North Florida — Department of Physics and Astronomy
+city: jacksonville_fl
+type: university
+url: https://www.unf.edu/coas/physics/faculty.html
+research: Vật lý thiên văn năng lượng cao (lỗ đen, sao neutron, tàn dư siêu tân tinh), hình thành sao và cụm sao trẻ, vật lý hạt thiên văn và vật chất tối.
+coverage: full
+structure: Khoa Vật lý & Thiên văn, College of Arts and Sciences, University of North Florida.
+structureUrl: https://www.unf.edu/coas/physics/faculty.html
+scope: Đã rà soát toàn bộ danh bạ khoa; chỉ giữ giảng viên mảng thiên văn học, vật lý thiên văn và vật lý hạt thiên văn (đã loại vật lý vật liệu ngưng tụ, giảng viên bán thời gian và emeritus).
+
+#unit Astronomy & Astrophysics Faculty
+kind: Khoa
+parent: College of Arts and Sciences, University of North Florida
+topics: Vật lý thiên văn năng lượng cao, hình thành sao, cụm sao, vật chất tối, neutrino thiên văn và nền vi sóng vũ trụ.
+url: https://www.unf.edu/coas/physics/faculty.html
+src: https://www.unf.edu/coas/physics/faculty.html
+tags: high_energy_gw; stars_ism; cosmology
+p: John W. Hewitt | GS | https://www.unf.edu/coas/physics/faculty.html
+p: Marina Kounkel | TrGS | https://www.unf.edu/coas/physics/faculty.html
+p: Chris Kelso | GS | https://www.unf.edu/coas/physics/faculty.html

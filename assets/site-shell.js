@@ -47,6 +47,7 @@
       "resources/astro-cosmo.html",
       "resources/particle-physics.html",
       "resources/general-relativity.html",
+      "resources/software-general.html",
       "resources/software-astrophysics.html",
       "resources/software-remote-sensing.html",
       "resources/software-earth-sciences.html",
@@ -122,7 +123,7 @@
           href: "resources.html",
           items: [
             { label: "Tài liệu tự học", href: "resources.html" },
-            { label: "Hướng dẫn phần mềm", href: "resources/software-astrophysics.html" }
+            { label: "Hướng dẫn phần mềm", href: "resources/software-general.html" }
           ]
         }
       ]
@@ -365,7 +366,7 @@
         resourcesHeading: "Tài nguyên",
         resourcesItems: [
           { label: "Tài liệu tự học", href: localeHref("vi", "resources.html") },
-          { label: "Hướng dẫn phần mềm", href: localeHref("vi", "resources/software-astrophysics.html") }
+          { label: "Hướng dẫn phần mềm", href: localeHref("vi", "resources/software-general.html") }
         ]
       },
       en: {
@@ -397,7 +398,7 @@
         resourcesHeading: "Resources",
         resourcesItems: [
           { label: "Study Resources", href: localeHref("vi", "resources.html") },
-          { label: "Guide to Software", href: localeHref("vi", "resources/software-astrophysics.html") }
+          { label: "Guide to Software", href: localeHref("vi", "resources/software-general.html") }
         ]
       },
       fr: {
@@ -429,7 +430,7 @@
         resourcesHeading: "Ressources",
         resourcesItems: [
           { label: "Ressources d’étude", href: localeHref("vi", "resources.html") },
-          { label: "Guide des logiciels", href: localeHref("vi", "resources/software-astrophysics.html") }
+          { label: "Guide des logiciels", href: localeHref("vi", "resources/software-general.html") }
         ]
       }
     }[locale] || {
@@ -461,7 +462,7 @@
       resourcesHeading: "Resources",
       resourcesItems: [
         { label: "Study Resources", href: localeHref("vi", "resources.html") },
-        { label: "Guide to Software", href: localeHref("vi", "resources/software-astrophysics.html") }
+        { label: "Guide to Software", href: localeHref("vi", "resources/software-general.html") }
       ]
     };
 

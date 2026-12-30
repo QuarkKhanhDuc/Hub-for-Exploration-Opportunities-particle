@@ -447,6 +447,959 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Beijing Normal University — Satellite Engineering and Orbit Research",
+     "type": "university",
+     "research": "Thiết kế chương trình vệ tinh viễn thám, định vị vệ tinh và xác định quỹ đạo.",
+     "url": "https://aiisa.bnu.edu.cn/szdw/jxky/index.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://aiisa.bnu.edu.cn/szdw/jxky/index.htm",
+     "scopeNote": "Hai hồ sơ có vai trò trực tiếp về thiết kế chương trình vệ tinh hoặc định vị và quỹ đạo.",
+     "units": [
+      {
+       "name": "Muduo Satellite Programme",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế chương trình vệ tinh viễn thám, định vị vệ tinh và xác định quỹ đạo.",
+       "url": "https://aiisa.bnu.edu.cn/szdw/jxky/index.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guoqiang Wang",
+          "role": "Giáo sư; tổng thiết kế chương trình vệ tinh Muduo",
+          "url": "https://aiisa.bnu.edu.cn/szdw/jxky/zgj/f6bd321759144625a694a8a95dac897d.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aiisa.bnu.edu.cn/szdw/jxky/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Satellite Navigation and Precise Orbit Determination",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế chương trình vệ tinh viễn thám, định vị vệ tinh và xác định quỹ đạo.",
+       "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nan Xing",
+          "role": "Người hướng dẫn tiến sĩ về định vị vệ tinh và xác định quỹ đạo (Doctoral Supervisor)",
+          "url": "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "harbin",
+   "city": "Harbin",
+   "coordinates": [
+    126.64,
+    45.75
+   ],
+   "institutions": [
+    {
+     "name": "Harbin Institute of Technology — School of Astronautics",
+     "type": "university",
+     "research": "Thiết kế vệ tinh nhỏ, chòm vệ tinh, điều khiển và động lực học quỹ đạo.",
+     "url": "https://ensa.hit.edu.cn/20673/list.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ensa.hit.edu.cn/20673/list.htm",
+     "scopeNote": "Các hồ sơ đã xác minh ở Viện Công nghệ Vệ tinh. Danh bạ các đơn vị liên quan khác còn cần rà.",
+     "units": [
+      {
+       "name": "Research Center of Satellite Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế vệ tinh nhỏ, chòm vệ tinh, điều khiển và động lực học quỹ đạo.",
+       "url": "https://homepage.hit.edu.cn/lihuayi",
+       "researchers": {
+        "people": [
+         {
+          "name": "Huayi Li",
+          "role": "Giáo sư; viện trưởng",
+          "url": "https://homepage.hit.edu.cn/lihuayi"
+         },
+         {
+          "name": "Jian Chen",
+          "role": "Nghiên cứu viên; phó viện trưởng",
+          "url": "https://homepage.hit.edu.cn/chinjian"
+         },
+         {
+          "name": "Baolin Wu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://homepage.hit.edu.cn/wubaolin"
+         },
+         {
+          "name": "Gang Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://homepage.hit.edu.cn/zhanggang"
+         },
+         {
+          "name": "Yan Xiao",
+          "role": "Phó nghiên cứu viên (Associate Research Fellow)",
+          "url": "https://homepage.hit.edu.cn/xiaoyan"
+         },
+         {
+          "name": "Jiahui Sun",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://homepage.hit.edu.cn/sunjiahui"
+         },
+         {
+          "name": "Yunhai Geng",
+          "role": "Giáo sư (Professor)",
+          "url": "https://homepage.hit.edu.cn/gengyunhai"
+         },
+         {
+          "name": "Zhaowei Sun",
+          "role": "Giáo sư (Professor)",
+          "url": "https://homepage.hit.edu.cn/sunzhaowei"
+         },
+         {
+          "name": "Mingchuan Wei",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://homepage.hit.edu.cn/weimingchuan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://homepage.hit.edu.cn/lihuayi"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "xian",
+   "city": "Xi’an",
+   "coordinates": [
+    108.85,
+    34.12
+   ],
+   "institutions": [
+    {
+     "name": "Xidian University — Academy of Advanced Disciplinary Research",
+     "type": "university",
+     "research": "Đo khoảng cách laser liên vệ tinh và công nghệ đo quang học chính xác.",
+     "url": "https://en.xidian.edu.cn/Faculty___Staff/Faculty_information/Academy_of_Advanced_Disciplinary_Research.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://en.xidian.edu.cn/Faculty___Staff/Faculty_information/Academy_of_Advanced_Disciplinary_Research.htm",
+     "scopeNote": "Một hồ sơ có lĩnh vực nghiên cứu trực tiếp về khoảng cách liên vệ tinh. Còn rà các nhóm thiết bị vệ tinh và thông tin không gian khác.",
+     "units": [
+      {
+       "name": "Intersatellite Laser Ranging",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Đo khoảng cách laser liên vệ tinh và công nghệ đo quang học chính xác.",
+       "url": "https://en.xidian.edu.cn/Faculty___Staff/Faculty_information/Academy_of_Advanced_Disciplinary_Research.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zhongwen Deng",
+          "role": "Giảng viên (Lecturer); đo khoảng cách laser liên vệ tinh",
+          "url": "https://en.xidian.edu.cn/Faculty___Staff/Faculty_information/Academy_of_Advanced_Disciplinary_Research.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.xidian.edu.cn/Faculty___Staff/Faculty_information/Academy_of_Advanced_Disciplinary_Research.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Northwestern Polytechnical University — School of Astronautics",
+     "type": "university",
+     "research": "Cơ cấu tàu vũ trụ, động lực học kết cấu, robot và thao tác trong không gian.",
+     "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm",
+     "scopeNote": "Hai viện chuyên môn liệt kê trong danh bạ trường. Chức danh gốc phân theo ngạch chính cao cấp và phó cao cấp. Còn rà các viện liên quan, nghiên cứu sinh và sau tiến sĩ.",
+     "units": [
+      {
+       "name": "Space Operations Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cơ cấu tàu vũ trụ, động lực học kết cấu, robot và thao tác trong không gian.",
+       "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Honghua Dai",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chaohui Dang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chongrui Du",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Panfeng Huang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhiyi Liang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chuang Liu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xing Liu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhengxiong Liu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Jianjun Luo",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Weihua Ma",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhiqiang Ma",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhongjie Meng",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xin Ning",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Haining Sun",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Binglu Wang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhigang Wang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Haowei Wen",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Jianping Yuan",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xiaokui Yue",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Fan Zhang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Yizhai Zhang",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Jianzhuang Zhao",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zixuan Zheng",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Zhanxia Zhu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Qier An",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Haitao Chang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Yibo Ding",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Gangqi Dong",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xiaobin Lian",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Ya Liu",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Yingbo Lu",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Shichao Ma",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Ganghui Shen",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chong Sun",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Mingming Wang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Tong Wang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xuechuan Wang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xi Yang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Yuan Yang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Huanhuan Yuan",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Teng Zhang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Mingzhu Zhu",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Space Structures Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Cơ cấu tàu vũ trụ, động lực học kết cấu, robot và thao tác trong không gian.",
+       "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ming Lei",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Qi Liu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Lihua Wen",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Jinyou Xiao",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chao Xu",
+          "role": "Ngạch chính cao cấp (Senior Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Shancheng Cao",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Fei Du",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Dedong Huang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Dongwu Li",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Tengfei Liang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Junjie Rong",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Chen Wang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Shiyu Wang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Bin Wu",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Feng Xu",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Mao Yang",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         },
+         {
+          "name": "Xiaoya Zheng",
+          "role": "Ngạch phó cao cấp (Associate Academic Staff)",
+          "url": "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hangtian.nwpu.edu.cn/szdw/szdw1.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "nanjing",
+   "city": "Nanjing",
+   "coordinates": [
+    118.82,
+    31.94
+   ],
+   "institutions": [
+    {
+     "name": "Nanjing University of Aeronautics and Astronautics — College of Astronautics",
+     "type": "university",
+     "research": "Thiết kế hệ thống tàu vũ trụ và vệ tinh, quang học không gian, điều khiển và dẫn đường.",
+     "url": "https://astro.nuaa.edu.cn/2062/main.htm",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://astro.nuaa.edu.cn/2062/main.htm",
+     "scopeNote": "Đã rà danh bạ kỹ thuật hệ thống và quang học không gian, thêm nhóm điều khiển có hồ sơ chính thức. Còn rà phần còn lại của khoa và sinh viên.",
+     "units": [
+      {
+       "name": "Space Systems Engineering",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế hệ thống tàu vũ trụ và vệ tinh, quang học không gian, điều khiển và dẫn đường.",
+       "url": "https://astro.nuaa.edu.cn/2062/main.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jinbao Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Weidong Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Hulin Huang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Zhiyong Wei",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Hehua Ju",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jingyang Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Chuanzhi Chen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Ronghui Quan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Meng Yu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Zijian Zhang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Guiping Zhu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Shan Jia",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Bing Qiao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Yuantian Qin",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Meihua Fang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jisong Zhao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jinpeng Lü",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Yangyang Dong",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jinwang Li",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "He Liao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Han Huang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Chen Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Hongming Cai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Hongjun Xing",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Xinzhu Mou",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Xiangyu Meng",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Zhaofeng Dai",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Huijun Li",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Yang Zhang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jianyuan Wang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Jie Kang",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Yuanwei Lü",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Xingbin Zhao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Youguang Li",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Deqiao Xie",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         },
+         {
+          "name": "Zhangping Hu",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://astro.nuaa.edu.cn/2062/main.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.nuaa.edu.cn/2062/main.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Space Optical Engineering",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế hệ thống tàu vũ trụ và vệ tinh, quang học không gian, điều khiển và dẫn đường.",
+       "url": "https://astro.nuaa.edu.cn/2064/main.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yuangang Lu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Junhua Yan",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Jiahang Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Weiguo Qiu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Baohui Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Yin Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Chongjun He",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Junfeng Wu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Tong Wu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Huarong Gu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Fangzhou Chen",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Deyan Zhu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Nan Guo",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Yi Zong",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Xifu Sun",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         },
+         {
+          "name": "Xiaoyue Tan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://astro.nuaa.edu.cn/2064/main.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.nuaa.edu.cn/2064/main.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Spacecraft Navigation and Control",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Thiết kế hệ thống tàu vũ trụ và vệ tinh, quang học không gian, điều khiển và dẫn đường.",
+       "url": "https://astro.nuaa.edu.cn/2063/main.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guohua Kang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://faculty.nuaa.edu.cn/kgh/zh_CN/index/15201/list/index.htm"
+         },
+         {
+          "name": "Feng Yu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://faculty.nuaa.edu.cn/yf1/"
+         },
+         {
+          "name": "Youtao Gao",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://faculty.nuaa.edu.cn/yf1/"
+         },
+         {
+          "name": "Yanhua Han",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://faculty.nuaa.edu.cn/yf1/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.nuaa.edu.cn/2063/main.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "shenzhen",
+   "city": "Shenzhen",
+   "coordinates": [
+    113.93,
+    22.59
+   ],
+   "institutions": [
+    {
+     "name": "Sun Yat-sen University — School of Aeronautics and Astronautics",
+     "type": "university",
+     "research": "Kết cấu và động lực học tàu vũ trụ, tải trọng khoa học, điều khiển nhiệt và đẩy điện.",
+     "url": "https://saa.sysu.edu.cn/faculty",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://saa.sysu.edu.cn/faculty",
+     "scopeNote": "Hồ sơ có hướng kỹ thuật tàu vũ trụ được ghi cụ thể. Còn rà các nhóm kỹ thuật vệ tinh và cấp bậc khác.",
+     "units": [
+      {
+       "name": "Spacecraft Engineering",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Kết cấu và động lực học tàu vũ trụ, tải trọng khoa học, điều khiển nhiệt và đẩy điện.",
+       "url": "https://saa.sysu.edu.cn/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yanwei Ding",
+          "role": "Giáo sư (Professor)",
+          "url": "https://saa.sysu.edu.cn/faculty"
+         },
+         {
+          "name": "Xiaodong Liu",
+          "role": "Giáo sư (Professor)",
+          "url": "https://saa.sysu.edu.cn/faculty"
+         },
+         {
+          "name": "Zhongrong Lü",
+          "role": "Giáo sư (Professor)",
+          "url": "https://saa.sysu.edu.cn/faculty"
+         },
+         {
+          "name": "Jianping Jiang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://saa.sysu.edu.cn/teacher/187"
+         },
+         {
+          "name": "Qingjun Li",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://saa.sysu.edu.cn/teacher/319"
+         },
+         {
+          "name": "Jinxiu Zhang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://saa.sysu.edu.cn/article/821"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://saa.sysu.edu.cn/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }

@@ -1,0 +1,305 @@
+@city stockholm | Stockholm | 18.07, 59.33 | 10, 6
+@city uppsala | Uppsala | 17.64, 59.86 | -10, -8
+@city lund | Lund | 13.19, 55.7
+@city goteborg | Göteborg | 11.97, 57.71
+@city kiruna | Kiruna | 20.23, 67.86
+
+@net okc
+name: Oskar Klein Centre (OKC)
+kind: Trung tâm nghiên cứu liên trường về Vật lý Hạt thiên văn và Vũ trụ học
+topics: Năng lượng tối, vật chất tối, sóng hấp dẫn, tia vũ trụ, siêu tân tinh và nguồn gốc vũ trụ.
+url: https://www.okc.albanova.se/
+note: Trung tâm hợp tác giữa Stockholm University và KTH Royal Institute of Technology.
+tags: cosmology; stars_ism; high_energy_gw
+
+@inst Stockholm University — Department of Astronomy & Institute for Solar Physics (ISP)
+city: stockholm
+type: university
+url: https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+research: Siêu tân tinh và hiện tượng quá độ, vũ trụ học và tái ion hoá, tiến hoá thiên hà, hành tinh ngoài Hệ Mặt Trời, khí quyển sao và vật lý Mặt Trời (kính thiên văn Mặt Trời Thụy Điển SST).
+coverage: partial
+structure: Faculty of Science → Department of Astronomy (gồm Institute for Solar Physics — cơ sở hạ tầng quốc gia)
+structureUrl: https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+scope: Trang su.se không công khai danh bạ tĩnh toàn bộ 80 nhân sự nên hiện ghi ban lãnh đạo khoa, hội đồng khoa và các giảng viên/nhà nghiên cứu/nghiên cứu sinh đã xác minh từ trang Organisation.
+networks: okc
+
+#unit Department of Astronomy & Institute for Solar Physics (ISP)
+kind: Khoa nghiên cứu đại học
+parent: Stockholm University
+topics: Siêu tân tinh, vũ trụ học và tái ion hoá, tiến hoá thiên hà, hành tinh ngoài Hệ Mặt Trời và vật lý Mặt Trời (SST).
+url: https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+tags: cosmology; galaxies; stars_ism; exoplanets_planetary; solar_space_physics
+src: https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Garrelt Mellema | Trưởng khoa; Giáo sư | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Jesper Sollerman | Phó trưởng khoa; Giáo sư | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Jorrit Leenaarts | Giám đốc Viện Vật lý Mặt Trời (ISP); Giáo sư | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Angela Adamo | Giảng viên / Nghiên cứu viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Göran Östlin | Giáo sư | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Dan Kiselman | Giảng viên / Nghiên cứu viên (ISP) | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Karin Lind | Giảng viên / Nghiên cứu viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Ragnhild Lunnan | Giảng viên / Nghiên cứu viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Jaime de la Cruz Rodriguez | Giảng viên / Nghiên cứu viên (ISP) | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Markus Janson | Giáo sư | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Anders Jerkstrand | Nghiên cứu viên / Giảng viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Adélaïde Claeyssens | Nghiên cứu viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Beatriz Villarroel | Nghiên cứu viên | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Mingli Jian | Nghiên cứu sau tiến sĩ | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Anamaria Gkini | Nghiên cứu sinh | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Gloria Canocchi | Nghiên cứu sinh | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Oliver Eggenberger Andersen | Nghiên cứu sinh | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Giacomo Bortolini | Nghiên cứu sinh | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+p: Cis Lagae | Nghiên cứu sinh | https://www.su.se/english/divisions/department-of-astronomy/about-the-department/organisation
+
+@inst KTH Royal Institute of Technology — Particle Physics, Astrophysics and Medical Imaging
+city: stockholm
+type: university
+url: https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+research: Vật lý hạt thiên văn (tia gamma, thiết bị trên vệ tinh/khinh khí cầu), vật lý neutrino, vật chất tối, vũ trụ học và tiến hoá sao khối lượng lớn.
+coverage: partial
+structure: School of Engineering Sciences → Department of Physics → Division of Particle Physics, Astrophysics and Medical Imaging
+structureUrl: https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+scope: Trang kth.se trả lỗi máy chủ khi tải trực tiếp nên danh sách lấy từ các kết quả chỉ mục công khai của trang bộ môn trên kth.se; một số nhóm vật lý y sinh/máy gia tốc có thể giao thoa.
+networks: okc
+
+#unit Particle Physics, Astrophysics and Medical Imaging
+kind: Bộ môn đại học
+parent: Department of Physics, KTH
+topics: Thiên văn tia gamma năng lượng cao, vật lý neutrino, vật chất tối, vũ trụ học và tiến hoá sao.
+url: https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+tags: cosmology; stars_ism; high_energy_gw
+src: https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Mark Pearce | Trưởng bộ môn; Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Mattias Blennow | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Sandhya Choubey | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Mats Danielsson | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Josefin Larsson | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Tommy Ohlsson | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Christian Ohm | Phó giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Felix Ryde | Giáo sư | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Filip Alamaa | Nghiên cứu viên | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Mózsi Kiss | Nghiên cứu viên | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Alexander Leopold | Nghiên cứu viên | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Christina Dimitriadi | Nghiên cứu sau tiến sĩ | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Filip af Malmborg | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Julia Ahlvind | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Alexandra Alain-Beaudoin | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Rickard Brunskog | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Ruihan Huang | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Karin Larsson | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+p: Andreas Lund | Nghiên cứu sinh | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+x: Per Johan Fritz Carlson | Giáo sư danh dự (emeritus) | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+x: Thomas Lindblad | Giáo sư danh dự (emeritus) | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+x: Erik Fredenberg | Giáo sư liên kết | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+x: Rolf Karl Otto Behling | Nhà nghiên cứu khách mời | https://www.kth.se/en/sci/inst/fysik/avdelningar/particle-and-astroparticle-physics
+
+@inst Nordita — Nordic Institute for Theoretical Physics
+city: stockholm
+type: institute
+url: https://www.nordita.org
+research: Vật lý thiên văn lý thuyết, vũ trụ học, động lực học plasma.
+coverage: leaders
+structure: 
+structureUrl: https://www.nordita.org
+scope: Theo tin Nordita (05/2026), trang ban giám đốc (09/2025) và báo cáo Uppsala (2024).
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: Nordita
+topics: Viện Vật lý lý thuyết Bắc Âu (lập 1957, ở Stockholm từ 2007): vật lý thiên văn, vật chất ngưng tụ, hấp dẫn và vũ trụ học, vật lý sinh học.
+url: https://www.nordita.org
+tags: cosmology
+src: https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita
+p: Mikael Fogelström | Giám đốc | https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita
+p: Axel Brandenburg | Phó giám đốc; giáo sư vật lý thiên văn | https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita
+p: Konstantin Zarembo | Giáo sư (vật lý toán, lý thuyết dây) | https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita
+p: Mason Porter | Giáo sư (tuyển dụng 2026, mạng và thông tin lượng tử) | https://www.su.se/english/news/articles/2026-04-08-internationally-leading-professor-recruited-to-nordita
+
+@inst Uppsala University — Department of Physics and Astronomy (Astronomy and Space Physics)
+city: uppsala
+type: university
+url: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1
+research: Vật lý sao và quang phổ chính xác cao, từ trường sao, thiên hà và vũ trụ học, hành tinh ngoài Hệ Mặt Trời và vật lý plasma không gian.
+coverage: full
+structure: Department of Physics and Astronomy → Division of Astronomy and Space Physics
+structureUrl: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1
+scope: Lấy toàn bộ danh bạ chính thức của Division of Astronomy and Space Physics (X208:1); loại trừ nhân sự hành chính, kỹ thuật thuần tuý và tách khách mời/danh dự.
+
+#unit Division of Astronomy and Space Physics
+kind: Bộ môn đại học
+parent: Department of Physics and Astronomy, Uppsala University
+topics: Vật lý sao và quang phổ sao, từ trường sao, thiên hà và vũ trụ học, hành tinh ngoài Hệ Mặt Trời và vật lý plasma không gian.
+url: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1
+tags: cosmology; galaxies; stars_ism; exoplanets_planetary; solar_space_physics
+src: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:1
+p: Anish Amarsi | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N17-517
+p: Irene Amateis | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N24-1935
+p: Paul Barklem | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N99-425
+p: Simon Barton | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N22-2945
+p: Bengt Edvardsson | Phó giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=XX3069
+p: Kjell Eriksson | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=XX2133
+p: Diane Feuillet | Phó giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N24-1450
+p: Bernd Freytag | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N0-755
+p: Ulrike Heiter | Phó giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N3-1488
+p: Susanne Höfner | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N99-874
+p: Yuri Khotyaintsev | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N99-918
+p: Konstantin Kim | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N22-72
+p: Oleg Kochukhov | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N96-6309
+p: Apostolos Kolokotronis | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N23-1843
+p: Andreas Korn | Phó giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N3-1080
+p: Ishaan Kothiyal | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N26-708
+p: Katherine Lee | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N25-2846
+p: Thomas Marquart | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N3-1490
+p: Nicola Jane Miller | Nghiên cứu sau tiến sĩ | https://www.uu.se/en/contact-and-organisation/staff?query=N24-1299
+p: Oskar Mlakar | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N26-661
+p: Thomas Nordlander | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N11-1758
+p: Nikolai Piskunov | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N96-773
+p: Deboki Reja | Nghiên cứu sau tiến sĩ | https://www.uu.se/en/contact-and-organisation/staff?query=N25-390
+p: Martin Sahlén | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N16-1139
+p: Emelie Sandved | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N25-2030
+p: Emelie Siderud | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N19-2802
+p: Atlas Silverhult | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N22-2874
+p: Eric Stempels | Trưởng bộ môn; Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N96-2835
+p: Iñaki Vigo Vidal | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N24-2554
+p: Alice Wallner | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N24-2199
+p: Fábio Wanderley | Nghiên cứu sau tiến sĩ | https://www.uu.se/en/contact-and-organisation/staff?query=N26-1928
+p: Michael Way | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N10-875
+p: Kaitlin Webber | Nghiên cứu sau tiến sĩ | https://www.uu.se/en/contact-and-organisation/staff?query=N26-2138
+p: Jack White | Nghiên cứu sinh | https://www.uu.se/en/contact-and-organisation/staff?query=N23-2569
+p: Joachim Wiegert | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N22-314
+p: Ka Tat Wong | Nghiên cứu viên | https://www.uu.se/en/contact-and-organisation/staff?query=N22-1015
+p: Erik Zackrisson | Giáo sư | https://www.uu.se/en/contact-and-organisation/staff?query=N0-351
+p: Danielle de Brito Silva | Nghiên cứu sau tiến sĩ | https://www.uu.se/en/contact-and-organisation/staff?query=N24-2208
+x: Linn Boldt-Christmas | Nhà nghiên cứu khách mời / liên kết | https://www.uu.se/en/contact-and-organisation/staff?query=N20-1800
+x: Francesco Gabrielli | Nhà nghiên cứu khách mời / liên kết | https://www.uu.se/en/contact-and-organisation/staff?query=N25-2284
+x: Bengt Gustafsson | Giáo sư danh dự (emeritus) | https://www.uu.se/en/contact-and-organisation/staff?query=XX1303
+x: Vladimir P. Pavlenko | Giáo sư danh dự (emeritus) | https://www.uu.se/en/contact-and-organisation/staff?query=N96-3305
+x: Hans Rickman | Giáo sư danh dự (emeritus) | https://www.uu.se/en/contact-and-organisation/staff?query=XX2277
+x: Christer Wahlberg | Giáo sư danh dự (emeritus) | https://www.uu.se/en/contact-and-organisation/staff?query=N96-3307
+
+@inst Lund University — Division of Astrophysics (Lund Observatory)
+city: lund
+type: university
+url: https://www.astro.lu.se/peoplelist
+research: Động lực học và tiến hoá Ngân Hà (Gaia), quần thể sao, hình thành hành tinh và phát triển thiết bị quang học/giao thoa kế thiên văn.
+coverage: partial
+structure: Faculty of Science → Department of Physics → Division of Astrophysics (Lund Observatory)
+structureUrl: https://www.astro.lu.se/peoplelist
+scope: Trang peoplelist dùng nút 'Load More' (?page=1) để tải thêm sau 20 mục đầu nên danh sách tĩnh hiện gồm 20 thành viên đầu tiên (đã loại trừ nhân sự hành chính và tách giáo sư danh dự).
+
+#unit Division of Astrophysics (Lund Observatory)
+kind: Bộ môn đại học
+parent: Department of Physics, Lund University
+topics: Động lực học và tiến hoá Ngân Hà (Gaia), quần thể sao, hình thành hành tinh và thiết bị thiên văn.
+url: https://www.astro.lu.se/peoplelist
+tags: galaxies; stars_ism; exoplanets_planetary; instrumentation_methods
+src: https://www.astro.lu.se/peoplelist
+p: Oscar Agertz | Phó giáo sư | https://sites.google.com/view/oscaragertz/oscar-agertz
+p: Anna Arnadottir | Viện trưởng / Giám đốc | https://www.astro.lu.se/~anna
+p: Raghav Arora | Nghiên cứu sau tiến sĩ | https://www.astro.lu.se/raghav-arora
+p: Thomas Bensby | Phó giáo sư | https://www.astro.lu.se/~tbensby
+p: Madeleine Burheim | Nghiên cứu sinh | https://www.astro.lu.se/madeleine-burheim
+p: Valeria Cerqui | Nghiên cứu sau tiến sĩ | https://www.astro.lu.se/valeria-cerqui
+p: Ross Church | Phó giáo sư | https://www.astro.lu.se/~ross
+p: Natsuki Funakoshi | Nghiên cứu sau tiến sĩ | https://www.astro.lu.se/natsuki-funakoshi
+p: Henrik Hartman | Nghiên cứu viên | https://www.astro.lu.se/~henrikh
+p: Dylan Hebrail | Nghiên cứu viên | https://www.astro.lu.se/dylan-hebrail
+p: Kai Hendriks | Nghiên cứu sau tiến sĩ | https://www.astro.lu.se/kai-hendriks
+p: Isabella Henum | Nghiên cứu sinh | https://www.astro.lu.se/isabella-henum
+p: David Hobbs | Giáo sư | https://www.astro.lu.se/~david
+p: Jens Hoeijmakers | Phó giáo sư | https://www.astro.lu.se/jens-hoeijmakers
+p: Klaudia Jaworska | Nghiên cứu sinh | https://www.astro.lu.se/klaudia-jaworska
+p: Óscar Jiménez Arranz | Nghiên cứu sau tiến sĩ | https://www.astro.lu.se/oscar-jimenez-arranz
+x: Torben Andersen | Giáo sư danh dự (emeritus) | https://www.astro.lu.se/torben-andersen
+x: Arne Ardeberg | Giáo sư danh dự (emeritus) | https://www.astro.lu.se/arne-ardeberg
+x: Colin Carlile | Nhà nghiên cứu khách mời / liên kết | https://www.astro.lu.se/colin-carlile-0
+x: Dainis Dravins | Giáo sư danh dự (emeritus) | https://www.astro.lu.se/~dainis
+
+@inst Chalmers University of Technology & Onsala Space Observatory (OSO)
+city: goteborg
+type: university
+url: https://www.chalmers.se/en/departments/see/research/app/
+research: Thiên văn vô tuyến milimet và dưới milimet (ALMA, APEX, SKA, VLBI), hoá học thiên văn, hình thành sao, nhân thiên hà hoạt động và vật lý plasma.
+coverage: leaders
+structure: Department of Space, Earth and Environment (SEE) → Astronomy and Plasma Physics (APP) & Onsala Space Observatory (OSO)
+structureUrl: https://www.chalmers.se/en/departments/see/research/app/
+scope: Trang danh bạ chi tiết của Chalmers đổi đường dẫn/không tải tĩnh đầy đủ nên hiện ghi ban lãnh đạo và các giáo sư/nhà khoa học cao cấp đã xác minh từ chỉ mục chalmers.se.
+
+#unit Division of Astronomy and Plasma Physics (APP)
+kind: Bộ môn đại học
+parent: Department of Space, Earth and Environment, Chalmers
+topics: Hình thành sao, hoá học thiên văn, sao tiến hoá, hành tinh ngoài Hệ Mặt Trời, thiên hà dịch chuyển đỏ cao và lý thuyết plasma.
+url: https://www.chalmers.se/en/departments/see/research/app/
+tags: galaxies; stars_ism; exoplanets_planetary; solar_space_physics
+src: https://www.chalmers.se/en/departments/see/research/app/
+p: Jouni Kainulainen | Trưởng bộ môn; Giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Kirsten Knudsen | Trưởng đơn vị; Giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Elvire De Beck | Phó trưởng khoa; Phó giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Susanne Aalto | Giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Pär Strand | Giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Eva Wirström | Phó giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Tünde-Maria Fülöp | Giáo sư | https://www.chalmers.se/en/departments/see/research/app/
+p: Johan Anderson | Phó giáo sư liên kết | https://www.chalmers.se/en/departments/see/research/app/
+p: Miora Andriantsaralaza | Nghiên cứu sau tiến sĩ | https://www.chalmers.se/en/departments/see/research/app/
+
+#unit Onsala Space Observatory (OSO)
+kind: Đài quan sát quốc gia & bộ môn nghiên cứu
+parent: Chalmers University of Technology
+topics: Thiên văn vô tuyến quốc gia Thụy Điển (ALMA, APEX, LOFAR, SKA, EVN/VLBI) và phát triển bộ thu sóng dưới milimet.
+url: https://www.chalmers.se/en/departments/see/research/oso/
+tags: instrumentation_methods
+src: https://www.chalmers.se/en/departments/see/research/oso/
+p: John Conway | Giám đốc đài quan sát; Giáo sư | https://www.chalmers.se/en/departments/see/research/oso/
+p: Vincent Desmaris | Trưởng bộ phận Onsala Space Observatory | https://www.chalmers.se/en/departments/see/research/oso/
+p: Michael Lindqvist | Trưởng nhóm Hỗ trợ Quan sát | https://www.chalmers.se/en/departments/see/research/oso/
+p: Kelley Michelle Hess | Nhà khoa học cao cấp | https://www.chalmers.se/en/departments/see/research/oso/
+p: Per Bergman | Nhà khoa học cao cấp | https://www.chalmers.se/en/departments/see/research/oso/
+p: Tobia Carozzi | Nhà khoa học cao cấp | https://www.chalmers.se/en/departments/see/research/oso/
+p: Franz Kirsten | Nhà khoa học cao cấp | https://www.chalmers.se/en/departments/see/research/oso/
+p: Sabine König | Nhà khoa học cao cấp | https://www.chalmers.se/en/departments/see/research/oso/
+p: Jan Johansson | Giáo sư liên kết | https://www.chalmers.se/en/departments/see/research/oso/
+
+@inst Swedish Institute of Space Physics (IRF)
+city: kiruna
+type: institute
+url: https://www.irf.se/en/om-irf/organisation/
+research: Vật lý Hệ Mặt Trời và thiết bị cho sứ mệnh vũ trụ (Juice, Solar Orbiter, BepiColombo), plasma không gian, cực quang, tầng điện ly và từ quyển hành tinh.
+coverage: leaders
+structure: Viện nghiên cứu quốc gia Thụy Điển → Ban lãnh đạo và 4 chương trình nghiên cứu (SSPT, STAR, Space Plasma Physics, Observatory Activities)
+structureUrl: https://www.irf.se/en/om-irf/organisation/
+scope: Trang web của IRF chỉ công khai danh sách ban điều hành và trưởng các chương trình nghiên cứu, chưa công bố danh bạ toàn bộ nhân sự.
+note: Trụ sở chính tại Kiruna; có nhóm nghiên cứu tại Uppsala, Umeå và Lund.
+
+#unit IRF Executive & Research Programme Leadership
+kind: Viện nghiên cứu quốc gia
+parent: Swedish Institute of Space Physics (Kiruna)
+topics: Vật lý Hệ Mặt Trời, thiết bị vũ trụ (Juice, Solar Orbiter, BepiColombo), plasma không gian và nghiên cứu cực quang/tầng điện ly.
+url: https://www.irf.se/en/om-irf/organisation/
+tags: exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://www.irf.se/en/om-irf/organisation/
+p: Olle Norberg | Tổng giám đốc IRF | https://www.irf.se/en/person/olle-norberg/
+p: Stas Barabash | Phó tổng giám đốc; Trưởng chương trình Hệ Mặt Trời | https://www.irf.se/en/person/stas-barabash/
+p: Johan Kero | Trưởng chương trình Mặt Trời–Trái Đất & Khí quyển | https://www.irf.se/en/person/johan-kero/
+p: Yuri Khotyaintsev | Trưởng chương trình Vật lý Plasma Không gian | https://www.irf.se/en/person/yuri-khotyaintsev/
+p: Urban Brändström | Trưởng nhóm Vận hành Đài quan sát | https://www.irf.se/en/person/urban-brandstrom/
+
+@inst Luleå University of Technology — Space Campus Kiruna
+city: kiruna
+type: university
+url: https://www.ltu.se
+research: Khoa học và kỹ thuật vũ trụ, vật lý khí quyển.
+coverage: leaders
+structure: 
+structureUrl: https://www.ltu.se
+scope: Theo thông báo tuyển dụng (03/2026) và trang nhân sự LTU.
+
+#unit Trưởng ban và trưởng mảng
+kind: Nhóm nghiên cứu
+parent: Luleå University of Technology
+topics: Ban Công nghệ vũ trụ ở Kiruna (trên vòng Bắc Cực): khoa học khí quyển và hành tinh, hệ thống vũ trụ; chung khuôn viên với Viện Vật lý Không gian Thụy Điển (IRF) và EISCAT; gần bãi phóng Esrange.
+url: https://www.ltu.se
+tags: exoplanets_planetary; solar_space_physics
+src: https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems
+p: Victoria Barabash | Trưởng ban Công nghệ vũ trụ | https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems
+p: René Laufer | Giáo sư, trưởng mảng Hệ thống vũ trụ | https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems
+p: Axel Hagermann | Giáo sư, trưởng mảng Khoa học khí quyển | https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems
+p: Mathias Milz | Phó giáo sư (khoa học khí quyển) | https://ledigajobb.se/jobb/b84b82/senior-lecturer-position-in-space-systems

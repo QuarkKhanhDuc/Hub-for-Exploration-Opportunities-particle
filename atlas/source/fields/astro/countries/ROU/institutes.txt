@@ -1,0 +1,216 @@
+@city bucuresti | București | 26.1, 44.43
+@city cluj-napoca | Cluj-Napoca | 23.6, 46.77
+@city timisoara | Timișoara | 21.23, 45.75
+
+@inst Astronomical Institute of the Romanian Academy (AIRA) — București
+city: bucuresti
+type: institute
+url: https://www.astro.ro:8080/ro/articles/Staff
+research: Vật lý Mặt Trời, tiểu hành tinh và vật thể gần Trái Đất (EURONEAR), trắc lượng thiên văn (Gaia), vật lý sao và động lực học thiên hà.
+coverage: full
+structure: Romanian Academy → AIRA (Bucharest Observatory)
+structureUrl: https://www.astro.ro:8080/ro/articles/Staff
+scope: Lấy từ danh bạ Personal chính thức của AIRA (mục București); loại trừ kế toán và kỹ thuật.
+
+#unit Bucharest Astronomical Observatory (AIRA)
+kind: Viện nghiên cứu viện hàn lâm
+parent: Romanian Academy
+topics: Vật lý Mặt Trời, tiểu hành tinh, trắc lượng thiên văn và vật lý sao.
+url: https://www.astro.ro:8080/ro/articles/Staff
+tags: stars_ism; exoplanets_planetary; solar_space_physics; instrumentation_methods
+src: https://www.astro.ro:8080/ro/articles/Staff
+p: Mirel Birlan | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/Staff
+p: Dan Alin Nedelcu | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/Staff
+p: Cristina Carmen Popescu | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/Staff
+p: Octavian Mihai Bădescu | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/Staff
+p: Diana Beșliu-Ionescu | Nghiên cứu viên cao cấp II | https://www.astro.ro:8080/ro/articles/Staff
+p: Dumitru Pricopi | Nghiên cứu viên cao cấp II | https://www.astro.ro:8080/ro/articles/Staff
+p: Mark Rushton | Nghiên cứu viên cao cấp II | https://www.astro.ro:8080/ro/articles/Staff
+p: Simon Anghel | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/Staff
+p: Diana Rodica Constantin | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/Staff
+p: Liliana Dumitru | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/Staff
+p: Adrian Bruno Șonka | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/Staff
+p: Octavian Blagoi | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Adrian Sabin Popescu | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Ioana Lucia Boacă | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Cristian Dănescu | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Ionuț-Cătălin Sandu | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Mirela Mădălina Trelia | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+p: Ruxandra Toma | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/Staff
+
+@inst Institute of Space Science (ISS Romania)
+city: bucuresti
+type: institute
+url: https://www.spacescience.ro/laboratoare/
+research: Vật lý thiên văn năng lượng cao (Pierre Auger, ALICE), vũ trụ học và sóng hấp dẫn (LISA), vật lý plasma không gian và từ trường (Cluster).
+coverage: partial
+structure: INFLPR → Institute of Space Science (Lab 1010, Lab 1020, Lab 1040)
+structureUrl: https://www.spacescience.ro/laboratoare/
+scope: Đã có danh sách đầy đủ cho Lab 1010 (High Energy Physics) và Lab 1040 (Space Plasma & Magnetometry); trang Lab 1020 (Astrophysics, Cosmology & Theoretical Physics) không công khai danh sách thành viên tĩnh.
+
+#unit Lab 1010 — High Energy Physics
+kind: Phòng thí nghiệm nghiên cứu
+parent: Institute of Space Science
+topics: Vật lý năng lượng cao (CERN/ALICE), tia vũ trụ và hạt cơ bản.
+url: https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+tags: high_energy_gw
+src: https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Andrea Danu | Trưởng phòng thí nghiệm; Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Mădălin Ilie Cherciu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Radu Dobre | Nghiên cứu sinh / Trợ lý nghiên cứu | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Alexandru Florin Dobrin | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Bogdan Dumitru | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Elena Firu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Veta Ghenescu | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Andra Maria Ionescu | Nghiên cứu sinh / Trợ lý nghiên cứu | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Alexandru Manea | Nghiên cứu sinh / Trợ lý nghiên cứu | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Ciprian Mihai Mitu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Alina Tania Neagu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Marcel M. Popescu | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Petru Mihai Potlog | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Titi Preda | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Cătălin Lucian Ristea | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Adrian Sevcenco | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Nicolae Gabriel Simion | Nghiên cứu sinh / Trợ lý nghiên cứu | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Emil Stan | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+p: Ionel Stan | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1010-fizica-energiilor-inalte/
+
+#unit Lab 1020 — Astrophysics, Cosmology and Theoretical Physics
+kind: Phòng thí nghiệm nghiên cứu
+parent: Institute of Space Science
+topics: Tia vũ trụ năng lượng cực cao (Pierre Auger), thiên văn vô tuyến, tiến hoá thiên hà và sóng hấp dẫn.
+url: https://www.spacescience.ro/laboratoare/laboratorul-1020-astrofizica-cosmologie-si-fizica-teoretica/
+tags: cosmology; galaxies; high_energy_gw; instrumentation_methods
+src: https://www.spacescience.ro/laboratoare/laboratorul-1020-astrofizica-cosmologie-si-fizica-teoretica/
+p: Laurențiu Ionuț Caramete | Nghiên cứu viên (Vật lý thiên văn & Sóng hấp dẫn) | https://www.spacescience.ro/laboratoare/laboratorul-1020-astrofizica-cosmologie-si-fizica-teoretica/
+
+#unit Lab 1040 — Space Plasma and Magnetometry (GPSM)
+kind: Phòng thí nghiệm nghiên cứu
+parent: Institute of Space Science
+topics: Vật lý plasma không gian, thời tiết không gian, hoạt động Mặt Trời và sứ mệnh Cluster.
+url: https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+tags: solar_space_physics
+src: https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Marius Echim | Trưởng phòng thí nghiệm; Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Adrian Blăgău | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Costel Bunescu | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Mircea Iuliu Ciobanu | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Horia Comisel | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Dragos Constantinescu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Vlad Ion Constantinescu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Daniel Dumitru | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Gabriel Paul Filipciuc | Nghiên cứu sinh / Trợ lý nghiên cứu | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Octav Marghitu | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Costel Munteanu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Cătălin Negrea | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Eliza Teodorescu | Nghiên cứu viên cao cấp II | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Maximilian Vlad Teodorescu | Nghiên cứu viên | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+p: Gabriel Voitcu | Nghiên cứu viên cao cấp III | https://www.spacescience.ro/laboratoare/laboratorul-1040-plasma-spatiala-si-magnetometrie-gpsm/
+
+@inst University of Bucharest — Faculty of Physics (Astrophysics)
+city: bucuresti
+type: university
+url: https://fizica.unibuc.ro
+research: Vật lý thiên văn, vũ trụ học.
+coverage: leaders
+structure: 
+structureUrl: https://fizica.unibuc.ro
+scope: Theo trang trung tâm, trang khoa và trang trường tiến sĩ.
+
+#unit Giám đốc trung tâm và trưởng bộ môn
+kind: Nhóm nghiên cứu
+parent: University of Bucharest
+topics: Trung tâm Vật lý Nguyên tử và Vật lý Thiên văn của Khoa Vật lý (Măgurele); bộ môn Cấu trúc vật chất, Vật lý khí quyển và Trái Đất, Vật lý thiên văn; hướng tiến sĩ Vật lý hạt nhân, Hạt cơ bản, Vật lý thiên văn.
+url: https://fizica.unibuc.ro
+tags: cosmology
+src: https://www.fizica.unibuc.ro/Doctorat/Directii/FANPEAA/
+p: Florin Popescu | Giám đốc Trung tâm Vật lý Nguyên tử và Vật lý Thiên văn | https://www.fizica.unibuc.ro/Doctorat/Directii/FANPEAA/
+p: Tiberius Ovidius Cheche | Trưởng bộ môn Cấu trúc vật chất, Vật lý khí quyển và Trái Đất, Vật lý thiên văn | https://www.fizica.unibuc.ro/Doctorat/Directii/FANPEAA/
+p: Alexandru Jipa | Phụ trách hướng tiến sĩ Hạt nhân, Hạt cơ bản, Vật lý thiên văn | https://www.fizica.unibuc.ro/Doctorat/Directii/FANPEAA/
+
+@inst IFIN-HH — Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering
+city: bucuresti
+type: institute
+url: https://www.nipne.ro
+research: Vật lý thiên văn hạt nhân, tia vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.nipne.ro
+scope: Theo trang ban quản trị của IFIN-HH; Mărginean được bổ nhiệm 08/2020.
+
+#unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
+parent: IFIN-HH
+topics: Viện Quốc gia Vật lý và Kỹ thuật Hạt nhân "Horia Hulubei" (Măgurele): vận hành hạ tầng laser ELI-NP.
+url: https://www.nipne.ro
+tags: high_energy_gw
+src: https://www.stiripesurse.ro/nicolae-marius-marginean-appointed-director-general-of-horia-hulubei-institute_1496597.html
+p: Nicolae Marius Mărginean | Tổng giám đốc; chủ tịch Hội đồng quản trị | https://www.stiripesurse.ro/nicolae-marius-marginean-appointed-director-general-of-horia-hulubei-institute_1496597.html
+p: Călin Alexa | Chủ tịch Hội đồng khoa học | https://www.stiripesurse.ro/nicolae-marius-marginean-appointed-director-general-of-horia-hulubei-institute_1496597.html
+
+@inst Astronomical Institute of the Romanian Academy (AIRA) — Cluj-Napoca
+city: cluj-napoca
+type: institute
+url: https://www.astro.ro:8080/ro/articles/ClujNapoca
+research: Sao biến quang, cơ học thiên thể, quỹ đạo vệ tinh và thiên văn quan sát.
+coverage: full
+structure: AIRA → Filiala Cluj-Napoca
+structureUrl: https://www.astro.ro:8080/ro/articles/ClujNapoca
+scope: Lấy từ danh bạ Personal chính thức của chi nhánh Cluj-Napoca.
+
+#unit Cluj-Napoca Observatory (AIRA)
+kind: Chi nhánh viện nghiên cứu
+parent: AIRA
+topics: Sao biến quang, cơ học thiên thể và thiên văn quan sát.
+url: https://www.astro.ro:8080/ro/articles/ClujNapoca
+tags: stars_ism; exoplanets_planetary; instrumentation_methods
+src: https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Alexandru Pop | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Vlad Turcu | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Gabriela Blaga | Nghiên cứu viên cao cấp II | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Iharka Csillik | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Nelu Dan Moldovan | Nghiên cứu viên cao cấp III | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Dana Ficuț-Vicaș | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Bogdan Dănilă | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/ClujNapoca
+p: Teodora Matei | Nghiên cứu viên | https://www.astro.ro:8080/ro/articles/ClujNapoca
+
+@inst Babeș-Bolyai University — Faculty of Mathematics and Computer Science (Astronomy)
+city: cluj-napoca
+type: university
+url: https://www.ubbcluj.ro
+research: Thiên văn, cơ học thiên thể, sao biến quang.
+coverage: limited
+structure: 
+structureUrl: https://www.ubbcluj.ro
+scope: Danh sách giám đốc trên trang UBB không rõ ai đang giữ chức hiện nay.
+
+#unit Người được nêu tên
+kind: Nhóm nghiên cứu
+parent: Babeș-Bolyai University
+topics: Đài thiên văn đại học dùng cho giảng dạy Khoa Toán-Tin và Khoa Vật lý: vật lý thiên văn, thiên văn đại cương, cơ học thiên thể và vệ tinh nhân tạo; nhân sự gồm giảng viên bộ môn Cơ học và Thiên văn và nhà nghiên cứu của Viện Thiên văn Viện Hàn lâm Romania.
+url: https://www.ubbcluj.ro
+tags: exoplanets_planetary; instrumentation_methods
+src: https://www.cs.ubbcluj.ro/files/curricula/2009/disc/emmm1005.htm
+p: Szenkovits Ferenc | Từng là giám đốc đài (theo danh sách lịch sử của UBB) | https://www.cs.ubbcluj.ro/files/curricula/2009/disc/emmm1005.htm
+p: Vasile Pop | Từng là giám đốc đài (theo danh sách lịch sử của UBB) | https://www.cs.ubbcluj.ro/files/curricula/2009/disc/emmm1005.htm
+p: Vasile Ureche | Từng là giám đốc đài (theo danh sách lịch sử của UBB) | https://www.cs.ubbcluj.ro/files/curricula/2009/disc/emmm1005.htm
+p: Cristina Olivia Blaga | Phó giáo sư, phụ trách môn Thiên văn quan sát (2009) | https://www.cs.ubbcluj.ro/files/curricula/2009/disc/emmm1005.htm
+
+@inst Astronomical Institute of the Romanian Academy (AIRA) — Timișoara
+city: timisoara
+type: institute
+url: https://www.astro.ro:8080/ro/articles/Staff
+research: Thiên văn quan sát, sao đôi và hợp tác nghiên cứu thiên văn khu vực.
+coverage: full
+structure: AIRA → Filiala Timișoara
+structureUrl: https://www.astro.ro:8080/ro/articles/Staff
+scope: Lấy từ danh bạ Personal chính thức của AIRA (mục Timișoara).
+
+#unit Timișoara Observatory (AIRA)
+kind: Chi nhánh viện nghiên cứu
+parent: AIRA
+topics: Thiên văn quan sát và hệ sao đôi.
+url: https://www.astro.ro:8080/ro/articles/Staff
+tags: stars_ism; instrumentation_methods
+src: https://www.astro.ro:8080/ro/articles/Staff
+p: Remus Boată | Nghiên cứu viên cao cấp I | https://www.astro.ro:8080/ro/articles/Staff
